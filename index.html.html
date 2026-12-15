@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EPU Web Design (WED304) — Complete Exams, Lectures &amp; Reports Quiz Portal</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Inter & JetBrains Mono Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .code-block {
+      font-family: 'JetBrains Mono', monospace;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .fade-in {
+      animation: fadeIn 0.2s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Main Application Root -->
+  <div id="app" class="flex-1 flex flex-col"></div>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 text-xs py-5 mt-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-3">
+      <p class="text-center sm:text-left">
+        Erbil Polytechnic University &bull; Information Systems Engineering Dept. &bull; Web Design (WED304) &bull; <span class="text-slate-200 font-semibold">2026 - 2027</span>
+      </p>
+      <div class="flex items-center gap-2">
+        <span>Built by</span>
+        <a
+          href="https://vers.bio/ahmedalipalany"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-indigo-500/15 border border-indigo-400/30 text-indigo-300 hover:bg-indigo-500/25 hover:text-white transition-colors font-semibold"
+        >
+          <span>Ahmed Ali Palany</span>
+          <span class="text-[10px] uppercase tracking-wider px-1.5 py-0.5 rounded bg-indigo-500/30 text-indigo-200">Vers</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. HTML ESCAPING & DATA BUILDERS
+    // =========================================================================
+    function escapeHtml(str) {
+      if (str === null || str === undefined) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function mcq(section, q, options, ansIdx, exp = '') {
+      return { type: 'mcq', section, q, options, ansIdx, exp };
+    }
+
+    function openQ(section, q, answer, code = '', exp = '') {
+      return { type: 'open', section, q, answer, code, exp };
+    }
+
+    // =========================================================================
+    // 2. PAST EXAMS DATASET (16 COMPLETE EXAMS — NEWEST TO OLDEST)
+    // =========================================================================
+    const EXAMS = [
+      // 1. 2026–2027 Midterm Theoretical
+      {
+        id: '2026-2027-midterm',
+        year: '2026–2027',
+        title: '2026–2027 Midterm Theoretical',
+        category: 'Midterm',
+        badge: 'Midterm',
+        date: '02/11/2026',
+        code: 'WED304',
+        questions: [
+          mcq('Q1: Choose the correct answer (40 Marks)', 'What is the correct syntax for adding a comment in HTML?', ['A. <-- This is a comment -->', 'B. <## This is a comment ##>', 'C. <--> This is a comment </-->', 'D. <!-- This is a comment -->'], 3, 'HTML comments begin with <!-- and end with -->.'),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'What is a correct HTML markup for the document type declaration?', ['A. <!DOCTYPE html>', 'B. DOCTYPE html;', 'C. --DOCTYPE html;'], 0, 'HTML5 uses <!DOCTYPE html>.'),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'What does the multiple attribute do in a <select> element?', ['A. Allows the user to select multiple options.', 'B. Automatically selects all options.', 'C. Displays multiple dropdown menus.', 'D. Makes selection mandatory.'], 0),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'How can you make a list that lists items with discs?', ['a. ol', 'b. dl', 'c. ul', 'd. list'], 2, 'Unordered lists (<ul>) use disc bullets by default.'),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'Which value of the name attribute in META tag defines the current user\'s visible area?', ['A. description', 'B. viewport', 'C. author', 'D. Keywords'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'The attributes of <form> tag are:', ['A. Method', 'B. Action', 'C. Both (a)&(b)', 'D. None of these'], 2),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'What are Empty elements and is it valid?', ['A. No, there is no such term as Empty Element', 'B. Empty elements are element with no content', 'C. No, it is not valid to use Empty Element', 'D. None of these'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'Main container for <TR>, <TD> and <TH> is:', ['A. <TABLE>', 'B. <GROUP>', 'C. <DATA>', 'D. All of these'], 0),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'Which tag creates a password for a form in HTML?', ['a. <password>', 'b. <input type="password">', 'c. <input="password">', 'd. <input password>'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'What is the purpose of wrap="hard" in a <textarea>?', ['A. It prevents text from wrapping visually.', 'B. It makes the textarea readonly.', 'C. It adds line breaks at wrapping points to the submitted text; cols must be specified.', 'D. It converts plain text into HTML.'], 2),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'Which attribute will you use with TD tag to merge two cells horizontally?', ['a. merge=colspan2', 'b. rowspan=2', 'c. colspan=2', 'd. merge=row2'], 2),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'What is the purpose of the name attribute in a form control?', ['A. It defines the element\'s color.', 'B. It specifies the element\'s CSS class.', 'C. It defines the element\'s visible label.', 'D. It provides the field name used when submitting form data.'], 3),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'What does the target="_blank" attribute do in an <a> tag?', ['a. Opens the link in a popup', 'b. Opens the link in a new tab/window', 'c. Opens the link in the same frame', 'd. Opens the link in an iframe'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'Which HTML tag is used to define an image with different clickable areas?', ['a. <imgmap>', 'b. <map>', 'c. <imagemap>', 'd. <area>'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'Which statement about the <base> element is correct?', ['A. It can only be placed inside <body>.', 'B. It defines the page\'s main heading.', 'C. A document can contain at most one <base> element, which establishes a base URL and/or default target.', 'D. It is used only for images.'], 2),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'Which statement about <header> and <footer> is correct?', ['A. Only one of each is permitted in the entire document.', 'B. Multiple headers and footers may be used for the page and appropriate sections.', 'C. They must appear inside <head>.', 'D. They cannot appear inside <article>.'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'HTML5 introduced a new element to add more flexibility when specifying image resources:', ['A. <MAP>', 'B. <IMG>', 'C. <PICTURE>', 'D. <AREA>'], 2),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'Tag is used to define hotspots in image map:', ['A. <MAP>', 'B. <IMG>', 'C. <PICTURE>', 'D. <AREA>'], 3),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'What is the main semantic difference between <article> and <section>?', ['A. <article> is only for images.', 'B. <section> is only for navigation.', 'C. <article> represents relatively self-contained content, while <section> groups related content thematically.', 'D. They are completely identical.'], 2),
+          mcq('Q1: Choose the correct answer (40 Marks)', 'Which statement about semantic HTML is correct?', ['A. Semantic elements are only used to change colors.', 'B. Semantic elements communicate the meaning and structure of content to browsers, developers, and assistive technologies.', 'C. Semantic HTML eliminates the need for CSS.', 'D. Semantic HTML makes JavaScript unnecessary.'], 1),
+          openQ('Q2: Semantic Form Elements (32 Marks)', 'Explain and mention 4 HTML semantic elements that are used to create forms in a meaningful, organized, and accessible way.', '1. <form> — Defines the interactive container for collecting and submitting user input (using action and method).\n2. <label> — Associates a descriptive text label with a form control (via for/id), allowing screen readers to announce it and users to click the label to focus the control.\n3. <fieldset> — Groups related form controls together logically and visually inside a box.\n4. <legend> — Supplies an accessible caption/title for its parent <fieldset>.'),
+          openQ('Q3: Table Sections (28 Marks)', 'Mention 4 aims of using the following tags: <THEAD>, <TBODY>, <TFOOT>.', '1. Semantic Grouping: Logically separates the table into header, body, and footer sections.\n2. Independent Body Scrolling: Allows browsers to scroll <tbody> independently while keeping <thead> and <tfoot> fixed.\n3. Multi-Page Printing: Enables browsers to repeat <thead> and <tfoot> at the top and bottom of every printed page.\n4. Targeted CSS Styling: Makes it easy to apply distinct styles to header, body, and footer rows.')
+        ]
+      },
+
+      // 2. 2025–2026 Final Exam — 1st Attempt
+      {
+        id: '2025-2026-final-1st',
+        year: '2025–2026',
+        title: '2025–2026 Final Exam — 1st Attempt',
+        category: 'Final',
+        badge: 'Final',
+        date: '14/12/2025',
+        code: 'WED304',
+        questions: [
+          openQ('Q1: What is the output (result) of the following codes? (16 Marks)', '1- What is the output of the following JavaScript code?', '1,4', '<p id="demo"></p>\n<script>\nlet arr = [1,2,3,4];\narr.splice(1,2);\ndocument.getElementById("demo").innerHTML = arr;\n<\/script>', 'splice(1,2) removes 2 elements starting at index 1 (values 2 and 3), leaving [1, 4].'),
+          openQ('Q1: What is the output (result) of the following codes? (16 Marks)', '2- What is the output of the following JavaScript code?', '10,20,30,40', '<p id="demo"></p>\n<script>\nconst arr = [10, 20, 30];\nfunction update(a) {\n  a.push(40);\n}\nupdate(arr);\ndocument.getElementById("demo").innerHTML = arr;\n<\/script>', 'Arrays are passed by reference, so a.push(40) mutates arr.'),
+          openQ('Q1: What is the output (result) of the following codes? (16 Marks)', '3- What is the output of the following JavaScript code?', 'a b c ', '<p id="demo"></p>\n<script>\nconst person = {a:1, b:2, c:3};\nlet text = "";\nfor (let key in person) {\n  text += key + " ";\n}\ndocument.getElementById("demo").innerHTML = text;\n<\/script>', 'for...in loops through the property keys of person: a, b, c.'),
+          openQ('Q1: What is the output (result) of the following codes? (16 Marks)', '4- What is the output of the following JavaScript code?', 'Yes', '<p id="demo"></p>\n<script>\nlet a = 10, b = 20;\nif(a > b || b > 15){\n  document.getElementById("demo").innerHTML = "Yes";\n}\nelse {\n  document.getElementById("demo").innerHTML = "No";\n}\n<\/script>', 'a > b is false, b > 15 is true; false || true is true, so "Yes" is displayed.'),
+          openQ('Q2: Float & Clear Properties (14 Marks)', 'Mention the VALUES of: 1- Float property, 2- Clear property. Note: Explain what each value means or how it works.', '1. Float property values:\n• left — The element floats to the left of its container; text wraps around its right.\n• right — The element floats to the right of its container; text wraps around its left.\n• none — Default; the element does not float and stays in normal flow.\n\n2. Clear property values:\n• none — Default; floating elements are allowed on both sides.\n• left — No floating elements allowed on the left side (moves below left floats).\n• right — No floating elements allowed on the right side (moves below right floats).\n• both — No floating elements allowed on either the left or the right side.'),
+          openQ('Q3: Purpose of HTML Tags (20 Marks)', 'What is the main purpose of the: 1- <nav> tag, 2- <label> tag, 3- <header> tag, 4- <main> tag, 5- <div> tag?', '1. <nav>: Defines a section of major navigation links (menus, site navigation).\n2. <label>: Defines an accessible text label bound to a form input element.\n3. <header>: Represents introductory content (logo, headings, navigation) for a page or section.\n4. <main>: Specifies the dominant, unique main content of the document body.\n5. <div>: Generic block-level container used to group HTML elements for CSS styling or JS manipulation.'),
+          mcq('Q4: Choose the correct answer (50 Marks)', '1) Which keyword allows reassignment?', ['A. const', 'B. let', 'C. function', 'D. var and let'], 3),
+          mcq('Q4: Choose the correct answer (50 Marks)', '2) Which method removes the last array element?', ['A. push()', 'B. shift()', 'C. pop()', 'D. unshift()'], 2),
+          mcq('Q4: Choose the correct answer (50 Marks)', '3) Which comparison checks both value AND type?', ['A. ==', 'B. =', 'C. ===', 'D. !='], 2),
+          mcq('Q4: Choose the correct answer (50 Marks)', '4) What does return do in a function?', ['A. prints value', 'B. loops the function', 'C. exits function and returns value', 'D. restarts script'], 2),
+          mcq('Q4: Choose the correct answer (50 Marks)', '5) Which method selects an element by its ID?', ['A. querySelectorAll', 'B. getElementByClass', 'C. getElementById', 'D. getTagName'], 2),
+          mcq('Q4: Choose the correct answer (50 Marks)', '6) What does innerHTML do?', ['A. Changes CSS', 'B. Adds a new element', 'C. Gets or sets HTML content', 'D. Deletes elements'], 2),
+          mcq('Q4: Choose the correct answer (50 Marks)', '7) Why should you add alternative text to your images?', ['a. In case the user wishes to load a different picture', 'b. So the user can save the image using the text as a name', 'c. So the users can get an idea of what the image is before it loads'], 2),
+          mcq('Q4: Choose the correct answer (50 Marks)', '8) Which property will open a page in a new window?', ['a. target="_self"', 'b. target="_blank"', 'c. target="_top"'], 1),
+          mcq('Q4: Choose the correct answer (50 Marks)', '9) What is CSS?', ['a. CSS is a style sheet language', 'b. CSS is designed to separate the presentation and content, including layout, colors, and fonts', 'c. CSS is the language used to style the HTML documents', 'd. All of the mentioned'], 3),
+          mcq('Q4: Choose the correct answer (50 Marks)', '10) Which event is triggered when the user clicks on an HTML element?', ['a. onload', 'b. onclick', 'c. onchange', 'd. onmouseover'], 1),
+          mcq('Q4: Choose the correct answer (50 Marks)', '11) Which of the following CSS property is used to make the text bold?', ['a. text-decoration: bold', 'b. font-weight: bold', 'c. font-style: bold', 'd. text-align: bold'], 1),
+          mcq('Q4: Choose the correct answer (50 Marks)', '12) Which value clear property can\'t take?', ['a. left', 'b. right', 'c. none', 'd. center'], 3),
+          mcq('Q4: Choose the correct answer (50 Marks)', '13) Which symbol is used to separate JavaScript statements?', ['a. Comma(,)', 'b. Colon(:)', 'c. Hyphen(-)', 'd. Semicolon(;)'], 3),
+          mcq('Q4: Choose the correct answer (50 Marks)', '14) Which tag is used to define a heading in HTML?', ['a. <header>', 'b. <head>', 'c. <h1> to <h6>', 'd. <title>'], 2),
+          mcq('Q4: Choose the correct answer (50 Marks)', '15) Can we redeclare a variable that is declared with let keyword?', ['A. Yes', 'B. No'], 1),
+          mcq('Q4: Choose the correct answer (50 Marks)', '16) What is the correct syntax for an if statement in JavaScript?', ['a. if condition statement;', 'b. if condition { statement; }', 'c. if condition statement;', 'd. if (condition) { statement; }'], 3),
+          mcq('Q4: Choose the correct answer (50 Marks)', '17) Which of the following is NOT a valid variable declaration in JavaScript?', ['a. var x = 10;', 'b. let x = 10;', 'c. const x = 10;', 'd. int x = 10;'], 3),
+          mcq('Q4: Choose the correct answer (50 Marks)', '18) HTML tags with no content are called _______.', ['a. Special tags', 'b. Advanced tags', 'c. Empty tags', 'd. Other tags'], 2),
+          mcq('Q4: Choose the correct answer (50 Marks)', '19) HTML _______ are "things" that happen to HTML elements.', ['a. objects', 'b. tags', 'c. events', 'd. arrays'], 2),
+          mcq('Q4: Choose the correct answer (50 Marks)', '20) Which attribute is used to specify which parts of the inside borders that should be visible?', ['a. Border', 'b. Raw', 'c. Rules', 'd. rowspan'], 2),
+          mcq('Q4: Choose the correct answer (50 Marks)', '21) Which value of the name attribute in META tag defines the current user\'s visible area?', ['A. description', 'B. viewport', 'C. author', 'D. Keywords'], 1),
+          mcq('Q4: Choose the correct answer (50 Marks)', '22) Which attribute you\'ll use with TD tag to merge two cells horizontally?', ['a. merge=colspan2', 'b. rowspan=2', 'c. colspan=2', 'd. merge=row2'], 2),
+          mcq('Q4: Choose the correct answer (50 Marks)', '23) Which tag is used to group related form elements?', ['a. <formgroup>', 'b. <fieldset>', 'c. <group>', 'd. <legend>'], 1),
+          mcq('Q4: Choose the correct answer (50 Marks)', '24) Which attribute of the <audio> and <video> tags adds playback controls (like play/pause)?', ['a. autoplay', 'b. controls', 'c. loop', 'd. play'], 1),
+          mcq('Q4: Choose the correct answer (50 Marks)', '25) Which element is used inside <audio> or <video> to specify the media file?', ['a. <src>', 'b. <source>', 'c. <file>', 'd. <media>'], 1)
+        ]
+      },
+
+      // 3. 2025–2026 Midterm Theoretical
+      {
+        id: '2025-2026-midterm',
+        year: '2025–2026',
+        title: '2025–2026 Midterm Theoretical',
+        category: 'Midterm',
+        badge: 'Midterm',
+        date: '10/2025',
+        code: 'WED304',
+        questions: [
+          mcq('Q1: Choose the correct answer (40 Marks)', '1- What is the correct HTML for creating a hyperlink?', ['a. <a url="http://www.w3schools.com">W3Schools.com</a>', 'b. <a href="http://www.w3schools.com">W3Schools.com</a>', 'c. <a>http://www.w3schools.com</a>', 'd. <a name="http://www.w3schools.com">W3Schools.com</a>'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', '2- To create a button which tag will you use?', ['A. <input type="dropdown">', 'B. <button type="button">', 'C. A&B', 'D. None of these'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', '3- Which attribute is used to specify which parts of the inside borders that should be visible?', ['a. Border', 'b. Raw', 'c. Rules', 'd. rowspan'], 2),
+          mcq('Q1: Choose the correct answer (40 Marks)', '4- How can you make a list that lists items with discs?', ['a. ol', 'b. dl', 'c. ul', 'd. list'], 2),
+          mcq('Q1: Choose the correct answer (40 Marks)', '5- Which value of the name attribute in META tag defines the current user\'s visible area?', ['A. description', 'B. viewport', 'C. author', 'D. Keywords'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', '6- The attributes of <form> tag are:', ['A. Method', 'B. Action', 'C. Both (a)&(b)', 'D. None of these'], 2),
+          mcq('Q1: Choose the correct answer (40 Marks)', '7- What are Empty elements and is it valid?', ['A. No, there is no such term as Empty Element', 'B. Empty elements are element with no content', 'C. No, it is not valid to use Empty Element', 'D. None of these'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', '8- Main container for <TR>, <TD> and <TH> is:', ['A. <TABLE>', 'B. <GROUP>', 'C. <DATA>', 'D. All of these'], 0),
+          mcq('Q1: Choose the correct answer (40 Marks)', '9- Which tag creates a password for a form in HTML?', ['a. <password>', 'b. <input type="password">', 'c. <input="password">', 'd. <input password>'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', '10- To create a blank line in your web page:', ['a. press Enter two times', 'b. press Shift + Enter', 'c. insert <BR> tag', 'd. insert <BLINE>'], 2),
+          mcq('Q1: Choose the correct answer (40 Marks)', '11- Which attribute you\'ll use with TD tag to merge two cells horizontally?', ['a. merge=colspan2', 'b. rowspan=2', 'c. colspan=2', 'd. merge=row2'], 2),
+          mcq('Q1: Choose the correct answer (40 Marks)', '12- Which tag is used to group related form elements?', ['a. <formgroup>', 'b. <fieldset>', 'c. <group>', 'd. <legend>'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', '13- What does the target="_blank" attribute do in an <a> tag?', ['a. Opens the link in a popup', 'b. Opens the link in a new tab/window', 'c. Opens the link in the same frame', 'd. Opens the link in an iframe'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', '14- Which HTML tag is used to define an image with different clickable areas?', ['a. <imgmap>', 'b. <map>', 'c. <imagemap>', 'd. <area>'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', '15- The <base> tag must be placed inside which element?', ['a. <head>', 'b. <body>', 'c. <footer>', 'd. <title>'], 0),
+          mcq('Q1: Choose the correct answer (40 Marks)', '16- Tag specifies a group of one or more columns in a table for formatting:', ['A. <tbody>', 'B. <table>', 'C. <td>', 'D. <colgroup>'], 3),
+          mcq('Q1: Choose the correct answer (40 Marks)', '17- HTML5 introduced a new element to add more flexibility when specifying image resources:', ['A. <MAP>', 'B. <IMG>', 'C. <PICTURE>', 'D. <AREA>'], 2),
+          mcq('Q1: Choose the correct answer (40 Marks)', '18- Tag is used to define hotspots in image map:', ['A. <MAP>', 'B. <IMG>', 'C. <PICTURE>', 'D. <AREA>'], 3),
+          mcq('Q1: Choose the correct answer (40 Marks)', '19- Which attribute of the <audio> and <video> tags adds playback controls (like play/pause)?', ['a. autoplay', 'b. controls', 'c. loop', 'd. play'], 1),
+          mcq('Q1: Choose the correct answer (40 Marks)', '20- Which element is used inside <audio> or <video> to specify the media file?', ['a. <src>', 'b. <source>', 'c. <file>', 'd. <media>'], 1),
+          openQ('Q2: Semantic HTML (24 Marks)', 'What are semantic HTML tags? Give three examples.', 'Semantic HTML tags are elements that clearly describe their meaning and structural role to both browsers and developers (improving accessibility, SEO, and readability).\nExamples: <header>, <nav>, <main> (also <article>, <section>, <footer>).'),
+          openQ('Q3-A: Sample <meta> Tags (12 Marks)', 'Write a sample <meta> tag that defines:\n1. Character encoding as UTF-8\n2. Description as "Learning HTML Basics"\n3. Author as "Faeza Mikhail Eliya"', '<meta charset="UTF-8">\n<meta name="description" content="Learning HTML Basics">\n<meta name="author" content="Faeza Mikhail Eliya">'),
+          openQ('Q3-B: HTML Form (24 Marks)', 'Create an HTML form that includes:\n1. Text input for name\n2. Email input\n3. Password input', '<form action="#" method="post">\n  <label for="name">Name:</label>\n  <input type="text" id="name" name="name"><br><br>\n  <label for="email">Email:</label>\n  <input type="email" id="email" name="email"><br><br>\n  <label for="pass">Password:</label>\n  <input type="password" id="pass" name="password"><br><br>\n  <input type="submit" value="Submit">\n</form>')
+        ]
+      },
+
+      // 4. 2024–2025 Final Exam — 2nd Attempt
+      {
+        id: '2024-2025-final-2nd',
+        year: '2024–2025',
+        title: '2024–2025 Final Exam — 2nd Attempt',
+        category: 'Final',
+        badge: 'Final',
+        date: '09/01/2025',
+        code: 'WED304',
+        questions: [
+          openQ('Q1: Fill the following blanks (40 Marks)', 'Fill in all 15 blanks:\n1. The ___ operator is used to assign a value to a variable in JavaScript.\n2. ___ reads the .html file, interprets the code and displays the page.\n3. The ___ method is used to add one or more elements to the end of an array in JavaScript.\n4. In JavaScript, the ___ property returns the length of an array.\n5. Use the ___ operator to remove a property from an object.\n6. ___ allows interaction between user and web server.\n7. ___ associate presentation formats with HTML elements.\n8. HTML tags with no content are called ___.\n9. The ___ property in JavaScript sets or returns the value of an attribute.\n10. ___ JavaScript method is used to access an HTML element by id.\n11. ___ attribute is used to specify the maximum number of characters that can be entered in a textarea.\n12. The <source> element has the two attributes ___ & ___.\n13. Mention three tags you can use to determine each part of a table (header, body, footer).\n14. ___ attribute is used to change the value of an item in an ordered list.\n15. Mention three values for name attributes in meta tag.', '1. =\n2. Web browser\n3. push()\n4. length\n5. delete\n6. Forms\n7. Style sheets (CSS)\n8. Empty tags\n9. value\n10. document.getElementById()\n11. maxlength\n12. srcset & media (or src & type)\n13. <thead>, <tbody>, <tfoot>\n14. value (or start)\n15. description, keywords, author (or viewport)'),
+          openQ('Q2: Image Map (18 Marks)', 'Mention all the tags and their required attributes that are used to create an image map (without explanation).', '• <img> — src, usemap (and alt)\n• <map> — name\n• <area> — shape, coords, href (and alt)'),
+          openQ('Q3: Style Sheets (12 Marks)', 'What are the aims of using style sheets?', '1. Separate content (HTML) from presentation/design (CSS).\n2. Save time and work with easier maintenance across multiple pages.\n3. Ensure consistent layout, colors, and typography.\n4. Easier to control content and layout of multiple websites.'),
+          openQ('Q4: Output of Codes (30 Marks)', '1- What is the output (result) of the following code?', 'pet owner is Johnson pet type is cat pet age is two years', '<p id="demo"></p>\n<script>\nconst pet = {type:"dog", model:"Poo", color:"white"};\npet.age = "two years";\npet.type = "cat";\npet.owner = "Johnson";\ndocument.getElementById("demo").innerHTML = "pet owner is " + pet.owner + " " + "pet type is" + " " + pet.type + " " + "pet age is" + " " + pet.age;\n<\/script>'),
+          openQ('Q4: Output of Codes (30 Marks)', '2- What is the output (result) of the following code?', 'Ali,Farah,Rand', '<p id="demo2"></p>\n<script>\nconst names = ["Ali", "Ahmed", "Sara", "Eman", "Rand"];\nnames.splice(1, 3, "Farah");\ndocument.getElementById("demo2").innerHTML = names;\n<\/script>'),
+          openQ('Q4: Output of Codes (30 Marks)', '3- What is the output (result) of the following code?', 'Rita,Ahmed,Milo,Sara,Ali', '<p id="demo2"></p>\n<script>\nconst names = ["Rita", "Ahmed", "Milo", "Sara"];\nnames[names.length] = "Ali";\ndocument.getElementById("demo2").innerHTML = names;\n<\/script>'),
+          openQ('Q4: Output of Codes (30 Marks)', '4- What is the output (result) of the following code?', 'JQuery,AngularJS,Node.js', '<script>\nvar arr = ["AngularJS", "Node.js"];\narr.unshift("JQuery");\ndocument.write(arr);\n<\/script>'),
+          openQ('Q4: Output of Codes (30 Marks)', '5- What is the output (result) of the following code?', 'demo1: your car: \ndemo2: my car:  BMW', '<p id="demo1"></p><p id="demo2"></p>\n<script>\nlet text = "your car: ";\ndocument.getElementById("demo1").innerHTML = text;\nfunction myFunction() {\n  let carName = "BMW";\n  let text = "my car: " + " " + carName;\n  document.getElementById("demo2").innerHTML = text;\n}\nmyFunction();\n<\/script>'),
+          openQ('Q4: Output of Codes (30 Marks)', '6- What is the output (result) of the following code?', 'The temperature is 6 Celsius.', '<p id="demo"></p>\n<script>\nlet text = "The temperature is " + toCelsius(35) + " Celsius.";\ndocument.getElementById("demo").innerHTML = text;\nfunction toCelsius(fahrenheit) { return (6/3) * (fahrenheit - 32); }\n<\/script>', '(6/3) * (35 - 32) = 2 * 3 = 6.')
+        ]
+      },
+
+      // 5. 2024–2025 Final Exam — 1st Attempt
+      {
+        id: '2024-2025-final-1st',
+        year: '2024–2025',
+        title: '2024–2025 Final Exam — 1st Attempt',
+        category: 'Final',
+        badge: 'Final',
+        date: '19/12/2024',
+        code: 'WED304',
+        questions: [
+          openQ('Q1: Output of Codes (20 Marks)', '1- What is the output (result) of the following code?', 'first name is Ahmed last name is waleed age is 18', '<p id="demo"></p>\n<script>\nconst person = {first:"Ahmed", age:"16", haircolor:"brown"};\nperson.age = "18";\nperson.last = "waleed";\ndocument.getElementById("demo").innerHTML = "first name is " + person.first + " " + "last name is" + " " + person.last + " age is" + " " + person.age;\n<\/script>'),
+          openQ('Q1: Output of Codes (20 Marks)', '2- What is the output (result) of the following code?', 'white,red,green\nred,green\nblack,green', '<script>\nvar arr = ["red", "green"];\narr.unshift("white");\ndocument.write(arr + "<br>");\narr.shift();\ndocument.write(arr + "<br>");\narr[0] = "black";\ndocument.write(arr);\n<\/script>'),
+          openQ('Q1: Output of Codes (20 Marks)', '3- What is the output (result) of the following code?', 'Banana,Orange,Apple,Mango,Kiwi', '<p id="demo2"></p>\n<script>\nconst fruits = ["Banana", "Orange", "Apple", "Mango"];\nfruits[fruits.length] = "Kiwi";\ndocument.getElementById("demo2").innerHTML = fruits;\n<\/script>'),
+          openQ('Q1: Output of Codes (20 Marks)', '4- What is the output (result) of the following code?', 'Ali,Farah,Dalia,Rand,Fadi', '<p id="demo2"></p>\n<script>\nconst names = ["Ali", "Ahmed", "Sara", "Eman", "Rand", "Fadi"];\nnames.splice(1, 3, "Farah", "Dalia");\ndocument.getElementById("demo2").innerHTML = names;\n<\/script>'),
+          openQ('Q2: <div> vs <span> (20 Marks)', 'What are the differences between <div> and <span> tags?', '• Type: <div> is a block-level element; <span> is an inline element.\n• New Line: <div> starts on a new line; <span> stays on the same line.\n• Width: <div> takes full available width; <span> takes only the width required by its content.\n• Usage: <div> groups larger blocks/sections of elements; <span> styles a small portion of text.'),
+          openQ('Q3: Fill the Blanks in Codes (20 Marks)', 'Fill the 10 blanks in codes A (#para1), B (.center), C (link states), and D (<form> & <label>):', '1- id\n2- /p\n3- class\n4- /h1\n5- link\n6- a\n7- hover\n8- active\n9- action\n10- for=', 'A: <p 1-___="para1">Hello World!<2-___>\nB: <h1 3-___="center">Red and center-aligned heading<4-___>\nC: a:5-___ {color:red;}  6-___:visited {color:green;}  a:7-___ {color:hotpink;}  a:8-___ {color:blue;}\nD: <form 9-___="/webpage.php"><label 10-___"fname">Firstname:</label></form>'),
+          mcq('Q4: Choose the correct answer (40 Marks)', '1) Why should you add alternative text to your images?', ['a. In case the user wishes to load a different picture', 'b. So the user can save the image using the text as a name', 'c. So the users can get an idea of what the image is before it loads'], 2),
+          mcq('Q4: Choose the correct answer (40 Marks)', '2) Which property will open a page in a new window?', ['a. target="_self"', 'b. target="_blank"', 'c. target="_top"'], 1),
+          mcq('Q4: Choose the correct answer (40 Marks)', '3) What is CSS?', ['a. CSS is a style sheet language', 'b. CSS is designed to separate the presentation and content, including layout, colors, and fonts', 'c. CSS is the language used to style the HTML documents', 'd. All of the mentioned'], 3),
+          mcq('Q4: Choose the correct answer (40 Marks)', '4) Which event is triggered when the user clicks on an HTML element?', ['a. onload', 'b. onclick', 'c. onchange', 'd. onmouseover'], 1),
+          mcq('Q4: Choose the correct answer (40 Marks)', '5) Which of the following CSS property is used to make the text bold?', ['a. text-decoration: bold', 'b. font-weight: bold', 'c. font-style: bold', 'd. text-align: bold'], 1),
+          mcq('Q4: Choose the correct answer (40 Marks)', '6) Which of the following is the correct syntax to link an external style sheet in the HTML file?', ['a. <link rel="stylesheet" href="style.css"/>', 'b. <link rel="stylesheet" src="style.css"/>', 'c. <style rel="stylesheet" src="style.css"/>', 'd. <style rel="stylesheet" link="style.css"/>'], 0),
+          mcq('Q4: Choose the correct answer (40 Marks)', '7) Which value clear property can\'t take?', ['a. left', 'b. right', 'c. none', 'd. center'], 3),
+          mcq('Q4: Choose the correct answer (40 Marks)', '8) What is JavaScript?', ['a. JavaScript is a scripting language used to make the website interactive', 'b. JavaScript is an assembly language used to make the website interactive', 'c. JavaScript is a compiled language used to make the website interactive', 'd. None of the mentioned'], 0),
+          mcq('Q4: Choose the correct answer (40 Marks)', '9) Which of the following can be used to call a JavaScript Code Snippet?', ['a. Function/Method', 'b. Preprocessor', 'c. Triggering Event', 'd. RMI'], 0),
+          mcq('Q4: Choose the correct answer (40 Marks)', '10) Which symbol is used to separate JavaScript statements?', ['a. Comma(,)', 'b. Colon(:)', 'c. Hyphen(-)', 'd. Semicolon(;)'], 3),
+          mcq('Q4: Choose the correct answer (40 Marks)', '11) Which JavaScript method is used to access an HTML element by id?', ['a. getElementById()', 'b. getElement(id)', 'c. getElementById(id)', 'd. elementById(id)'], 2),
+          mcq('Q4: Choose the correct answer (40 Marks)', '12) Which tag is used to define a heading in HTML?', ['a. <header>', 'b. <head>', 'c. <h1> to <h6>', 'd. <title>'], 2),
+          mcq('Q4: Choose the correct answer (40 Marks)', '13) Can we redeclare a variable that is declared with let keyword?', ['A. Yes', 'B. No'], 1),
+          mcq('Q4: Choose the correct answer (40 Marks)', '14) Can we hide inline content using the comment?', ['A. Yes', 'B. No'], 0),
+          mcq('Q4: Choose the correct answer (40 Marks)', '15) What is the correct syntax for an if statement in JavaScript?', ['a. if condition statement;', 'b. if condition { statement; }', 'c. if condition statement;', 'd. if (condition) { statement; }'], 3),
+          mcq('Q4: Choose the correct answer (40 Marks)', '16) What does the if statement do in JavaScript?', ['a. Executes a block if a condition is true', 'b. Executes a block if a condition is false', 'c. Executes a block unconditionally', 'd. Executes a block repeatedly'], 0),
+          mcq('Q4: Choose the correct answer (40 Marks)', '17) Which of the following is NOT a valid variable declaration in JavaScript?', ['a. var x = 10;', 'b. let x = 10;', 'c. const x = 10;', 'd. int x = 10;'], 3),
+          mcq('Q4: Choose the correct answer (40 Marks)', '18) HTML tags with no content are called _______.', ['a. Special tags', 'b. Advanced tags', 'c. Empty tags', 'd. Other tags'], 2),
+          mcq('Q4: Choose the correct answer (40 Marks)', '19) HTML _______ are "things" that happen to HTML elements.', ['a. objects', 'b. tags', 'c. events', 'd. arrays'], 2),
+          mcq('Q4: Choose the correct answer (40 Marks)', '20) The _______ property in JavaScript sets or returns the value of an attribute.', ['a. innerHTML', 'b. number', 'c. value', 'd. none'], 2)
+        ]
+      },
+
+      // 6. 2024–2025 Midterm Theoretical
+      {
+        id: '2024-2025-midterm',
+        year: '2024–2025',
+        title: '2024–2025 Midterm Theoretical',
+        category: 'Midterm',
+        badge: 'Midterm',
+        date: '2024',
+        code: 'WED304',
+        questions: [
+          mcq('Q1: Choose the correct answer (60 Marks)', '1- What is the correct HTML for creating a hyperlink?', ['a. <a url="http://www.w3schools.com">W3Schools.com</a>', 'b. <a href="http://www.w3schools.com">W3Schools</a>', 'c. <a>http://www.w3schools.com</a>', 'd. <a name="http://www.w3schools.com">W3Schools.com</a>'], 1),
+          mcq('Q1: Choose the correct answer (60 Marks)', '2- To create a button which tag will you use?', ['A. <input type="dropdown">', 'B. <button type="button">', 'C. A&B', 'D. None of these'], 1),
+          mcq('Q1: Choose the correct answer (60 Marks)', '3- Which attribute is used to specify which parts of the inside borders that should be visible?', ['a. Border', 'b. Raw', 'c. Rules', 'd. rowspan'], 2),
+          mcq('Q1: Choose the correct answer (60 Marks)', '4- How can you make a list that lists items with discs?', ['a. ol', 'b. dl', 'c. ul', 'd. list'], 2),
+          mcq('Q1: Choose the correct answer (60 Marks)', '5- Which value of the name attribute in META tag defines the current user\'s visible area?', ['A. description', 'B. viewport', 'C. author', 'D. Keywords'], 1),
+          mcq('Q1: Choose the correct answer (60 Marks)', '6- The attributes of <form> tag are:', ['A. Method', 'B. Action', 'C. Both (a)&(b)', 'D. None of these'], 2),
+          mcq('Q1: Choose the correct answer (60 Marks)', '7- What are Empty elements and is it valid?', ['A. No, there is no such term as Empty Element', 'B. Empty elements are element with no data', 'C. No, it is not valid to use Empty Element', 'D. None of these'], 1),
+          mcq('Q1: Choose the correct answer (60 Marks)', '8- Main container for <TR>, <TD> and <TH> is:', ['A. <TABLE>', 'B. <GROUP>', 'C. <DATA>', 'D. All of these'], 0),
+          mcq('Q1: Choose the correct answer (60 Marks)', '9- Which tag creates a password for a form in HTML?', ['a. <password>', 'b. <input type="password">', 'c. <input="password">', 'd. <input password>'], 1),
+          mcq('Q1: Choose the correct answer (60 Marks)', '10- To create a blank line in your web page:', ['a. press Enter two times', 'b. press Shift + Enter', 'c. insert <BR> tag', 'd. insert <BLINE>'], 2),
+          mcq('Q1: Choose the correct answer (60 Marks)', '11- Which attribute you\'ll use with TD tag to merge two cells horizontally?', ['a. merge=colspan2', 'b. rowspan=2', 'c. colspan=2', 'd. merge=row2'], 2),
+          mcq('Q1: Choose the correct answer (60 Marks)', '12- What is the correct HTML for inserting an image?', ['A. <img alt="MyImage" image.gif /img>', 'B. <image src="image.gif" alt="MyImage">', 'C. <img src="image.gif" alt="MyImage">', 'D. <img href="image.gif" alt="MyImage">'], 2),
+          mcq('Q1: Choose the correct answer (60 Marks)', '13- When should you use path along with file name of picture in IMG tag?', ['a. path is optional and not necessary', 'b. when the location of image file and html file are different', 'c. when image file and html file both are on same location', 'd. path is always necessary when inserting image'], 1),
+          mcq('Q1: Choose the correct answer (60 Marks)', '14- <TD> ... </TD> tag is used for:', ['a. Table heading', 'b. Table Records', 'c. Table row', 'd. none of the above'], 1),
+          mcq('Q1: Choose the correct answer (60 Marks)', '15- Tag is used to group the body content in an HTML table:', ['A. <tbody>', 'B. <table>', 'C. <td>', 'D. <colgroup>'], 0),
+          mcq('Q1: Choose the correct answer (60 Marks)', '16- Tag specifies a group of one or more columns in a table for formatting:', ['A. <tbody>', 'B. <table>', 'C. <td>', 'D. <colgroup>'], 3),
+          mcq('Q1: Choose the correct answer (60 Marks)', '17- HTML5 introduced a new element to add more flexibility when specifying image resources:', ['A. <MAP>', 'B. <IMG>', 'C. <PICTURE>', 'D. <AREA>'], 2),
+          mcq('Q1: Choose the correct answer (60 Marks)', '18- Tag is used to define hotspots in image map:', ['A. <MAP>', 'B. <IMG>', 'C. <PICTURE>', 'D. <AREA>'], 3),
+          mcq('Q1: Choose the correct answer (60 Marks)', '19- Attribute specifies if the submitted result will open in a new browser tab, a frame, or in the current window:', ['A. method', 'B. Action', 'C. value', 'D. Target'], 3),
+          mcq('Q1: Choose the correct answer (60 Marks)', '20- Tag defines a caption for the table element:', ['A. <fieldset>', 'B. <label>', 'C. <select>', 'D. <caption>'], 3),
+          openQ('Q2-A: <picture> Tag (12 Marks)', 'What are the aims of using <picture> tag?', '1. Bandwidth optimization: Loads smaller, appropriately sized images for small screens/mobile devices.\n2. Format Support: Allows providing modern image formats (e.g., WebP/AVIF) with automatic fallback to JPEG/PNG.'),
+          openQ('Q2-B: Table Sections (28 Marks)', 'Mention 4 aims of using the following tags: <THEAD>, <TBODY>, <TFOOT>.', '1. Semantic structure separating header, body, and footer.\n2. Independent CSS styling of each section.\n3. Scrollable <tbody> while keeping <thead> and <tfoot> fixed.\n4. Repeating <thead> and <tfoot> on every printed page of a multi-page table.')
+        ]
+      },
+
+      // 7. 2023–2024 Final Practical Exam — 2nd Attempt
+      {
+        id: '2023-2024-practical-2nd',
+        year: '2023–2024',
+        title: '2023–2024 Final Practical Exam — 2nd Attempt',
+        category: 'Practical/Semester',
+        badge: 'Practical',
+        date: '24/01/2024',
+        code: 'WED304',
+        questions: [
+          openQ('Practical Exam (90 mins)', 'Write HTML, External CSS (style.css), and JavaScript code to generate the "Web Design Final Exam Second Attempt" page with: EPU header & logo, navigation bar (Home, About, Contact), table-arranged form inside My Information (FullName, City dropdown: Erbil/Duhok/Slemani/Kirkuk, Age, Stage dropdown: First/Second/Third/Fourth, Department dropdown: ISE/Mechanical/Highway/Civil, Show button), and JavaScript that displays the introduction paragraph inside "Myself Introduce" when Show is clicked.', '<!-- index.html -->\n<!DOCTYPE html>\n<html>\n<head>\n  <title>Web Design Final Exam Second Attempt</title>\n  <link rel="stylesheet" href="style.css">\n</head>\n<body>\n  <header>\n    <h2>Web Design Final Exam Second Attempt</h2>\n    <img src="epu.png" alt="EPU" class="logo">\n    <nav><a href="#">Home</a> <a href="#">About</a> <a href="#">Contact</a></nav>\n  </header>\n  <fieldset>\n    <legend>My Information</legend>\n    <table>\n      <tr><td>FullName:</td><td><input id="fn" value="Ahmed Hussein"></td></tr>\n      <tr><td>City:</td><td><select id="city"><option>Erbil</option><option>Duhok</option><option>Slemani</option><option>Kirkuk</option></select></td></tr>\n      <tr><td>Age:</td><td><input type="number" id="age" value="24"></td></tr>\n      <tr><td>Stage:</td><td><select id="stg"><option>First</option><option selected>Second</option><option>Third</option><option>Fourth</option></select></td></tr>\n      <tr><td>Department:</td><td><select id="dept"><option>Information System Engineering</option><option>Mechanical and Energy Engineering</option><option>Highway and Bridge Engineering</option><option>Civil Engineering</option></select></td></tr>\n      <tr><td colspan="2"><button type="button" onclick="showInfo()">Show</button></td></tr>\n    </table>\n  </fieldset>\n  <fieldset><legend>Myself Introduce</legend><p id="out"></p></fieldset>\n  <script>\n    function showInfo() {\n      var n=document.getElementById("fn").value, c=document.getElementById("city").value,\n          a=document.getElementById("age").value, s=document.getElementById("stg").value,\n          d=document.getElementById("dept").value;\n      document.getElementById("out").innerHTML = "Hello, I\'m " + n + "! I\'m " + a + " years old individual currently residing in " + c + ". I\'m pursuing my education in " + d + " and currently in the " + s + " stage of the program.";\n    }\n  <\/script>\n</body>\n</html>\n\n/* style.css */\nbody { font-family: Arial; background: #f4f6f9; }\nheader { text-align: center; background: #1b365d; color: #fff; padding: 15px; }\nnav a { color: #fff; margin: 0 12px; text-decoration: none; }\nfieldset { width: 65%; margin: 15px auto; border: 2px solid #1b365d; padding: 15px; background: #fff; }')
+        ]
+      },
+
+      // 8. 2023–2024 Final Exam — 1st Attempt
+      {
+        id: '2023-2024-final-1st',
+        year: '2023–2024',
+        title: '2023–2024 Final Exam — 1st Attempt',
+        category: 'Final',
+        badge: 'Final',
+        date: '11/01/2024',
+        code: 'WED304',
+        questions: [
+          openQ('Q1: Fill the following blanks (34 Marks)', 'Fill all 12 blanks:\n1. ___ reads the .html file, interprets the code and displays the page.\n2. ___ allows interaction between user and web server.\n3. ___ associate presentation formats with HTML elements.\n4. HTML tags with no content are called ___.\n5. The ___ property in JavaScript sets or returns the value of an attribute.\n6. ___ JavaScript method is used to access an HTML element by id.\n7. ___ attribute is used to specify the maximum number of characters that can be entered in a textarea.\n8. The <source> element has the two attributes ___ & ___.\n9. Mention three tags you can use to determine each part of a table (header, body, footer).\n10. ___ attribute is used to change the value of an item in an ordered list.\n11. Mention three values for name attributes in meta tag.\n12. Notepad is ___.', '1. Web browser\n2. Forms\n3. Style sheets (CSS)\n4. Empty tags\n5. value\n6. document.getElementById()\n7. maxlength\n8. srcset & media (or src & type)\n9. <thead>, <tbody>, <tfoot>\n10. value (or start)\n11. description, keywords, author (or viewport)\n12. A simple plain-text editor used to write HTML, CSS, and JavaScript code.'),
+          openQ('Q2: Image Map (18 Marks)', 'Mention all the tags and their required attributes that are used to create an image map (without explanation).', '• <img> — src, usemap (alt)\n• <map> — name\n• <area> — shape, coords, href (alt)'),
+          openQ('Q3: Document vs Inline CSS (12 Marks)', 'What are the differences between document and inline style sheets?', '• Document Style Sheet: Placed in <style> tags inside <head>; applies to all or a subclass of elements across the page; keeps presentation separate.\n• Inline Style Sheet: Placed inside an element\'s style="" attribute; applies only to that single element; mixes content and presentation.'),
+          openQ('Q4: Output of Codes (36 Marks)', '1- What is the output (result) of the following code?', 'pet owner is Johnson brown', '<p id="demo"></p>\n<script>\nconst pet = {type:"dog", model:"Poo", color:"white"};\npet.color = "brown";\npet.owner = "Johnson";\ndocument.getElementById("demo").innerHTML = "pet owner is " + pet.owner + " " + pet.color;\n<\/script>'),
+          openQ('Q4: Output of Codes (36 Marks)', '2- What is the output (result) of the following code?', 'Ali,Farah,Rand', '<p id="demo2"></p>\n<script>\nconst names = ["Ali", "Ahmed", "Sara", "Eman", "Rand"];\nnames.splice(1, 3, "Farah");\ndocument.getElementById("demo2").innerHTML = names;\n<\/script>'),
+          openQ('Q4: Output of Codes (36 Marks)', '3- What is the output (result) of the following code?', 'Rita,Ahmed,Milo,Sara,Ali', '<p id="demo2"></p>\n<script>\nconst names = ["Rita", "Ahmed", "Milo", "Sara"];\nnames[names.length] = "Ali";\ndocument.getElementById("demo2").innerHTML = names;\n<\/script>'),
+          openQ('Q4: Output of Codes (36 Marks)', '4- What is the output (result) of the following code?', 'JQuery,AngularJS,Node.js', '<script>\nvar arr = ["AngularJS", "Node.js"];\narr.unshift("JQuery");\ndocument.write(arr);\n<\/script>'),
+          openQ('Q4: Output of Codes (36 Marks)', '5- What is the output (result) of the following code?', 'demo1: Outside: \ndemo2: Inside:  Volvo', '<p id="demo1"></p><p id="demo2"></p>\n<script>\nlet text = "Outside: ";\ndocument.getElementById("demo1").innerHTML = text;\nfunction myFunction() {\n  let carName = "Volvo";\n  let text = "Inside: " + " " + carName;\n  document.getElementById("demo2").innerHTML = text;\n}\nmyFunction();\n<\/script>'),
+          openQ('Q4: Output of Codes (36 Marks)', '6- What is the output (result) of the following code?', 'The temperature is 6 Celsius.', '<p id="demo"></p>\n<script>\nlet text = "The temperature is " + toCelsius(35) + " Celsius.";\ndocument.getElementById("demo").innerHTML = text;\nfunction toCelsius(fahrenheit) { return (6/3) * (fahrenheit - 32); }\n<\/script>')
+        ]
+      },
+
+      // 9. 2022–2023 Midterm Theoretical
+      {
+        id: '2022-2023-midterm',
+        year: '2022–2023',
+        title: '2022–2023 Midterm Theoretical',
+        category: 'Midterm',
+        badge: 'Midterm',
+        date: '08/11/2022',
+        code: 'WED304',
+        questions: [
+          mcq('Q1: Choose the correct answer', '1- What is the correct HTML for creating a hyperlink?', ['a. <a url="http://www.w3schools.com">W3Schools.com</a>', 'b. <a href="http://www.w3schools.com">W3Schools</a>', 'c. <a>http://www.w3schools.com</a>', 'd. <a name="http://www.w3schools.com">W3Schools.com</a>'], 1),
+          mcq('Q1: Choose the correct answer', '2- To create a combo box (drop down list) which tag will you use?', ['a. <select>', 'b. <list>', 'c. <input type="dropdown">', 'd. all of above'], 0),
+          mcq('Q1: Choose the correct answer', '3- How can you make a list that lists items with numbers?', ['a. ol', 'b. dl', 'c. ul', 'd. list'], 0),
+          mcq('Q1: Choose the correct answer', '4- How can you make a list that lists items with discs?', ['a. ol', 'b. dl', 'c. ul', 'd. list'], 2),
+          mcq('Q1: Choose the correct answer', '5- Where in the HTML document is the correct place to refer to an external style sheet?', ['a. In the <head> section', 'b. At the top of the document', 'c. At the end of the document'], 0),
+          mcq('Q1: Choose the correct answer', '6- The attributes of <form> tag are:', ['A. Method', 'B. Action', 'C. Both (a)&(b)', 'D. None of these'], 2),
+          mcq('Q1: Choose the correct answer', '7- What are Empty elements and is it valid?', ['A. No, there is no such term as Empty Element', 'B. Empty elements are element with no data', 'C. No, it is not valid to use Empty Element', 'D. None of these'], 1),
+          mcq('Q1: Choose the correct answer', '8- Main container for <TR>, <TD> and <TH> is:', ['A. <TABLE>', 'B. <GROUP>', 'C. <DATA>', 'D. All of these'], 0),
+          mcq('Q1: Choose the correct answer', '9- Which tag creates a check box for a form in HTML?', ['a. <checkbox>', 'b. <input type="checkbox">', 'c. <input checkbox>', 'd. <check>'], 1),
+          mcq('Q1: Choose the correct answer', '10- What is the correct HTML for inserting an image?', ['a. <img alt="MyImage" image.gif /img>', 'b. <image src="image.gif" alt="MyImage">', 'c. <img src="image.gif" alt="MyImage">', 'd. <img href="image.gif" alt="MyImage">'], 2),
+          mcq('Q1: Choose the correct answer', '11- To create a blank line in your web page:', ['a. press Enter two times', 'b. press Shift + Enter', 'c. insert <BR> tag', 'd. insert <BLINE>'], 2),
+          mcq('Q1: Choose the correct answer', '12- When should you use path along with file name of picture in IMG tag?', ['a. path is optional and not necessary', 'b. when the location of image file and html file are different', 'c. when image file and html file both are on same location', 'd. path is always necessary when inserting image'], 1),
+          mcq('Q1: Choose the correct answer', '13- Which attribute you\'ll use with TD tag to merge two cells horizontally?', ['a. merge=colspan2', 'b. rowspan=2', 'c. colspan=2', 'd. merge=row2'], 2),
+          mcq('Q1: Choose the correct answer', '14- <TD> ... </TD> tag is used for:', ['a. Table heading', 'b. Table Records', 'c. Table row', 'd. none of the above'], 1),
+          mcq('Q1: Choose the correct answer', '15- Tag is used to group the body content in an HTML table:', ['A. <tbody>', 'B. <table>', 'C. <td>', 'D. <colgroup>'], 0),
+          mcq('Q1: Choose the correct answer', '16- Tag specifies a group of one or more columns in a table for formatting:', ['A. <tbody>', 'B. <table>', 'C. <td>', 'D. <colgroup>'], 3),
+          mcq('Q1: Choose the correct answer', '17- HTML5 introduced a new element to add more flexibility when specifying image resources:', ['A. <MAP>', 'B. <IMG>', 'C. <PICTURE>', 'D. <AREA>'], 2),
+          mcq('Q1: Choose the correct answer', '18- Tag is used to define hotspots in image map:', ['A. <MAP>', 'B. <IMG>', 'C. <PICTURE>', 'D. <AREA>'], 3),
+          mcq('Q1: Choose the correct answer', '19- Attribute specifies if the submitted result will open in a new browser tab, a frame, or in the current window:', ['A. method', 'B. Action', 'C. value', 'D. Target'], 3),
+          mcq('Q1: Choose the correct answer', '20- Tag defines a caption for the <fieldset> element:', ['A. <fieldset>', 'B. <label>', 'C. <select>', 'D. <legend>'], 3),
+          openQ('Q2: Separating Text (10 Marks)', 'How do you separate a section of texts in HTML? (List tags and define them)', '• <br> — Inserts a single line break.\n• <p> — Defines a paragraph with automatic spacing above and below.\n• <blockquote> — Defines a quoted section, indented from surrounding text.\n• <hr> — Draws a horizontal line to separate thematic sections.'),
+          openQ('Q3: HTML Form Code (50 Marks)', 'Write HTML code to generate the HTML form containing: First name (placeholder "Enter your name"), Last name, E-mail, Male checkbox, Female checkbox (checked), Submit button, and Reset button.', '<form action="#" method="post">\n  <h2>HTML form</h2>\n  First name: <input type="text" name="fname" placeholder="Enter your name"><br><br>\n  Last name: <input type="text" name="lname"><br><br>\n  E-mail: <input type="email" name="email"><br><br>\n  <input type="checkbox" name="gender" value="male"> Male<br>\n  <input type="checkbox" name="gender" value="female" checked> Female<br><br>\n  <input type="submit" value="Submit">\n  <input type="reset" value="Reset">\n</form>')
+        ]
+      },
+
+      // 10. 2021–2022 Final Exam — 1st Attempt
+      {
+        id: '2021-2022-final-1st',
+        year: '2021–2022',
+        title: '2021–2022 Final Exam — 1st Attempt',
+        category: 'Final',
+        badge: 'Final',
+        date: '20/12/2021',
+        code: 'WED304',
+        questions: [
+          mcq('Q1: Choose the correct answer (45 Marks)', '1. Which program is used by web clients to view web pages?', ['(A) Web browser', '(B) Protocol', '(C) Web server', '(D) Search Engine'], 0),
+          mcq('Q1: Choose the correct answer (45 Marks)', '2. What is the name of the location address of the hypertext documents?', ['(A) Uniform Resource Locator', '(B) Web server', '(C) File', '(D) Web address'], 0),
+          mcq('Q1: Choose the correct answer (45 Marks)', '3. Which tag is used to identify the keywords describing the site?', ['(A) Comment tag', '(B) Title tag', '(C) Meta tag', '(D) Anchor tag'], 2),
+          mcq('Q1: Choose the correct answer (45 Marks)', '4. _______ is a collection of controls in HTML.', ['(A) Form', '(B) Field', '(C) Table', '(D) Frame'], 0),
+          mcq('Q1: Choose the correct answer (45 Marks)', '5. HTML allows us to create three different kinds of _______.', ['(A) Functions', '(B) Events', '(C) Files', '(D) Lists'], 3),
+          mcq('Q1: Choose the correct answer (45 Marks)', '6. HTML allows us to use _______ levels of headings.', ['(A) Two', '(B) Three', '(C) Five', '(D) Six'], 3),
+          mcq('Q1: Choose the correct answer (45 Marks)', '7. What are the two segments of a style tag/rule?', ['(A) Selector and property', '(B) Name and content', '(C) Head section and body section', '(D) None'], 0),
+          mcq('Q1: Choose the correct answer (45 Marks)', '8. Forms are created by the attributes _______.', ['(A) Action and Method', '(B) Value and Method', '(C) Method and Target', '(D) Action and Target'], 0),
+          mcq('Q1: Choose the correct answer (45 Marks)', '9. Interactive documents that can be created using a feature of HTML are called _______.', ['(A) Tables', '(B) Forms', '(C) Files', '(D) Frames'], 1),
+          mcq('Q1: Choose the correct answer (45 Marks)', '10. _______ attribute is used to display an alternate message.', ['(A) Size', '(B) ALT', '(C) ALIGN', '(D) SRC'], 1),
+          mcq('Q1: Choose the correct answer (45 Marks)', '11. If we want to place text around an image, which CSS property should we use?', ['(A) push', '(B) float', '(C) align', '(D) wrap'], 1),
+          mcq('Q1: Choose the correct answer (45 Marks)', '12. How to call a function named "sum"?', ['(A) sum()', '(B) call function sum()', '(C) call sum()', '(D) None of the above'], 0),
+          mcq('Q1: Choose the correct answer (45 Marks)', '13. What is the correct syntax for referring to an external script called "myscript.js"?', ['(A) <script href="myscript.js">', '(B) <script name="myscript.js">', '(C) <script src="myscript.js">', '(D) All the answers are true'], 2),
+          mcq('Q1: Choose the correct answer (45 Marks)', '14. Where is the right place to insert JavaScript code?', ['(A) <head> section', '(B) The two sections <head> and <body> are correct', '(C) <body> section', '(D) None of the above'], 1),
+          mcq('Q1: Choose the correct answer (45 Marks)', '15. The _______ HTML element is used to define the internal stylesheet.', ['(A) <style>', '(B) style', '(C) <link>', '(D) <script>'], 0),
+          openQ('Q2: <span> vs <div> (24 Marks)', 'What are the differences between <span> and <div> tags? (Explain in a table)', 'Feature        | <div>                     | <span>\n---------------+---------------------------+----------------------------\nType           | Block-level element       | Inline element\nNew Line       | Starts on a new line      | Does not start on a new line\nWidth          | Takes full available width| Takes only required width\nUsage          | Container for elements    | Container for inline text'),
+          openQ('Q3: Flower Color Webpage (31 Marks)', 'Write code by using HTML, document style sheet, and JavaScript to design the "Flower color" webpage (green heading, red paragraph, 80% width table with blue border & blue header, red cell "Red flower", yellow cell "White flower", flower image spanning 2 rows, CLICK ME link, and JS calculating total = NO. of Flowers * price of Flower).', '<!DOCTYPE html>\n<html>\n<head>\n  <style>\n    h2 { color: green; } p { color: red; }\n    table { width: 80%; border: 2px solid blue; border-collapse: collapse; }\n    th, td { border: 1px solid blue; padding: 8px; }\n    .hdr { background: blue; color: white; }\n    .red { background: red; } .yel { background: yellow; }\n  </style>\n</head>\n<body>\n  <h2>Flower color</h2>\n  <p>affects the coloration of the floral display, which attracts pollinators.</p>\n  <table>\n    <tr><th colspan="2" class="hdr">Flower color</th></tr>\n    <tr><td class="red">Red flower</td><td rowspan="2"><img src="flower.jpg" width="200"></td></tr>\n    <tr><td class="yel">White flower</td></tr>\n    <tr>\n      <td><a href="#" onclick="calc()">CLICK ME</a></td>\n      <td class="yel">\n        Flowers Name: <input id="fn" value="flower"><br>\n        NO. of Flowers: <input id="no" value="2"><br>\n        price of Flower: <input id="pr" value="10"><br>\n        <div id="tot">The total is: </div>\n      </td>\n    </tr>\n  </table>\n  <script>\n    function calc(){\n      var n = Number(document.getElementById("no").value);\n      var p = Number(document.getElementById("pr").value);\n      document.getElementById("tot").innerHTML = "The total is: " + (n * p);\n    }\n  <\/script>\n</body>\n</html>')
+        ]
+      },
+
+      // 11. 2021–2022 3rd Semester Exam
+      {
+        id: '2021-2022-sem3',
+        year: '2021–2022',
+        title: '2021–2022 3rd Semester Exam',
+        category: 'Practical/Semester',
+        badge: 'Semester',
+        date: '18/11/2021',
+        code: 'WED304',
+        questions: [
+          openQ('Q1: Main Tags (30 Marks)', 'List the main tag(s) used for the following operations:\n1. Define an external resource\n2. Make your text little bigger\n3. Define the most important heading\n4. Draw line across the window\n5. Identify term\'s definition\n6. Refresh document every 30 seconds', '1. <link>\n2. <big>\n3. <h1>\n4. <hr>\n5. <dd>\n6. <meta http-equiv="refresh" content="30">'),
+          openQ('Q2: Fill the blanks (30 Marks)', 'Fill all 9 blanks:\n1. Display "Charge of electron is 1.602x10^-19"\n2. An ___ defines a property for an element.\n3. ___ attribute sets the background color of the document.\n4. ___ attribute specifies the kind of marker to use in the list.\n5. HTML5 introduced the ___ element to add more flexibility when specifying image resources.\n6. The <source> element has the two attributes ___ & ___.\n7. To merge several cells into one, you need to create a ___.\n8. Standard cells — contains data created with the ___ element.\n9. The ___ attribute specifies the vertical alignment of content in a cell.', '1. Charge of electron is 1.602x10<sup>-19</sup>\n2. attribute\n3. bgcolor\n4. type\n5. <picture>\n6. srcset & media\n7. spanning cell\n8. <td>\n9. valign'),
+          openQ('Q3: Science College Webpage (40 Marks)', 'Use HTML to design a webpage for Science College containing: (1) red background, (2) blue text, (3) title EPU, (4) author meta, (5) centered image as link, (6) centered italic underlined heading "Science college", (7) yellow left-aligned table with rowspan="2" for Science college -> 1- computer science / 2- Information Technology, (8) <hr size="3" width="50%">.', '<!DOCTYPE html>\n<html>\n<head>\n  <title>EPU</title>\n  <meta name="author" content="Your Name">\n</head>\n<body bgcolor="red" text="blue">\n  <center>\n    <a href="other.html"><img src="college.jpg" alt="Science College" width="120"></a>\n    <h1><i><u>Science college</u></i></h1>\n  </center>\n  <table border="1" bgcolor="yellow" align="left">\n    <tr><th rowspan="2">Science college</th><td>1- computer science</td></tr>\n    <tr><td>2- Information Technology</td></tr>\n  </table>\n  <br clear="all">\n  <hr size="3" width="50%">\n</body>\n</html>')
+        ]
+      },
+
+      // 12. 2017–2018 Final Exam — 1st Attempt
+      {
+        id: '2017-2018-final-1st',
+        year: '2017–2018',
+        title: '2017–2018 Final Exam — 1st Attempt',
+        category: 'Final',
+        badge: 'Final',
+        date: '09/06/2018',
+        code: 'ISE 106',
+        questions: [
+          mcq('Q1: Choose the correct answer (30 Marks)', '1. A program that searches the Internet for a web page that contains what you\'re looking for:', ['a. internet', 'b. www', 'c. search engine'], 2),
+          mcq('Q1: Choose the correct answer (30 Marks)', '2. HTML program can be read and rendered by:', ['a. Compiler', 'b. web browser', 'c. server', 'd. computer'], 1),
+          mcq('Q1: Choose the correct answer (30 Marks)', '3. URL means:', ['a. address of resource on web', 'b. term used to describe website', 'c. term used to get online program', 'd. term used to connect computers'], 0),
+          mcq('Q1: Choose the correct answer (30 Marks)', '4. User can get files from another computer on internet by using:', ['a. HTML', 'b. HTTP', 'c. UTP', 'd. FTP'], 3),
+          mcq('Q1: Choose the correct answer (30 Marks)', '5. A website\'s main page is called:', ['a. browser page', 'b. search page', 'c. home page', 'd. bookmark'], 2),
+          mcq('Q1: Choose the correct answer (30 Marks)', '6. Computer which stores different web pages is called:', ['a. service provider', 'b. web browser', 'c. web server', 'd. web client'], 2),
+          mcq('Q1: Choose the correct answer (30 Marks)', '7. Where is the text of the title tag displayed?', ['a. In the body of the page', 'b. In the status bar', 'c. In the title bar'], 2),
+          mcq('Q1: Choose the correct answer (30 Marks)', '8. What you use to change the size of an image in HTML?', ['a. pliers', 'b. height and width', 'c. bigger and smaller'], 1),
+          mcq('Q1: Choose the correct answer (30 Marks)', '9. colspan can be added to only:', ['a. <table>', 'b. <tr>', 'c. <td>'], 2),
+          mcq('Q1: Choose the correct answer (30 Marks)', '10. Which tag is used to insert images into your web page?', ['a. pic', 'b. img', 'c. scr'], 1),
+          mcq('Q1: Choose the correct answer (30 Marks)', '11. <a> and </a> are the tags used for?', ['a. Aligning text', 'b. Audio-voiced text', 'c. Adding links to your page'], 2),
+          mcq('Q1: Choose the correct answer (30 Marks)', '12. The <caption> tag must be inserted immediately after?', ['a. <table> tag', 'b. <tr> tag', 'c. <td> tag'], 0),
+          mcq('Q1: Choose the correct answer (30 Marks)', '13. _______ can be used to turn everything into uppercase or lowercase letters, or capitalize.', ['a. Word-spacing', 'b. text-transform', 'c. capitalize'], 1),
+          mcq('Q1: Choose the correct answer (30 Marks)', '14. Browsers automatically add an _______ before and after a paragraph.', ['a. empty line', 'b. bar line', 'c. None of these'], 0),
+          mcq('Q1: Choose the correct answer (30 Marks)', '15. Server on internet is also known as:', ['a. Hub', 'b. Host', 'c. Gateway', 'd. Repeater'], 1),
+          openQ('Q2: Inline vs Document CSS (8 Marks)', 'What are the differences between inline and document style sheets?', 'Inline CSS uses style="" on a single element and mixes content with presentation. Document CSS uses <style> inside <head> and applies to the entire document.'),
+          openQ('Q3: How Web Servers Work (13 Marks)', 'Draw a sketch / explain how Web servers work.', '1. User enters URL in Web Browser (Client).\n2. Browser sends HTTP Request to Web Server.\n3. Web Server locates the requested HTML/CSS/Image files.\n4. Web Server sends HTTP Response back to Browser.\n5. Browser interprets and renders the webpage.'),
+          openQ('Q4: Advantages of CSS (9 Marks)', 'What are the advantages of CSS?', 'Saves work and time, separates presentation from content, ensures consistent design across pages, easier to edit and maintain.'),
+          openQ('Q5: CSS & Its Levels (8 Marks)', 'Define CSS, what are the levels of CSS, explain them in detail.', 'CSS (Cascading Style Sheets) associates presentation formats with HTML elements.\n1. Inline: applies to a single element via style="".\n2. Document (Internal): placed in <style> inside <head>, applies to one page.\n3. External: separate .css file linked via <link>, applies to multiple pages.'),
+          openQ('Q6: Image Map Tags (9 Marks)', 'Mention all tags that you need to create an Image map.', '<img> (with usemap), <map> (with name), and <area> (with shape, coords, href).'),
+          openQ('Q7: Student Data Table (23 Marks)', 'Use HTML and external style sheet to design the Student data table (gray background, blue text, red border; Chris Smith 19, Pat Jones 20, Doogie Howser 9).', '<!-- index.html -->\n<link rel="stylesheet" href="style.css">\n<p>This table includes student informations</p>\n<table>\n  <tr><th colspan="2">Student data</th></tr>\n  <tr><th>name</th><th>age</th></tr>\n  <tr><td>Chris Smith</td><td>19</td></tr>\n  <tr><td>Pat Jones</td><td>20</td></tr>\n  <tr><td>Doogie Howser</td><td>9</td></tr>\n</table>\n\n/* style.css */\ntable { background-color: gray; color: blue; border: 2px solid red; border-collapse: collapse; }\nth, td { border: 1px solid red; padding: 6px; }')
+        ]
+      },
+
+      // 13. 2017–2018 2nd Semester Exam
+      {
+        id: '2017-2018-sem2',
+        year: '2017–2018',
+        title: '2017–2018 2nd Semester Exam',
+        category: 'Practical/Semester',
+        badge: 'Semester',
+        date: '05/04/2018',
+        code: 'ISE 106',
+        questions: [
+          mcq('Q1: Choose the correct answer (30 Marks)', '1- Where in the HTML document is the correct place to refer to an external style sheet?', ['a. In the <head> section', 'b. At the top of the document', 'c. In the <body> section', 'd. At the end of the document'], 0),
+          mcq('Q1: Choose the correct answer (30 Marks)', '2- What is the correct HTML for inserting an image?', ['a. <img alt="MyImage" image.gif /img>', 'b. <image src="image.gif" alt="MyImage">', 'c. <img src="image.gif" alt="MyImage">', 'd. <img href="image.gif" alt="MyImage">'], 2),
+          mcq('Q1: Choose the correct answer (30 Marks)', '3- How can you make a list that lists the items with numbers?', ['a. ol', 'b. dl', 'c. ul', 'd. list'], 0),
+          mcq('Q1: Choose the correct answer (30 Marks)', '4- How can you make a list that lists the items with discs?', ['a. ol', 'b. dl', 'c. ul', 'd. list'], 2),
+          mcq('Q1: Choose the correct answer (30 Marks)', '5- What is the correct HTML for creating a hyperlink?', ['a. <a url="http://www.w3schools.com">W3Schools.com</a>', 'b. <a href="http://www.w3schools.com">W3Schools</a>', 'c. <a>http://www.w3schools.com</a>', 'd. <a name="http://www.w3schools.com">W3Schools.com</a>'], 1),
+          mcq('Q1: Choose the correct answer (30 Marks)', '6- The attribute of <form> tag:', ['A. Method', 'B. Action', 'C. Both (a)&(b)', 'D. None of these'], 2),
+          mcq('Q1: Choose the correct answer (30 Marks)', '7- What are Empty elements and is it valid?', ['A. No, there is no such term as Empty Element', 'B. Empty elements are element with no data', 'C. No, it is not valid to use Empty Element', 'D. None of these'], 1),
+          mcq('Q1: Choose the correct answer (30 Marks)', '8- Main container for <TR>, <TD> and <TH> is:', ['A. <TABLE>', 'B. <GROUP>', 'C. <DATA>', 'D. All of these'], 0),
+          mcq('Q1: Choose the correct answer (30 Marks)', '9- Which tag creates a check box for a form in HTML?', ['a. <checkbox>', 'b. <input type="checkbox">', 'c. <input=checkbox>', 'd. <input checkbox>'], 1),
+          mcq('Q1: Choose the correct answer (30 Marks)', '10- To create a combo box (drop down list) which tag will you use?', ['a. <select>', 'b. <list>', 'c. <input type="dropdown">', 'd. all of above'], 0),
+          mcq('Q1: Choose the correct answer (30 Marks)', '11- To create a blank line in your web page:', ['a. press Enter two times', 'b. press Shift + Enter', 'c. insert <BR> tag', 'd. insert <BLINE>'], 2),
+          mcq('Q1: Choose the correct answer (30 Marks)', '12- When should you use path along with file name of picture in IMG tag?', ['a. path is optional and not necessary', 'b. when the location of image file and html file are different', 'c. when image file and html file both are on same location', 'd. path is always necessary when inserting image'], 1),
+          mcq('Q1: Choose the correct answer (30 Marks)', '13- Which attribute you\'ll use with TD tag to merge two cells horizontally?', ['a. merge=colspan2', 'b. rowspan=2', 'c. colspan=2', 'd. merge=row2'], 2)
+        ]
+      },
+
+      // 14. 2016–2017 Final Exam — 1st Attempt
+      {
+        id: '2016-2017-final-1st',
+        year: '2016–2017',
+        title: '2016–2017 Final Exam — 1st Attempt',
+        category: 'Final',
+        badge: 'Final',
+        date: '10/06/2017',
+        code: 'Web Prog',
+        questions: [
+          openQ('Q1: Fill the blanks (20 Marks)', 'Fill all 9 blanks:\n1. ___ reads the .html file, interprets the code and displays the page.\n2. ___ has published over 90 standards since the creation of the organization.\n3. WWW is only a subset of the ___.\n4. ___ is a standard way developed to specify the location of a resource available electronically.\n5. To publish and deliver information on the web you need a ___.\n6. Most schemes include the ___ and ___.\n7. ___ allows interaction between user and web server.\n8. ___ associate presentation formats with HTML elements.\n9. ___ are common tools for arranging complex layout on a Web page.', '1. Web browser\n2. W3C (World Wide Web Consortium)\n3. Internet\n4. URL (Uniform Resource Locator)\n5. Web server\n6. protocol & host\n7. Forms\n8. CSS (Style sheets)\n9. Tables'),
+          openQ('Q2: Form Method Attribute (10 Marks)', 'To create a form we use the method attribute, which has two values:\n1- What are these two values?\n2- Which value is the best and why?', '1. GET and POST.\n2. POST is best for sensitive or large data because it sends data in the HTTP request body (not exposed in the URL) and has no size limit.'),
+          openQ('Q3: Style Sheets (20 Marks)', 'A) What are the reasons for using style sheets?\nB) What are the differences between Document and Inline style sheets?', 'A) Separates design from content, saves time, consistent styling across pages, easier maintenance.\nB) Document (<style> in <head>) styles the whole page; Inline (style="") styles only a single element and mixes content with presentation.'),
+          openQ('Q4: HTML Tags (20 Marks)', 'Mention which tag you use for:\n1. Select user information to create form\n2. Design hotspots in image map\n3. Insert a single line break\n4. Define and separate paragraphs\n5. Draw line across window\n6. Dropdown list form\n7. Define the most important heading\n8. Add site\'s name and short description\n9. Define an external resource\n10. Add image', '1. <input> / <form>\n2. <area>\n3. <br>\n4. <p>\n5. <hr>\n6. <select>\n7. <h1>\n8. <meta>\n9. <link>\n10. <img>'),
+          openQ('Q5: Explain HTML Output (30 Marks)', 'Explain the output of the CARS COMPANY web page if you browse it.', 'Full-width borderless table:\n• Row 1 (red, colspan=2): Centered <h1> "CARS COMPANY".\n• Row 2 (red, colspan=2): 4 links (nissan, toyota, hundai, kiya).\n• Rows 3–5 Left Column (red): 3 stacked centered images (1.JPG, 2.jpg, 3.jpg).\n• Rows 3–5 Right Column (gray, rowspan=3): "select your car" heading, dropdown (tida, patrol, rav4) + "ok" submit button, "Cars Trading Agencies Baghdad, Iraq", and square-bulleted list for Jaguar & Land Rover.\n• Bottom Row (green, colspan=2): Centered "Copyright Miss. Dina Y.Akrawi".', '<table width="100%" height="100%" border="0">\n  <tr><td colspan="2" bgcolor="red"><h1 align="center">CARS COMPANY</h1></td></tr>\n  <tr><td colspan="2" bgcolor="red"><a href="#">nissan</a> <a href="#">toyota</a> <a href="#">hundai</a> <a href="#">kiya</a></td></tr>\n  <tr><td bgcolor="red"><center><img src="1.JPG" height="200" width="200"/></center></td>\n      <td rowspan="3" bgcolor="gray"><h1>select your car</h1><form><select><option>tida</option><option>patrol</option><option>rav4</option></select><input type="submit" value="ok"/></form>Cars Trading Agencies Baghdad, Iraq <ul type="square"><li>Sole Authorized Dealer for Jaguar Cars</li><li>Sole Authorized Dealer for Land Rover Vehicles</li></ul></td></tr>\n  <tr><td bgcolor="red"><center><img src="2.jpg" height="200" width="200"/></center></td></tr>\n  <tr><td bgcolor="red"><center><img src="3.jpg" height="200" width="200"/></center></td></tr>\n  <tr><td colspan="2" align="center" height="20" bgcolor="green">Copyright Miss. Dina Y.Akrawi</td></tr>\n</table>')
+        ]
+      },
+
+      // 15. 2016–2017 2nd Semester Exam
+      {
+        id: '2016-2017-sem2',
+        year: '2016–2017',
+        title: '2016–2017 2nd Semester Exam',
+        category: 'Practical/Semester',
+        badge: 'Semester',
+        date: '09/05/2017',
+        code: 'Web Prog',
+        questions: [
+          mcq('Q1: Choose the best answer (36 Marks)', '1. Where is the text of the title tag displayed?', ['a. In the body of the page', 'b. In the status bar', 'c. In the title bar'], 2),
+          mcq('Q1: Choose the best answer (36 Marks)', '2. What are the different levels of headings in HTML?', ['a. 1-6', 'b. 2-5', 'c. 1-4'], 0),
+          mcq('Q1: Choose the best answer (36 Marks)', '3. Do you need to add a tag after a horizontal rule tag to get your text to the next line?', ['a. Yes', 'b. No', 'c. Sometimes'], 1),
+          mcq('Q1: Choose the best answer (36 Marks)', '4. What you use to change the size of an image in HTML?', ['a. pliers', 'b. height and width', 'c. bigger and smaller'], 1),
+          mcq('Q1: Choose the best answer (36 Marks)', '5. How do you make a list that lists its items with squares?', ['a. list-type: square', 'b. list-style-type: square', 'c. type: square'], 1),
+          mcq('Q1: Choose the best answer (36 Marks)', '6. colspan can be added to only what tag?', ['a. <table>', 'b. <tr>', 'c. <td>'], 2),
+          mcq('Q1: Choose the best answer (36 Marks)', '7. Defining clickable sub-areas on an image is called?', ['a. multiple linking', 'b. imagemapping', 'c. imagelinking'], 1),
+          mcq('Q1: Choose the best answer (36 Marks)', '8. Which tag is used to insert images into your web page?', ['a. pic', 'b. img', 'c. scr'], 1),
+          mcq('Q1: Choose the best answer (36 Marks)', '9. <a> and </a> are the tags used for?', ['a. Aligning text', 'b. Audio-voiced text', 'c. Adding links to your page'], 2),
+          mcq('Q1: Choose the best answer (36 Marks)', '10. The <caption> tag must be inserted immediately after?', ['a. <table> tag', 'b. <tr> tag', 'c. <td> tag'], 0),
+          mcq('Q1: Choose the best answer (36 Marks)', '11. Default Style and Color of Unvisited Link in any browser is:', ['a. Normal and Blue', 'b. Underline and Pink', 'c. Underlined and Blue'], 2),
+          mcq('Q1: Choose the best answer (36 Marks)', '12. Browsers automatically add an _______ before and after a paragraph.', ['a. empty line', 'b. None of these', 'c. empty space'], 0),
+          openQ('Q2: Minimum Tags (20 Marks)', 'How many HTML tags should be used for the most simple of web pages?', '4 main structural tags: <html>, <head>, <title>, and <body>.'),
+          openQ('Q3: Align & Valign (20 Marks)', 'Draw a table including Values of the Align and Valign Attributes.', 'align (horizontal): left, center, right\nvalign (vertical): top, middle, bottom'),
+          openQ('Q4: Short Answers (24 Marks)', '1- Hypertext links can point to what?\n2- Which tags do we need to create an Image map?\n3- Mention elements that are normally contained between the <head> tags.', '1. Other web pages, sections within the same page (#id), files (PDF/images), and email addresses (mailto:).\n2. <img>, <map>, <area>.\n3. <title>, <meta>, <link>, <style>, <script>, <base>.')
+        ]
+      },
+
+      // 16. 2016–2017 1st Semester Exam
+      {
+        id: '2016-2017-sem1',
+        year: '2016–2017',
+        title: '2016–2017 1st Semester Exam',
+        category: 'Practical/Semester',
+        badge: 'Semester',
+        date: '29/03/2017',
+        code: 'Web Prog',
+        questions: [
+          openQ('Q1: Components of WWW (20 Marks)', 'What are the Components of WWW? Explain them in detail.', '1. Web Clients (Browsers): Request and render web pages.\n2. Web Servers: Store and deliver web resources.\n3. HTTP/HTTPS Protocol: Governs communication between client and server.\n4. HTML: Markup language for structuring web pages.\n5. URL: Unique address locating resources on the web.'),
+          openQ('Q2: Web Servers & DNS (25 Marks)', 'A- Draw sketch / explain how Web servers work.\nB- Why do we use Domain Name System (DNS)?', 'A) Browser requests URL -> DNS resolves domain to IP -> Server locates files -> Sends HTTP response -> Browser renders page.\nB) DNS translates human-friendly domain names (e.g., epu.edu.iq) into numerical IP addresses so users don\'t have to memorize numbers.'),
+          openQ('Q3: Tags & Definitions (30 Marks)', 'A) Mention which tag you use for: 1- Add items to unordered list, 2- Define external resource, 3- Identify term\'s definition, 4- Provide information about document, 5- Make text a little bigger.\nB) Define: 1- FTP protocol, 2- website, 3- DNS.', 'A) 1- <li>  2- <link>  3- <dd>  4- <meta>  5- <big>\nB) 1- FTP: File Transfer Protocol for transferring files over a network.\n2- Website: A collection of related web pages under a single domain.\n3- DNS: Domain Name System translating domain names to IP addresses.'),
+          openQ('Q4: Erbil Technical College HTML (25 Marks)', 'Write HTML code for Technical College webpage with: (1) red bg, (2) blue text, (3) title EPU, (4) author meta, (5) two images left & right, (6) centered italic underlined heading "Erbil Technical college", (7) paragraph with double line break (<br><br>), (8) <hr size="3" width="50%">.', '<!DOCTYPE html>\n<html>\n<head>\n  <title>EPU</title>\n  <meta name="author" content="Your Name">\n</head>\n<body bgcolor="red" text="blue">\n  <img src="left.jpg" align="left" width="100">\n  <img src="right.jpg" align="right" width="100">\n  <center><h1><i><u>Erbil Technical college</u></i></h1></center>\n  <p>The main objective to open Erbil Technical College produce technician in all varied fields<br><br>and attempt to mediate require science and marketing, also professional demand in market to filled in vacancies and manpower of public and private sector.</p>\n  <hr size="3" width="50%">\n</body>\n</html>')
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 3. CORE LECTURES DATASET (8 NUMBERED LECTURES — 12 MCQs EACH)
+    // =========================================================================
+    const LECTURES = [
+      {
+        id: 'lec-1',
+        num: 'Lecture 1',
+        title: 'HTML Basics',
+        source: 'lec1.pdf',
+        topics: ['HTML5 Structure', 'DOM Tree', '<head> & <meta>', 'Comments', '<body>'],
+        takeaways: [
+          {
+            heading: 'What is HTML? (HyperText Markup Language)',
+            bullets: [
+              'HTML specifies the static content of web pages using tags integrated into a text document.',
+              'Hypertext: pages contain multimedia and links for jumping within and outside the page.',
+              'Markup: merges text with special symbols (tags) that identify structure and content type.',
+              'Tools: Plain text editor (Notepad) for writing .html/.htm files + Web browser to render them.'
+            ]
+          },
+          {
+            heading: 'Rules, Elements, Tags & Attributes',
+            bullets: [
+              'Tags are enclosed in angle brackets (< >), case-insensitive, and nested "first tag on, last tag off" (<b><i>Text</i></b>).',
+              'Empty (void) elements like <br/> have no content and no end tag.',
+              'Attributes are name="value" pairs inside the start tag. Note: alt is an attribute, NOT a tag!'
+            ]
+          },
+          {
+            heading: 'HTML5 Tree, <head>, <meta>, Comments & <body>',
+            bullets: [
+              'Structure: <!DOCTYPE html> -> <html> (root) -> <head> (metadata) + <body> (visible content).',
+              '<head> elements: <title>, <meta>, <link>, <style>, <script>, <base>.',
+              '<meta> tags: charset="UTF-8", name="viewport", name="description", name="keywords", name="author", http-equiv="refresh" content="30".',
+              'Comments: <!-- comment -->. Legacy <body> attributes: bgcolor, text, link, vlink, alink, background.'
+            ],
+            code: '<!DOCTYPE html>\n<html>\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <title>My First Web Page</title>\n</head>\n<body>\n  <!-- Visible page content -->\n</body>\n</html>'
+          }
+        ],
+        questions: [
+          mcq('Lecture 1 Quiz', 'What does HTML stand for?', ['A. Hyperlinks and Text Markup Language', 'B. Hyper Text Markup Language', 'C. Home Tool Markup Language', 'D. High-Level Text Machine Language'], 1),
+          mcq('Lecture 1 Quiz', 'In HTML, what does the term "markup" refer to?', ['A. Linking to external websites', 'B. Merging text with special symbols (tags) that identify structure and content type', 'C. Styling colors with CSS', 'D. Running JavaScript on a server'], 1),
+          mcq('Lecture 1 Quiz', 'Which two basic tools are needed to write and view HTML documents?', ['A. Compiler and Database', 'B. Plain text editor (e.g., Notepad) and Web browser', 'C. Photoshop and Web server', 'D. Word processor and Router'], 1),
+          mcq('Lecture 1 Quiz', 'What file extension is used for HTML files?', ['A. .htx or .web', 'B. .html or .htm', 'C. .doc or .txt', 'D. .css or .js'], 1),
+          mcq('Lecture 1 Quiz', 'Which of the following demonstrates proper HTML tag nesting ("first tag on, last tag off")?', ['A. <B><I>My Site</B></I>', 'B. <B><I>My Site</I></B>', 'C. <B></B><I>My Site</I>', 'D. <B><I>My Site</B>'], 1),
+          mcq('Lecture 1 Quiz', 'Which statement about "alt" in <img src="a.gif" alt="logo"> is TRUE?', ['A. alt is an HTML tag', 'B. alt is an HTML attribute, not a tag', 'C. alt is a CSS selector', 'D. alt is a closing element'], 1),
+          mcq('Lecture 1 Quiz', 'Which element is the root element of the HTML DOM tree?', ['A. <head>', 'B. <body>', 'C. <html>', 'D. <!DOCTYPE html>'], 2),
+          mcq('Lecture 1 Quiz', 'What is the correct HTML5 document type declaration?', ['A. <!DOCTYPE html>', 'B. <DOCTYPE HTML5>', 'C. <!HTML5>', 'D. <?DOCTYPE html?>'], 0),
+          mcq('Lecture 1 Quiz', 'Which tag inside <head> sets the text displayed in the browser tab?', ['A. <meta>', 'B. <title>', 'C. <header>', 'D. <base>'], 1),
+          mcq('Lecture 1 Quiz', 'Which <meta> tag makes a webpage responsive on mobile devices?', ['A. <meta charset="UTF-8">', 'B. <meta name="viewport" content="width=device-width, initial-scale=1.0">', 'C. <meta name="author" content="Admin">', 'D. <meta http-equiv="refresh" content="30">'], 1),
+          mcq('Lecture 1 Quiz', 'What does <meta http-equiv="refresh" content="30"> do?', ['A. Sets font size to 30px', 'B. Refreshes the page every 30 seconds', 'C. Limits page load to 30 seconds', 'D. Closes the tab after 30 seconds'], 1),
+          mcq('Lecture 1 Quiz', 'Which legacy <body> attribute sets the color of visited hyperlinks?', ['A. link', 'B. vlink', 'C. alink', 'D. text'], 1)
+        ]
+      },
+      {
+        id: 'lec-2',
+        num: 'Lecture 2',
+        title: 'Headings, Text, Entities, Colors & Lists',
+        source: 'lec2.pdf',
+        topics: ['<h1>–<h6>', '<p>, <br>, <hr>', 'Entities', 'Hex Colors', 'ol / ul / dl'],
+        takeaways: [
+          {
+            heading: 'Headings, Paragraphs, <br> & <hr>',
+            bullets: [
+              '6 heading levels: <h1> (largest/most important) to <h6> (smallest). Use one <h1> per page; avoid skipping levels.',
+              '<p> is block-level and adds automatic white space (margin) before and after.',
+              '<br> is an empty tag inserting a single line break. <hr> draws a horizontal bar (attributes: width, size, align, color).'
+            ]
+          },
+          {
+            heading: 'Character Entities & Colors',
+            bullets: [
+              'Common entities: &amp; (&), &lt; (<), &gt; (>), &copy; (©), &reg; (®), &trade; (™), &nbsp; (non-breaking space), &deg; (°), &plusmn; (±).',
+              '16 standard color names or RGB Hex: White #ffffff, Black #000000, Red #ff0000, Blue #0000ff, Yellow #ffff00, Green #008000.'
+            ]
+          },
+          {
+            heading: '3 Types of Lists (<ol>, <ul>, <dl>)',
+            bullets: [
+              'Ordered <ol>: attributes type (1 default, A, a, I, i), start (number), reversed (descending).',
+              'Unordered <ul>: shapes disc (default), circle, square, none.',
+              'Definition <dl>: <dt> for term, <dd> for definition.'
+            ],
+            code: '<ol type="A" start="3"><li>Item C</li></ol>\n<dl><dt>HTML</dt><dd>HyperText Markup Language</dd></dl>'
+          }
+        ],
+        questions: [
+          mcq('Lecture 2 Quiz', 'How many heading levels does HTML provide?', ['A. 4', 'B. 5', 'C. 6 (<h1> to <h6>)', 'D. 8'], 2),
+          mcq('Lecture 2 Quiz', 'Which heading tag defines the most important (largest) heading?', ['A. <h6>', 'B. <h1>', 'C. <head>', 'D. <title>'], 1),
+          mcq('Lecture 2 Quiz', 'What do browsers automatically add before and after a <p> element?', ['A. A border', 'B. White space (margin / empty line)', 'C. A horizontal rule', 'D. Bold styling'], 1),
+          mcq('Lecture 2 Quiz', 'Which tag inserts a single line break and has no closing tag?', ['A. <lb>', 'B. <break>', 'C. <br>', 'D. <hr>'], 2),
+          mcq('Lecture 2 Quiz', 'Which tag draws a horizontal bar across the page to separate sections?', ['A. <line>', 'B. <hr>', 'C. <br>', 'D. <bar>'], 1),
+          mcq('Lecture 2 Quiz', 'Which HTML character entity displays the less-than symbol (<)?', ['A. &gt;', 'B. &lt;', 'C. &amp;', 'D. &less;'], 1),
+          mcq('Lecture 2 Quiz', 'Which HTML entity represents a non-breaking space?', ['A. &space;', 'B. &sp;', 'C. &nbsp;', 'D. &br;'], 2),
+          mcq('Lecture 2 Quiz', 'What is the hexadecimal RGB color code for pure White?', ['A. #000000', 'B. #ffffff', 'C. #ff0000', 'D. #0000ff'], 1),
+          mcq('Lecture 2 Quiz', 'Which attribute on <ol> makes the list order descending (e.g., 9, 8, 7...)?', ['A. desc', 'B. reversed', 'C. backward', 'D. invert'], 1),
+          mcq('Lecture 2 Quiz', 'What is the default bullet shape for an unordered list (<ul>)?', ['A. circle', 'B. square', 'C. disc', 'D. none'], 2),
+          mcq('Lecture 2 Quiz', 'Which tag defines a term inside a definition list (<dl>)?', ['A. <dd>', 'B. <dt>', 'C. <li>', 'D. <dl>'], 1),
+          mcq('Lecture 2 Quiz', 'Which tag defines the description/definition of a term in a <dl>?', ['A. <dt>', 'B. <dd>', 'C. <def>', 'D. <li>'], 1)
+        ]
+      },
+      {
+        id: 'lec-3',
+        num: 'Lecture 3',
+        title: 'HTML Tables',
+        source: 'lec3 T.pdf',
+        topics: ['<table>, <tr>, <td>, <th>', 'Borders', 'align / valign', '<colgroup>', '<thead>/<tbody>/<tfoot>', 'rowspan / colspan'],
+        takeaways: [
+          {
+            heading: 'Table Structure, Cells & Borders',
+            bullets: [
+              '<table> wraps rows (<tr>). <th> is a header cell (bold & centered); <td> is a standard data cell (regular & left-aligned).',
+              'Default tables have no borders. border="value" sets outer border width in pixels; bordercolor sets border color.',
+              'width/height accept pixels or %; bgcolor works on <table>, <tr>, <td>, <th>.'
+            ]
+          },
+          {
+            heading: 'Alignment, <colgroup> & Semantic Sections',
+            bullets: [
+              'align (horizontal: left, center, right) & valign (vertical: top, middle, bottom) create 9 cell alignment combinations.',
+              '<colgroup> + <col span="n"> formats entire columns; placed after <caption> and before <thead>/<tbody>/<tfoot>/<tr>.',
+              '<thead>, <tbody>, <tfoot> enable independent scrolling, CSS styling, and repeating headers/footers on multi-page prints.'
+            ]
+          },
+          {
+            heading: 'Spanning Cells',
+            bullets: [
+              'rowspan="n" merges cells vertically across rows; colspan="n" merges cells horizontally across columns (on <td> or <th>).'
+            ],
+            code: '<table border="1" width="80%">\n  <thead><tr><th>ID</th><th>Dept</th></tr></thead>\n  <tbody><tr><td>1</td><td rowspan="2">Accounting</td></tr><tr><td>2</td></tr></tbody>\n  <tfoot><tr><td colspan="2">Total: 2</td></tr></tfoot>\n</table>'
+          }
+        ],
+        questions: [
+          mcq('Lecture 3 Quiz', 'Which tag is the main container for <tr>, <td>, and <th>?', ['A. <group>', 'B. <table>', 'C. <grid>', 'D. <tbody>'], 1),
+          mcq('Lecture 3 Quiz', 'How is text inside a <th> (table header) cell formatted by default?', ['A. Regular and left-aligned', 'B. Bold and centered', 'C. Italic and right-aligned', 'D. Underlined and left-aligned'], 1),
+          mcq('Lecture 3 Quiz', 'How is text inside a <td> (standard data) cell formatted by default?', ['A. Bold and centered', 'B. Regular and left-aligned', 'C. Bold and right-aligned', 'D. Italic and centered'], 1),
+          mcq('Lecture 3 Quiz', 'By default, how do browsers display an HTML table if no border attribute is set?', ['A. With a 1px black border', 'B. Without table borders', 'C. With a 5px gray border', 'D. With dashed borders'], 1),
+          mcq('Lecture 3 Quiz', 'Which attribute specifies the vertical alignment of content inside a table cell?', ['A. align', 'B. valign', 'C. vertical', 'D. vpos'], 1),
+          mcq('Lecture 3 Quiz', 'Which values can the valign attribute take?', ['A. left, center, right', 'B. top, middle, bottom', 'C. up, down, center', 'D. north, south, east'], 1),
+          mcq('Lecture 3 Quiz', 'Which tag specifies a group of one or more columns in a table for formatting?', ['A. <colspan>', 'B. <colgroup>', 'C. <tbody>', 'D. <group>'], 1),
+          mcq('Lecture 3 Quiz', 'Where must <colgroup> be placed inside a <table>?', ['A. At the very end after <tfoot>', 'B. After <caption> and before <thead>, <tbody>, <tfoot>, and <tr>', 'C. Inside <tr>', 'D. Inside <head>'], 1),
+          mcq('Lecture 3 Quiz', 'Which three tags separate a table into header, body, and footer sections?', ['A. <head>, <body>, <foot>', 'B. <thead>, <tbody>, <tfoot>', 'C. <thg>, <tbg>, <tfg>', 'D. <top>, <mid>, <bot>'], 1),
+          mcq('Lecture 3 Quiz', 'What is a cell that occupies more than one row or column called?', ['A. Merged block', 'B. Spanning cell', 'C. Wide cell', 'D. Super cell'], 1),
+          mcq('Lecture 3 Quiz', 'Which attribute merges two cells horizontally across columns?', ['A. rowspan="2"', 'B. colspan="2"', 'C. merge="2"', 'D. span="2"'], 1),
+          mcq('Lecture 3 Quiz', 'Where must the <caption> tag be inserted in a table?', ['A. Immediately after the <table> tag', 'B. Inside the last <tr>', 'C. After </table>', 'D. Inside <tfoot>'], 0)
+        ]
+      },
+      {
+        id: 'lec-4',
+        num: 'Lecture 4',
+        title: 'Hyperlinks, Images, <picture> & Semantics',
+        source: 'lec4.pdf',
+        topics: ['<a href>', 'Internal #ident', '<img> & alt', '<base>', '<picture> & <source>', 'Semantic Intro'],
+        takeaways: [
+          {
+            heading: 'Hyperlinks & Internal Bookmarks',
+            bullets: [
+              'Created with <a href="URL">Text</a>. Internal jump: mark target with <a name="ident"> (or id) and link with <a href="#ident"> or <a href="page2.html#ident">.'
+            ]
+          },
+          {
+            heading: 'Images, Accessibility, <base> & <picture>',
+            bullets: [
+              '<img src="..." alt="..." width="" height="">: src is required. Accessibility: descriptive alt for meaningful images; alt="" for decorative images.',
+              '<base href="D:\\lecs\\"> in <head> sets the base URL for all relative links/images.',
+              '<picture> holds one or more <source srcset="..." media="..."> tags plus a required <img> fallback as the last child. Two aims: Bandwidth optimization & Format Support.'
+            ]
+          },
+          {
+            heading: 'Semantic HTML Landmarks',
+            bullets: [
+              'Improves Accessibility, SEO, and Readability/Maintainability.',
+              'Core landmarks: <header>, <nav>, <main> (only one per page), <footer>.'
+            ],
+            code: '<picture>\n  <source media="(min-width: 650px)" srcset="img_food.jpg">\n  <img src="img_girl.jpg" alt="Fallback">\n</picture>'
+          }
+        ],
+        questions: [
+          mcq('Lecture 4 Quiz', 'Which tag and attribute are used to create a hyperlink?', ['A. <link src="...">', 'B. <a href="...">', 'C. <a url="...">', 'D. <href a="...">'], 1),
+          mcq('Lecture 4 Quiz', 'How do you link to a specific section named "HTTP" within the same HTML page?', ['A. <a href="HTTP">', 'B. <a href="#HTTP">', 'C. <a href="@HTTP">', 'D. <a link="#HTTP">'], 1),
+          mcq('Lecture 4 Quiz', 'Which attribute is REQUIRED on the <img> tag?', ['A. border', 'B. src', 'C. width', 'D. align'], 1),
+          mcq('Lecture 4 Quiz', 'According to accessibility guidelines, how should you code the alt attribute for a decorative image?', ['A. Omit the alt attribute', 'B. Set alt="" (empty string)', 'C. Write alt="decoration"', 'D. Use alt="null"'], 1),
+          mcq('Lecture 4 Quiz', 'Where must the <base> tag be placed in an HTML document?', ['A. Inside <body>', 'B. Inside <head>', 'C. Inside <footer>', 'D. Inside <nav>'], 1),
+          mcq('Lecture 4 Quiz', 'What is the purpose of <base href="D:\\lecs\\">?', ['A. Sets page background', 'B. Sets a default base URL/path for all relative links and images', 'C. Links a CSS file', 'D. Defines server root'], 1),
+          mcq('Lecture 4 Quiz', 'Which two tags are placed inside the HTML5 <picture> element?', ['A. <map> and <area>', 'B. One or more <source> tags and one <img> tag', 'C. <figure> and <figcaption>', 'D. <video> and <track>'], 1),
+          mcq('Lecture 4 Quiz', 'Which two attributes are used on <source> inside <picture>?', ['A. src and href', 'B. srcset and media', 'C. alt and width', 'D. type and controls'], 1),
+          mcq('Lecture 4 Quiz', 'Why is <img> required as the last child of <picture>?', ['A. To load twice', 'B. For backward compatibility if <picture> is unsupported or no <source> matches', 'C. To add a border', 'D. To set the title'], 1),
+          mcq('Lecture 4 Quiz', 'What are the two main purposes of the <picture> element?', ['A. Animation and Audio', 'B. Bandwidth optimization and Format Support', 'C. Forms and Tables', 'D. SEO and Printing'], 1),
+          mcq('Lecture 4 Quiz', 'How many visible <main> elements should a webpage have?', ['A. As many as needed', 'B. Only one <main> per page', 'C. Two', 'D. None'], 1),
+          mcq('Lecture 4 Quiz', 'Which semantic element represents the main navigation menu of a site?', ['A. <header>', 'B. <nav>', 'C. <main>', 'D. <footer>'], 1)
+        ]
+      },
+      {
+        id: 'lec-5',
+        num: 'Lecture 5',
+        title: 'HTML Forms',
+        source: 'lec5form.pdf',
+        topics: ['<form> GET/POST', '<input> Types', 'disabled vs readonly', '<select> & <optgroup>', '<textarea>', '<label>, <fieldset>, <legend>'],
+        takeaways: [
+          {
+            heading: 'Form Basics, Action, Method & Target',
+            bullets: [
+              'Forms collect user data and allow interaction between user and web server.',
+              'action: destination URL. method: GET (default, appends to URL) vs POST (encoded stream in body; better for sensitive/large data).',
+              'target="_blank": opens submitted result in a new tab.'
+            ]
+          },
+          {
+            heading: '<input> Types & Attributes',
+            bullets: [
+              'Common attributes: type, name, value, maxlength, size, autofocus, placeholder, required, checked.',
+              'disabled vs readonly: disabled is un-clickable and NOT sent on submit; readonly cannot be edited but IS sent on submit.',
+              'Radio buttons share the same name (single choice); checkboxes allow multiple choices.'
+            ]
+          },
+          {
+            heading: '<select>, <textarea>, <label>, <fieldset> & <legend>',
+            bullets: [
+              '<select size="" multiple> with <option value="" selected> and <optgroup label="">.',
+              '<textarea rows="" cols="" placeholder=""> for multi-line input.',
+              '<label for="id"> binds to an input; <fieldset> groups related controls; <legend> provides its caption.'
+            ],
+            code: '<fieldset>\n  <legend>Crust</legend>\n  <input type="radio" name="crust" id="c1" value="thin" checked>\n  <label for="c1">Thin Crust</label>\n</fieldset>'
+          }
+        ],
+        questions: [
+          mcq('Lecture 5 Quiz', 'Which attribute of <form> defines where the form data is sent?', ['A. method', 'B. action', 'C. target', 'D. name'], 1),
+          mcq('Lecture 5 Quiz', 'What is the default HTTP method of an HTML <form>?', ['A. POST', 'B. GET', 'C. PUT', 'D. SEND'], 1),
+          mcq('Lecture 5 Quiz', 'How does the POST method differ from GET?', ['A. POST appends data to the URL', 'B. POST sends data as an encoded stream in the request body', 'C. POST cannot send passwords', 'D. POST is only for images'], 1),
+          mcq('Lecture 5 Quiz', 'What is the difference between disabled and readonly on an <input>?', ['A. Identical', 'B. disabled is un-clickable and NOT sent on submit; readonly cannot be edited but IS sent', 'C. readonly hides the input', 'D. disabled allows editing'], 1),
+          mcq('Lecture 5 Quiz', 'Which attribute automatically gives focus to an <input> when the page loads?', ['A. placeholder', 'B. required', 'C. autofocus', 'D. checked'], 2),
+          mcq('Lecture 5 Quiz', 'Which attribute displays a short hint inside an empty text input?', ['A. value', 'B. placeholder', 'C. title', 'D. hint'], 1),
+          mcq('Lecture 5 Quiz', 'Which attribute forces the user to fill out an input field before submitting?', ['A. mandatory', 'B. required', 'C. needed', 'D. validate'], 1),
+          mcq('Lecture 5 Quiz', 'Which attribute pre-selects a radio button or checkbox by default?', ['A. selected', 'B. checked', 'C. active', 'D. default'], 1),
+          mcq('Lecture 5 Quiz', 'Which tag groups related <option> items inside a <select> element?', ['A. <fieldset>', 'B. <optgroup>', 'C. <group>', 'D. <legend>'], 1),
+          mcq('Lecture 5 Quiz', 'Which two attributes specify the visible height and width of a <textarea>?', ['A. width and height', 'B. rows and cols', 'C. size and length', 'D. lines and chars'], 1),
+          mcq('Lecture 5 Quiz', 'Which attribute on <label> binds it to a specific input\'s id?', ['A. id', 'B. name', 'C. for', 'D. target'], 2),
+          mcq('Lecture 5 Quiz', 'Which tag defines a caption for a <fieldset> element?', ['A. <caption>', 'B. <title>', 'C. <legend>', 'D. <label>'], 2)
+        ]
+      },
+      {
+        id: 'lec-6',
+        num: 'Lecture 6',
+        title: 'CSS & Layout',
+        source: 'lec6.pdf',
+        topics: ['3 CSS Levels', '<div> vs <span>', 'Box Model', 'Lists & Tables', 'Link States', 'Float & Clear'],
+        takeaways: [
+          {
+            heading: '3 Levels of CSS, Selectors & <div> vs <span>',
+            bullets: [
+              '1. Inline (style=""), 2. Document/Internal (<style> in <head>), 3. External (<link rel="stylesheet" href="style.css">).',
+              'Syntax: selector { property: value; }. Class: .center or p.center. Grouping: h1, h2, h3 { color: maroon; }.',
+              '<div> is block-level (new line, full width); <span> is inline (same line, required width).'
+            ]
+          },
+          {
+            heading: 'Box Model (Margin, Border, Padding, Content)',
+            bullets: [
+              'Margin: space OUTSIDE border (margin: auto centers horizontally). Padding: space INSIDE border around content.',
+              '4-value shorthand order (clockwise): Top, Right, Bottom, Left (TRBL).'
+            ]
+          },
+          {
+            heading: 'Text, Lists, Tables, Links, Float & Clear',
+            bullets: [
+              'font-weight: bold; text-decoration: none (removes underline); list-style-image; tr:hover; border-radius: 50% (circle).',
+              '4 Link states: a:link, a:visited, a:hover, a:active.',
+              'float: left, right, none (default). clear: none (default), left, right, both (NEVER center!).'
+            ],
+            code: 'a:link, a:visited { background: green; color: white; text-decoration: none; }\na:hover, a:active { background: red; }\nimg { float: left; }\n.last { clear: left; }'
+          }
+        ],
+        questions: [
+          mcq('Lecture 6 Quiz', 'What are the three levels of Cascading Style Sheets (CSS)?', ['A. Local, Global, Cloud', 'B. Inline, Document (Internal), and External', 'C. Top, Middle, Bottom', 'D. Block, Inline, Flex'], 1),
+          mcq('Lecture 6 Quiz', 'Which tag links an external CSS file to an HTML document?', ['A. <style src="style.css">', 'B. <link rel="stylesheet" href="style.css">', 'C. <css href="style.css">', 'D. <script src="style.css">'], 1),
+          mcq('Lecture 6 Quiz', 'How does <div> differ from <span>?', ['A. <div> is inline; <span> is block-level', 'B. <div> is block-level (new line, full width); <span> is inline (no new line, required width)', 'C. Both are identical', 'D. <span> only holds images'], 1),
+          mcq('Lecture 6 Quiz', 'Which CSS property makes text bold?', ['A. font-style: bold', 'B. font-weight: bold', 'C. text-decoration: bold', 'D. text-align: bold'], 1),
+          mcq('Lecture 6 Quiz', 'Which CSS property removes the underline from hyperlinks?', ['A. font-style: none', 'B. text-decoration: none', 'C. text-underline: none', 'D. border: none'], 1),
+          mcq('Lecture 6 Quiz', 'How do you group multiple selectors to share the same CSS rule?', ['A. Semicolons (h1; h2)', 'B. Commas (h1, h2, h3)', 'C. Plus signs (h1 + h2)', 'D. Colons (h1: h2)'], 1),
+          mcq('Lecture 6 Quiz', 'In the CSS Box Model, where does margin create space?', ['A. Inside the border', 'B. Outside of any defined borders', 'C. Only at the top', 'D. Between letters'], 1),
+          mcq('Lecture 6 Quiz', 'In margin: 25px 50px 75px 100px;, what is the bottom margin?', ['A. 25px', 'B. 50px', 'C. 75px', 'D. 100px'], 2, 'Clockwise order: Top, Right, Bottom, Left.'),
+          mcq('Lecture 6 Quiz', 'Which selector highlights a table row when the mouse moves over it?', ['A. tr:active', 'B. tr:hover', 'C. tr:focus', 'D. tr:over'], 1),
+          mcq('Lecture 6 Quiz', 'Which link pseudo-class styles a link at the moment it is being clicked?', ['A. a:link', 'B. a:visited', 'C. a:hover', 'D. a:active'], 3),
+          mcq('Lecture 6 Quiz', 'Which CSS property value turns a square image into a circle?', ['A. border-radius: 50%', 'B. border-shape: circle', 'C. max-width: 50%', 'D. display: circle'], 0),
+          mcq('Lecture 6 Quiz', 'Which value can the CSS clear property NOT take?', ['A. left', 'B. right', 'C. both', 'D. center'], 3)
+        ]
+      },
+      {
+        id: 'lec-7',
+        num: 'Lecture 7',
+        title: 'JavaScript Basics',
+        source: 'lec7.pdf',
+        topics: ['<script>', 'JS Output', 'var / let / const', 'Block Scope', 'Operators'],
+        takeaways: [
+          {
+            heading: 'JavaScript Role, <script> & Output',
+            bullets: [
+              'HTML = content, CSS = layout, JavaScript = behavior/interactivity.',
+              'External JS: <script src="myScript.js"><\/script>.',
+              'Output: innerHTML (includes HTML tags), innerText (plain text), document.write() (deletes all HTML if called after page load!), window.alert().',
+              'Access elements via document.getElementById(id).'
+            ]
+          },
+          {
+            heading: 'Variables: var vs let vs const',
+            bullets: [
+              'var: reassignable, NO block scope. let: reassignable, CANNOT redeclare, HAS block scope.',
+              'const: CANNOT reassign, CANNOT redeclare, HAS block scope, MUST be initialized. Defines a constant reference (you CAN mutate array elements/object properties).'
+            ]
+          },
+          {
+            heading: 'Operators',
+            bullets: [
+              'Arithmetic: +, -, *, ** (exponentiation), /, % (modulus), ++, --.',
+              'Comparison: == (value), === (value AND type), !=, !==, >, <, >=, <=, ?.',
+              'Logical: && (AND), || (OR), ! (NOT). Statements separated by semicolons (;).'
+            ],
+            code: 'const price1 = 5, price2 = 6;\nlet total = price1 + price2;\ndocument.getElementById("demo").innerHTML = "Total: " + total;'
+          }
+        ],
+        questions: [
+          mcq('Lecture 7 Quiz', 'What is the correct syntax to link an external JavaScript file named myScript.js?', ['A. <script href="myScript.js"><\/script>', 'B. <script src="myScript.js"><\/script>', 'C. <js src="myScript.js"></js>', 'D. <link rel="js" href="myScript.js">'], 1),
+          mcq('Lecture 7 Quiz', 'What happens if you call document.write() AFTER an HTML document has finished loading?', ['A. It appends to the footer', 'B. It deletes all existing HTML on the page', 'C. It opens an alert box', 'D. Nothing happens'], 1),
+          mcq('Lecture 7 Quiz', 'What is the difference between innerHTML and innerText?', ['A. innerHTML includes HTML tags; innerText returns/sets plain text only', 'B. innerText runs faster CSS', 'C. innerHTML only works on <p> tags', 'D. They are identical'], 0),
+          mcq('Lecture 7 Quiz', 'Which method accesses an HTML element by its id attribute?', ['A. document.getId()', 'B. document.getElementById(id)', 'C. window.findId(id)', 'D. document.selectId(id)'], 1),
+          mcq('Lecture 7 Quiz', 'Which variable keywords allow reassignment?', ['A. const only', 'B. var and let', 'C. let and const', 'D. none'], 1),
+          mcq('Lecture 7 Quiz', 'Which variable keywords have Block Scope { }?', ['A. var only', 'B. let and const', 'C. var and let', 'D. all three'], 1),
+          mcq('Lecture 7 Quiz', 'Can you redeclare a variable declared with let in the same scope?', ['A. Yes', 'B. No'], 1),
+          mcq('Lecture 7 Quiz', 'What error occurs if you try to reassign a const variable (e.g., PI = 3.14)?', ['A. SyntaxError', 'B. TypeError: Assignment to constant variable', 'C. ReferenceError', 'D. RangeError'], 1),
+          mcq('Lecture 7 Quiz', 'Which statement about const arrays and objects is TRUE?', ['A. You cannot change their elements or properties', 'B. You CAN change elements/properties, but CANNOT reassign the array/object itself', 'C. const does not work with arrays', 'D. const does not need an initial value'], 1),
+          mcq('Lecture 7 Quiz', 'What is the result of 10 ** 3 in JavaScript?', ['A. 30', 'B. 1000', 'C. 13', 'D. 3.33'], 1),
+          mcq('Lecture 7 Quiz', 'Which comparison operator checks BOTH equal value AND equal type?', ['A. ==', 'B. ===', 'C. =', 'D. !='], 1),
+          mcq('Lecture 7 Quiz', 'Which operator represents Logical OR in JavaScript?', ['A. &&', 'B. ||', 'C. !', 'D. OR'], 1)
+        ]
+      },
+      {
+        id: 'lec-8',
+        num: 'Lecture 8',
+        title: 'JS Functions, Objects & Arrays',
+        source: 'JS2 2027.pdf',
+        topics: ['Functions & Scope', 'Objects & Methods', 'this', 'Arrays', 'push/pop/shift/unshift', 'splice & findIndex'],
+        takeaways: [
+          {
+            heading: 'Functions & Scope',
+            bullets: [
+              'Parameters are listed in the definition; Arguments are the values passed when calling. return exits the function and returns a value.',
+              'Variables declared inside a function have local scope (typeof outside is "undefined").'
+            ]
+          },
+          {
+            heading: 'Objects & Methods',
+            bullets: [
+              'name:value pairs accessed via obj.prop or obj["prop"]. Remove property with delete obj.prop.',
+              'Methods are functions stored as properties (using this). Accessing person.fullName without () returns the function definition.'
+            ]
+          },
+          {
+            heading: 'Arrays & Essential Methods',
+            bullets: [
+              'push() adds to END; pop() removes from END; unshift() adds to BEGINNING; shift() removes from BEGINNING.',
+              'length returns element count; splice() adds/removes in place; concat() merges into new array.',
+              'Math.max.apply / Math.min.apply; find() returns first matching value; findIndex() returns first matching index.'
+            ],
+            code: 'const fruits = ["Banana", "Orange", "Apple", "Mango"];\nfruits.splice(2, 0, "Lemon", "Kiwi");\nfruits.push("Grape");'
+          }
+        ],
+        questions: [
+          mcq('Lecture 8 Quiz', 'What are the values received by a function when it is invoked (called)?', ['A. Parameters', 'B. Arguments', 'C. Properties', 'D. Methods'], 1),
+          mcq('Lecture 8 Quiz', 'What does the return statement do inside a JavaScript function?', ['A. Prints to console', 'B. Exits the function and returns a value', 'C. Loops the function', 'D. Deletes local variables'], 1),
+          mcq('Lecture 8 Quiz', 'If let carName = "Volvo" is declared inside myFunction(), what is typeof carName outside the function?', ['A. "string"', 'B. "undefined"', 'C. "Volvo"', 'D. "object"'], 1),
+          mcq('Lecture 8 Quiz', 'Which two ways can access an object property in JavaScript?', ['A. obj.prop and obj["prop"]', 'B. obj->prop and obj(prop)', 'C. obj:prop and obj{prop}', 'D. obj@prop and obj#prop'], 0),
+          mcq('Lecture 8 Quiz', 'Which operator removes a property from a JavaScript object?', ['A. remove', 'B. delete', 'C. pop', 'D. splice'], 1),
+          mcq('Lecture 8 Quiz', 'What happens if you access an object method WITHOUT parentheses (e.g., person.fullName)?', ['A. It runs the method', 'B. It returns the function definition', 'C. It throws an error', 'D. It returns undefined'], 1),
+          mcq('Lecture 8 Quiz', 'Which array method adds one or more elements to the END of an array?', ['A. pop()', 'B. push()', 'C. shift()', 'D. unshift()'], 1),
+          mcq('Lecture 8 Quiz', 'Which array method removes the LAST element from an array?', ['A. pop()', 'B. push()', 'C. shift()', 'D. unshift()'], 0),
+          mcq('Lecture 8 Quiz', 'Which array method adds an element to the BEGINNING of an array?', ['A. push()', 'B. pop()', 'C. shift()', 'D. unshift()'], 3),
+          mcq('Lecture 8 Quiz', 'Which array method removes the FIRST element from an array?', ['A. pop()', 'B. shift()', 'C. unshift()', 'D. splice()'], 1),
+          mcq('Lecture 8 Quiz', 'Which array method adds and/or removes elements at a specific index in place?', ['A. concat()', 'B. splice()', 'C. find()', 'D. join()'], 1),
+          mcq('Lecture 8 Quiz', 'What is the difference between find() and findIndex()?', ['A. find() returns the first matching value; findIndex() returns the first matching index', 'B. findIndex() returns all matches', 'C. find() only works on strings', 'D. They are identical'], 0)
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 4. REVISION TOPICS & REPORTS DATASET (4 MODULES — 12 MCQs EACH)
+    // =========================================================================
+    const TOPICS_REPORTS = [
+      {
+        id: 'rep-1',
+        badgeType: 'Topic',
+        title: 'Image Maps, Video & Audio',
+        source: 'image map.pptx',
+        topics: ['<map> & <area>', 'usemap="#name"', 'rect / circle / poly', '<video> & <audio>', '<iframe> YouTube'],
+        takeaways: [
+          {
+            heading: 'Image Maps (<img usemap>, <map>, <area>)',
+            bullets: [
+              'Designate clickable regions (hotspots) on a single image as anchors for linking.',
+              '<img src="planets.gif" usemap="#planetmap"> links to <map name="planetmap"> (note the # in usemap).',
+              '<area shape="..." coords="..." href="..." alt="..."> defines each hotspot.',
+              'Shapes: rect (x1, y1, x2, y2), circle (center_x, center_y, radius), poly (pairs of x, y points).'
+            ]
+          },
+          {
+            heading: '<video>, <audio>, <source> & <iframe>',
+            bullets: [
+              '<video> and <audio> embed native media. Common attributes: controls, autoplay, loop, muted, poster (video thumbnail), preload (auto/metadata/none).',
+              'Use multiple <source src="..." type="..."> tags so all browsers can play a supported format (.mp4, .ogg, .webm, .mp3).',
+              'Embed YouTube videos with <iframe> using title (accessibility), frameborder="0", and allowfullscreen.'
+            ],
+            code: '<img src="workplace.jpg" usemap="#workmap">\n<map name="workmap">\n  <area shape="rect" coords="34,44,270,350" alt="Computer" href="computer.htm">\n  <area shape="circle" coords="337,300,44" alt="Coffee" href="coffee.htm">\n</map>'
+          }
+        ],
+        questions: [
+          mcq('Topic Quiz', 'What is the purpose of an HTML Image Map?', ['A. To compress images', 'B. To enable users to click different clickable areas (hotspots) on a single image', 'C. To display a Google Map', 'D. To animate GIFs'], 1),
+          mcq('Topic Quiz', 'Which three HTML tags are used together to create an image map?', ['A. <img>, <map>, <area>', 'B. <picture>, <source>, <img>', 'C. <figure>, <map>, <link>', 'D. <img>, <hotspot>, <a>'], 0),
+          mcq('Topic Quiz', 'Which attribute on <img> connects it to a <map> element?', ['A. mapname', 'B. usemap', 'C. href', 'D. target'], 1),
+          mcq('Topic Quiz', 'What symbol must precede the map name inside the usemap attribute?', ['A. @', 'B. #', 'C. .', 'D. $'], 1),
+          mcq('Topic Quiz', 'Which attribute is required on the <map> tag?', ['A. src', 'B. name', 'C. href', 'D. shape'], 1),
+          mcq('Topic Quiz', 'How many coordinate numbers are required for shape="rect"?', ['A. 2', 'B. 3', 'C. 4 (x1, y1, x2, y2)', 'D. 6'], 2),
+          mcq('Topic Quiz', 'What do the 3 numbers in coords="146, 66, 42" represent for shape="circle"?', ['A. Width, height, border', 'B. Center X, Center Y, and Radius in pixels', 'C. Top, left, right', 'D. Start X, end X, angle'], 1),
+          mcq('Topic Quiz', 'Which shape value creates a multi-sided custom clickable region?', ['A. rect', 'B. circle', 'C. poly', 'D. custom'], 2),
+          mcq('Topic Quiz', 'Which attribute of <video> and <audio> adds play, pause, and volume buttons?', ['A. autoplay', 'B. controls', 'C. loop', 'D. preload'], 1),
+          mcq('Topic Quiz', 'Why do we include multiple <source> elements
