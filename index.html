@@ -6,7 +6,7 @@
   <title>EPU Web Design (WED304) — Exam Quiz Game &amp; Study Portal</title>
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Inter & JetBrains Mono Google Fonts -->
+  <!-- Inter & JetBrains Mono Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -40,7 +40,7 @@
       background-size: 32px 32px;
     }
     .fade-in {
-      animation: fadeIn 0.24s ease-out;
+      animation: fadeIn 0.22s ease-out;
     }
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(6px); }
@@ -61,24 +61,83 @@
   <!-- Main Application Container -->
   <div id="app" class="flex-1 flex flex-col"></div>
 
-  <!-- Inline Reset Confirmation Modal Root -->
+  <!-- Non-blocking Modal Root -->
   <div id="modal-root"></div>
 
   <!-- Footer -->
   <footer class="bg-slate-950 text-slate-400 text-xs py-6 mt-14 border-t border-slate-800/80">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-3">
-      <p class="text-center sm:text-left">
-        Erbil Polytechnic University &bull; Information Systems Engineering Dept. &bull; <span class="text-slate-200 font-semibold">Web Design (WED304)</span>
-      </p>
-      <p class="text-slate-400">
-        Lecturer: <span class="text-amber-300 font-semibold">Miss. Dina Yousif</span> &bull; Complete Archive (2026–2027 to 2016–2017)
-      </p>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="text-center md:text-left">
+        <p class="text-slate-200 font-semibold">Erbil Polytechnic University — Information Systems Engineering Dept. (WED304)</p>
+        <p class="mt-1 text-slate-400">Lecturer: Miss. Dina Yousif &bull; Complete Archive (2026–2027 down to 2016–2017)</p>
+      </div>
+      <a
+        href="https://vers.bio/ahmedalipalany"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-200 hover:border-emerald-500/70 hover:text-emerald-300 hover:bg-emerald-950/40 transition-all font-semibold shadow-sm"
+      >
+        <span>Developed by Ahmed Ali Palany</span>
+        <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+          <polyline points="15 3 21 3 21 9"></polyline>
+          <line x1="10" y1="14" x2="21" y2="3"></line>
+        </svg>
+      </a>
     </div>
   </footer>
 
   <script>
     // =========================================================================
-    // 1. HTML ESCAPING & QUESTION BUILDERS
+    // 1. CRISP INLINE SVG ICONS (ZERO EMOJIS ANYWHERE)
+    // =========================================================================
+    function svgIcon(paths, cls = 'w-4 h-4') {
+      return `<svg class="${cls} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;
+    }
+
+    const ICONS = {
+      logo: () => `
+        <svg class="w-11 h-11 shrink-0 drop-shadow-lg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="shieldGrad" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#34d399"/>
+              <stop offset="55%" stop-color="#38bdf8"/>
+              <stop offset="100%" stop-color="#6366f1"/>
+            </linearGradient>
+          </defs>
+          <path d="M24 3L7 10V22.5C7 33.4 14.3 42.1 24 45C33.7 42.1 41 33.4 41 22.5V10L24 3Z" fill="url(#shieldGrad)" fill-opacity="0.18" stroke="url(#shieldGrad)" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M18 19L13 24L18 29" stroke="#34d399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M30 19L35 24L30 29" stroke="#818cf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M26 16.5L22 31.5" stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+      `,
+      gradCap: (c = 'w-4 h-4') => svgIcon('<path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>', c),
+      play: (c = 'w-4 h-4') => svgIcon('<polygon points="6 3 20 12 6 21 6 3"/>', c),
+      bookOpen: (c = 'w-4 h-4') => svgIcon('<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>', c),
+      calendar: (c = 'w-3.5 h-3.5') => svgIcon('<rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>', c),
+      fileText: (c = 'w-3.5 h-3.5') => svgIcon('<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>', c),
+      trophy: (c = 'w-4 h-4') => svgIcon('<path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>', c),
+      flame: (c = 'w-4 h-4') => svgIcon('<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>', c),
+      star: (c = 'w-4 h-4') => svgIcon('<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>', c),
+      search: (c = 'w-4 h-4') => svgIcon('<circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>', c),
+      x: (c = 'w-4 h-4') => svgIcon('<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>', c),
+      eye: (c = 'w-4 h-4') => svgIcon('<path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/>', c),
+      eyeOff: (c = 'w-4 h-4') => svgIcon('<path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" y1="2" x2="22" y2="22"/>', c),
+      rotateCcw: (c = 'w-4 h-4') => svgIcon('<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/>', c),
+      arrowLeft: (c = 'w-4 h-4') => svgIcon('<line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>', c),
+      arrowRight: (c = 'w-4 h-4') => svgIcon('<line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>', c),
+      checkCircle: (c = 'w-4 h-4') => svgIcon('<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>', c),
+      xCircle: (c = 'w-4 h-4') => svgIcon('<circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/>', c),
+      layers: (c = 'w-4 h-4') => svgIcon('<polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>', c),
+      listChecks: (c = 'w-4 h-4') => svgIcon('<path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/>', c),
+      lightbulb: (c = 'w-4 h-4') => svgIcon('<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>', c),
+      trash: (c = 'w-4 h-4') => svgIcon('<polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>', c),
+      award: (c = 'w-4 h-4') => svgIcon('<circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>', c),
+      sparkles: (c = 'w-4 h-4') => svgIcon('<path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>', c)
+    };
+
+    // =========================================================================
+    // 2. HTML ESCAPING & DATA HELPERS
     // =========================================================================
     function escapeHtml(str) {
       if (str === null || str === undefined) return '';
@@ -99,15 +158,16 @@
     }
 
     // =========================================================================
-    // 2. COMPLETE 17-EXAM DATASET (NEWEST TO OLDEST + 4-LECTURE REVISION)
+    // 3. COMPLETE 16-EXAM DATASET (NO PRACTICAL EXAM, NEWEST TO OLDEST)
     // =========================================================================
     const EXAMS = [
+      // 1. 2026–2027 Midterm Theoretical
       {
         id: '2026-2027-midterm', year: '2026–2027', title: '2026–2027 Midterm Theoretical',
-        category: 'Midterms', badge: 'Midterm', date: '02/11/2026', code: 'WED304',
+        category: 'Midterm', badge: 'Midterm', date: '02/11/2026', code: 'WED304',
         questions: [
           mcq('Q1: Single-Choice (40 Marks)', 'What is the correct syntax for adding a comment in HTML?', ['A. <-- This is a comment -->', 'B. <## This is a comment ##>', 'C. <--> This is a comment </-->', 'D. <!-- This is a comment -->'], 3, 'HTML comments begin with <!-- and end with -->.'),
-          mcq('Q1: Single-Choice (40 Marks)', 'What is a correct HTML markup for the document type declaration?', ['A. <!DOCTYPE html>', 'B. DOCTYPE html;', 'C. --DOCTYPE html;'], 0, 'HTML5 uses the simple <!DOCTYPE html> declaration.'),
+          mcq('Q1: Single-Choice (40 Marks)', 'What is a correct HTML markup for the document type declaration?', ['A. <!DOCTYPE html>', 'B. DOCTYPE html;', 'C. --DOCTYPE html;'], 0, 'HTML5 uses <!DOCTYPE html> at the top of the file.'),
           mcq('Q1: Single-Choice (40 Marks)', 'What does the multiple attribute do in a <select> element?', ['A. Allows the user to select multiple options.', 'B. Automatically selects all options.', 'C. Displays multiple dropdown menus.', 'D. Makes selection mandatory.'], 0),
           mcq('Q1: Single-Choice (40 Marks)', 'How can you make a list that lists items with discs?', ['a. ol', 'b. dl', 'c. ul', 'd. list'], 2),
           mcq('Q1: Single-Choice (40 Marks)', 'Which value of the name attribute in META tag defines the current user\'s visible area?', ['A. description', 'B. viewport', 'C. author', 'D. Keywords'], 1),
@@ -130,14 +190,16 @@
           openQ('Q3: Table Structure Tags (28 Marks)', 'Mention 4 aims of using <thead>, <tbody>, and <tfoot> tags.', '1. Clear Semantic Structure: Separates header, body, and footer logically for browsers and screen readers.\n2. Independent CSS Styling: Enables styling each table section differently.\n3. Scrollable Body: Allows scrolling <tbody> independently while keeping <thead> and <tfoot> fixed.\n4. Multi-Page Printing: Repeats <thead> and <tfoot> at the top/bottom of each printed page.')
         ]
       },
+
+      // 2. 2025–2026 Final Theoretical (1st Attempt)
       {
         id: '2025-2026-final-1st', year: '2025–2026', title: '2025–2026 Final Theoretical (1st Attempt)',
-        category: 'Finals', badge: 'Final', date: '14/12/2025', code: 'WED304',
+        category: 'Final', badge: 'Final', date: '14/12/2025', code: 'WED304',
         questions: [
-          openQ('Q1: Code Output (16 Marks)', '1) What is the output of this JavaScript code?', '1,4', '<p id="demo"></p>\n<script>\nlet arr = [1,2,3,4];\narr.splice(1,2);\ndocument.getElementById("demo").innerHTML = arr;\n<\/script>', 'splice(1, 2) removes 2 elements starting at index 1 (values 2 and 3), leaving [1, 4].'),
-          openQ('Q1: Code Output (16 Marks)', '2) What is the output of this JavaScript code?', '10,20,30,40', '<p id="demo"></p>\n<script>\nconst arr = [10, 20, 30];\nfunction update(a) {\n  a.push(40);\n}\nupdate(arr);\ndocument.getElementById("demo").innerHTML = arr;\n<\/script>', 'Arrays are passed by reference, so push(40) mutates arr.'),
-          openQ('Q1: Code Output (16 Marks)', '3) What is the output of this JavaScript code?', 'a.b.c.', '<p id="demo"></p>\n<script>\nconst person = {a:1, b:2, c:3};\nlet text = "";\nfor (let key in person) {\n  text += key + ".";\n}\ndocument.getElementById("demo").innerHTML = text;\n<\/script>'),
-          openQ('Q1: Code Output (16 Marks)', '4) What is the output of this JavaScript code?', 'Yes;', '<p id="demo"></p>\n<script>\nlet a = 10, b = 20;\nif(a > b || b > 15){\n  document.getElementById("demo").innerHTML = "Yes;";\n} else {\n  document.getElementById("demo").innerHTML = "No;";\n}\n<\/script>', 'a > b is false, b > 15 is true -> false || true evaluates to true.'),
+          openQ('Q1: Code Output (16 Marks)', 'What is the output of this JavaScript code?', '1,4', '<p id="demo"></p>\n<script>\nlet arr = [1,2,3,4];\narr.splice(1,2);\ndocument.getElementById("demo").innerHTML = arr;\n<\/script>', 'splice(1, 2) removes 2 elements starting at index 1 (values 2 and 3), leaving [1, 4].'),
+          openQ('Q1: Code Output (16 Marks)', 'What is the output of this JavaScript code?', '10,20,30,40', '<p id="demo"></p>\n<script>\nconst arr = [10, 20, 30];\nfunction update(a) {\n  a.push(40);\n}\nupdate(arr);\ndocument.getElementById("demo").innerHTML = arr;\n<\/script>', 'Arrays are passed by reference, so pushing 40 mutates the original array.'),
+          openQ('Q1: Code Output (16 Marks)', 'What is the output of this JavaScript code?', 'a.b.c.', '<p id="demo"></p>\n<script>\nconst person = {a:1, b:2, c:3};\nlet text = "";\nfor (let key in person) {\n  text += key + ".";\n}\ndocument.getElementById("demo").innerHTML = text;\n<\/script>', 'for...in iterates over the enumerable property keys: a, b, c.'),
+          openQ('Q1: Code Output (16 Marks)', 'What is the output of this JavaScript code?', 'Yes;', '<p id="demo"></p>\n<script>\nlet a = 10, b = 20;\nif(a > b || b > 15){\n  document.getElementById("demo").innerHTML = "Yes;";\n} else {\n  document.getElementById("demo").innerHTML = "No;";\n}\n<\/script>', 'a > b is false, b > 15 is true; false || true evaluates to true.'),
           openQ('Q2: CSS Float & Clear (14 Marks)', 'Mention the VALUES of CSS float and clear properties and explain each value.', 'Float values:\n• left: Element floats to the left; content wraps on its right.\n• right: Element floats to the right; content wraps on its left.\n• none: Default; element does not float.\n• inherit: Inherits float value from parent.\n\nClear values:\n• none: Default; floats allowed on both sides.\n• left: Pushes element below left-floated elements.\n• right: Pushes element below right-floated elements.\n• both: Pushes element below both left and right floats.\n• inherit: Inherits clear value from parent.'),
           openQ('Q3: Purpose of HTML5 Tags (20 Marks)', 'What is the main purpose of: 1) <nav>  2) <label>  3) <header>  4) <main>  5) <div>?', '1. <nav>: Defines a section of major navigation links.\n2. <label>: Defines an accessible caption for a form input element.\n3. <header>: Represents introductory content (logo, headings, nav) for a page or section.\n4. <main>: Specifies the dominant, unique main content of the document.\n5. <div>: Generic block-level container for grouping elements for CSS/JS.'),
           mcq('Q4: Single-Choice (50 Marks)', 'Which keyword allows reassignment?', ['A. const', 'B. let', 'C. function', 'D. var and let'], 3),
@@ -167,9 +229,11 @@
           mcq('Q4: Single-Choice (50 Marks)', 'Which element is used inside <audio> or <video> to specify the media file?', ['a. <src>', 'b. <source>', 'c. <file>', 'd. <media>'], 1)
         ]
       },
+
+      // 3. 2025–2026 Midterm Theoretical
       {
         id: '2025-2026-midterm', year: '2025–2026', title: '2025–2026 Midterm Theoretical',
-        category: 'Midterms', badge: 'Midterm', date: 'Oct 2025', code: 'WED304',
+        category: 'Midterm', badge: 'Midterm', date: 'Oct 2025', code: 'WED304',
         questions: [
           mcq('Q1: Single-Choice (40 Marks)', 'What is the correct HTML for creating a hyperlink?', ['a. <a url="http://www.w3schools.com">W3Schools.com</a>', 'b. <a href="http://www.w3schools.com">W3Schools</a>', 'c. <a>http://www.w3schools.com</a>', 'd. <a name="http://www.w3schools.com">W3Schools.com</a>'], 1),
           mcq('Q1: Single-Choice (40 Marks)', 'To create a button which tag will you use?', ['A. <input type="dropdown">', 'B. <button type="button">', 'C. A&B', 'D. None of these'], 1),
@@ -191,13 +255,15 @@
           mcq('Q1: Single-Choice (40 Marks)', 'Tag used to define hotspots in an image map:', ['A. <MAP>', 'B. <IMG>', 'C. <PICTURE>', 'D. <AREA>'], 3),
           mcq('Q1: Single-Choice (40 Marks)', 'Which attribute of <audio> and <video> adds playback controls?', ['a. autoplay', 'b. controls', 'c. loop', 'd. play'], 1),
           mcq('Q1: Single-Choice (40 Marks)', 'Which element is used inside <audio> or <video> to specify the media file?', ['a. <src>', 'b. <source>', 'c. <file>', 'd. <media>'], 1),
-          openQ('Q2: Semantic HTML (24 Marks)', 'What are semantic HTML tags? Give three examples.', 'Semantic HTML tags clearly describe their meaning and structural role to both the browser and developer (improving accessibility, SEO, and maintainability).\nExamples: <header>, <nav>, <main> (also <article>, <section>, <footer>).'),
+          openQ('Q2: Semantic HTML (24 Marks)', 'What are semantic HTML tags? Give three examples.', 'Semantic HTML tags are elements that clearly describe their meaning and structural role to both the browser and developer (improving accessibility, SEO, and maintainability).\nExamples: <header>, <nav>, <main> (also <article>, <section>, <footer>).'),
           openQ('Q3: Meta Tags & Form (36 Marks)', 'A) Write sample <meta> tags for UTF-8, description "Learning HTML Basics", and author "Faeza Mikhail Eliya".\nB) Create a form with text input for name, email input, and password input.', '<!-- Part A: Meta Tags -->\n<meta charset="UTF-8">\n<meta name="description" content="Learning HTML Basics">\n<meta name="author" content="Faeza Mikhail Eliya">\n\n<!-- Part B: Form -->\n<form action="#" method="post">\n  <label for="name">Name:</label>\n  <input type="text" id="name" name="name"><br>\n  <label for="email">Email:</label>\n  <input type="email" id="email" name="email"><br>\n  <label for="pass">Password:</label>\n  <input type="password" id="pass" name="password"><br>\n  <input type="submit" value="Submit">\n</form>')
         ]
       },
+
+      // 4. 2024–2025 Final Theoretical (2nd Attempt)
       {
         id: '2024-2025-final-2nd', year: '2024–2025', title: '2024–2025 Final Theoretical (2nd Attempt)',
-        category: 'Finals', badge: 'Final', date: '09/01/2025', code: 'WED304',
+        category: 'Final', badge: 'Final', date: '09/01/2025', code: 'WED304',
         questions: [
           openQ('Q1: Fill-in-the-Blanks (40 Marks)', 'Fill all 15 blanks:\n1) Assignment operator in JS\n2) Reads & renders .html file\n3) Method adding element to end of array\n4) Property returning array length\n5) Operator removing object property\n6) Associates presentation formats with HTML\n7) Allows interaction between user & web server\n8) HTML tags with no content\n9) JS property setting/returning attribute value\n10) JS method to access element by id\n11) Textarea max characters attribute\n12) Two attributes of <source>\n13) Three table section tags\n14) Attribute changing ordered list item value\n15) Three values for <meta name="...">', '1) =\n2) Web browser\n3) push()\n4) length\n5) delete\n6) CSS / Style sheets\n7) Forms\n8) Empty tags\n9) value\n10) document.getElementById()\n11) maxlength\n12) srcset & media (or src & type)\n13) <thead>, <tbody>, <tfoot>\n14) value\n15) description, keywords, author (or viewport)'),
           openQ('Q2: Image Map Tags (18 Marks)', 'Mention all the tags and their required attributes used to create an image map (without explanation).', '• <img> — src, usemap (and alt)\n• <map> — name\n• <area> — shape, coords, href (and alt)'),
@@ -210,9 +276,11 @@
           openQ('Q4: Code Output (30 Marks)', '6) Output of toCelsius(35) where return (6/3) * (fahrenheit - 32):', 'The temperature is 6 Celsius.')
         ]
       },
+
+      // 5. 2024–2025 Final Theoretical (1st Attempt)
       {
         id: '2024-2025-final-1st', year: '2024–2025', title: '2024–2025 Final Theoretical (1st Attempt)',
-        category: 'Finals', badge: 'Final', date: '19/12/2024', code: 'WED304',
+        category: 'Final', badge: 'Final', date: '19/12/2024', code: 'WED304',
         questions: [
           openQ('Q1: Code Output (20 Marks)', '1) Output of person object update (first="Ahmed", last="waleed", age="18"):', 'first name is Ahmed last name is waleed age is 18'),
           openQ('Q1: Code Output (20 Marks)', '2) Output of arr=["red","green"]; unshift("white"); shift(); arr[0]="black";', 'white,red,green\nred,green\nblack,green'),
@@ -242,9 +310,11 @@
           mcq('Q4: Single-Choice (40 Marks)', 'Property in JS that sets or returns the value of an attribute?', ['a. innerHTML', 'b. number', 'c. value', 'd. none'], 2)
         ]
       },
+
+      // 6. 2024–2025 Midterm Theoretical
       {
         id: '2024-2025-midterm', year: '2024–2025', title: '2024–2025 Midterm Theoretical',
-        category: 'Midterms', badge: 'Midterm', date: '2024', code: 'WED304',
+        category: 'Midterm', badge: 'Midterm', date: '2024', code: 'WED304',
         questions: [
           mcq('Q1: Single-Choice (60 Marks)', 'Correct HTML for creating a hyperlink?', ['a. <a url="...">', 'b. <a href="http://www.w3schools.com">W3Schools</a>', 'c. <a>http://...</a>', 'd. <a name="...">'], 1),
           mcq('Q1: Single-Choice (60 Marks)', 'To create a button which tag will you use?', ['A. <input type="dropdown">', 'B. <button type="button">', 'C. A&B', 'D. None'], 1),
@@ -269,16 +339,11 @@
           openQ('Q2: Theory (40 Marks)', 'A) What are the aims of using <picture> tag?\nB) Mention 4 aims of using <THEAD>, <TBODY>, <TFOOT>.', 'A) <picture> aims:\n1. Bandwidth optimization (loads smaller images on mobile screens).\n2. Format support (provides WebP/AVIF with JPEG/PNG fallback).\n\nB) <thead>, <tbody>, <tfoot> aims:\n1. Semantic separation of header, body, and footer.\n2. Independent CSS styling.\n3. Scrollable table body with fixed header/footer.\n4. Repeating header/footer across printed pages.')
         ]
       },
-      {
-        id: '2023-2024-practical-2nd', year: '2023–2024', title: '2023–2024 Final Practical (2nd Attempt)',
-        category: 'Practical', badge: 'Practical', date: '24/01/2024', code: 'WED304',
-        questions: [
-          openQ('Practical Coding Exam', 'Write HTML, External CSS (style.css), and JavaScript code for the "My Information / Myself Introduce" webpage with navigation bar, table-arranged form (FullName, City select, Age, Stage select, Department select), and a "Show" button that dynamically displays the introduction paragraph.', '<!-- index.html -->\n<!DOCTYPE html>\n<html>\n<head>\n  <title>Web Design Final Exam Second Attempt</title>\n  <link rel="stylesheet" href="style.css">\n</head>\n<body>\n  <header>\n    <h2>Web Design Final Exam Second Attempt</h2>\n    <img src="epu_logo.png" alt="EPU" class="logo">\n    <nav><a href="#">Home</a> <a href="#">About</a> <a href="#">Contact</a></nav>\n  </header>\n  <fieldset>\n    <legend>My Information</legend>\n    <table>\n      <tr><td>FullName:</td><td><input id="fullname" value="Ahmed Hussein"></td></tr>\n      <tr><td>City:</td><td><select id="city"><option>Erbil</option><option>Duhok</option><option>Slemani</option><option>Kirkuk</option></select></td></tr>\n      <tr><td>Age:</td><td><input type="number" id="age" value="24"></td></tr>\n      <tr><td>Stage:</td><td><select id="stage"><option>First</option><option selected>Second</option><option>Third</option><option>Fourth</option></select></td></tr>\n      <tr><td>Department:</td><td><select id="dept"><option>Information System Engineering</option><option>Mechanical and Energy Engineering</option><option>Highway and Bridge Engineering</option><option>Civil Engineering</option></select></td></tr>\n      <tr><td colspan="2"><button type="button" onclick="showInfo()">Show</button></td></tr>\n    </table>\n  </fieldset>\n  <fieldset>\n    <legend>Myself Introduce</legend>\n    <p id="output"></p>\n  </fieldset>\n  <script>\n    function showInfo() {\n      var n = document.getElementById("fullname").value;\n      var c = document.getElementById("city").value;\n      var a = document.getElementById("age").value;\n      var s = document.getElementById("stage").value;\n      var d = document.getElementById("dept").value;\n      document.getElementById("output").innerHTML =\n        "Hello, I\'m " + n + "! I\'m " + a + " years old currently residing in " + c +\n        ". I\'m pursuing my education in " + d + " in the " + s + " stage.";\n    }\n  <\/script>\n</body>\n</html>\n\n/* style.css */\nbody { font-family: Arial; background: #f4f6f9; }\nheader { text-align: center; background: #1b365d; color: #fff; padding: 15px; }\nnav a { color: #fff; margin: 0 12px; text-decoration: none; }\nfieldset { width: 65%; margin: 15px auto; border: 2px solid #1b365d; padding: 15px; }')
-        ]
-      },
+
+      // 7. 2023–2024 Final Theoretical (1st Attempt)
       {
         id: '2023-2024-final-1st', year: '2023–2024', title: '2023–2024 Final Theoretical (1st Attempt)',
-        category: 'Finals', badge: 'Final', date: '11/01/2024', code: 'WED304',
+        category: 'Final', badge: 'Final', date: '11/01/2024', code: 'WED304',
         questions: [
           openQ('Q1: Fill-in-the-Blanks (34 Marks)', 'Fill the 12 blanks:\n1) Reads .html & displays page\n2) Allows user-server interaction\n3) Associates presentation formats with HTML\n4) Tags with no content\n5) JS property for attribute value\n6) JS method to access by id\n7) Textarea max chars attribute\n8) Two attributes of <source>\n9) Three table section tags\n10) Ordered list item value attribute\n11) Three <meta name> values\n12) Notepad is ___', '1) Web browser\n2) Forms\n3) CSS / Style sheets\n4) Empty tags\n5) value\n6) document.getElementById()\n7) maxlength\n8) srcset & media (or src & type)\n9) <thead>, <tbody>, <tfoot>\n10) value\n11) description, keywords, author (or viewport)\n12) A simple plain-text editor used to write HTML, CSS, and JavaScript.'),
           openQ('Q2: Image Map (18 Marks)', 'Mention all tags and required attributes used to create an image map.', '<img> (src, usemap, alt), <map> (name), <area> (shape, coords, href, alt).'),
@@ -291,9 +356,11 @@
           openQ('Q4: Code Output (36 Marks)', '6) toCelsius(35) where (6/3)*(35-32) = 6:', 'The temperature is 6 Celsius.')
         ]
       },
+
+      // 8. 2022–2023 Midterm Theoretical
       {
         id: '2022-2023-midterm', year: '2022–2023', title: '2022–2023 Midterm Theoretical',
-        category: 'Midterms', badge: 'Midterm', date: '08/11/2022', code: 'WED304',
+        category: 'Midterm', badge: 'Midterm', date: '08/11/2022', code: 'WED304',
         questions: [
           mcq('Q1: Single-Choice', 'Correct HTML for creating a hyperlink?', ['a. <a url="...">', 'b. <a href="http://www.w3schools.com">W3Schools</a>', 'c. <a>...</a>', 'd. <a name="...">'], 1),
           mcq('Q1: Single-Choice', 'To create a combo box (drop down list), which tag is used?', ['a. <select>', 'b. <list>', 'c. <input type="dropdown">', 'd. all of above'], 0),
@@ -319,9 +386,11 @@
           openQ('Q3: HTML Form Code (50 Marks)', 'Write HTML code to generate the "HTML form" (First name with placeholder, Last name, E-mail, Male/Female checkboxes with Female checked, Submit & Reset buttons).', '<h2>HTML form</h2>\n<form action="#" method="post">\n  First name: <input type="text" name="fname" placeholder="Enter your name"><br><br>\n  Last name: <input type="text" name="lname"><br><br>\n  E-mail: <input type="email" name="email"><br><br>\n  <input type="checkbox" name="gender" value="male"> Male<br>\n  <input type="checkbox" name="gender" value="female" checked> Female<br><br>\n  <input type="submit" value="Submit">\n  <input type="reset" value="Reset">\n</form>')
         ]
       },
+
+      // 9. 2021–2022 Final Theoretical (1st Attempt)
       {
         id: '2021-2022-final-1st', year: '2021–2022', title: '2021–2022 Final Theoretical (1st Attempt)',
-        category: 'Finals', badge: 'Final', date: '20/12/2021', code: 'WED304',
+        category: 'Final', badge: 'Final', date: '20/12/2021', code: 'WED304',
         questions: [
           mcq('Q1: Single-Choice (45 Marks)', 'Program used by web clients to view web pages?', ['(A) Web browser', '(B) Protocol', '(C) Web server', '(D) Search Engine'], 0),
           mcq('Q1: Single-Choice (45 Marks)', 'Name of location address of hypertext documents?', ['(A) Uniform Resource Locator', '(B) Web server', '(C) File', '(D) Web address'], 0),
@@ -342,18 +411,22 @@
           openQ('Q3: Flower Color Webpage (31 Marks)', 'Write HTML, Internal CSS, and JS for the "Flower color" webpage (80% width table, blue border/header, red & yellow cells, image, inputs, CLICK ME calculating total = no * price).', '<style>\n  h2 { color: green; } p { color: red; }\n  table { width: 80%; border: 2px solid blue; border-collapse: collapse; }\n  th, td { border: 1px solid blue; padding: 8px; }\n  .hdr { background: blue; color: #fff; } .r { background: red; } .y { background: yellow; }\n</style>\n<h2>Flower color</h2>\n<p>affects the coloration of the floral display...</p>\n<table>\n  <tr><th colspan="2" class="hdr">Flower color</th></tr>\n  <tr><td class="r">Red flower</td><td rowspan="2"><img src="flower.jpg" width="200"></td></tr>\n  <tr><td class="y">White flower</td></tr>\n  <tr>\n    <td><a href="#" onclick="calc()">CLICK ME</a></td>\n    <td class="y">\n      Name: <input id="fn" value="flower"><br>\n      NO: <input id="no" value="2"><br>\n      Price: <input id="pr" value="10"><br>\n      <div id="res">The total is: </div>\n    </td>\n  </tr>\n</table>\n<script>\n  function calc(){\n    var t = Number(document.getElementById("no").value) * Number(document.getElementById("pr").value);\n    document.getElementById("res").innerHTML = "The total is: " + t;\n  }\n<\/script>')
         ]
       },
+
+      // 10. 2021–2022 Theory Exam (Nov 2021)
       {
         id: '2021-2022-theory-nov', year: '2021–2022', title: '2021–2022 Theory Exam (Nov 2021)',
-        category: 'Finals', badge: 'Final', date: '18/11/2021', code: 'WED304',
+        category: 'Final', badge: 'Final', date: '18/11/2021', code: 'WED304',
         questions: [
           openQ('Q1: Main Tags (30 Marks)', 'List the main tag(s) for:\n1) Define an external resource\n2) Make text a little bigger\n3) Most important heading\n4) Draw line across window\n5) Identify term\'s definition\n6) Refresh document every 30 seconds', '1) <link>\n2) <big>\n3) <h1>\n4) <hr>\n5) <dd>\n6) <meta http-equiv="refresh" content="30">'),
           openQ('Q2: Fill-in-the-Blanks (30 Marks)', '1) Charge of electron 1.602x10^-19\n2) Defines property for element\n3) Document background color attribute\n4) List marker attribute\n5) HTML5 flexible image element\n6) Two attributes of <source>\n7) Merging cells creates a ___\n8) Standard data cell tag\n9) Vertical alignment attribute', '1) 1.602x10<sup>-19</sup>\n2) Attribute\n3) bgcolor\n4) type\n5) <picture>\n6) srcset & media\n7) spanning cell\n8) <td>\n9) valign'),
           openQ('Q3: Science College Webpage (40 Marks)', 'Write HTML code for Science College webpage (red bg, blue text, EPU title, author meta, centered linked image, italic underlined heading, yellow table with rowspan="2", <hr width="50%" size="3">).', '<html>\n<head>\n  <title>EPU</title>\n  <meta name="author" content="Your Name">\n</head>\n<body bgcolor="red" text="blue">\n  <center>\n    <a href="other.html"><img src="college.jpg" alt="Science College" width="120"></a>\n    <h1><i><u>Science college</u></i></h1>\n  </center>\n  <table border="1" bgcolor="yellow" align="left">\n    <tr><th rowspan="2">Science college</th><td>1- computer science</td></tr>\n    <tr><td>2- Information Technology</td></tr>\n  </table>\n  <br clear="all">\n  <hr width="50%" size="3">\n</body>\n</html>')
         ]
       },
+
+      // 11. 2017–2018 Final Theoretical (1st Attempt)
       {
         id: '2017-2018-final-1st', year: '2017–2018', title: '2017–2018 Final Theoretical (1st Attempt)',
-        category: 'Finals', badge: 'Final', date: '09/06/2018', code: 'ISE 106',
+        category: 'Final', badge: 'Final', date: '09/06/2018', code: 'ISE 106',
         questions: [
           mcq('Q1: Single-Choice (30 Marks)', 'Program that searches the Internet for a web page:', ['a. internet', 'b. www', 'c. search engine'], 2),
           mcq('Q1: Single-Choice (30 Marks)', 'HTML program can be read and rendered by:', ['a. Compiler', 'b. web browser', 'c. server', 'd. computer'], 1),
@@ -374,9 +447,11 @@
           openQ('Q7: Student Data Table (23 Marks)', 'Write HTML and External CSS for the "Student data" table (gray background, blue text, red border).', '<!-- HTML -->\n<link rel="stylesheet" href="style.css">\n<p>This table includes student informations</p>\n<table>\n  <tr><th colspan="2">Student data</th></tr>\n  <tr><th>name</th><th>age</th></tr>\n  <tr><td>Chris Smith</td><td>19</td></tr>\n  <tr><td>Pat Jones</td><td>20</td></tr>\n  <tr><td>Doogie Howser</td><td>9</td></tr>\n</table>\n\n/* style.css */\ntable { background-color: gray; color: blue; border: 2px solid red; border-collapse: collapse; }\nth, td { border: 1px solid red; padding: 6px; }')
         ]
       },
+
+      // 12. 2017–2018 Second Semester Theory
       {
         id: '2017-2018-sem2', year: '2017–2018', title: '2017–2018 Second Semester Theory',
-        category: 'Finals', badge: 'Final', date: '05/04/2018', code: 'ISE 106',
+        category: 'Final', badge: 'Final', date: '05/04/2018', code: 'ISE 106',
         questions: [
           mcq('Q1: Single-Choice (30 Marks)', 'Correct place to refer to an external stylesheet?', ['a. In the <head> section', 'b. At top', 'c. In <body>', 'd. At end'], 0),
           mcq('Q1: Single-Choice (30 Marks)', 'Correct HTML for inserting an image?', ['a. <img alt="..." image.gif/img>', 'b. <image src="...">', 'c. <img src="image.gif" alt="MyImage">', 'd. <img href="...">'], 2),
@@ -393,9 +468,11 @@
           mcq('Q1: Single-Choice (30 Marks)', 'Merge two cells horizontally in TD:', ['a. merge=colspan2', 'b. rowspan=2', 'c. colspan=2', 'd. merge=row2'], 2)
         ]
       },
+
+      // 13. 2016–2017 Final Theoretical (1st Attempt)
       {
         id: '2016-2017-final-1st', year: '2016–2017', title: '2016–2017 Final Theoretical (1st Attempt)',
-        category: 'Finals', badge: 'Final', date: '10/06/2017', code: 'ISE 106',
+        category: 'Final', badge: 'Final', date: '10/06/2017', code: 'ISE 106',
         questions: [
           openQ('Q1: Fill-in-the-Blanks (20 Marks)', '1) Reads .html & displays page\n2) Published over 90 web standards\n3) WWW is a subset of ___\n4) Standard way to specify resource location\n5) Needed to publish/deliver web info\n6) Most URL schemes include ___ and ___\n7) Allows user-server interaction\n8) Associates presentation formats with HTML\n9) Common tools for complex page layout', '1) Web browser\n2) W3C\n3) Internet\n4) URL\n5) Web server\n6) protocol & host\n7) Forms\n8) CSS / Style sheets\n9) Tables'),
           openQ('Q2: Form Method (10 Marks)', 'What are the two values of form method attribute? Which is best and why?', 'Values: GET and POST.\nPOST is better for sensitive/large data because it sends data in the HTTP request body (hidden from the URL) and has no size limit.'),
@@ -404,9 +481,11 @@
           openQ('Q5: Explain Output (30 Marks)', 'Explain the rendered output of the "CARS COMPANY" HTML table webpage.', 'A full-width borderless table: Top 2 red rows span 2 columns showing centered "CARS COMPANY" heading and 4 car brand links (nissan, toyota, hundai, kiya). Middle left column has 3 red cells with stacked 200x200 images (1.JPG, 2.jpg, 3.jpg). Middle right cell (gray, rowspan="3") shows "select your car" heading, a dropdown (tida, patrol, rav4) with "ok" submit button, and a square-bulleted list of Jaguar & Land Rover agencies. Bottom green footer row spans 2 columns with centered copyright text.')
         ]
       },
+
+      // 14. 2016–2017 Second Semester Theory
       {
         id: '2016-2017-sem2', year: '2016–2017', title: '2016–2017 Second Semester Theory',
-        category: 'Finals', badge: 'Final', date: '09/05/2017', code: 'ISE 106',
+        category: 'Final', badge: 'Final', date: '09/05/2017', code: 'ISE 106',
         questions: [
           mcq('Q1: Single-Choice (36 Marks)', 'Where is the text of the title tag displayed?', ['a. In body', 'b. In status bar', 'c. In the title bar'], 2),
           mcq('Q1: Single-Choice (36 Marks)', 'Different levels of headings in HTML:', ['a. 1-6', 'b. 2-5', 'c. 1-4'], 0),
@@ -425,9 +504,11 @@
           openQ('Q4: Short Answers (24 Marks)', '1) Hypertext links can point to what?\n2) Tags needed for Image map?\n3) Elements normally inside <head>?', '1) Other web pages, sections within the same page (#id), images, files, email addresses (mailto:).\n2) <img>, <map>, <area>.\n3) <title>, <meta>, <link>, <style>, <script>, <base>.')
         ]
       },
+
+      // 15. 2016–2017 First Semester Theory
       {
         id: '2016-2017-sem1', year: '2016–2017', title: '2016–2017 First Semester Theory',
-        category: 'Finals', badge: 'Final', date: '29/03/2017', code: 'ISE 106',
+        category: 'Final', badge: 'Final', date: '29/03/2017', code: 'ISE 106',
         questions: [
           openQ('Q1: Components of WWW (20 Marks)', 'What are the components of the World Wide Web (WWW)?', '1. Web Clients (Browsers) — request and render web pages.\n2. Web Servers — store and deliver web resources.\n3. HTTP/HTTPS Protocol — rules for client-server communication.\n4. HTML — markup language for structuring web pages.\n5. URLs — unique addresses identifying resources.'),
           openQ('Q2: Web Servers & DNS (25 Marks)', 'A) Explain how Web servers work.\nB) Why do we use Domain Name System (DNS)?', 'A) Browser sends HTTP request -> DNS resolves domain to IP -> Server processes request -> Returns HTML/assets -> Browser renders page.\nB) DNS translates human-friendly domain names (e.g., epu.edu.iq) into numeric IP addresses so users don\'t have to memorize numbers.'),
@@ -435,14 +516,16 @@
           openQ('Q4: Erbil Technical College Webpage (25 Marks)', 'Write HTML code for Technical College webpage (red bg, blue text, EPU title, author meta, two images left & right, centered italic underlined heading between them, paragraph with double line break, <hr size="3" width="50%">).', '<html>\n<head>\n  <title>EPU</title>\n  <meta name="author" content="Your Name">\n</head>\n<body bgcolor="red" text="blue">\n  <img src="left.jpg" align="left" width="100">\n  <img src="right.jpg" align="right" width="100">\n  <center><h1><i><u>Erbil Technical college</u></i></h1></center>\n  <p>The main objective to open Erbil Technical College produce technician in all varied fields<br><br>and attempt to mediate require science and marketing...</p>\n  <hr size="3" width="50%">\n</body>\n</html>')
         ]
       },
+
+      // 16. 4-Lecture Revision & Practice Quiz
       {
         id: 'lecture-revision-4', year: '2026–2027', title: '4-Lecture Revision & Practice Quiz',
-        category: 'Revision', badge: 'Revision', date: '4 Core Topics', code: 'WED304',
+        category: 'Lecture Revision', badge: 'Revision', date: '4 Core Topics', code: 'WED304',
         takeaways: [
-          { title: 'Lecture 1: Image Maps, Video, Audio & Iframe', points: ['Image maps define clickable hotspots on an image using <img usemap="#name">, <map name="name">, and <area shape="..." coords="..." href="..." alt="...">.', 'Hotspot shapes: rect (x1,y1,x2,y2), circle (x,y,radius), and poly (x1,y1,x2,y2,...).', '<iframe> embeds external pages like YouTube videos using src, title, frameborder="0", and allowfullscreen.'] },
+          { title: 'Lecture 1: Image Maps, Video, Audio & Iframe', points: ['Image maps define clickable hotspots using <img usemap="#name">, <map name="name">, and <area shape="..." coords="..." href="..." alt="...">.', 'Hotspot shapes: rect (x1,y1,x2,y2), circle (x,y,radius), and poly (x1,y1,x2,y2,...).', '<iframe> embeds external pages like YouTube videos using src, title, frameborder="0", and allowfullscreen.'] },
           { title: 'Lecture 2: JavaScript Events', points: ['HTML events are "things" that happen to HTML elements; JS reacts via <element event="code">.', 'Key events: onclick, onmouseover, onmouseout, onkeydown, onchange, onsubmit, onload, onbeforeprint.', 'ClipboardEvent types: oncopy, oncut, onpaste.'] },
-          { title: 'Lecture 3: Semantic HTML5 Elements', points: ['Semantic tags (<header>, <nav>, <main>, <article>, <section>, <aside>, <footer>, <figure>, <figcaption>, <mark>) communicate structure to browsers, SEO, and screen readers.', 'Implicit ARIA roles: <header> -> banner, <nav> -> navigation, <main> -> main, <aside> -> complementary, <footer> -> contentinfo.', 'First Rule of ARIA: Always use a native semantic HTML element when one exists.'] },
-          { title: 'Lecture 4: HTML5 Video & Audio', points: ['Media files have two layers: Container (MP4, WebM, Ogg, WAV) and Codec (H.264, VP9, AV1, AAC, Opus, MP3).', 'Key attributes: controls, autoplay (needs muted), loop, muted, poster, preload (none, metadata, auto), playsinline.', 'Multiple <source> tags provide format fallback; <track> adds WebVTT (.vtt) subtitles/captions.'] }
+          { title: 'Lecture 3: Semantic HTML5 Elements', points: ['Semantic tags (<header>, <nav>, <main>, <article>, <section>, <aside>, <footer>, <figure>, <figcaption>, <mark>) communicate structure to browsers, SEO crawlers, and screen readers.', 'Implicit ARIA roles: <header> -> banner, <nav> -> navigation, <main> -> main, <aside> -> complementary, <footer> -> contentinfo.', 'First Rule of ARIA: Always use a native semantic HTML element when one exists instead of adding ARIA roles to a generic <div>.'] },
+          { title: 'Lecture 4: HTML5 Video & Audio', points: ['Media files have two layers: Container (MP4, WebM, Ogg, WAV) and Codec (H.264, VP9, AV1, AAC, Opus, MP3).', 'Key attributes: controls, autoplay (needs muted), loop, muted, poster, preload (none, metadata, auto), playsinline.', 'Multiple <source> tags provide format fallback; <track> adds WebVTT (.vtt) subtitles/captions. JS Media API uses play(), pause(), currentTime, duration, volume, playbackRate.'] }
         ],
         questions: [
           mcq('Practice Single-Choice (18 Questions)', 'Which attribute links an <img> to a <map>?', ['A. href', 'B. usemap="#name"', 'C. mapname', 'D. coords'], 1),
@@ -456,7 +539,7 @@
           mcq('Practice Single-Choice (18 Questions)', 'What is the implicit ARIA role of <nav>?', ['A. banner', 'B. navigation', 'C. main', 'D. region'], 1),
           mcq('Practice Single-Choice (18 Questions)', 'What is the implicit ARIA role of page-level <header>?', ['A. main', 'B. contentinfo', 'C. banner', 'D. complementary'], 2),
           mcq('Practice Single-Choice (18 Questions)', 'What is the implicit ARIA role of page-level <footer>?', ['A. banner', 'B. navigation', 'C. contentinfo', 'D. region'], 2),
-          mcq('Practice Single-Choice (18 Questions)', 'Which semantic tag highlights text relevant to the current context?', ['A. <strong>', 'B. <mark>', 'C. <aside>', 'D. <span>'], 1),
+          mcq('Practice Single-Choice (18 Questions)', 'Which semantic tag highlights text relevant to the current context (e.g., a search term)?', ['A. <strong>', 'B. <mark>', 'C. <aside>', 'D. <span>'], 1),
           mcq('Practice Single-Choice (18 Questions)', 'Which tag provides a caption for a <figure> element?', ['A. <caption>', 'B. <legend>', 'C. <figcaption>', 'D. <label>'], 2),
           mcq('Practice Single-Choice (18 Questions)', 'What is the First Rule of ARIA?', ['A. Always use <div> with ARIA', 'B. Use a native semantic HTML element when one exists instead of adding ARIA to a generic <div>', 'C. Never use HTML5 tags', 'D. Add ARIA to every element'], 1),
           mcq('Practice Single-Choice (18 Questions)', 'Why are multiple <source> elements placed inside <video> or <audio>?', ['A. To play all files at once', 'B. Format fallback so browsers pick the first format they support', 'C. To increase volume', 'D. To add subtitles'], 1),
@@ -475,263 +558,287 @@
     ];
 
     // =========================================================================
-    // 3. COMPLETE 12-LECTURE HUB DATASET
+    // 4. COMPLETE 12-LECTURE HUB (12 MCQs + EXPLAINED TAKEAWAYS EACH)
     // =========================================================================
     const LECTURES = [
       {
-        id: 'lec-01', num: 'Lec 01', category: 'HTML Basics', title: 'HTML Basics, Document Structure, <head>, <meta> & <body>',
-        summary: 'HTML5 doctype, DOM tree, tags vs attributes, empty tags, <head> elements, <meta> tags, comments, and <body> attributes.',
+        id: 'lec-1', num: 'Lec 1', title: 'HTML Basics, Head, Meta & Body',
+        summary: 'HTML5 structure, DOM tree, tags vs attributes, <head>, <meta>, comments, and <body>.',
         takeaways: [
-          { title: 'HTML, Hypertext & Markup', points: ['HTML (HyperText Markup Language) specifies the static content & structure of web pages.', 'Hypertext = multimedia + links; Markup = text merged with tags.', 'Two essential tools: Plain-text editor (Notepad) + Web browser; files use .html or .htm.'] },
-          { title: 'Tags, Elements & Attributes', points: ['Proper nesting: "first tag on, last tag off" (e.g., <b><i>Text</i></b>).', 'Empty (void) tags like <br>, <hr>, <img> have no content and no closing tag.', 'alt is an attribute inside <img> — never call it an "alt tag".'] },
-          { title: '<head>, <meta>, Comments & <body>', points: ['Root element is <html>; HTML5 doctype is <!DOCTYPE html>.', '<head> holds <title>, <meta>, <link>, <style>, <script>, <base>.', '<meta> configures charset="UTF-8", name="viewport", description, author, http-equiv="refresh".', 'HTML comments: <!-- comment -->. Legacy <body> attributes: bgcolor, text, link, vlink, alink.'] }
+          { title: 'HTML, Hypertext & Markup', points: ['HTML (HyperText Markup Language) specifies the static content and structure of web pages.', 'Hypertext = multimedia + links; Markup = text merged with tags.', 'Two essential tools: a plain text editor (Notepad) and a Web browser. Files use .html or .htm.'] },
+          { title: 'Tags, Attributes & Empty Elements', points: ['Nest tags "first tag on, last tag off": <b><i>Text</i></b>.', 'Empty (void) tags like <br>, <img>, <hr> have no content and no closing tag.', 'alt is an attribute inside <img>, NOT a tag.'] },
+          { title: 'Document Structure, <head>, <meta> & <body>', points: ['HTML5 doctype is <!DOCTYPE html>; root element is <html>.', '<head> holds <title>, <meta>, <link>, <style>, <script>, <base>.', '<meta> defines charset="UTF-8", viewport, description, author, http-equiv="refresh".', 'HTML comments use <!-- comment -->.'] }
         ],
         questions: [
-          mcq('Lec 01 Practice', 'What does HTML stand for?', ['A. Hyperlinks Text Language', 'B. Hyper Text Markup Language', 'C. Home Tool Markup Language', 'D. High Text Machine Language'], 1),
-          mcq('Lec 01 Practice', 'Which two tools are needed to write and view HTML?', ['A. Compiler & Database', 'B. Plain text editor (Notepad) & Web browser', 'C. Photoshop & Server', 'D. Router & Word'], 1),
-          mcq('Lec 01 Practice', 'What is the root element of an HTML DOM tree?', ['A. <head>', 'B. <body>', 'C. <html>', 'D. <!DOCTYPE html>'], 2),
-          mcq('Lec 01 Practice', 'What is the correct HTML5 document type declaration?', ['A. <!DOCTYPE html>', 'B. <DOCTYPE HTML5>', 'C. <!HTML5>', 'D. <?DOCTYPE?>'], 0),
-          mcq('Lec 01 Practice', 'Which statement about "alt" in <img> is TRUE?', ['A. It is an HTML tag', 'B. It is an HTML attribute', 'C. It is a CSS property', 'D. It is a closing tag'], 1),
-          mcq('Lec 01 Practice', 'Which tag sets the title displayed in the browser tab?', ['A. <meta>', 'B. <title>', 'C. <header>', 'D. <base>'], 1),
-          mcq('Lec 01 Practice', 'Which <meta> tag makes a webpage responsive on mobile devices?', ['A. charset="UTF-8"', 'B. name="viewport"', 'C. name="author"', 'D. http-equiv="refresh"'], 1),
-          mcq('Lec 01 Practice', 'What does <meta http-equiv="refresh" content="30"> do?', ['A. Sets font to 30px', 'B. Refreshes the page every 30 seconds', 'C. Closes tab in 30s', 'D. Limits load time'], 1),
-          mcq('Lec 01 Practice', 'What is the correct HTML comment syntax?', ['A. // comment', 'B. /* comment */', 'C. <!-- comment -->', 'D. <-- comment -->'], 2),
-          mcq('Lec 01 Practice', 'Which legacy <body> attribute sets the color of visited links?', ['A. link', 'B. vlink', 'C. alink', 'D. text'], 1)
+          mcq('Lec 1', 'What does HTML stand for?', ['A. Hyperlinks Text Language', 'B. Hyper Text Markup Language', 'C. Home Tool Markup Language', 'D. High Text Machine Language'], 1),
+          mcq('Lec 1', 'Which two tools are needed to write and view HTML documents?', ['A. Compiler & Database', 'B. Plain text editor (Notepad) & Web browser', 'C. Photoshop & Server', 'D. Router & Word'], 1),
+          mcq('Lec 1', 'What is the root element of an HTML DOM tree?', ['A. <head>', 'B. <body>', 'C. <html>', 'D. <!DOCTYPE html>'], 2),
+          mcq('Lec 1', 'What is the correct HTML5 doctype declaration?', ['A. <!DOCTYPE html>', 'B. <DOCTYPE HTML5>', 'C. <!HTML5>', 'D. <?DOCTYPE?>'], 0),
+          mcq('Lec 1', 'Which statement about "alt" in <img> is TRUE?', ['A. It is an HTML tag', 'B. It is an HTML attribute', 'C. It is a CSS property', 'D. It is a closing tag'], 1),
+          mcq('Lec 1', 'Which tag sets the title shown in the browser tab?', ['A. <meta>', 'B. <title>', 'C. <header>', 'D. <base>'], 1),
+          mcq('Lec 1', 'Which <meta> attribute makes a page responsive on mobile devices?', ['A. charset="UTF-8"', 'B. name="viewport"', 'C. name="author"', 'D. http-equiv="refresh"'], 1),
+          mcq('Lec 1', 'What does <meta http-equiv="refresh" content="30"> do?', ['A. Sets font size to 30px', 'B. Refreshes the page every 30 seconds', 'C. Closes tab in 30s', 'D. Limits load time'], 1),
+          mcq('Lec 1', 'What is the correct HTML comment syntax?', ['A. // comment', 'B. /* comment */', 'C. <!-- comment -->', 'D. <-- comment -->'], 2),
+          mcq('Lec 1', 'Which legacy <body> attribute sets the color of visited links?', ['A. link', 'B. vlink', 'C. alink', 'D. text'], 1),
+          mcq('Lec 1', 'Which tag links an external CSS stylesheet inside <head>?', ['A. <style>', 'B. <link>', 'C. <script>', 'D. <meta>'], 1),
+          mcq('Lec 1', 'Which of the following is an empty (void) HTML element?', ['A. <p>', 'B. <div>', 'C. <br>', 'D. <h1>'], 2)
         ]
       },
       {
-        id: 'lec-02', num: 'Lec 02', category: 'HTML Basics', title: 'Headings, Paragraphs, Entities, Colors & Lists',
-        summary: '<h1>–<h6> hierarchy, <p>, <br>, <hr>, HTML character entities, Hex RGB colors, and <ol>, <ul>, <dl> lists.',
+        id: 'lec-2', num: 'Lec 2', title: 'Headings, Paragraphs, Entities, Colors & Lists',
+        summary: '<h1>–<h6>, <p>, <br>, <hr>, character entities, Hex colors, <ol>, <ul>, and <dl>.',
         takeaways: [
-          { title: 'Headings & Text Separation', points: ['6 heading levels: <h1> (most important, largest) to <h6> (smallest). Use one <h1> per page.', '<p> is block-level and browsers automatically add blank space before and after it.', '<br> inserts a single line break; <hr> draws a horizontal bar across the window.'] },
-          { title: 'Character Entities & Hex Colors', points: ['Common entities: &lt; (<), &gt; (>), &amp; (&), &copy; (©), &nbsp; (non-breaking space).', 'Hex RGB: White #ffffff, Black #000000, Red #ff0000, Blue #0000ff, Yellow #ffff00.'] },
-          { title: 'Three Types of HTML Lists', points: ['<ol> (Ordered): attributes type (1, A, a, I, i), start, reversed.', '<ul> (Unordered): shapes disc (default), circle, square, none.', '<dl> (Definition): <dt> for term, <dd> for term\'s definition.'] }
+          { title: 'Headings & Text Flow', points: ['6 heading levels: <h1> (largest/most important) to <h6> (smallest). Use one <h1> per page.', '<p> is block-level and browsers automatically add spacing before and after.', '<br> inserts a line break; <hr> draws a horizontal dividing bar.'] },
+          { title: 'Entities & Hexadecimal Colors', points: ['Common entities: &lt; (<), &gt; (>), &amp; (&), &copy; (copyright), &nbsp; (non-breaking space).', 'Hex RGB: White #ffffff, Black #000000, Red #ff0000, Blue #0000ff, Yellow #ffff00.'] },
+          { title: 'Three Types of HTML Lists', points: ['<ol> (ordered): attributes type (1, A, a, I, i), start, reversed.', '<ul> (unordered): shapes disc (default), circle, square, none.', '<dl> (definition list): <dt> for term, <dd> for definition.'] }
         ],
         questions: [
-          mcq('Lec 02 Practice', 'How many heading levels exist in HTML?', ['A. 4', 'B. 5', 'C. 6', 'D. 8'], 2),
-          mcq('Lec 02 Practice', 'Which tag defines the most important (largest) heading?', ['A. <h6>', 'B. <h1>', 'C. <head>', 'D. <title>'], 1),
-          mcq('Lec 02 Practice', 'Which empty tag inserts a single line break?', ['A. <lb>', 'B. <break>', 'C. <br>', 'D. <hr>'], 2),
-          mcq('Lec 02 Practice', 'Which tag draws a horizontal line across the window?', ['A. <line>', 'B. <hr>', 'C. <br>', 'D. <bar>'], 1),
-          mcq('Lec 02 Practice', 'Which HTML entity represents the less-than symbol (<)?', ['A. &gt;', 'B. &lt;', 'C. &amp;', 'D. &less;'], 1),
-          mcq('Lec 02 Practice', 'Which HTML entity represents a non-breaking space?', ['A. &space;', 'B. &sp;', 'C. &nbsp;', 'D. &br;'], 2),
-          mcq('Lec 02 Practice', 'What is the hexadecimal color code for pure White?', ['A. #000000', 'B. #ffffff', 'C. #ff0000', 'D. #0000ff'], 1),
-          mcq('Lec 02 Practice', 'Which attribute makes an ordered list (<ol>) count downwards?', ['A. desc', 'B. reversed', 'C. backward', 'D. invert'], 1),
-          mcq('Lec 02 Practice', 'What is the default bullet shape of an unordered list (<ul>)?', ['A. circle', 'B. square', 'C. disc', 'D. none'], 2),
-          mcq('Lec 02 Practice', 'Which tag defines a term\'s definition inside a <dl> list?', ['A. <dt>', 'B. <dd>', 'C. <li>', 'D. <def>'], 1)
+          mcq('Lec 2', 'How many heading levels exist in HTML?', ['A. 4', 'B. 5', 'C. 6', 'D. 8'], 2),
+          mcq('Lec 2', 'Which is the most important (largest) heading tag?', ['A. <h6>', 'B. <h1>', 'C. <head>', 'D. <title>'], 1),
+          mcq('Lec 2', 'Which empty tag inserts a single line break?', ['A. <lb>', 'B. <break>', 'C. <br>', 'D. <hr>'], 2),
+          mcq('Lec 2', 'Which tag draws a horizontal bar across the window?', ['A. <line>', 'B. <hr>', 'C. <br>', 'D. <bar>'], 1),
+          mcq('Lec 2', 'Which entity represents the less-than symbol (<)?', ['A. &gt;', 'B. &lt;', 'C. &amp;', 'D. &less;'], 1),
+          mcq('Lec 2', 'Which entity inserts a non-breaking space?', ['A. &space;', 'B. &sp;', 'C. &nbsp;', 'D. &br;'], 2),
+          mcq('Lec 2', 'What is the hexadecimal color code for pure White?', ['A. #000000', 'B. #ffffff', 'C. #ff0000', 'D. #0000ff'], 1),
+          mcq('Lec 2', 'Which attribute makes an <ol> count downwards?', ['A. desc', 'B. reversed', 'C. backward', 'D. invert'], 1),
+          mcq('Lec 2', 'What is the default bullet shape of <ul>?', ['A. circle', 'B. square', 'C. disc', 'D. none'], 2),
+          mcq('Lec 2', 'Which tag defines a term\'s definition inside <dl>?', ['A. <dt>', 'B. <dd>', 'C. <li>', 'D. <def>'], 1),
+          mcq('Lec 2', 'Which tag defines the term itself inside a <dl>?', ['A. <dt>', 'B. <dd>', 'C. <dl>', 'D. <li>'], 0),
+          mcq('Lec 2', 'Which attribute specifies the starting number of an <ol>?', ['A. begin', 'B. index', 'C. start', 'D. first'], 2)
         ]
       },
       {
-        id: 'lec-03', num: 'Lec 03', category: 'HTML Basics', title: 'HTML Tables, Sections, Colgroup & Spanning',
-        summary: '<table>, <tr>, <th>, <td>, borders, align/valign, <colgroup>, <thead>/<tbody>/<tfoot>, and rowspan/colspan.',
+        id: 'lec-3', num: 'Lec 3', title: 'HTML Tables, Spanning & Semantic Table Sections',
+        summary: '<table>, <tr>, <th>, <td>, borders, align/valign, <colgroup>, <thead>/<tbody>/<tfoot>, rowspan/colspan.',
         takeaways: [
-          { title: 'Table Cells & Borders', points: ['<th> creates header cells (bold and centered by default).', '<td> creates standard data cells (regular and left-aligned by default).', 'Tables display without borders by default; border="n" sets the outer border width in pixels.'] },
-          { title: 'Alignment & Structural Grouping', points: ['align = horizontal (left, center, right); valign = vertical (top, middle, bottom).', '<colgroup> formats entire columns at once (placed after <caption>, before <thead>/<tbody>/<tr>).', '<thead>, <tbody>, <tfoot> enable independent body scrolling & repeating headers on print.'] },
+          { title: 'Cells & Borders', points: ['<th> = header cell (bold & centered); <td> = data cell (regular & left-aligned).', 'Tables have no border by default; border="n" sets outer border width in pixels.'] },
+          { title: 'Alignment & Column/Row Grouping', points: ['align (left, center, right) & valign (top, middle, bottom).', '<colgroup> formats entire columns (placed after <caption>, before <thead>/<tbody>/<tr>).', '<thead>, <tbody>, <tfoot> enable independent body scrolling & repeating print headers.'] },
           { title: 'Spanning Cells', points: ['colspan="n" merges cells horizontally across columns; rowspan="n" merges vertically across rows.'] }
         ],
         questions: [
-          mcq('Lec 03 Practice', 'What is the main container for <tr>, <td>, and <th>?', ['A. <group>', 'B. <table>', 'C. <grid>', 'D. <tbody>'], 1),
-          mcq('Lec 03 Practice', 'How is text inside a <th> element formatted by default?', ['A. Regular and left-aligned', 'B. Bold and centered', 'C. Italic and right-aligned', 'D. Underlined'], 1),
-          mcq('Lec 03 Practice', 'How is text inside a <td> element formatted by default?', ['A. Bold and centered', 'B. Regular and left-aligned', 'C. Bold and right-aligned', 'D. Italic'], 1),
-          mcq('Lec 03 Practice', 'Which attribute specifies vertical alignment inside a table cell?', ['A. align', 'B. valign', 'C. vertical', 'D. vpos'], 1),
-          mcq('Lec 03 Practice', 'What are the valid values for the valign attribute?', ['A. left, center, right', 'B. top, middle, bottom', 'C. up, down', 'D. north, south'], 1),
-          mcq('Lec 03 Practice', 'Which tag specifies a group of one or more columns for formatting?', ['A. <colspan>', 'B. <colgroup>', 'C. <tbody>', 'D. <group>'], 1),
-          mcq('Lec 03 Practice', 'Which three tags separate a table into header, body, and footer?', ['A. <head>, <body>, <foot>', 'B. <thead>, <tbody>, <tfoot>', 'C. <top>, <mid>, <bot>', 'D. <th>, <td>, <tr>'], 1),
-          mcq('Lec 03 Practice', 'A cell that occupies more than one row or column is called a:', ['A. Merged block', 'B. Spanning cell', 'C. Wide cell', 'D. Super cell'], 1),
-          mcq('Lec 03 Practice', 'Which attribute merges two cells horizontally?', ['A. rowspan="2"', 'B. colspan="2"', 'C. merge="2"', 'D. span="2"'], 1),
-          mcq('Lec 03 Practice', 'Where must the <caption> tag be inserted?', ['A. Immediately after the <table> tag', 'B. Inside the last <tr>', 'C. After </table>', 'D. Inside <tfoot>'], 0)
+          mcq('Lec 3', 'Main container for <tr>, <td>, and <th>:', ['A. <group>', 'B. <table>', 'C. <grid>', 'D. <tbody>'], 1),
+          mcq('Lec 3', 'Default formatting of text inside <th>:', ['A. Regular & left', 'B. Bold & centered', 'C. Italic & right', 'D. Underlined'], 1),
+          mcq('Lec 3', 'Default formatting of text inside <td>:', ['A. Bold & centered', 'B. Regular & left-aligned', 'C. Bold & right', 'D. Italic'], 1),
+          mcq('Lec 3', 'Attribute for vertical alignment in a table cell:', ['A. align', 'B. valign', 'C. vertical', 'D. vpos'], 1),
+          mcq('Lec 3', 'Valid values for valign:', ['A. left, center, right', 'B. top, middle, bottom', 'C. up, down', 'D. north, south'], 1),
+          mcq('Lec 3', 'Tag specifying a group of columns for formatting:', ['A. <colspan>', 'B. <colgroup>', 'C. <tbody>', 'D. <group>'], 1),
+          mcq('Lec 3', 'Three tags separating table header, body, and footer:', ['A. <head>, <body>, <foot>', 'B. <thead>, <tbody>, <tfoot>', 'C. <top>, <mid>, <bot>', 'D. <th>, <td>, <tr>'], 1),
+          mcq('Lec 3', 'A cell occupying more than one row or column is called a:', ['A. Merged block', 'B. Spanning cell', 'C. Wide cell', 'D. Super cell'], 1),
+          mcq('Lec 3', 'Attribute merging two cells horizontally:', ['A. rowspan="2"', 'B. colspan="2"', 'C. merge="2"', 'D. span="2"'], 1),
+          mcq('Lec 3', 'Attribute merging three cells vertically:', ['A. colspan="3"', 'B. rowspan="3"', 'C. vspan="3"', 'D. merge="3"'], 1),
+          mcq('Lec 3', 'Where must <caption> be inserted?', ['A. Immediately after <table>', 'B. Inside last <tr>', 'C. After </table>', 'D. Inside <tfoot>'], 0),
+          mcq('Lec 3', 'Which attribute specifies which parts of inside table borders are visible?', ['A. border', 'B. rules', 'C. frame', 'D. grid'], 1)
         ]
       },
       {
-        id: 'lec-04', num: 'Lec 04', category: 'HTML Basics', title: 'Hyperlinks, Images, <base>, <picture> & Semantics',
-        summary: 'Anchor links, same-page #id bookmarks, <img> accessibility, <base>, responsive <picture> + <source>, and semantic landmarks.',
+        id: 'lec-4', num: 'Lec 4', title: 'Hyperlinks, Images, Picture Element & Semantic HTML',
+        summary: '<a href>, internal #id links, <img> & alt, <base>, <picture> & <source>, semantic landmarks.',
         takeaways: [
-          { title: 'Hyperlinks & Bookmarks', points: ['<a href="URL"> creates hyperlinks; <a href="#id"> jumps to a section in the same page.', 'target="_blank" opens the link in a new browser tab/window.'] },
-          { title: 'Images, <base> & <picture>', points: ['<img> requires src; use descriptive alt for meaningful images, alt="" for decorative images.', '<base href="..."> inside <head> sets the base URL for all relative links/images.', '<picture> contains <source srcset media> + required <img> fallback for Bandwidth & Format Support.'] },
-          { title: 'Intro to Semantic HTML', points: ['<header>, <nav>, <main> (one per page), <footer> improve accessibility, SEO, and maintainability.'] }
+          { title: 'Links & Internal Anchors', points: ['<a href="URL"> creates hyperlinks; target="_blank" opens in a new tab.', '<a href="#id"> jumps directly to an element with that id on the same page.'] },
+          { title: 'Images, <base> & <picture>', points: ['<img> requires src; descriptive alt for content images, alt="" for decorative images.', '<base href="..."> in <head> sets a base URL for all relative links.', '<picture> holds <source srcset media> + required <img> fallback (Bandwidth & Format support).'] },
+          { title: 'Semantic Landmarks Intro', points: ['<header>, <nav>, <main> (one visible per page), <footer> improve accessibility, SEO, and readability.'] }
         ],
         questions: [
-          mcq('Lec 04 Practice', 'Which tag and attribute create a hyperlink in HTML?', ['A. <link src>', 'B. <a href>', 'C. <a url>', 'D. <href a>'], 1),
-          mcq('Lec 04 Practice', 'How do you link to a section named "HTTP" on the same page?', ['A. href="HTTP"', 'B. href="#HTTP"', 'C. href="@HTTP"', 'D. link="#HTTP"'], 1),
-          mcq('Lec 04 Practice', 'Which attribute is required on every <img> tag?', ['A. border', 'B. src', 'C. width', 'D. align'], 1),
-          mcq('Lec 04 Practice', 'How should alt be coded for purely decorative images?', ['A. Omit alt completely', 'B. alt="" (empty string)', 'C. alt="decoration"', 'D. alt="null"'], 1),
-          mcq('Lec 04 Practice', 'Where must the <base> tag be placed?', ['A. Inside <body>', 'B. Inside <head>', 'C. Inside <footer>', 'D. Inside <nav>'], 1),
-          mcq('Lec 04 Practice', 'Which two tags are placed inside a <picture> element?', ['A. <map> & <area>', 'B. <source> & <img>', 'C. <figure> & <figcaption>', 'D. <video> & <track>'], 1),
-          mcq('Lec 04 Practice', 'Which two attributes are used on <source> inside <picture>?', ['A. src & href', 'B. srcset & media', 'C. alt & width', 'D. type & controls'], 1),
-          mcq('Lec 04 Practice', 'Why is <img> required as the last child of <picture>?', ['A. Loads image twice', 'B. Backward compatibility / fallback if no <source> matches', 'C. Adds border', 'D. Sets title'], 1),
-          mcq('Lec 04 Practice', 'What are the two main purposes of the <picture> element?', ['A. Animation & Audio', 'B. Bandwidth & Format Support', 'C. Forms & Tables', 'D. SEO & Printing'], 1),
-          mcq('Lec 04 Practice', 'How many visible <main> landmarks should a page have?', ['A. Unlimited', 'B. Only one per page', 'C. Two', 'D. None'], 1)
+          mcq('Lec 4', 'Tag and attribute for creating a hyperlink:', ['A. <link src>', 'B. <a href>', 'C. <a url>', 'D. <href a>'], 1),
+          mcq('Lec 4', 'Link to a section named "HTTP" on the same page:', ['A. href="HTTP"', 'B. href="#HTTP"', 'C. href="@HTTP"', 'D. link="#HTTP"'], 1),
+          mcq('Lec 4', 'Required attribute on <img>:', ['A. border', 'B. src', 'C. width', 'D. align'], 1),
+          mcq('Lec 4', 'How should alt be coded for purely decorative images?', ['A. Omit alt', 'B. alt="" (empty string)', 'C. alt="decoration"', 'D. alt="null"'], 1),
+          mcq('Lec 4', 'Where must <base> be placed?', ['A. Inside <body>', 'B. Inside <head>', 'C. Inside <footer>', 'D. Inside <nav>'], 1),
+          mcq('Lec 4', 'Which two tags go inside <picture>?', ['A. <map> & <area>', 'B. <source> & <img>', 'C. <figure> & <figcaption>', 'D. <video> & <track>'], 1),
+          mcq('Lec 4', 'Two attributes on <source> inside <picture>:', ['A. src & href', 'B. srcset & media', 'C. alt & width', 'D. type & controls'], 1),
+          mcq('Lec 4', 'Why is <img> required as the last child of <picture>?', ['A. Loads twice', 'B. Backward compatibility / fallback', 'C. Adds border', 'D. Sets title'], 1),
+          mcq('Lec 4', 'Two main purposes of <picture>:', ['A. Animation & Audio', 'B. Bandwidth & Format Support', 'C. Forms & Tables', 'D. SEO & Printing'], 1),
+          mcq('Lec 4', 'How many visible <main> landmarks should a page have?', ['A. Unlimited', 'B. Only one per page', 'C. Two', 'D. None'], 1),
+          mcq('Lec 4', 'What does target="_blank" do on an <a> tag?', ['A. Opens in same tab', 'B. Opens in a new tab/window', 'C. Downloads file', 'D. Prints page'], 1),
+          mcq('Lec 4', 'When should you include a path with the image filename in <img>?', ['A. Never', 'B. When image file and HTML file are in different folders', 'C. Only for PNGs', 'D. Only in CSS'], 1)
         ]
       },
       {
-        id: 'lec-05', num: 'Lec 05', category: 'HTML Basics', title: 'HTML Forms, Inputs, Select, Textarea & Fieldset',
-        summary: '<form> GET vs POST, <input> types, disabled vs readonly, validation attributes, <select>, <textarea>, <label>, <fieldset>.',
+        id: 'lec-5', num: 'Lec 5', title: 'HTML Forms, Inputs, Select, Textarea & Fieldset',
+        summary: '<form> GET/POST, <input> types, disabled vs readonly, <select>, <textarea>, <label>, <fieldset>, <legend>.',
         takeaways: [
-          { title: '<form> Attributes & Methods', points: ['action defines destination URL; method is GET (default, appended to URL) or POST (encoded in body, secure/large).', 'target="_blank" opens the submitted result in a new tab.'] },
-          { title: 'Input States & Validation', points: ['disabled: un-clickable and value is NOT sent on submit. readonly: uneditable, but value IS sent.', 'autofocus (focus on load), placeholder (hint), required (must fill), maxlength, checked.'] },
-          { title: 'Dropdowns, Textarea & Grouping', points: ['<select size multiple> + <optgroup label> + <option>; <textarea rows cols>.', '<label for="id"> binds to an input; <fieldset> groups related controls; <legend> captions it.'] }
+          { title: '<form> Attributes & Methods', points: ['action = destination URL; method = GET (default, appended to URL) vs POST (in request body, secure/large data).', 'target="_blank" opens submission result in a new tab.'] },
+          { title: '<input> & Validation Attributes', points: ['disabled = un-clickable & NOT submitted; readonly = uneditable & IS submitted.', 'autofocus, placeholder, required, maxlength, checked (radio/checkbox).'] },
+          { title: 'Select, Textarea & Grouping', points: ['<select size multiple> + <optgroup label> + <option>; <textarea rows cols>.', '<label for="id"> binds to input; <fieldset> groups controls; <legend> captions it.'] }
         ],
         questions: [
-          mcq('Lec 05 Practice', 'Which <form> attribute defines where form data is sent?', ['A. method', 'B. action', 'C. target', 'D. name'], 1),
-          mcq('Lec 05 Practice', 'What is the default HTTP method of an HTML <form>?', ['A. POST', 'B. GET', 'C. PUT', 'D. SEND'], 1),
-          mcq('Lec 05 Practice', 'What is the difference between disabled and readonly?', ['A. Identical', 'B. disabled is NOT submitted; readonly IS submitted', 'C. readonly hides input', 'D. disabled allows editing'], 1),
-          mcq('Lec 05 Practice', 'Which attribute gives an input automatic focus when the page loads?', ['A. placeholder', 'B. required', 'C. autofocus', 'D. checked'], 2),
-          mcq('Lec 05 Practice', 'Which attribute displays a short hint inside an empty input?', ['A. value', 'B. placeholder', 'C. title', 'D. hint'], 1),
-          mcq('Lec 05 Practice', 'Which attribute forces the user to fill out a field before submitting?', ['A. mandatory', 'B. required', 'C. needed', 'D. validate'], 1),
-          mcq('Lec 05 Practice', 'Which attribute pre-selects a radio button or checkbox?', ['A. selected', 'B. checked', 'C. active', 'D. default'], 1),
-          mcq('Lec 05 Practice', 'Which tag groups <option> items inside a <select> dropdown?', ['A. <fieldset>', 'B. <optgroup>', 'C. <group>', 'D. <legend>'], 1),
-          mcq('Lec 05 Practice', 'Which attributes set the visible height and width of a <textarea>?', ['A. width & height', 'B. rows & cols', 'C. size & length', 'D. lines & chars'], 1),
-          mcq('Lec 05 Practice', 'Which attribute on <label> binds it to a specific input id?', ['A. id', 'B. name', 'C. for', 'D. target'], 2)
+          mcq('Lec 5', 'Attribute defining where form data is sent:', ['A. method', 'B. action', 'C. target', 'D. name'], 1),
+          mcq('Lec 5', 'Default HTTP method of <form>:', ['A. POST', 'B. GET', 'C. PUT', 'D. SEND'], 1),
+          mcq('Lec 5', 'Difference between disabled and readonly:', ['A. Identical', 'B. disabled is NOT submitted; readonly IS submitted', 'C. readonly hides input', 'D. disabled allows editing'], 1),
+          mcq('Lec 5', 'Attribute giving automatic focus on page load:', ['A. placeholder', 'B. required', 'C. autofocus', 'D. checked'], 2),
+          mcq('Lec 5', 'Attribute showing a short hint inside an empty input:', ['A. value', 'B. placeholder', 'C. title', 'D. hint'], 1),
+          mcq('Lec 5', 'Attribute forcing user to fill input before submit:', ['A. mandatory', 'B. required', 'C. needed', 'D. validate'], 1),
+          mcq('Lec 5', 'Attribute pre-selecting a radio button or checkbox:', ['A. selected', 'B. checked', 'C. active', 'D. default'], 1),
+          mcq('Lec 5', 'Tag grouping <option> items inside <select>:', ['A. <fieldset>', 'B. <optgroup>', 'C. <group>', 'D. <legend>'], 1),
+          mcq('Lec 5', 'Attributes setting visible height and width of <textarea>:', ['A. width & height', 'B. rows & cols', 'C. size & length', 'D. lines & chars'], 1),
+          mcq('Lec 5', 'Attribute on <label> binding it to an input id:', ['A. id', 'B. name', 'C. for', 'D. target'], 2),
+          mcq('Lec 5', 'Tag that draws a box grouping related form controls:', ['A. <legend>', 'B. <fieldset>', 'C. <formgroup>', 'D. <optgroup>'], 1),
+          mcq('Lec 5', 'Tag providing a caption for a <fieldset>:', ['A. <caption>', 'B. <label>', 'C. <legend>', 'D. <title>'], 2)
         ]
       },
       {
-        id: 'lec-06', num: 'Lec 06', category: 'CSS & Layout', title: 'CSS Levels, Box Model, Links, Tables & Float/Clear',
-        summary: 'Inline/Document/External CSS, <div> vs <span>, Box Model (TRBL), lists, hoverable tables, LVHA links, and float/clear.',
+        id: 'lec-6', num: 'Lec 6', title: 'CSS Fundamentals, Box Model, Links & Float/Clear',
+        summary: '3 CSS levels, <div> vs <span>, Box Model (TRBL), lists, tables, LVHA links, float & clear.',
         takeaways: [
-          { title: '3 Levels of CSS & Selectors', points: ['1) Inline (style=""), 2) Document (<style> in <head>), 3) External (<link rel="stylesheet" href="...").', 'Rule syntax: selector { property: value; }. Group selectors with commas (h1, h2, h3).'] },
-          { title: 'Box Model & Text Styling', points: ['Margin (outside border, auto centers), Border, Padding (inside border), Content.', '4-value shorthand: Top, Right, Bottom, Left (clockwise).', 'font-weight: bold; text-decoration: none; border-radius: 50% (circle).'] },
-          { title: 'Link States, Float & Clear', points: ['4 link states (LVHA): a:link, a:visited, a:hover, a:active.', 'float: left, right, none. clear: none, left, right, both (never center).'] }
+          { title: '3 CSS Levels & Selectors', points: ['1. Inline (style=""), 2. Document (<style> in <head>), 3. External (<link rel="stylesheet" href="...").', 'Syntax: selector { property: value; }. Group selectors with commas (h1, h2).'] },
+          { title: 'Box Model & Typography', points: ['Margin (outside border), Border, Padding (inside border), Content.', '4-value shorthand: Top, Right, Bottom, Left (clockwise).', 'font-weight: bold; text-decoration: none; border-radius: 50% (circle).'] },
+          { title: 'Link States, Float & Clear', points: ['Link states (LVHA): a:link, a:visited, a:hover, a:active.', 'float: left, right, none. clear: none, left, right, both (never center).'] }
         ],
         questions: [
-          mcq('Lec 06 Practice', 'What are the three levels of Cascading Style Sheets?', ['A. Local, Global, Cloud', 'B. Inline, Document (Internal), External', 'C. Top, Mid, Bottom', 'D. Block, Inline, Flex'], 1),
-          mcq('Lec 06 Practice', 'What is the correct tag to link an external CSS file?', ['A. <style src="a.css">', 'B. <link rel="stylesheet" href="a.css">', 'C. <css href="a.css">', 'D. <script src="a.css">'], 1),
-          mcq('Lec 06 Practice', 'Which CSS property makes text bold?', ['A. font-style: bold', 'B. font-weight: bold', 'C. text-decoration: bold', 'D. text-align: bold'], 1),
-          mcq('Lec 06 Practice', 'Which CSS property removes underlines from hyperlinks?', ['A. font-style: none', 'B. text-decoration: none', 'C. underline: none', 'D. border: none'], 1),
-          mcq('Lec 06 Practice', 'How do you group multiple CSS selectors in one rule?', ['A. Semicolons', 'B. Commas (h1, h2)', 'C. Plus signs', 'D. Colons'], 1),
-          mcq('Lec 06 Practice', 'In the CSS Box Model, where does margin create space?', ['A. Inside the border', 'B. Outside of any defined borders', 'C. Between characters', 'D. Only at the top'], 1),
-          mcq('Lec 06 Practice', 'In margin: 25px 50px 75px 100px;, what is the bottom margin?', ['A. 25px', 'B. 50px', 'C. 75px', 'D. 100px'], 2),
-          mcq('Lec 06 Practice', 'Which selector highlights a table row on mouseover?', ['A. tr:active', 'B. tr:hover', 'C. tr:focus', 'D. tr:over'], 1),
-          mcq('Lec 06 Practice', 'Which pseudo-class styles a link the moment it is clicked?', ['A. a:link', 'B. a:visited', 'C. a:hover', 'D. a:active'], 3),
-          mcq('Lec 06 Practice', 'Which value can the CSS clear property NOT take?', ['A. left', 'B. right', 'C. both', 'D. center'], 3)
+          mcq('Lec 6', 'Three levels of CSS:', ['A. Local, Global, Cloud', 'B. Inline, Document (Internal), External', 'C. Top, Mid, Bottom', 'D. Block, Inline, Flex'], 1),
+          mcq('Lec 6', 'Correct tag to link an external CSS file:', ['A. <style src="a.css">', 'B. <link rel="stylesheet" href="a.css">', 'C. <css href="a.css">', 'D. <script src="a.css">'], 1),
+          mcq('Lec 6', 'CSS property making text bold:', ['A. font-style: bold', 'B. font-weight: bold', 'C. text-decoration: bold', 'D. text-align: bold'], 1),
+          mcq('Lec 6', 'CSS property removing link underlines:', ['A. font-style: none', 'B. text-decoration: none', 'C. underline: none', 'D. border: none'], 1),
+          mcq('Lec 6', 'How to group multiple CSS selectors?', ['A. Semicolons', 'B. Commas (h1, h2)', 'C. Plus signs', 'D. Colons'], 1),
+          mcq('Lec 6', 'In the Box Model, where does margin create space?', ['A. Inside border', 'B. Outside of any defined borders', 'C. Between letters', 'D. Only top'], 1),
+          mcq('Lec 6', 'In margin: 25px 50px 75px 100px;, what is the bottom margin?', ['A. 25px', 'B. 50px', 'C. 75px', 'D. 100px'], 2),
+          mcq('Lec 6', 'Selector highlighting a table row on mouseover:', ['A. tr:active', 'B. tr:hover', 'C. tr:focus', 'D. tr:over'], 1),
+          mcq('Lec 6', 'Pseudo-class styling a link the moment it is clicked:', ['A. a:link', 'B. a:visited', 'C. a:hover', 'D. a:active'], 3),
+          mcq('Lec 6', 'Value the clear property CANNOT take:', ['A. left', 'B. right', 'C. both', 'D. center'], 3),
+          mcq('Lec 6', 'CSS property to make an image circular:', ['A. border-radius: 50%', 'B. shape: circle', 'C. round: 100%', 'D. corner: 50%'], 0),
+          mcq('Lec 6', 'Which element is inline by default?', ['A. <div>', 'B. <p>', 'C. <span>', 'D. <h1>'], 2)
         ]
       },
       {
-        id: 'lec-07', num: 'Lec 07', category: 'JavaScript', title: 'JavaScript Basics, Output, Variables & Operators',
-        summary: '<script> placement, innerHTML vs innerText vs document.write(), var/let/const, block scope, and arithmetic/comparison/logical operators.',
+        id: 'lec-7', num: 'Lec 7', title: 'JavaScript Intro, Output, Variables & Operators',
+        summary: '<script>, innerHTML/innerText/document.write, var/let/const, block scope, operators.',
         takeaways: [
-          { title: 'Scripts & Output Methods', points: ['HTML = content, CSS = layout, JS = behavior. External: <script src="myScript.js"><\/script>.', 'innerHTML (parses HTML tags), innerText (plain text), document.write() (deletes page if called after load).'] },
-          { title: 'var vs let vs const', points: ['var: reassignable, no block scope. let: reassignable, cannot redeclare, block scope.', 'const: cannot reassign or redeclare, block scope, must initialize; array/object contents CAN still be mutated.'] },
+          { title: 'Scripts & Output Methods', points: ['HTML = content, CSS = layout, JS = behavior. External: <script src="app.js"><\/script>.', 'innerHTML (parses HTML), innerText (plain text), document.write() (wipes page if called after load).'] },
+          { title: 'var vs let vs const', points: ['var: reassignable, no block scope. let: reassignable, no redeclare, block scope.', 'const: no reassign, no redeclare, block scope, must initialize; array/object contents CAN still be mutated.'] },
           { title: 'Operators', points: ['** exponentiation, % modulus, == value, === value AND type, && AND, || OR, ! NOT.'] }
         ],
         questions: [
-          mcq('Lec 07 Practice', 'What is the correct syntax to link an external JS file myScript.js?', ['A. <script href="myScript.js"><\/script>', 'B. <script src="myScript.js"><\/script>', 'C. <js src="myScript.js"></js>', 'D. <link src="myScript.js">'], 1),
-          mcq('Lec 07 Practice', 'Calling document.write() AFTER an HTML document has loaded will:', ['A. Append to footer', 'B. Delete all existing HTML', 'C. Open an alert box', 'D. Do nothing'], 1),
-          mcq('Lec 07 Practice', 'What is the difference between innerHTML and innerText?', ['A. innerHTML includes HTML tags; innerText is plain text', 'B. innerText is CSS', 'C. Identical', 'D. innerHTML only works on <div>'], 0),
-          mcq('Lec 07 Practice', 'Which JS method accesses an HTML element by its id?', ['A. document.getId()', 'B. document.getElementById(id)', 'C. window.findId()', 'D. document.selectId()'], 1),
-          mcq('Lec 07 Practice', 'Which variable keywords allow reassignment?', ['A. const only', 'B. var and let', 'C. let and const', 'D. None'], 1),
-          mcq('Lec 07 Practice', 'Which variable keywords have Block Scope { }?', ['A. var only', 'B. let and const', 'C. var and let', 'D. All three'], 1),
-          mcq('Lec 07 Practice', 'What error is thrown when reassigning a const variable?', ['A. SyntaxError', 'B. TypeError: Assignment to constant variable', 'C. ReferenceError', 'D. RangeError'], 1),
-          mcq('Lec 07 Practice', 'What is the result of 10 ** 3 in JavaScript?', ['A. 30', 'B. 1000', 'C. 13', 'D. 3.33'], 1),
-          mcq('Lec 07 Practice', 'Which comparison operator checks BOTH value AND type?', ['A. ==', 'B. ===', 'C. =', 'D. !='], 1),
-          mcq('Lec 07 Practice', 'Which symbol is the logical OR operator in JavaScript?', ['A. &&', 'B. ||', 'C. !', 'D. OR'], 1)
+          mcq('Lec 7', 'Correct syntax to link external JS file myScript.js:', ['A. <script href="myScript.js"><\/script>', 'B. <script src="myScript.js"><\/script>', 'C. <js src="myScript.js"></js>', 'D. <link src="myScript.js">'], 1),
+          mcq('Lec 7', 'Calling document.write() AFTER page load will:', ['A. Append to footer', 'B. Delete all existing HTML', 'C. Open alert box', 'D. Do nothing'], 1),
+          mcq('Lec 7', 'Difference between innerHTML and innerText:', ['A. innerHTML includes HTML tags; innerText is plain text', 'B. innerText is CSS', 'C. Identical', 'D. innerHTML only works on <div>'], 0),
+          mcq('Lec 7', 'Method accessing an HTML element by id:', ['A. document.getId()', 'B. document.getElementById(id)', 'C. window.findId()', 'D. document.selectId()'], 1),
+          mcq('Lec 7', 'Keywords allowing reassignment:', ['A. const only', 'B. var and let', 'C. let and const', 'D. None'], 1),
+          mcq('Lec 7', 'Keywords having Block Scope { }:', ['A. var only', 'B. let and const', 'C. var and let', 'D. All three'], 1),
+          mcq('Lec 7', 'Error thrown when reassigning a const variable:', ['A. SyntaxError', 'B. TypeError: Assignment to constant variable', 'C. ReferenceError', 'D. RangeError'], 1),
+          mcq('Lec 7', 'Result of 10 ** 3 in JavaScript:', ['A. 30', 'B. 1000', 'C. 13', 'D. 3.33'], 1),
+          mcq('Lec 7', 'Operator checking BOTH value AND type:', ['A. ==', 'B. ===', 'C. =', 'D. !='], 1),
+          mcq('Lec 7', 'Logical OR operator in JavaScript:', ['A. &&', 'B. ||', 'C. !', 'D. OR'], 1),
+          mcq('Lec 7', 'Symbol used to separate JavaScript statements:', ['A. Comma (,)', 'B. Colon (:)', 'C. Semicolon (;)', 'D. Hyphen (-)'], 2),
+          mcq('Lec 7', 'Which is NOT a valid JavaScript variable declaration?', ['A. var x = 5;', 'B. let x = 5;', 'C. const x = 5;', 'D. int x = 5;'], 3)
         ]
       },
       {
-        id: 'lec-08', num: 'Lec 08', category: 'JavaScript', title: 'JS Functions, Scope, Objects & Array Methods',
-        summary: 'Functions, parameters vs arguments, local scope, objects & methods, and array methods (push, pop, shift, unshift, splice, concat, find, findIndex).',
+        id: 'lec-8', num: 'Lec 8', title: 'JavaScript Functions, Objects & Arrays',
+        summary: 'Functions, parameters vs arguments, scope, objects & methods, arrays (push/pop/shift/unshift/splice/findIndex).',
         takeaways: [
-          { title: 'Functions & Scope', points: ['Parameters are listed in the definition; Arguments are the values passed when calling.', 'return exits the function and returns a value. Local variables inside functions are undefined outside.'] },
-          { title: 'Objects & Methods', points: ['Access properties via obj.prop or obj["prop"]. Remove a property with delete obj.prop.', 'Methods are functions stored as properties; omitting () returns the function definition itself.'] },
+          { title: 'Functions & Scope', points: ['Parameters = names in definition; Arguments = values passed on call. return exits & returns value.', 'Local variables declared inside functions are undefined outside.'] },
+          { title: 'Objects & Methods', points: ['Access via obj.prop or obj["prop"]. Remove with delete obj.prop.', 'Methods are functions stored as properties; omitting () returns the function definition.'] },
           { title: 'Array Methods', points: ['push() add end, pop() remove end, unshift() add start, shift() remove start.', 'length, splice() add/remove in place, concat() merge, find() value, findIndex() index.'] }
         ],
         questions: [
-          mcq('Lec 08 Practice', 'What are the actual values passed into a function when invoking it called?', ['A. Parameters', 'B. Arguments', 'C. Properties', 'D. Methods'], 1),
-          mcq('Lec 08 Practice', 'What does the return statement do in a function?', ['A. Prints value', 'B. Exits the function and returns a value', 'C. Loops the function', 'D. Deletes variables'], 1),
-          mcq('Lec 08 Practice', 'What are the two ways to access a JavaScript object property?', ['A. obj.prop & obj["prop"]', 'B. obj->prop & obj(prop)', 'C. obj:prop & obj{prop}', 'D. obj@prop & obj#prop'], 0),
-          mcq('Lec 08 Practice', 'Which operator removes a property from a JavaScript object?', ['A. remove', 'B. delete', 'C. pop', 'D. splice'], 1),
-          mcq('Lec 08 Practice', 'Accessing person.fullName WITHOUT parentheses () returns:', ['A. The result string', 'B. The function definition', 'C. SyntaxError', 'D. null'], 1),
-          mcq('Lec 08 Practice', 'Which array method adds one or more elements to the END?', ['A. pop()', 'B. push()', 'C. shift()', 'D. unshift()'], 1),
-          mcq('Lec 08 Practice', 'Which array method removes the LAST element?', ['A. pop()', 'B. push()', 'C. shift()', 'D. unshift()'], 0),
-          mcq('Lec 08 Practice', 'Which array method adds an element to the BEGINNING?', ['A. push()', 'B. pop()', 'C. shift()', 'D. unshift()'], 3),
-          mcq('Lec 08 Practice', 'Which array method removes the FIRST element?', ['A. pop()', 'B. shift()', 'C. unshift()', 'D. splice()'], 1),
-          mcq('Lec 08 Practice', 'Which array method adds and/or removes elements at a specific index in place?', ['A. concat()', 'B. splice()', 'C. find()', 'D. join()'], 1)
+          mcq('Lec 8', 'Values passed into a function when calling it:', ['A. Parameters', 'B. Arguments', 'C. Properties', 'D. Methods'], 1),
+          mcq('Lec 8', 'What does return do in a function?', ['A. Prints value', 'B. Exits function and returns value', 'C. Loops function', 'D. Deletes variables'], 1),
+          mcq('Lec 8', 'Two ways to access an object property:', ['A. obj.prop & obj["prop"]', 'B. obj->prop & obj(prop)', 'C. obj:prop & obj{prop}', 'D. obj@prop & obj#prop'], 0),
+          mcq('Lec 8', 'Operator removing a property from an object:', ['A. remove', 'B. delete', 'C. pop', 'D. splice'], 1),
+          mcq('Lec 8', 'Accessing person.fullName WITHOUT () returns:', ['A. Result string', 'B. The function definition', 'C. SyntaxError', 'D. null'], 1),
+          mcq('Lec 8', 'Method adding elements to the END of an array:', ['A. pop()', 'B. push()', 'C. shift()', 'D. unshift()'], 1),
+          mcq('Lec 8', 'Method removing the LAST element of an array:', ['A. pop()', 'B. push()', 'C. shift()', 'D. unshift()'], 0),
+          mcq('Lec 8', 'Method adding an element to the BEGINNING of an array:', ['A. push()', 'B. pop()', 'C. shift()', 'D. unshift()'], 3),
+          mcq('Lec 8', 'Method removing the FIRST element of an array:', ['A. pop()', 'B. shift()', 'C. unshift()', 'D. splice()'], 1),
+          mcq('Lec 8', 'Method adding/removing elements at a specific index in place:', ['A. concat()', 'B. splice()', 'C. find()', 'D. join()'], 1),
+          mcq('Lec 8', 'Method creating a new array by merging existing arrays:', ['A. merge()', 'B. concat()', 'C. push()', 'D. splice()'], 1),
+          mcq('Lec 8', 'Method returning the index of the first element passing a test:', ['A. find()', 'B. findIndex()', 'C. search()', 'D. index()'], 1)
         ]
       },
       {
-        id: 'spec-01', num: 'Topic 01', category: 'HTML5 Media & Semantics', title: 'Image Maps, Video, Audio & Iframes',
-        summary: '<img usemap="#name">, <map>, <area shape coords>, <video>, <audio>, <source>, and <iframe> embedding.',
+        id: 'lec-9', num: 'Lec 9', title: 'Image Maps, Video, Audio & Iframe',
+        summary: '<img usemap="#name">, <map>, <area shape coords>, <video>, <audio>, <source>, <iframe>.',
         takeaways: [
-          { title: 'Image Maps', points: ['<img usemap="#name"> links to <map name="name"> (must include # in usemap).', '<area shape="rect|circle|poly" coords="..." href="..." alt="..."> defines clickable hotspots.', 'rect: x1,y1,x2,y2 | circle: x,y,radius | poly: x1,y1,x2,y2,...'] },
-          { title: 'Video, Audio & Iframes', points: ['<video>/<audio> attributes: controls, autoplay, muted, loop, poster, preload.', 'Multiple <source> tags ensure cross-browser format compatibility.', '<iframe> embeds external pages/YouTube (title, frameborder="0", allowfullscreen).'] }
+          { title: 'Image Maps', points: ['<img usemap="#name"> links to <map name="name"> (must include # in usemap).', '<area shape="rect|circle|poly" coords="..." href="..." alt="..."> defines hotspots.', 'rect: x1,y1,x2,y2 | circle: x,y,radius | poly: x1,y1,x2,y2,...'] },
+          { title: 'Video, Audio & Iframe', points: ['<video>/<audio> attributes: controls, autoplay, muted, loop, poster, preload.', 'Multiple <source> tags ensure cross-browser format compatibility.', '<iframe> embeds external pages/YouTube (title, frameborder="0", allowfullscreen).'] }
         ],
         questions: [
-          mcq('Topic 01 Practice', 'Which three tags are used to create an HTML image map?', ['A. <img>, <map>, <area>', 'B. <picture>, <source>, <img>', 'C. <figure>, <map>, <link>', 'D. <img>, <hotspot>, <a>'], 0),
-          mcq('Topic 01 Practice', 'Which attribute on <img> connects it to a <map> element?', ['A. mapname', 'B. usemap', 'C. href', 'D. target'], 1),
-          mcq('Topic 01 Practice', 'Which symbol is required before the map name in usemap?', ['A. @', 'B. #', 'C. .', 'D. $'], 1),
-          mcq('Topic 01 Practice', 'How many coordinates are required for shape="rect"?', ['A. 2', 'B. 3', 'C. 4 (x1,y1,x2,y2)', 'D. 6'], 2),
-          mcq('Topic 01 Practice', 'What do the 3 numbers in shape="circle" coords represent?', ['A. Width, height, border', 'B. Center X, Center Y, Radius', 'C. Top, left, right', 'D. Start, end, angle'], 1),
-          mcq('Topic 01 Practice', 'Which shape value creates a multi-sided custom clickable region?', ['A. rect', 'B. circle', 'C. poly', 'D. custom'], 2),
-          mcq('Topic 01 Practice', 'Which attribute adds play/pause/volume UI to <video> and <audio>?', ['A. autoplay', 'B. controls', 'C. loop', 'D. preload'], 1),
-          mcq('Topic 01 Practice', 'Which element inside <video>/<audio> specifies multiple formats?', ['A. <src>', 'B. <source>', 'C. <media>', 'D. <file>'], 1),
-          mcq('Topic 01 Practice', 'Which attribute shows a thumbnail image before a video plays?', ['A. thumbnail', 'B. preview', 'C. poster', 'D. cover'], 2),
-          mcq('Topic 01 Practice', 'Which tag is used to embed a YouTube video inside a webpage?', ['A. <video>', 'B. <embed-yt>', 'C. <iframe>', 'D. <source>'], 2)
+          mcq('Lec 9', 'Three tags used to create an image map:', ['A. <img>, <map>, <area>', 'B. <picture>, <source>, <img>', 'C. <figure>, <map>, <link>', 'D. <img>, <hotspot>, <a>'], 0),
+          mcq('Lec 9', 'Attribute on <img> connecting it to <map>:', ['A. mapname', 'B. usemap', 'C. href', 'D. target'], 1),
+          mcq('Lec 9', 'Symbol required before the map name in usemap:', ['A. @', 'B. #', 'C. .', 'D. $'], 1),
+          mcq('Lec 9', 'Number of coordinates required for shape="rect":', ['A. 2', 'B. 3', 'C. 4 (x1,y1,x2,y2)', 'D. 6'], 2),
+          mcq('Lec 9', 'What do the 3 numbers in shape="circle" coords represent?', ['A. Width, height, border', 'B. Center X, Center Y, Radius', 'C. Top, left, right', 'D. Start, end, angle'], 1),
+          mcq('Lec 9', 'Shape value for a multi-sided custom clickable region:', ['A. rect', 'B. circle', 'C. poly', 'D. custom'], 2),
+          mcq('Lec 9', 'Attribute adding play/pause/volume UI to <video> and <audio>:', ['A. autoplay', 'B. controls', 'C. loop', 'D. preload'], 1),
+          mcq('Lec 9', 'Element inside <video>/<audio> specifying multiple formats:', ['A. <src>', 'B. <source>', 'C. <media>', 'D. <file>'], 1),
+          mcq('Lec 9', 'Attribute showing a thumbnail image before a video plays:', ['A. thumbnail', 'B. preview', 'C. poster', 'D. cover'], 2),
+          mcq('Lec 9', 'Tag used to embed a YouTube video inside a webpage:', ['A. <video>', 'B. <embed-yt>', 'C. <iframe>', 'D. <source>'], 2),
+          mcq('Lec 9', 'What does iframe stand for?', ['A. Internal Frame', 'B. Inline Frame', 'C. Image Frame', 'D. Interactive Frame'], 1),
+          mcq('Lec 9', 'Which attribute removes the default border around an <iframe>?', ['A. border="none"', 'B. frameborder="0"', 'C. noborder', 'D. outline="0"'], 1)
         ]
       },
       {
-        id: 'spec-02', num: 'Topic 02', category: 'JavaScript', title: 'JavaScript Events & Clipboard Events',
-        summary: 'HTML event handlers, onclick, onchange, onmouseover/out, onkeydown, onload, onsubmit, onbeforeprint, and oncopy/oncut/onpaste.',
+        id: 'lec-10', num: 'Lec 10', title: 'JavaScript Events & Clipboard Events',
+        summary: 'HTML events, onclick, onchange, onmouseover/out, onkeydown, onload, onsubmit, onbeforeprint, oncopy/cut/paste.',
         takeaways: [
-          { title: 'Common HTML Events', points: ['HTML events are "things" that happen to HTML elements: <element event="JS">.', 'Mouse & Keyboard: onclick, onmouseover, onmouseout, onkeydown.', 'Form & Page: onchange (select/input/radio/checkbox), onsubmit, onload, onbeforeprint.'] },
-          { title: 'ClipboardEvent Types', points: ['oncopy (user copies content), oncut (user cuts content), onpaste (user pastes content).'] }
+          { title: 'Common HTML Events', points: ['Events are "things" that happen to HTML elements: <element event="JS">.', 'Mouse/Key: onclick, onmouseover, onmouseout, onkeydown.', 'Form/Page: onchange (select/input/radio/checkbox), onsubmit, onload, onbeforeprint.'] },
+          { title: 'ClipboardEvent Types', points: ['oncopy (user copies text), oncut (user cuts text), onpaste (user pastes text).'] }
         ],
         questions: [
-          mcq('Topic 02 Practice', 'HTML ___ are "things" that happen to HTML elements.', ['A. objects', 'B. tags', 'C. events', 'D. arrays'], 2),
-          mcq('Topic 02 Practice', 'Which event is triggered when the user clicks an element?', ['A. onload', 'B. onclick', 'C. onchange', 'D. onmouseover'], 1),
-          mcq('Topic 02 Practice', 'Which event fires when a <select> dropdown value changes?', ['A. onclick', 'B. onchange', 'C. onload', 'D. oncopy'], 1),
-          mcq('Topic 02 Practice', 'Which event fires when the mouse pointer enters an element?', ['A. onmouseover', 'B. onmouseout', 'C. onclick', 'D. onkeydown'], 0),
-          mcq('Topic 02 Practice', 'Which event fires when the mouse pointer leaves an element?', ['A. onmouseover', 'B. onmouseout', 'C. onclick', 'D. onblur'], 1),
-          mcq('Topic 02 Practice', 'Which event fires when the user presses a keyboard key?', ['A. onkeyclick', 'B. onkeydown', 'C. onpress', 'D. ontype'], 1),
-          mcq('Topic 02 Practice', 'Which event fires when the browser finishes loading the page?', ['A. onstart', 'B. onload', 'C. onready', 'D. onopen'], 1),
-          mcq('Topic 02 Practice', 'Which event fires right before a user prints a document?', ['A. onprint', 'B. onbeforeprint', 'C. onload', 'D. onsubmit'], 1),
-          mcq('Topic 02 Practice', 'Which event fires when a form is submitted?', ['A. onclick', 'B. onsubmit', 'C. onchange', 'D. onsend'], 1),
-          mcq('Topic 02 Practice', 'Which three events belong to the ClipboardEvent object?', ['A. oncopy, oncut, onpaste', 'B. onselect, ondrag, ondrop', 'C. onclick, onhover, onfocus', 'D. onload, onprint, onsave'], 0)
+          mcq('Lec 10', 'HTML ___ are "things" that happen to HTML elements:', ['A. objects', 'B. tags', 'C. events', 'D. arrays'], 2),
+          mcq('Lec 10', 'Event triggered when the user clicks an element:', ['A. onload', 'B. onclick', 'C. onchange', 'D. onmouseover'], 1),
+          mcq('Lec 10', 'Event firing when a <select> dropdown value changes:', ['A. onclick', 'B. onchange', 'C. onload', 'D. oncopy'], 1),
+          mcq('Lec 10', 'Event firing when the mouse pointer enters an element:', ['A. onmouseover', 'B. onmouseout', 'C. onclick', 'D. onkeydown'], 0),
+          mcq('Lec 10', 'Event firing when the mouse pointer leaves an element:', ['A. onmouseover', 'B. onmouseout', 'C. onclick', 'D. onblur'], 1),
+          mcq('Lec 10', 'Event firing when the user presses a keyboard key:', ['A. onkeyclick', 'B. onkeydown', 'C. onpress', 'D. ontype'], 1),
+          mcq('Lec 10', 'Event firing when the browser finishes loading the page:', ['A. onstart', 'B. onload', 'C. onready', 'D. onopen'], 1),
+          mcq('Lec 10', 'Event firing right before a user prints a document:', ['A. onprint', 'B. onbeforeprint', 'C. onload', 'D. onsubmit'], 1),
+          mcq('Lec 10', 'Event firing when a form is submitted:', ['A. onclick', 'B. onsubmit', 'C. onchange', 'D. onsend'], 1),
+          mcq('Lec 10', 'Which three events belong to the ClipboardEvent object?', ['A. oncopy, oncut, onpaste', 'B. onselect, ondrag, ondrop', 'C. onclick, onhover, onfocus', 'D. onload, onprint, onsave'], 0),
+          mcq('Lec 10', 'Which ClipboardEvent fires when the user pastes content?', ['A. oncopy', 'B. oncut', 'C. onpaste', 'D. oninput'], 2),
+          mcq('Lec 10', 'For checkboxes and radio buttons, onchange fires when:', ['A. Hovering', 'B. The checked state changes', 'C. Page loads', 'D. Text is copied'], 1)
         ]
       },
       {
-        id: 'spec-03', num: 'Topic 03', category: 'HTML5 Media & Semantics', title: 'Semantic HTML5, Accessibility & ARIA Roles',
-        summary: 'Div soup vs Semantic HTML5, <article> vs <section>, <figure>/<figcaption>, <mark>, implicit ARIA roles, and First Rule of ARIA.',
+        id: 'lec-11', num: 'Lec 11', title: 'Semantic HTML5 & Accessibility (ARIA & SEO)',
+        summary: 'Div soup vs Semantic HTML5, <article> vs <section>, <figure>/<figcaption>, <mark>, ARIA roles, First Rule of ARIA.',
         takeaways: [
           { title: 'Non-Semantic vs Semantic', points: ['"Div soup" uses generic <div>/<span> lacking built-in meaning or keyboard behavior.', 'Semantic tags expose landmarks to screen readers, search crawlers, and developers.'] },
           { title: 'Key Elements & Implicit ARIA Roles', points: ['<header> (banner), <nav> (navigation), <main> (main), <aside> (complementary), <footer> (contentinfo).', '<article> = self-contained post; <section> = thematic group; <figure>+<figcaption> = media+caption; <mark> = relevant highlight.'] },
           { title: 'First Rule of ARIA', points: ['Always use a native semantic HTML element (like <button>) instead of adding ARIA roles to a generic <div>.'] }
         ],
         questions: [
-          mcq('Topic 03 Practice', 'Deeply nested generic <div> containers are commonly called:', ['A. Clean DOM', 'B. Div soup', 'C. Semantic tree', 'D. ARIA tree'], 1),
-          mcq('Topic 03 Practice', 'What is the implicit ARIA role of a page-level <header>?', ['A. main', 'B. navigation', 'C. banner', 'D. contentinfo'], 2),
-          mcq('Topic 03 Practice', 'What is the implicit ARIA role of a page-level <footer>?', ['A. banner', 'B. complementary', 'C. contentinfo', 'D. region'], 2),
-          mcq('Topic 03 Practice', 'What is the implicit ARIA role of <aside>?', ['A. banner', 'B. complementary', 'C. navigation', 'D. main'], 1),
-          mcq('Topic 03 Practice', 'Which semantic tag represents a self-contained composition (e.g., blog post)?', ['A. <section>', 'B. <article>', 'C. <aside>', 'D. <div>'], 1),
-          mcq('Topic 03 Practice', 'Which semantic tag wraps an image or diagram together with its caption?', ['A. <aside>', 'B. <figure>', 'C. <section>', 'D. <mark>'], 1),
-          mcq('Topic 03 Practice', 'Which tag provides a programmatic caption for <figure>?', ['A. <caption>', 'B. <legend>', 'C. <figcaption>', 'D. <label>'], 2),
-          mcq('Topic 03 Practice', 'Which tag highlights contextually relevant text (e.g., a search term)?', ['A. <strong>', 'B. <mark>', 'C. <aside>', 'D. <em>'], 1),
-          mcq('Topic 03 Practice', 'What is the First Rule of ARIA?', ['A. Use ARIA on every <div>', 'B. Prefer native semantic HTML elements when one exists', 'C. Avoid HTML5', 'D. Replace CSS with ARIA'], 1),
-          mcq('Topic 03 Practice', 'Why should you use <button> instead of a clickable <div>?', ['A. Smaller file size', 'B. Built-in keyboard navigation and focus states', 'C. Changes font automatically', 'D. Required by CSS'], 1)
+          mcq('Lec 11', 'Deeply nested generic <div> containers are commonly called:', ['A. Clean DOM', 'B. Div soup', 'C. Semantic tree', 'D. ARIA tree'], 1),
+          mcq('Lec 11', 'Implicit ARIA role of a page-level <header>:', ['A. main', 'B. navigation', 'C. banner', 'D. contentinfo'], 2),
+          mcq('Lec 11', 'Implicit ARIA role of a page-level <footer>:', ['A. banner', 'B. complementary', 'C. contentinfo', 'D. region'], 2),
+          mcq('Lec 11', 'Implicit ARIA role of <aside>:', ['A. banner', 'B. complementary', 'C. navigation', 'D. main'], 1),
+          mcq('Lec 11', 'Implicit ARIA role of <nav>:', ['A. banner', 'B. navigation', 'C. main', 'D. form'], 1),
+          mcq('Lec 11', 'Semantic tag for a self-contained composition (e.g., blog post):', ['A. <section>', 'B. <article>', 'C. <aside>', 'D. <div>'], 1),
+          mcq('Lec 11', 'Semantic tag wrapping an image/diagram with its caption:', ['A. <aside>', 'B. <figure>', 'C. <section>', 'D. <mark>'], 1),
+          mcq('Lec 11', 'Tag providing a programmatic caption for <figure>:', ['A. <caption>', 'B. <legend>', 'C. <figcaption>', 'D. <label>'], 2),
+          mcq('Lec 11', 'Tag highlighting contextually relevant text (e.g., search term):', ['A. <strong>', 'B. <mark>', 'C. <aside>', 'D. <em>'], 1),
+          mcq('Lec 11', 'What is the First Rule of ARIA?', ['A. Use ARIA on every <div>', 'B. Prefer native semantic HTML elements when one exists', 'C. Avoid HTML5', 'D. Replace CSS with ARIA'], 1),
+          mcq('Lec 11', 'Why prefer <button> over a clickable <div>?', ['A. Smaller file size', 'B. Built-in keyboard navigation and focus states', 'C. Changes font automatically', 'D. Required by CSS'], 1),
+          mcq('Lec 11', 'How do you distinguish multiple <nav> landmarks on one page?', ['A. Use different colors', 'B. Add accessible names like aria-label="Primary"', 'C. Wrap in <span>', 'D. Only one <nav> is allowed'], 1)
         ]
       },
       {
-        id: 'spec-04', num: 'Topic 04', category: 'HTML5 Media & Semantics', title: 'HTML5 Video & Audio Deep Dive',
-        summary: 'Containers vs Codecs, <source>, <track> WebVTT, HTMLMediaElement API & readyState, Web Audio API, MediaRecorder, and MSE.',
+        id: 'lec-12', num: 'Lec 12', title: 'HTML5 Video, Audio, Tracks & Media APIs',
+        summary: 'Containers vs Codecs, <track> WebVTT, HTMLMediaElement API & readyState, Web Audio API, MediaRecorder, MSE.',
         takeaways: [
           { title: 'Containers vs Codecs & <track>', points: ['Container (MP4, WebM, Ogg) = wrapper; Codec (H.264, VP9, AV1, AAC, Opus) = compression algorithm.', '<track> links WebVTT (.vtt) files with kind: subtitles, captions (dialogue + sounds), descriptions, chapters.'] },
           { title: 'JavaScript Media API', points: ['Methods: play() (returns Promise), pause(), load(), canPlayType(), requestFullscreen(), requestPictureInPicture().', 'Properties: currentTime, duration, volume, playbackRate, paused, readyState (0=NOTHING to 4=ENOUGH_DATA).'] },
-          { title: 'Advanced Media APIs', points: ['Web Audio API: AudioContext -> SourceNode -> GainNode / AnalyserNode (FFT visualizer) -> destination.', 'getUserMedia() + MediaRecorder (HTTPS); MSE (Media Source Extensions) for adaptive bitrate streaming (HLS/DASH).'] }
+          { title: 'Advanced Media APIs', points: ['Web Audio API: AudioContext -> SourceNode -> GainNode / AnalyserNode (FFT visualizer) -> destination.', 'getUserMedia() + MediaRecorder (requires HTTPS); MSE (Media Source Extensions) for adaptive bitrate streaming (HLS/DASH).'] }
         ],
         questions: [
-          mcq('Topic 04 Practice', 'What is the difference between a media container and a codec?', ['A. Identical', 'B. Container is the file wrapper; codec is the compression algorithm', 'C. Codec is HTML; container is CSS', 'D. Container is audio only'], 1),
-          mcq('Topic 04 Practice', 'Which video container/codec has universal browser support?', ['A. MP4 (H.264 + AAC)', 'B. Ogg Theora', 'C. AVI', 'D. Flash'], 0),
-          mcq('Topic 04 Practice', 'Which file format is used by <track> for HTML5 captions/subtitles?', ['A. .srt', 'B. WebVTT (.vtt)', 'C. .txt', 'D. .xml'], 1),
-          mcq('Topic 04 Practice', 'Which <track> kind includes dialogue PLUS sound effects like [music]?', ['A. subtitles', 'B. captions', 'C. chapters', 'D. metadata'], 1),
-          mcq('Topic 04 Practice', 'What does video.play() return in modern JavaScript?', ['A. A boolean', 'B. A Promise', 'C. A number', 'D. A string'], 1),
-          mcq('Topic 04 Practice', 'Which preload value downloads only duration and dimensions?', ['A. none', 'B. metadata', 'C. auto', 'D. minimal'], 1),
-          mcq('Topic 04 Practice', 'Which JS property controls video/audio playback speed?', ['A. speed', 'B. volume', 'C. playbackRate', 'D. currentTime'], 2),
-          mcq('Topic 04 Practice', 'What does readyState === 4 (ENOUGH_DATA) mean?', ['A. No data', 'B. Metadata only', 'C. Enough data to play through', 'D. Error'], 2),
-          mcq('Topic 04 Practice', 'In Web Audio API, which node provides real-time frequency data for visualizers?', ['A. GainNode', 'B. AnalyserNode', 'C. BiquadFilterNode', 'D. SourceNode'], 1),
-          mcq('Topic 04 Practice', 'Which API enables adaptive bitrate streaming (HLS / MPEG-DASH)?', ['A. Web Audio API', 'B. Media Source Extensions (MSE)', 'C. Clipboard API', 'D. Canvas API'], 1)
+          mcq('Lec 12', 'Difference between a media container and a codec:', ['A. Identical', 'B. Container is the file wrapper; codec is the compression algorithm', 'C. Codec is HTML; container is CSS', 'D. Container is audio only'], 1),
+          mcq('Lec 12', 'Which video container/codec has universal browser support?', ['A. MP4 (H.264 + AAC)', 'B. Ogg Theora', 'C. AVI', 'D. Flash'], 0),
+          mcq('Lec 12', 'File format used by <track> for HTML5 captions/subtitles:', ['A. .srt', 'B. WebVTT (.vtt)', 'C. .txt', 'D. .xml'], 1),
+          mcq('Lec 12', 'Which <track> kind includes dialogue PLUS sound effects like [music]?', ['A. subtitles', 'B. captions', 'C. chapters', 'D. metadata'], 1),
+          mcq('Lec 12', 'What does video.play() return in modern JavaScript?', ['A. A boolean', 'B. A Promise', 'C. A number', 'D. A string'], 1),
+          mcq('Lec 12', 'Which preload value downloads only duration and dimensions?', ['A. none', 'B. metadata', 'C. auto', 'D. minimal'], 1),
+          mcq('Lec 12', 'Which JS property controls video/audio playback speed?', ['A. speed', 'B. volume', 'C. playbackRate', 'D. currentTime'], 2),
+          mcq('Lec 12', 'What does readyState === 4 (ENOUGH_DATA) mean?', ['A. No data', 'B. Metadata only', 'C. Enough data to play through', 'D. Error'], 2),
+          mcq('Lec 12', 'In Web Audio API, which node provides real-time frequency data for visualizers?', ['A. GainNode', 'B. AnalyserNode', 'C. BiquadFilterNode', 'D. SourceNode'], 1),
+          mcq('Lec 12', 'Which API enables adaptive bitrate streaming (HLS / MPEG-DASH)?', ['A. Web Audio API', 'B. Media Source Extensions (MSE)', 'C. Clipboard API', 'D. Canvas API'], 1),
+          mcq('Lec 12', 'Which attribute is usually required alongside autoplay in modern browsers?', ['A. loop', 'B. muted', 'C. controls', 'D. poster'], 1),
+          mcq('Lec 12', 'Which attribute plays video inline on iOS instead of forcing fullscreen?', ['A. inline', 'B. playsinline', 'C. nofullscreen', 'D. mobile'], 1)
         ]
       }
     ];
 
     // =========================================================================
-    // 4. STATE MANAGEMENT & LOCALSTORAGE
+    // 5. STATE MANAGEMENT & LOCALSTORAGE
     // =========================================================================
     const STORAGE_KEY = 'epu_wed304_portal_v3';
 
@@ -743,22 +850,21 @@
       }
     }
 
-    function saveBestScore(id, earned, max) {
+    function saveBestScore(itemId, earned, max) {
       const scores = loadScores();
       const pct = max > 0 ? Math.round((earned / max) * 100) : 0;
-      if (!scores[id] || pct >= scores[id].pct) {
-        scores[id] = { earned, max, pct, date: new Date().toLocaleDateString() };
+      if (!scores[itemId] || pct >= scores[itemId].pct) {
+        scores[itemId] = { earned, max, pct, date: new Date().toLocaleDateString() };
         try { localStorage.setItem(STORAGE_KEY, JSON.stringify(scores)); } catch (e) {}
       }
     }
 
     const state = {
       view: 'home', // 'home' | 'quiz' | 'summary' | 'answers' | 'takeaways'
-      mode: 'exams', // 'exams' | 'lectures'
-      examFilter: 'All', // 'All' | 'Finals' | 'Midterms' | 'Practical' | 'Revision'
-      lecFilter: 'All Lectures', // 'All Lectures' | 'HTML Basics' | 'CSS & Layout' | 'JavaScript' | 'HTML5 Media & Semantics'
+      homeTab: 'exams', // 'exams' | 'lectures'
+      filter: 'All', // 'All' | 'Final' | 'Midterm' | 'Lecture Revision'
       search: '',
-      activeKind: 'exam', // 'exam' | 'lecture'
+      activeKind: null, // 'exam' | 'lecture'
       activeId: null,
       // Quiz state
       qIndex: 0,
@@ -770,17 +876,17 @@
       revealedOpen: false,
       userGuess: '',
       results: [],
-      // Study Sheet state
+      // Study sheet state
       hideAnswers: false
     };
 
     function getActiveItem() {
-      const list = state.activeKind === 'exam' ? EXAMS : LECTURES;
-      return list.find(x => x.id === state.activeId);
+      const list = state.activeKind === 'lecture' ? LECTURES : EXAMS;
+      return list.find(i => i.id === state.activeId);
     }
 
     // =========================================================================
-    // 5. ACTIONS
+    // 6. ACTIONS
     // =========================================================================
     function goHome() {
       state.view = 'home';
@@ -789,32 +895,31 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function setMode(m) {
-      state.mode = m;
+    function setHomeTab(tab) {
+      state.homeTab = tab;
       state.search = '';
       render();
     }
 
-    function setExamFilter(cat) {
-      state.examFilter = cat;
-      render();
-    }
-
-    function setLecFilter(cat) {
-      state.lecFilter = cat;
+    function setFilter(cat) {
+      state.filter = cat;
       render();
     }
 
     function setSearch(val) {
       state.search = val;
       renderGridOnly();
+      const clearBtn = document.getElementById('clear-search-btn');
+      if (clearBtn) clearBtn.classList.toggle('hidden', !val);
     }
 
     function clearSearch() {
       state.search = '';
-      const el = document.getElementById('portal-search');
-      if (el) { el.value = ''; el.focus(); }
+      const searchEl = document.getElementById('portal-search');
+      if (searchEl) { searchEl.value = ''; searchEl.focus(); }
       renderGridOnly();
+      const clearBtn = document.getElementById('clear-search-btn');
+      if (clearBtn) clearBtn.classList.add('hidden');
     }
 
     function startQuiz(kind, id) {
@@ -906,7 +1011,8 @@
         render();
         window.scrollTo({ top: 0, behavior: 'smooth' });
       } else {
-        saveBestScore(item.id, state.points, item.questions.length * 10);
+        const maxPts = item.questions.length * 10;
+        saveBestScore(item.id, state.points, maxPts);
         state.view = 'summary';
         render();
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -919,31 +1025,41 @@
     }
 
     function openResetModal() {
-      document.getElementById('modal-root').innerHTML = `
-        <div class="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4" onclick="if(event.target===this) closeModal()">
-          <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-sm w-full p-6 fade-in">
-            <h3 class="text-lg font-extrabold text-slate-900 mb-1.5">Reset All Progress?</h3>
-            <p class="text-sm text-slate-500 mb-5">This will clear all saved quiz scores, completed exams, mastered lectures, and points.</p>
+      const root = document.getElementById('modal-root');
+      root.innerHTML = `
+        <div class="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4 fade-in" onclick="if(event.target===this) closeResetModal()">
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-md w-full p-6">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center border border-rose-200">
+                ${ICONS.trash('w-5 h-5')}
+              </div>
+              <div>
+                <h3 class="text-base font-bold text-slate-900">Reset All Progress?</h3>
+                <p class="text-xs text-slate-500">This clears all saved scores and points.</p>
+              </div>
+            </div>
+            <p class="text-sm text-slate-600 mb-6">Are you sure you want to clear your completed exams, mastered lectures, and saved points from this browser?</p>
             <div class="flex justify-end gap-2.5">
-              <button onclick="closeModal()" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition">Cancel</button>
-              <button onclick="confirmReset()" class="px-4 py-2 rounded-xl text-sm font-semibold text-white bg-rose-600 hover:bg-rose-700 transition">Yes, Reset</button>
+              <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100 text-sm font-semibold transition">Cancel</button>
+              <button onclick="confirmResetProgress()" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-semibold transition">Yes, Reset</button>
             </div>
           </div>
-        </div>`;
+        </div>
+      `;
     }
 
-    function closeModal() {
+    function closeResetModal() {
       document.getElementById('modal-root').innerHTML = '';
     }
 
-    function confirmReset() {
+    function confirmResetProgress() {
       try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
-      closeModal();
+      closeResetModal();
       render();
     }
 
     // =========================================================================
-    // 6. RENDERERS
+    // 7. RENDERERS
     // =========================================================================
     function render() {
       const app = document.getElementById('app');
@@ -966,27 +1082,33 @@
     }
 
     function renderGridOnly() {
-      const grid = document.getElementById('cards-grid');
-      if (grid) grid.innerHTML = state.mode === 'exams' ? renderExamCardsHtml() : renderLectureCardsHtml();
-      const clearBtn = document.getElementById('search-clear-btn');
-      if (clearBtn) clearBtn.classList.toggle('hidden', !state.search);
+      const grid = document.getElementById('portal-grid');
+      if (grid) {
+        grid.innerHTML = state.homeTab === 'exams' ? renderExamCardsHtml() : renderLectureCardsHtml();
+      }
     }
 
     function renderExamCardsHtml() {
       const scores = loadScores();
       const q = state.search.trim().toLowerCase();
       const filtered = EXAMS.filter(e => {
-        const matchCat = state.examFilter === 'All' || e.category === state.examFilter;
-        const matchSearch = !q || e.title.toLowerCase().includes(q) || e.year.toLowerCase().includes(q) || e.badge.toLowerCase().includes(q) || e.code.toLowerCase().includes(q);
-        return matchCat && matchSearch;
+        const matchesCat = state.filter === 'All' || e.category === state.filter;
+        const matchesSearch = !q ||
+          e.title.toLowerCase().includes(q) ||
+          e.year.toLowerCase().includes(q) ||
+          e.badge.toLowerCase().includes(q) ||
+          e.date.toLowerCase().includes(q) ||
+          e.code.toLowerCase().includes(q);
+        return matchesCat && matchesSearch;
       });
 
       if (!filtered.length) {
         return `
           <div class="col-span-full text-center py-16 bg-white rounded-2xl border border-slate-200">
-            <p class="text-slate-500 text-base font-medium">No exams match your filter or search.</p>
-            <button onclick="state.search=''; state.examFilter='All'; render();" class="mt-3 px-4 py-2 text-xs font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 rounded-xl transition">Reset Filters</button>
-          </div>`;
+            <p class="text-slate-500 text-base font-medium">No exams match your search.</p>
+            <button onclick="state.search=''; state.filter='All'; render();" class="mt-3 px-4 py-2 text-sm font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 rounded-xl transition">Reset Filters</button>
+          </div>
+        `;
       }
 
       return filtered.map(exam => {
@@ -995,48 +1117,50 @@
           ? 'bg-indigo-50 text-indigo-700 border-indigo-200'
           : exam.badge === 'Midterm'
             ? 'bg-amber-50 text-amber-700 border-amber-200'
-            : exam.badge === 'Practical'
-              ? 'bg-purple-50 text-purple-700 border-purple-200'
-              : 'bg-emerald-50 text-emerald-700 border-emerald-200';
+            : 'bg-emerald-50 text-emerald-700 border-emerald-200';
 
         return `
-          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-lg hover:border-slate-300 transition-all p-5 flex flex-col justify-between fade-in">
+          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition-all p-5 flex flex-col justify-between fade-in">
             <div>
               <div class="flex items-center justify-between gap-2 mb-3">
-                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-900 text-white">${escapeHtml(exam.year)}</span>
-                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold border ${badgeColor}">${escapeHtml(exam.badge)}</span>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-900 text-white">
+                  ${escapeHtml(exam.year)}
+                </span>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold border ${badgeColor}">
+                  ${escapeHtml(exam.badge)}
+                </span>
               </div>
-              <h3 class="text-base font-bold text-slate-900 leading-snug mb-2">${escapeHtml(exam.title)}</h3>
-              <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-slate-500 mb-4">
-                <span>📅 ${escapeHtml(exam.date)}</span>
-                <span>•</span>
-                <span>📝 ${exam.questions.length} ${exam.questions.length === 1 ? 'Question' : 'Questions'}</span>
-                <span>•</span>
+              <h3 class="text-base font-bold text-slate-900 leading-snug mb-2">
+                ${escapeHtml(exam.title)}
+              </h3>
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-500 mb-4">
+                <span class="inline-flex items-center gap-1">${ICONS.calendar('w-3.5 h-3.5 text-slate-400')} ${escapeHtml(exam.date)}</span>
+                <span>&bull;</span>
+                <span class="inline-flex items-center gap-1">${ICONS.fileText('w-3.5 h-3.5 text-slate-400')} ${exam.questions.length} ${exam.questions.length === 1 ? 'Question' : 'Questions'}</span>
+                <span>&bull;</span>
                 <span class="font-mono text-slate-600">${escapeHtml(exam.code)}</span>
               </div>
               ${sc ? `
-                <div class="mb-4 p-2.5 rounded-xl bg-emerald-50/80 border border-emerald-200">
-                  <div class="flex items-center justify-between text-xs mb-1.5">
-                    <span class="font-semibold text-emerald-800">🏆 Best Score</span>
-                    <span class="font-bold text-emerald-700">${sc.earned}/${sc.max} pts (${sc.pct}%)</span>
-                  </div>
-                  <div class="w-full h-1.5 bg-emerald-200/70 rounded-full overflow-hidden">
-                    <div class="h-full bg-emerald-500 rounded-full" style="width:${sc.pct}%"></div>
-                  </div>
+                <div class="mb-4 px-3 py-2 rounded-xl bg-emerald-50/80 border border-emerald-200 flex items-center justify-between text-xs">
+                  <span class="inline-flex items-center gap-1.5 font-semibold text-emerald-800">${ICONS.trophy('w-3.5 h-3.5 text-emerald-600')} Best Score</span>
+                  <span class="font-bold text-emerald-700">${sc.earned}/${sc.max} pts (${sc.pct}%)</span>
                 </div>
               ` : `
-                <div class="mb-4 px-3 py-2 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-400 font-medium">Not attempted yet</div>
+                <div class="mb-4 px-3 py-2 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-400 font-medium">
+                  Not attempted yet
+                </div>
               `}
             </div>
             <div class="grid grid-cols-2 gap-2.5 pt-3 border-t border-slate-100">
-              <button onclick="startQuiz('exam','${exam.id}')" class="w-full py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 shadow-sm">
-                <span>🎮</span><span>Play Quiz</span>
+              <button onclick="startQuiz('exam', '${exam.id}')" class="w-full py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 shadow-sm">
+                ${ICONS.play('w-3.5 h-3.5')}<span>Play Quiz</span>
               </button>
-              <button onclick="viewAnswers('exam','${exam.id}')" class="w-full py-2.5 px-3 rounded-xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5">
-                <span>📖</span><span>View Answers</span>
+              <button onclick="viewAnswers('exam', '${exam.id}')" class="w-full py-2.5 px-3 rounded-xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5">
+                ${ICONS.bookOpen('w-3.5 h-3.5')}<span>View Answers</span>
               </button>
             </div>
-          </div>`;
+          </div>
+        `;
       }).join('');
     }
 
@@ -1044,245 +1168,243 @@
       const scores = loadScores();
       const q = state.search.trim().toLowerCase();
       const filtered = LECTURES.filter(l => {
-        const matchCat = state.lecFilter === 'All Lectures' || l.category === state.lecFilter;
-        const matchSearch = !q || l.title.toLowerCase().includes(q) || l.num.toLowerCase().includes(q) || l.summary.toLowerCase().includes(q) || l.category.toLowerCase().includes(q);
-        return matchCat && matchSearch;
+        return !q ||
+          l.title.toLowerCase().includes(q) ||
+          l.num.toLowerCase().includes(q) ||
+          l.summary.toLowerCase().includes(q);
       });
 
       if (!filtered.length) {
         return `
           <div class="col-span-full text-center py-16 bg-white rounded-2xl border border-slate-200">
-            <p class="text-slate-500 text-base font-medium">No lectures match your filter or search.</p>
-            <button onclick="state.search=''; state.lecFilter='All Lectures'; render();" class="mt-3 px-4 py-2 text-xs font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 rounded-xl transition">Reset Filters</button>
-          </div>`;
+            <p class="text-slate-500 text-base font-medium">No lectures match your search.</p>
+            <button onclick="clearSearch()" class="mt-3 px-4 py-2 text-sm font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 rounded-xl transition">Clear Search</button>
+          </div>
+        `;
       }
 
       return filtered.map(lec => {
         const sc = scores[lec.id];
-        const catColor = lec.category === 'HTML Basics'
-          ? 'bg-sky-50 text-sky-700 border-sky-200'
-          : lec.category === 'CSS & Layout'
-            ? 'bg-purple-50 text-purple-700 border-purple-200'
-            : lec.category === 'JavaScript'
-              ? 'bg-amber-50 text-amber-700 border-amber-200'
-              : 'bg-emerald-50 text-emerald-700 border-emerald-200';
-
         return `
-          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-lg hover:border-slate-300 transition-all p-5 flex flex-col justify-between fade-in">
+          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition-all p-5 flex flex-col justify-between fade-in">
             <div>
               <div class="flex items-center justify-between gap-2 mb-3">
-                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-900 text-white">${escapeHtml(lec.num)}</span>
-                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold border ${catColor}">${escapeHtml(lec.category)}</span>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-indigo-950 text-indigo-100">
+                  ${escapeHtml(lec.num)}
+                </span>
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                  ${ICONS.listChecks('w-3 h-3')} ${lec.questions.length} MCQs
+                </span>
               </div>
-              <h3 class="text-base font-bold text-slate-900 leading-snug mb-1.5">${escapeHtml(lec.title)}</h3>
-              <p class="text-xs text-slate-500 leading-relaxed mb-3">${escapeHtml(lec.summary)}</p>
-              <div class="flex items-center gap-2 text-xs text-slate-500 font-medium mb-4">
-                <span>📌 ${lec.takeaways.length} Key Sections</span>
-                <span>•</span>
-                <span>📝 ${lec.questions.length} Practice MCQs</span>
-              </div>
+              <h3 class="text-base font-bold text-slate-900 leading-snug mb-1.5">
+                ${escapeHtml(lec.title)}
+              </h3>
+              <p class="text-xs text-slate-500 leading-relaxed mb-4">
+                ${escapeHtml(lec.summary)}
+              </p>
               ${sc ? `
-                <div class="mb-4 p-2.5 rounded-xl bg-emerald-50/80 border border-emerald-200">
-                  <div class="flex items-center justify-between text-xs mb-1.5">
-                    <span class="font-semibold text-emerald-800">🏆 Best Score</span>
-                    <span class="font-bold text-emerald-700">${sc.earned}/${sc.max} pts (${sc.pct}%)</span>
-                  </div>
-                  <div class="w-full h-1.5 bg-emerald-200/70 rounded-full overflow-hidden">
-                    <div class="h-full bg-emerald-500 rounded-full" style="width:${sc.pct}%"></div>
-                  </div>
+                <div class="mb-4 px-3 py-2 rounded-xl bg-emerald-50/80 border border-emerald-200 flex items-center justify-between text-xs">
+                  <span class="inline-flex items-center gap-1.5 font-semibold text-emerald-800">${ICONS.trophy('w-3.5 h-3.5 text-emerald-600')} Best Score</span>
+                  <span class="font-bold text-emerald-700">${sc.earned}/${sc.max} pts (${sc.pct}%)</span>
                 </div>
               ` : `
-                <div class="mb-4 px-3 py-2 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-400 font-medium">Not attempted yet</div>
+                <div class="mb-4 px-3 py-2 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-400 font-medium">
+                  ${lec.takeaways.length} Key Sections &bull; Ready to practice
+                </div>
               `}
             </div>
             <div class="grid grid-cols-3 gap-2 pt-3 border-t border-slate-100">
-              <button onclick="viewTakeaways('${lec.id}')" class="py-2 px-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-200 text-xs font-semibold transition flex items-center justify-center gap-1">
-                <span>📌</span><span>Takeaways</span>
+              <button onclick="viewTakeaways('${lec.id}')" class="py-2 px-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-xs font-semibold transition flex items-center justify-center gap-1">
+                ${ICONS.lightbulb('w-3.5 h-3.5')}<span>Notes</span>
               </button>
-              <button onclick="viewAnswers('lecture','${lec.id}')" class="py-2 px-2 rounded-xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold transition flex items-center justify-center gap-1">
-                <span>📖</span><span>Answers</span>
+              <button onclick="viewAnswers('lecture', '${lec.id}')" class="py-2 px-2 rounded-xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold transition flex items-center justify-center gap-1">
+                ${ICONS.bookOpen('w-3.5 h-3.5')}<span>List</span>
               </button>
-              <button onclick="startQuiz('lecture','${lec.id}')" class="py-2 px-2 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white text-xs font-semibold transition flex items-center justify-center gap-1 shadow-sm">
-                <span>🎮</span><span>Quiz</span>
+              <button onclick="startQuiz('lecture', '${lec.id}')" class="py-2 px-2 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white text-xs font-semibold transition flex items-center justify-center gap-1 shadow-sm">
+                ${ICONS.play('w-3.5 h-3.5')}<span>Quiz</span>
               </button>
             </div>
-          </div>`;
+          </div>
+        `;
       }).join('');
     }
 
     function renderHome() {
       const scores = loadScores();
-      let examsDone = 0, lecsDone = 0, totalPts = 0, pctSum = 0, pctCnt = 0;
-      EXAMS.forEach(e => { if (scores[e.id]) { examsDone++; totalPts += scores[e.id].earned; pctSum += scores[e.id].pct; pctCnt++; } });
-      LECTURES.forEach(l => { if (scores[l.id]) { lecsDone++; totalPts += scores[l.id].earned; pctSum += scores[l.id].pct; pctCnt++; } });
-      const avgPct = pctCnt ? Math.round(pctSum / pctCnt) : 0;
+      let examsDone = 0, lecsDone = 0, totalPoints = 0, pctSum = 0, pctCount = 0;
 
-      const examCats = [
-        { k: 'All', label: 'All', icon: '📚' },
-        { k: 'Finals', label: 'Finals', icon: '🎓' },
-        { k: 'Midterms', label: 'Midterms', icon: '📝' },
-        { k: 'Practical', label: 'Practical', icon: '💻' },
-        { k: 'Revision', label: 'Revision', icon: '⚡' }
-      ];
-      const lecCats = [
-        { k: 'All Lectures', label: 'All Lectures', icon: '📚' },
-        { k: 'HTML Basics', label: 'HTML Basics', icon: '🧱' },
-        { k: 'CSS & Layout', label: 'CSS & Layout', icon: '🎨' },
-        { k: 'JavaScript', label: 'JavaScript', icon: '⚡' },
-        { k: 'HTML5 Media & Semantics', label: 'HTML5 Media & Semantics', icon: '🎬' }
-      ];
+      EXAMS.forEach(e => {
+        if (scores[e.id]) { examsDone++; totalPoints += scores[e.id].earned; pctSum += scores[e.id].pct; pctCount++; }
+      });
+      LECTURES.forEach(l => {
+        if (scores[l.id]) { lecsDone++; totalPoints += scores[l.id].earned; pctSum += scores[l.id].pct; pctCount++; }
+      });
+      const avgPct = pctCount > 0 ? Math.round(pctSum / pctCount) : 0;
 
-      const activeCats = state.mode === 'exams' ? examCats : lecCats;
-      const currentCat = state.mode === 'exams' ? state.examFilter : state.lecFilter;
+      const filterTabs = [
+        { key: 'All', label: `All (${EXAMS.length})` },
+        { key: 'Final', label: `Finals (${EXAMS.filter(e => e.category === 'Final').length})` },
+        { key: 'Midterm', label: `Midterms (${EXAMS.filter(e => e.category === 'Midterm').length})` },
+        { key: 'Lecture Revision', label: `Lecture Revision (${EXAMS.filter(e => e.category === 'Lecture Revision').length})` }
+      ];
 
       return `
-        <!-- Redesigned Premium Hero Header -->
-        <header class="relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-slate-900 text-white border-b border-slate-800/80">
-          <!-- Decorative Grid & Radial Glows -->
+        <!-- Premium Dark Slate-to-Indigo Hero Header -->
+        <header class="relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white pb-16">
           <div class="absolute inset-0 hero-grid pointer-events-none"></div>
-          <div class="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-emerald-500/15 blur-3xl pointer-events-none"></div>
-          <div class="absolute -bottom-24 right-0 w-96 h-96 rounded-full bg-indigo-500/15 blur-3xl pointer-events-none"></div>
+          <div class="absolute -top-24 -right-24 w-96 h-96 bg-indigo-500/20 rounded-full blur-3xl pointer-events-none"></div>
+          <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-emerald-500/15 rounded-full blur-3xl pointer-events-none"></div>
 
-          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-14 sm:pt-10 sm:pb-16">
-            <!-- Top Row: Logo + Title + Reset Button -->
-            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
-              <div class="flex items-start sm:items-center gap-4">
-                <!-- Custom Inline SVG Logo Emblem -->
-                <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 rounded-2xl p-[2px] bg-gradient-to-br from-emerald-400 via-teal-400 to-indigo-500 shadow-lg shadow-emerald-500/20">
-                  <div class="w-full h-full rounded-[14px] bg-slate-950 flex items-center justify-center">
-                    <svg class="w-9 h-9 sm:w-10 sm:h-10" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="WED304 Shield Code Logo">
-                      <path d="M24 4L8 10V22C8 32.5 14.8 41.2 24 44C33.2 41.2 40 32.5 40 22V10L24 4Z" stroke="url(#logoGrad)" stroke-width="2.5" fill="rgba(16,185,129,0.12)"/>
-                      <path d="M19 19L14 24L19 29" stroke="#34d399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                      <path d="M29 19L34 24L29 29" stroke="#34d399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                      <path d="M26 17L22 31" stroke="#a5b4fc" stroke-width="2.4" stroke-linecap="round"/>
-                      <defs>
-                        <linearGradient id="logoGrad" x1="8" y1="4" x2="40" y2="44" gradientUnits="userSpaceOnUse">
-                          <stop stop-color="#34d399"/>
-                          <stop offset="1" stop-color="#818cf8"/>
-                        </linearGradient>
-                      </defs>
-                    </svg>
-                  </div>
-                </div>
-
+          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10">
+            <!-- Top Brand & Reset Row -->
+            <div class="flex flex-wrap items-center justify-between gap-4 pb-8 border-b border-white/10">
+              <div class="flex items-center gap-3.5">
+                ${ICONS.logo()}
                 <div>
-                  <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-[11px] font-bold tracking-wide uppercase mb-1.5">
-                    <span>Erbil Polytechnic University</span>
-                    <span>•</span>
-                    <span>WED304</span>
+                  <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-[11px] font-bold tracking-wide uppercase mb-1">
+                    ${ICONS.gradCap('w-3.5 h-3.5')}
+                    <span>Erbil Polytechnic University &bull; WED304</span>
                   </div>
-                  <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white">
-                    EPU Web Design (WED304)
+                  <h1 class="text-xl sm:text-3xl font-extrabold tracking-tight text-white">
+                    EPU Web Design Exam &amp; Lecture Portal
                   </h1>
-                  <p class="mt-1 text-slate-300 text-xs sm:text-sm">
+                  <p class="text-xs sm:text-sm text-slate-300 mt-0.5">
                     Information Systems Engineering Dept. &bull; Lecturer: <span class="text-amber-300 font-semibold">Miss. Dina Yousif</span>
                   </p>
                 </div>
               </div>
 
-              <!-- Glassmorphic 4-Card Live Stats Bar -->
-              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 shrink-0">
-                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl px-3.5 py-3 flex items-center gap-2.5">
-                  <div class="w-8 h-8 rounded-xl bg-indigo-500/20 text-indigo-300 flex items-center justify-center shrink-0">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                  </div>
-                  <div>
-                    <div class="text-lg font-extrabold text-white leading-none">${examsDone}<span class="text-xs text-slate-400 font-semibold">/${EXAMS.length}</span></div>
-                    <div class="text-[11px] text-slate-400 font-medium mt-0.5">Exams Done</div>
-                  </div>
-                </div>
+              <button
+                onclick="openResetModal()"
+                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/5 hover:bg-rose-500/20 border border-white/15 hover:border-rose-400/40 text-slate-200 hover:text-rose-200 text-xs font-semibold transition"
+              >
+                ${ICONS.trash('w-3.5 h-3.5')}
+                <span>Reset Progress</span>
+              </button>
+            </div>
 
-                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl px-3.5 py-3 flex items-center gap-2.5">
-                  <div class="w-8 h-8 rounded-xl bg-sky-500/20 text-sky-300 flex items-center justify-center shrink-0">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
-                  </div>
-                  <div>
-                    <div class="text-lg font-extrabold text-white leading-none">${lecsDone}<span class="text-xs text-slate-400 font-semibold">/${LECTURES.length}</span></div>
-                    <div class="text-[11px] text-slate-400 font-medium mt-0.5">Lectures</div>
-                  </div>
+            <!-- 4 Glassmorphic Live Stats Cards -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-7">
+              <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-4 flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-indigo-500/20 border border-indigo-400/30 text-indigo-300 flex items-center justify-center shrink-0">
+                  ${ICONS.fileText('w-5 h-5')}
                 </div>
-
-                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl px-3.5 py-3 flex items-center gap-2.5">
-                  <div class="w-8 h-8 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center shrink-0">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
-                  </div>
-                  <div>
-                    <div class="text-lg font-extrabold text-emerald-400 leading-none">${totalPts}</div>
-                    <div class="text-[11px] text-slate-400 font-medium mt-0.5">Total Points</div>
-                  </div>
+                <div>
+                  <div class="text-xl sm:text-2xl font-extrabold text-white">${examsDone} <span class="text-xs font-semibold text-slate-400">/ ${EXAMS.length}</span></div>
+                  <div class="text-xs text-slate-300 font-medium">Exams Done</div>
                 </div>
+              </div>
 
-                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl px-3.5 py-3 flex items-center gap-2.5">
-                  <div class="w-8 h-8 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center shrink-0">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
-                  </div>
-                  <div>
-                    <div class="text-lg font-extrabold text-amber-400 leading-none">${avgPct}%</div>
-                    <div class="text-[11px] text-slate-400 font-medium mt-0.5">Best Avg</div>
-                  </div>
+              <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-4 flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 flex items-center justify-center shrink-0">
+                  ${ICONS.layers('w-5 h-5')}
+                </div>
+                <div>
+                  <div class="text-xl sm:text-2xl font-extrabold text-emerald-300">${lecsDone} <span class="text-xs font-semibold text-slate-400">/ ${LECTURES.length}</span></div>
+                  <div class="text-xs text-slate-300 font-medium">Lectures Mastered</div>
+                </div>
+              </div>
+
+              <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-4 flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-amber-500/20 border border-amber-400/30 text-amber-300 flex items-center justify-center shrink-0">
+                  ${ICONS.star('w-5 h-5')}
+                </div>
+                <div>
+                  <div class="text-xl sm:text-2xl font-extrabold text-amber-300">${totalPoints}</div>
+                  <div class="text-xs text-slate-300 font-medium">Total Points</div>
+                </div>
+              </div>
+
+              <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-4 flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-sky-500/20 border border-sky-400/30 text-sky-300 flex items-center justify-center shrink-0">
+                  ${ICONS.trophy('w-5 h-5')}
+                </div>
+                <div>
+                  <div class="text-xl sm:text-2xl font-extrabold text-sky-300">${avgPct}%</div>
+                  <div class="text-xs text-slate-300 font-medium">Best Avg %</div>
                 </div>
               </div>
             </div>
           </div>
         </header>
 
-        <!-- Elevated Floating Control Bar (Mode Switcher + Category Pills + Search) -->
-        <main class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 -mt-7 relative z-10">
-          <div class="bg-white rounded-2xl shadow-md border border-slate-200/80 p-4 sm:p-5 mb-7">
-            <!-- Top Row: Segmented Mode Switcher + Search + Reset -->
-            <div class="flex flex-col md:flex-row md:items-center justify-between gap-3.5 pb-4 border-b border-slate-100">
-              <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200/80 self-start">
-                <button onclick="setMode('exams')" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition flex items-center gap-2 ${
-                  state.mode === 'exams' ? 'bg-slate-900 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'
-                }">
-                  <span>🎓</span>
-                  <span>Past Exams</span>
-                  <span class="px-1.5 py-0.5 rounded-md text-[11px] ${state.mode === 'exams' ? 'bg-emerald-500/25 text-emerald-300' : 'bg-slate-200 text-slate-600'}">${EXAMS.length}</span>
+        <!-- Floating Control Bar overlapping Hero Bottom Edge -->
+        <main class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 -mt-8 relative z-10">
+          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-lg p-4 mb-7 space-y-4">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <!-- Segmented Mode Switcher -->
+              <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200 self-start">
+                <button
+                  onclick="setHomeTab('exams')"
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition ${
+                    state.homeTab === 'exams'
+                      ? 'bg-slate-900 text-white shadow-sm'
+                      : 'text-slate-600 hover:text-slate-900'
+                  }"
+                >
+                  ${ICONS.fileText('w-4 h-4')}
+                  <span>Past Exams (${EXAMS.length})</span>
                 </button>
-                <button onclick="setMode('lectures')" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition flex items-center gap-2 ${
-                  state.mode === 'lectures' ? 'bg-slate-900 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'
-                }">
-                  <span>📘</span>
-                  <span>Lectures Hub</span>
-                  <span class="px-1.5 py-0.5 rounded-md text-[11px] ${state.mode === 'lectures' ? 'bg-emerald-500/25 text-emerald-300' : 'bg-slate-200 text-slate-600'}">${LECTURES.length}</span>
+                <button
+                  onclick="setHomeTab('lectures')"
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition ${
+                    state.homeTab === 'lectures'
+                      ? 'bg-slate-900 text-white shadow-sm'
+                      : 'text-slate-600 hover:text-slate-900'
+                  }"
+                >
+                  ${ICONS.layers('w-4 h-4')}
+                  <span>Lectures Hub (${LECTURES.length})</span>
                 </button>
               </div>
 
-              <div class="flex items-center gap-2.5 w-full md:w-auto">
-                <div class="relative flex-1 md:w-72">
-                  <svg class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-                  <input id="portal-search" type="text" placeholder="${state.mode === 'exams' ? 'Search year, exam, or code...' : 'Search lecture or topic...'}" class="w-full pl-9 pr-8 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition" />
-                  <button id="search-clear-btn" onclick="clearSearch()" class="${state.search ? '' : 'hidden'} absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 text-sm font-bold px-1">&times;</button>
-                </div>
-                <button onclick="openResetModal()" title="Reset saved progress" class="shrink-0 px-3 py-2 rounded-xl text-xs font-semibold text-slate-500 hover:text-rose-600 bg-slate-50 hover:bg-rose-50 border border-slate-200 hover:border-rose-200 transition">
-                  Reset
+              <!-- Search Input with SVG Icon & Clear Button -->
+              <div class="relative w-full lg:w-80">
+                <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none">
+                  ${ICONS.search('w-4 h-4')}
+                </span>
+                <input
+                  id="portal-search"
+                  type="text"
+                  placeholder="${state.homeTab === 'exams' ? 'Search year, exam, or code...' : 'Search lectures or topics...'}"
+                  class="w-full pl-10 pr-9 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition"
+                />
+                <button
+                  id="clear-search-btn"
+                  onclick="clearSearch()"
+                  class="${state.search ? '' : 'hidden'} absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200/70 transition"
+                  aria-label="Clear search"
+                >
+                  ${ICONS.x('w-4 h-4')}
                 </button>
               </div>
             </div>
 
-            <!-- Bottom Row: Pill-Style Category Filter Buttons -->
-            <div class="flex flex-wrap items-center gap-2 pt-3.5">
-              ${activeCats.map(c => {
-                const isActive = currentCat === c.k;
-                const fn = state.mode === 'exams' ? `setExamFilter('${c.k}')` : `setLecFilter('${c.k}')`;
-                return `
-                  <button onclick="${fn}" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 border ${
-                    isActive
-                      ? 'bg-emerald-600 text-white border-emerald-600 shadow-sm shadow-emerald-500/30'
-                      : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100 hover:text-slate-900'
-                  }">
-                    <span>${c.icon}</span>
-                    <span>${escapeHtml(c.label)}</span>
-                  </button>`;
-              }).join('')}
-            </div>
+            <!-- Category Filter Pills (Exams Mode) -->
+            ${state.homeTab === 'exams' ? `
+              <div class="flex flex-wrap items-center gap-2 pt-3 border-t border-slate-100">
+                ${filterTabs.map(t => `
+                  <button
+                    onclick="setFilter('${t.key}')"
+                    class="px-3.5 py-1.5 rounded-full text-xs font-semibold transition border ${
+                      state.filter === t.key
+                        ? 'bg-emerald-600 text-white border-emerald-600 shadow-sm shadow-emerald-600/25'
+                        : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100 hover:text-slate-900'
+                    }"
+                  >
+                    ${escapeHtml(t.label)}
+                  </button>
+                `).join('')}
+              </div>
+            ` : ''}
           </div>
 
           <!-- Cards Grid -->
-          <div id="cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            ${state.mode === 'exams' ? renderExamCardsHtml() : renderLectureCardsHtml()}
+          <div id="portal-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            ${state.homeTab === 'exams' ? renderExamCardsHtml() : renderLectureCardsHtml()}
           </div>
-        </main>`;
+        </main>
+      `;
     }
 
     // -------------------------------------------------------------------------
@@ -1293,9 +1415,9 @@
       const q = item.questions[state.qIndex];
       const total = item.questions.length;
       const progressPct = Math.round(((state.qIndex + (state.answered ? 1 : 0)) / total) * 100);
-      const subLabel = state.activeKind === 'exam' ? `${item.year} • ${item.badge}` : `${item.num} • ${item.category}`;
 
       let bodyHtml = '';
+
       if (q.type === 'mcq') {
         const optionsHtml = q.options.map((opt, idx) => {
           let cls = 'bg-white border-slate-200 hover:border-slate-400 hover:bg-slate-50 text-slate-800 cursor-pointer';
@@ -1303,92 +1425,138 @@
           if (state.answered) {
             if (idx === q.ansIdx) {
               cls = 'bg-emerald-50 border-emerald-500 text-emerald-900 ring-2 ring-emerald-500/20';
-              icon = '<span class="text-emerald-600 font-bold text-sm shrink-0">✓ Correct</span>';
+              icon = `<span class="inline-flex items-center gap-1 text-emerald-700 font-bold text-xs shrink-0">${ICONS.checkCircle('w-4 h-4')} Correct</span>`;
             } else if (idx === state.selectedOption) {
               cls = 'bg-rose-50 border-rose-500 text-rose-900 ring-2 ring-rose-500/20';
-              icon = '<span class="text-rose-600 font-bold text-sm shrink-0">✗ Wrong</span>';
+              icon = `<span class="inline-flex items-center gap-1 text-rose-700 font-bold text-xs shrink-0">${ICONS.xCircle('w-4 h-4')} Wrong</span>`;
             } else {
               cls = 'bg-slate-50 border-slate-200 text-slate-400 opacity-75';
             }
           }
           return `
-            <button onclick="selectMcqOption(${idx})" ${state.answered ? 'disabled' : ''} class="w-full text-left p-4 rounded-xl border-2 transition-all flex items-center justify-between gap-3 ${cls}">
+            <button
+              onclick="selectMcqOption(${idx})"
+              ${state.answered ? 'disabled' : ''}
+              class="w-full text-left p-4 rounded-xl border-2 transition-all flex items-center justify-between gap-3 ${cls}"
+            >
               <span class="text-sm sm:text-base font-medium leading-snug">${escapeHtml(opt)}</span>
               ${icon}
-            </button>`;
+            </button>
+          `;
         }).join('');
 
         bodyHtml = `
-          <div class="space-y-3 mt-6">${optionsHtml}</div>
+          <div class="space-y-3 mt-6">
+            ${optionsHtml}
+          </div>
           ${state.answered ? `
             <div class="mt-6 p-4 rounded-xl ${state.selectedOption === q.ansIdx ? 'bg-emerald-50 border border-emerald-200 text-emerald-900' : 'bg-rose-50 border border-rose-200 text-rose-900'} fade-in">
-              <div class="font-bold text-sm mb-1">${state.selectedOption === q.ansIdx ? '🎉 Correct! +10 Points' : '❌ Incorrect (0 Points)'}</div>
-              <div class="text-sm"><span class="font-semibold">Correct Answer:</span> ${escapeHtml(q.options[q.ansIdx])}</div>
+              <div class="font-bold text-sm mb-1 inline-flex items-center gap-1.5">
+                ${state.selectedOption === q.ansIdx ? `${ICONS.checkCircle('w-4 h-4 text-emerald-600')} Correct! +10 Points` : `${ICONS.xCircle('w-4 h-4 text-rose-600')} Incorrect (0 Points)`}
+              </div>
+              <div class="text-sm">
+                <span class="font-semibold">Correct Answer:</span> ${escapeHtml(q.options[q.ansIdx])}
+              </div>
               ${q.exp ? `<div class="text-xs mt-1.5 opacity-90">${escapeHtml(q.exp)}</div>` : ''}
             </div>
             <div class="mt-5 flex justify-end">
-              <button onclick="nextQuestion()" class="px-6 py-3 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white font-semibold text-sm transition shadow-sm">
-                ${state.qIndex + 1 < total ? 'Next Question →' : 'Finish & See Final Score 🏆'}
+              <button onclick="nextQuestion()" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white font-semibold text-sm transition shadow-sm">
+                <span>${state.qIndex + 1 < total ? 'Next Question' : 'Finish & See Final Score'}</span>
+                ${state.qIndex + 1 < total ? ICONS.arrowRight('w-4 h-4') : ICONS.trophy('w-4 h-4')}
               </button>
             </div>
-          ` : ''}`;
+          ` : ''}
+        `;
       } else {
         bodyHtml = `
-          ${q.code ? `<pre class="code-block mt-4 p-4 rounded-xl bg-slate-900 text-emerald-300 text-xs sm:text-sm overflow-x-auto border border-slate-700">${escapeHtml(q.code)}</pre>` : ''}
+          ${q.code ? `
+            <pre class="code-block mt-4 p-4 rounded-xl bg-slate-900 text-emerald-300 text-xs sm:text-sm overflow-x-auto border border-slate-700">${escapeHtml(q.code)}</pre>
+          ` : ''}
           <div class="mt-5">
-            <label for="open-guess-input" class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1.5">Your Answer / Guess (Optional)</label>
-            <textarea id="open-guess-input" rows="3" ${state.revealedOpen ? 'disabled' : ''} placeholder="Type your answer or output here before revealing..." class="w-full p-3.5 rounded-xl border border-slate-300 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white disabled:bg-slate-50">${escapeHtml(state.userGuess)}</textarea>
+            <label for="open-guess-input" class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1.5">
+              Your Answer / Guess (Optional)
+            </label>
+            <textarea
+              id="open-guess-input"
+              rows="3"
+              ${state.revealedOpen ? 'disabled' : ''}
+              placeholder="Type your answer or trace the output here before revealing..."
+              class="w-full p-3.5 rounded-xl border border-slate-300 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white disabled:bg-slate-50"
+            >${escapeHtml(state.userGuess)}</textarea>
           </div>
           ${!state.revealedOpen ? `
             <div class="mt-4 flex justify-end">
-              <button onclick="revealOpenAnswer()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-semibold text-sm transition shadow-sm">👁️ Reveal Model Answer</button>
+              <button onclick="revealOpenAnswer()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-semibold text-sm transition shadow-sm">
+                ${ICONS.eye('w-4 h-4')}
+                <span>Reveal Model Answer</span>
+              </button>
             </div>
           ` : `
             <div class="mt-5 p-4 rounded-xl bg-emerald-50 border border-emerald-200 fade-in">
-              <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-2">✅ Verified Model Answer</div>
+              <div class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 mb-2">
+                ${ICONS.checkCircle('w-4 h-4')}
+                <span>Verified Model Answer</span>
+              </div>
               <pre class="code-block text-xs sm:text-sm text-slate-900 bg-white p-3.5 rounded-lg border border-emerald-200/80">${escapeHtml(q.answer)}</pre>
               ${q.exp ? `<p class="text-xs text-emerald-800 mt-2">${escapeHtml(q.exp)}</p>` : ''}
             </div>
             <div class="mt-5 flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t border-slate-200">
               <span class="text-xs font-semibold text-slate-500">Self-grade your answer to continue:</span>
               <div class="flex gap-2.5 w-full sm:w-auto">
-                <button onclick="gradeOpenAnswer(true)" class="flex-1 sm:flex-none px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition shadow-sm">✅ I Got It Right (+10 pts)</button>
-                <button onclick="gradeOpenAnswer(false)" class="flex-1 sm:flex-none px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-semibold text-sm transition shadow-sm">❌ Missed It (0 pts)</button>
+                <button onclick="gradeOpenAnswer(true)" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition shadow-sm">
+                  ${ICONS.checkCircle('w-4 h-4')}<span>I Got It Right (+10 pts)</span>
+                </button>
+                <button onclick="gradeOpenAnswer(false)" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-semibold text-sm transition shadow-sm">
+                  ${ICONS.xCircle('w-4 h-4')}<span>Missed It (0 pts)</span>
+                </button>
               </div>
             </div>
-          `}`;
+          `}
+        `;
       }
 
       return `
+        <!-- Sticky Quiz Top Bar -->
         <div class="bg-slate-950 text-white sticky top-0 z-20 border-b border-slate-800">
           <div class="max-w-4xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
             <div class="flex items-center gap-3">
-              <button onclick="goHome()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 transition">← Home</button>
+              <button onclick="goHome()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 transition">
+                ${ICONS.arrowLeft('w-3.5 h-3.5')}<span>Home</span>
+              </button>
               <div>
-                <div class="text-xs text-slate-400 font-medium">${escapeHtml(subLabel)}</div>
+                <div class="text-xs text-slate-400 font-medium">${escapeHtml(item.year || item.num)} &bull; ${escapeHtml(item.badge || 'Lecture Quiz')}</div>
                 <div class="text-sm font-bold leading-tight">${escapeHtml(item.title)}</div>
               </div>
             </div>
             <div class="flex items-center gap-2.5">
-              <div class="px-3 py-1.5 rounded-xl bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs sm:text-sm font-bold">⭐ ${state.points} pts</div>
-              <div class="px-3 py-1.5 rounded-xl bg-amber-500/20 border border-amber-400/30 text-amber-300 text-xs sm:text-sm font-bold">🔥 ${state.streak}</div>
+              <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs sm:text-sm font-bold">
+                ${ICONS.star('w-3.5 h-3.5')}<span>${state.points} pts</span>
+              </div>
+              <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/20 border border-amber-400/30 text-amber-300 text-xs sm:text-sm font-bold">
+                ${ICONS.flame('w-3.5 h-3.5')}<span>${state.streak}</span>
+              </div>
             </div>
           </div>
           <div class="w-full bg-slate-800 h-1.5">
-            <div class="bg-emerald-500 h-1.5 transition-all duration-300" style="width:${progressPct}%"></div>
+            <div class="bg-emerald-500 h-1.5 transition-all duration-300" style="width: ${progressPct}%"></div>
           </div>
         </div>
 
         <main class="max-w-3xl mx-auto w-full px-4 sm:px-6 py-8">
           <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 fade-in">
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">${escapeHtml(q.section)}</span>
-              <span class="text-xs font-semibold text-slate-400">Question ${state.qIndex + 1} of ${total}</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">
+                ${escapeHtml(q.section)}
+              </span>
+              <span class="text-xs font-semibold text-slate-400">
+                Question ${state.qIndex + 1} of ${total}
+              </span>
             </div>
             <h2 class="text-lg sm:text-xl font-bold text-slate-900 leading-relaxed whitespace-pre-line">${escapeHtml(q.q)}</h2>
             ${bodyHtml}
           </div>
-        </main>`;
+        </main>
+      `;
     }
 
     // -------------------------------------------------------------------------
@@ -1401,11 +1569,11 @@
       const correctCount = state.results.filter(r => r.correct).length;
       const missedCount = state.results.length - correctCount;
 
-      let rank = '📚 Needs Review';
+      let rank = 'Needs Review';
       let rankColor = 'text-rose-600 bg-rose-50 border-rose-200';
-      if (pct >= 90) { rank = '🏆 Distinction'; rankColor = 'text-emerald-700 bg-emerald-50 border-emerald-200'; }
-      else if (pct >= 75) { rank = '🌟 Very Good'; rankColor = 'text-indigo-700 bg-indigo-50 border-indigo-200'; }
-      else if (pct >= 50) { rank = '✅ Pass'; rankColor = 'text-amber-700 bg-amber-50 border-amber-200'; }
+      if (pct >= 90) { rank = 'Distinction'; rankColor = 'text-emerald-700 bg-emerald-50 border-emerald-200'; }
+      else if (pct >= 75) { rank = 'Very Good'; rankColor = 'text-indigo-700 bg-indigo-50 border-indigo-200'; }
+      else if (pct >= 50) { rank = 'Pass'; rankColor = 'text-amber-700 bg-amber-50 border-amber-200'; }
 
       const reviewHtml = state.results.map((r, i) => {
         const q = item.questions[r.qIndex];
@@ -1414,54 +1582,71 @@
           <div class="p-4 rounded-xl border ${r.correct ? 'border-emerald-200 bg-emerald-50/40' : 'border-rose-200 bg-rose-50/40'}">
             <div class="flex items-start justify-between gap-3">
               <div class="text-sm font-bold text-slate-900">${i + 1}. ${escapeHtml(q.q)}</div>
-              <span class="shrink-0 text-xs font-bold px-2.5 py-0.5 rounded-full ${r.correct ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'}">${r.correct ? '+10 pts' : '0 pts'}</span>
+              <span class="shrink-0 text-xs font-bold px-2.5 py-0.5 rounded-full ${r.correct ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'}">
+                ${r.correct ? '+10 pts' : '0 pts'}
+              </span>
             </div>
             <div class="mt-2 text-xs text-slate-700">
               <span class="font-semibold text-emerald-700">Correct Answer:</span>
-              <pre class="code-block inline-block align-top mt-1 w-full bg-white p-2 rounded border border-slate-200 text-slate-800">${escapeHtml(modelAns)}</pre>
+              <pre class="code-block inline-block align-top mt-1 w-full bg-white p-2.5 rounded-lg border border-slate-200 text-slate-800">${escapeHtml(modelAns)}</pre>
             </div>
-          </div>`;
+          </div>
+        `;
       }).join('');
 
       return `
         <main class="max-w-4xl mx-auto w-full px-4 sm:px-6 py-10 fade-in">
           <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
-            <div class="bg-slate-950 text-white p-8 text-center">
-              <div class="text-xs font-semibold uppercase tracking-widest text-emerald-400 mb-2">Quiz Completed</div>
+            <div class="bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white p-8 text-center">
+              <div class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-emerald-400 mb-2">
+                ${ICONS.sparkles('w-4 h-4')}<span>Quiz Completed</span>
+              </div>
               <h1 class="text-2xl sm:text-3xl font-extrabold">${escapeHtml(item.title)}</h1>
               <div class="mt-6 flex flex-wrap justify-center items-center gap-4">
-                <div class="px-6 py-4 rounded-2xl bg-slate-900 border border-slate-800">
+                <div class="px-6 py-4 rounded-2xl bg-white/5 border border-white/10">
                   <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400">${state.points} <span class="text-lg text-slate-400">/ ${maxPts}</span></div>
                   <div class="text-xs text-slate-400 mt-1">Total Points</div>
                 </div>
-                <div class="px-6 py-4 rounded-2xl bg-slate-900 border border-slate-800">
+                <div class="px-6 py-4 rounded-2xl bg-white/5 border border-white/10">
                   <div class="text-3xl sm:text-4xl font-extrabold text-amber-400">${pct}%</div>
                   <div class="text-xs text-slate-400 mt-1">Final Score</div>
                 </div>
-                <div class="px-6 py-4 rounded-2xl bg-slate-900 border border-slate-800">
+                <div class="px-6 py-4 rounded-2xl bg-white/5 border border-white/10">
                   <div class="text-3xl sm:text-4xl font-extrabold text-white">${correctCount} / ${state.results.length}</div>
                   <div class="text-xs text-slate-400 mt-1">Correct Answers</div>
                 </div>
               </div>
               <div class="mt-5">
-                <span class="inline-block px-4 py-1.5 rounded-full text-sm font-bold border ${rankColor}">${rank} • Best Streak: 🔥 ${state.bestStreak}</span>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold border ${rankColor}">
+                  ${ICONS.award('w-4 h-4')}
+                  <span>${rank} &bull; Best Streak: ${state.bestStreak}</span>
+                </span>
               </div>
             </div>
+
             <div class="p-6 sm:p-8">
               <div class="flex flex-wrap justify-center gap-3 mb-8">
-                <button onclick="startQuiz('${state.activeKind}','${item.id}')" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white font-semibold text-sm transition">🔄 Retry Quiz</button>
-                <button onclick="viewAnswers('${state.activeKind}','${item.id}')" class="px-5 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-semibold text-sm transition">📖 View Full Answer Sheet</button>
-                <button onclick="goHome()" class="px-5 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-semibold text-sm transition">← Back to Home</button>
+                <button onclick="startQuiz('${state.activeKind}', '${item.id}')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white font-semibold text-sm transition">
+                  ${ICONS.rotateCcw('w-4 h-4')}<span>Retry Quiz</span>
+                </button>
+                <button onclick="viewAnswers('${state.activeKind}', '${item.id}')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-semibold text-sm transition">
+                  ${ICONS.bookOpen('w-4 h-4')}<span>View Full Answer Sheet</span>
+                </button>
+                <button onclick="goHome()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-semibold text-sm transition">
+                  ${ICONS.arrowLeft('w-4 h-4')}<span>Back to Home</span>
+                </button>
               </div>
+
               <h2 class="text-base font-bold text-slate-900 mb-4">Question-by-Question Review (${correctCount} Correct, ${missedCount} Missed)</h2>
               <div class="space-y-3">${reviewHtml}</div>
             </div>
           </div>
-        </main>`;
+        </main>
+      `;
     }
 
     // -------------------------------------------------------------------------
-    // VIEW ANSWERS (STUDY SHEET) RENDERER
+    // VIEW ANSWERS (STUDY SHEET / QUESTIONS LIST) RENDERER
     // -------------------------------------------------------------------------
     function renderAnswers() {
       const item = getActiveItem();
@@ -1473,18 +1658,23 @@
       });
 
       const takeawaysHtml = item.takeaways ? `
-        <div class="mb-8 bg-slate-900 text-white rounded-2xl p-6">
-          <h2 class="text-lg font-extrabold text-emerald-400 mb-4">📌 Key Exam Takeaways</h2>
+        <div class="mb-8 bg-slate-950 text-white rounded-2xl p-6 border border-slate-800">
+          <h2 class="text-lg font-extrabold text-emerald-400 mb-4 inline-flex items-center gap-2">
+            ${ICONS.lightbulb('w-5 h-5')}
+            <span>Key Exam Takeaways</span>
+          </h2>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             ${item.takeaways.map(t => `
-              <div class="bg-slate-800/90 border border-slate-700 rounded-xl p-4">
+              <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
                 <h3 class="text-sm font-bold text-amber-300 mb-2">${escapeHtml(t.title)}</h3>
                 <ul class="list-disc pl-4 space-y-1.5 text-xs text-slate-200 leading-relaxed">
                   ${t.points.map(p => `<li>${escapeHtml(p)}</li>`).join('')}
                 </ul>
-              </div>`).join('')}
+              </div>
+            `).join('')}
           </div>
-        </div>` : '';
+        </div>
+      ` : '';
 
       const sectionsHtml = sections.map(sec => {
         const items = map.get(sec);
@@ -1495,61 +1685,79 @@
               <span class="text-xs font-semibold text-slate-400">${items.length} ${items.length === 1 ? 'item' : 'items'}</span>
             </h2>
             <div class="space-y-4">
-              ${items.map(it => it.type === 'mcq' ? `
-                <div class="bg-white rounded-xl border border-slate-200 p-4 sm:p-5">
-                  <div class="text-sm sm:text-base font-bold text-slate-900 mb-2.5">${it.num}. ${escapeHtml(it.q)}</div>
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-3 text-xs sm:text-sm">
-                    ${it.options.map((o, i) => `
-                      <div class="px-3 py-2 rounded-lg border ${!state.hideAnswers && i === it.ansIdx ? 'bg-emerald-50 border-emerald-400 text-emerald-900 font-semibold' : 'bg-slate-50 border-slate-200 text-slate-600'}">
-                        ${escapeHtml(o)}
-                      </div>`).join('')}
-                  </div>
-                  <div class="flex flex-wrap items-center gap-2 text-xs">
-                    <span class="font-semibold text-slate-500">Answer:</span>
-                    <span class="px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 font-bold ${state.hideAnswers ? 'blur-answer' : ''}">${escapeHtml(it.options[it.ansIdx])}</span>
-                    ${it.exp ? `<span class="text-slate-500 ${state.hideAnswers ? 'blur-answer' : ''}">— ${escapeHtml(it.exp)}</span>` : ''}
-                  </div>
-                </div>
-              ` : `
-                <div class="bg-white rounded-xl border border-slate-200 p-4 sm:p-5">
-                  <div class="text-sm sm:text-base font-bold text-slate-900 whitespace-pre-line mb-2">${it.num}. ${escapeHtml(it.q)}</div>
-                  ${it.code ? `<pre class="code-block mb-3 p-3.5 rounded-lg bg-slate-900 text-emerald-300 text-xs overflow-x-auto">${escapeHtml(it.code)}</pre>` : ''}
-                  <div class="mt-2">
-                    <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1.5">Verified Answer:</span>
-                    <pre class="code-block p-3.5 rounded-lg bg-emerald-50 border border-emerald-200 text-slate-900 text-xs sm:text-sm ${state.hideAnswers ? 'blur-answer' : ''}">${escapeHtml(it.answer)}</pre>
-                    ${it.exp ? `<p class="text-xs text-slate-500 mt-1.5 ${state.hideAnswers ? 'blur-answer' : ''}">${escapeHtml(it.exp)}</p>` : ''}
-                  </div>
-                </div>`).join('')}
+              ${items.map(it => {
+                if (it.type === 'mcq') {
+                  return `
+                    <div class="bg-white rounded-xl border border-slate-200 p-4 sm:p-5">
+                      <div class="text-sm sm:text-base font-bold text-slate-900 mb-2.5">${it.num}. ${escapeHtml(it.q)}</div>
+                      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-3 text-xs sm:text-sm">
+                        ${it.options.map((o, i) => `
+                          <div class="px-3 py-2 rounded-lg border ${
+                            !state.hideAnswers && i === it.ansIdx
+                              ? 'bg-emerald-50 border-emerald-400 text-emerald-900 font-semibold'
+                              : 'bg-slate-50 border-slate-200 text-slate-600'
+                          }">
+                            ${escapeHtml(o)}
+                          </div>
+                        `).join('')}
+                      </div>
+                      <div class="flex flex-wrap items-center gap-2 text-xs">
+                        <span class="font-semibold text-slate-500">Answer:</span>
+                        <span class="px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 font-bold ${state.hideAnswers ? 'blur-answer' : ''}">
+                          ${escapeHtml(it.options[it.ansIdx])}
+                        </span>
+                        ${it.exp ? `<span class="text-slate-500 ${state.hideAnswers ? 'blur-answer' : ''}">— ${escapeHtml(it.exp)}</span>` : ''}
+                      </div>
+                    </div>
+                  `;
+                } else {
+                  return `
+                    <div class="bg-white rounded-xl border border-slate-200 p-4 sm:p-5">
+                      <div class="text-sm sm:text-base font-bold text-slate-900 whitespace-pre-line mb-2">${it.num}. ${escapeHtml(it.q)}</div>
+                      ${it.code ? `<pre class="code-block mb-3 p-3.5 rounded-lg bg-slate-900 text-emerald-300 text-xs overflow-x-auto">${escapeHtml(it.code)}</pre>` : ''}
+                      <div class="mt-2">
+                        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1.5">Verified Answer:</span>
+                        <pre class="code-block p-3.5 rounded-lg bg-emerald-50 border border-emerald-200 text-slate-900 text-xs sm:text-sm ${state.hideAnswers ? 'blur-answer' : ''}">${escapeHtml(it.answer)}</pre>
+                        ${it.exp ? `<p class="text-xs text-slate-500 mt-1.5 ${state.hideAnswers ? 'blur-answer' : ''}">${escapeHtml(it.exp)}</p>` : ''}
+                      </div>
+                    </div>
+                  `;
+                }
+              }).join('')}
             </div>
-          </section>`;
+          </section>
+        `;
       }).join('');
-
-      const subLine = state.activeKind === 'exam' ? `${item.year} • ${item.date} • ${item.code}` : `${item.num} • ${item.category}`;
 
       return `
         <div class="bg-slate-950 text-white sticky top-0 z-20 border-b border-slate-800">
           <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
             <div class="flex items-center gap-3">
-              <button onclick="goHome()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 transition">← Home</button>
+              <button onclick="goHome()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 transition">
+                ${ICONS.arrowLeft('w-3.5 h-3.5')}<span>Home</span>
+              </button>
               <div>
-                <div class="text-xs text-slate-400">${escapeHtml(subLine)}</div>
+                <div class="text-xs text-slate-400">${escapeHtml(item.year || item.num)} &bull; ${escapeHtml(item.date || 'Lecture Questions')}</div>
                 <div class="text-sm sm:text-base font-bold">${escapeHtml(item.title)} — Answer Sheet</div>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <button onclick="toggleHideAnswers()" class="px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-amber-300 transition">
-                ${state.hideAnswers ? '👁️ Show Answers' : '🙈 Hide Answers'}
+              <button onclick="toggleHideAnswers()" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-amber-300 transition">
+                ${state.hideAnswers ? ICONS.eye('w-3.5 h-3.5') : ICONS.eyeOff('w-3.5 h-3.5')}
+                <span>${state.hideAnswers ? 'Show Answers' : 'Hide Answers'}</span>
               </button>
-              <button onclick="startQuiz('${state.activeKind}','${item.id}')" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition">
-                🎮 Switch to Quiz Game
+              <button onclick="startQuiz('${state.activeKind}', '${item.id}')" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition">
+                ${ICONS.play('w-3.5 h-3.5')}<span>Play Quiz</span>
               </button>
             </div>
           </div>
         </div>
+
         <main class="max-w-5xl mx-auto w-full px-4 sm:px-6 py-8 fade-in">
           ${takeawaysHtml}
           ${sectionsHtml}
-        </main>`;
+        </main>
+      `;
     }
 
     // -------------------------------------------------------------------------
@@ -1561,36 +1769,46 @@
         <div class="bg-slate-950 text-white sticky top-0 z-20 border-b border-slate-800">
           <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
             <div class="flex items-center gap-3">
-              <button onclick="goHome()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 transition">← Home</button>
+              <button onclick="goHome()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 transition">
+                ${ICONS.arrowLeft('w-3.5 h-3.5')}<span>Home</span>
+              </button>
               <div>
-                <div class="text-xs text-emerald-400 font-semibold">${escapeHtml(lec.num)} • ${escapeHtml(lec.category)}</div>
+                <div class="text-xs text-slate-400">${escapeHtml(lec.num)} &bull; Exam Takeaways</div>
                 <div class="text-sm sm:text-base font-bold">${escapeHtml(lec.title)}</div>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <button onclick="viewAnswers('lecture','${lec.id}')" class="px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition">📋 Q&amp;A Sheet (${lec.questions.length})</button>
-              <button onclick="startQuiz('lecture','${lec.id}')" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition">🎮 Play Quiz</button>
+              <button onclick="viewAnswers('lecture', '${lec.id}')" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition">
+                ${ICONS.bookOpen('w-3.5 h-3.5')}<span>Questions (${lec.questions.length})</span>
+              </button>
+              <button onclick="startQuiz('lecture', '${lec.id}')" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition">
+                ${ICONS.play('w-3.5 h-3.5')}<span>Play Quiz</span>
+              </button>
             </div>
           </div>
         </div>
-        <main class="max-w-5xl mx-auto w-full px-4 sm:px-6 py-8 fade-in">
+
+        <main class="max-w-4xl mx-auto w-full px-4 sm:px-6 py-8 fade-in">
           <div class="bg-white rounded-2xl border border-slate-200 p-6 mb-6 shadow-sm">
-            <div class="text-xs font-bold uppercase tracking-wider text-emerald-600 mb-1">Lecture Overview</div>
-            <p class="text-sm sm:text-base text-slate-700">${escapeHtml(lec.summary)}</p>
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full mb-3">
+              ${ICONS.lightbulb('w-3.5 h-3.5')}<span>${escapeHtml(lec.num)} Summary</span>
+            </div>
+            <h1 class="text-2xl font-extrabold text-slate-900 mb-2">${escapeHtml(lec.title)}</h1>
+            <p class="text-sm text-slate-600">${escapeHtml(lec.summary)}</p>
           </div>
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+          <div class="space-y-4">
             ${lec.takeaways.map((t, i) => `
-              <div class="bg-white rounded-2xl border border-slate-200 border-l-4 border-l-emerald-500 p-5 shadow-sm">
-                <div class="flex items-center gap-2 mb-3">
-                  <span class="w-6 h-6 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-extrabold flex items-center justify-center">${i + 1}</span>
-                  <h3 class="text-base font-bold text-slate-900">${escapeHtml(t.title)}</h3>
-                </div>
+              <div class="bg-white rounded-2xl border border-slate-200 border-l-4 border-l-emerald-500 p-5 sm:p-6 shadow-sm">
+                <h2 class="text-base font-bold text-slate-900 mb-3">${i + 1}. ${escapeHtml(t.title)}</h2>
                 <ul class="list-disc pl-5 space-y-2 text-sm text-slate-700 leading-relaxed">
                   ${t.points.map(p => `<li>${escapeHtml(p)}</li>`).join('')}
                 </ul>
-              </div>`).join('')}
+              </div>
+            `).join('')}
           </div>
-        </main>`;
+        </main>
+      `;
     }
 
     // Initial Render
