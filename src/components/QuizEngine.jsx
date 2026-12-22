@@ -227,6 +227,20 @@ export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper,
               </div>
             ) : (
               <div style={{ marginTop: 18, display: 'flex', flexDirection: 'column', gap: 12 }}>
+                {Array.isArray(q.choicesPreview) && q.choicesPreview.length > 0 && (
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+                    {q.choicesPreview.map((opt, idx) => (
+                      <button
+                        key={idx}
+                        type="button"
+                        className={`quiz-opt-btn ${selectedOpt === idx ? 'is-correct' : ''}`}
+                        onClick={() => setSelectedOpt(idx)}
+                      >
+                        <span>{opt}</span>
+                      </button>
+                    ))}
+                  </div>
+                )}
                 <textarea
                   rows={3}
                   value={guess}
