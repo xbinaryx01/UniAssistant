@@ -7,7 +7,8 @@ import {
   Calendar,
   Terminal,
   Trophy,
-  Image as ImageIcon
+  ExternalLink,
+  Eye
 } from 'lucide-react';
 
 export default function ExamCard({
@@ -19,11 +20,16 @@ export default function ExamCard({
   onViewAnswers
 }) {
   const isPractical = exam.track === 'Practical';
+  const hasVerifiedQuiz = isInteractive || exam.method === 'curated' || exam.method === 'code';
   const qCount = (exam.questions || []).length;
   const codeCount =
     isInteractive || exam.method === 'curated'
       ? (exam.questions || []).filter((q) => q.isCodeQuestion || q.code || q.codeAnswer).length
-      : (exam.codeBlocks || []).length;
+      : exam.method === 'code'
+      ? Math.max((exam.codeBlocks || []).length, 1)
+      : 0;
+
+  const driveViewUrl = exam.driveId ? `https://drive.google.com/file/d/${exam.driveId}/view` : null;
 
   const catBadge =
     exam.category === 'Final'
@@ -60,14 +66,15 @@ export default function ExamCard({
               {exam.date}
             </span>
           )}
-          <span className="card-meta-item">
-            <FileText size={12} />
-            {qCount} {isPractical ? 'Steps' : 'Qs'}
-          </span>
-          {exam.isVisual && (
+          {hasVerifiedQuiz ? (
+            <span className="card-meta-item">
+              <FileText size={12} />
+              {qCount} {isPractical ? 'Steps' : 'Qs'}
+            </span>
+          ) : (
             <span className="card-meta-item" style={{ color: 'var(--indigo)', fontWeight: 600 }}>
-              <ImageIcon size={12} />
-              Image
+              <Eye size={12} />
+              Original Paper ({(exam.ext || 'PDF').toUpperCase()})
             </span>
           )}
         </div>
@@ -83,7 +90,7 @@ export default function ExamCard({
           </div>
         )}
 
-        {score && (
+        {hasVerifiedQuiz && score && (
           <div
             style={{
               marginTop: 12,
@@ -110,32 +117,63 @@ export default function ExamCard({
         )}
       </div>
 
-      {/* Unified Quiz + Answers + Paper actions for ALL subjects */}
+      {/* Curated/Code exams get Quiz + Answers (+ Original Paper if Drive scan exists).
+          Raw OCR exams show ONLY Original Paper reference — zero broken OCR text! */}
       <div className="card-actions">
-        <button
-          type="button"
-          className={`btn btn-sm ${isPractical ? 'btn-teal' : 'btn-primary'}`}
-          onClick={() => onStartQuiz(exam.id)}
-        >
-          <Play size={13} />
-          <span>Quiz</span>
-        </button>
-        <button
-          type="button"
-          className="btn btn-sm btn-soft"
-          onClick={() => onViewAnswers(exam.id)}
-        >
-          <BookOpen size={13} />
-          <span>Answers</span>
-        </button>
-        <button
-          type="button"
-          className="btn btn-sm btn-secondary"
-          onClick={() => onOpenPaper(exam.id, 'recreated')}
-        >
-          <FileText size={13} />
-          <span>Paper</span>
-        </button>
+        {hasVerifiedQuiz ? (
+          <>
+            <button
+              type="button"
+              className={`btn btn-sm ${isPractical ? 'btn-teal' : 'btn-primary'}`}
+              onClick={() => onStartQuiz(exam.id)}
+            >
+              <Play size={13} />
+              <span>Quiz</span>
+            </button>
+            <button
+              type="button"
+              className="btn btn-sm btn-soft"
+              onClick={() => onViewAnswers(exam.id)}
+            >
+              <BookOpen size={13} />
+              <span>Answers</span>
+            </button>
+            {(exam.driveId || exam.imageUrl) && (
+              <button
+                type="button"
+                className="btn btn-sm btn-secondary"
+                onClick={() => onOpenPaper(exam.id)}
+              >
+                <FileText size={13} />
+                <span>Paper</span>
+              </button>
+            )}
+          </>
+        ) : (
+          <>
+            {exam.driveId && (
+              <button
+                type="button"
+                className="btn btn-sm btn-soft"
+                onClick={() => onOpenPaper(exam.id)}
+              >
+                <Eye size={13} />
+                <span>Original Paper</span>
+              </button>
+            )}
+            {driveViewUrl && (
+              <a
+                href={driveViewUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-sm btn-secondary"
+              >
+                <span>Drive</span>
+                <ExternalLink size={12} />
+              </a>
+            )}
+          </>
+        )}
       </div>
     </article>
   );

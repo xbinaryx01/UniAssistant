@@ -162,21 +162,23 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
             }
           });
         }
-        (exam.codeBlocks || []).forEach((cb, idx) => {
-          list.push({
-            id: `${exam.id}-cb-${idx}`,
-            examId: exam.id,
-            examTitle: exam.title,
-            category: exam.category,
-            badge: exam.category,
-            year: exam.year,
-            driveId: exam.driveId,
-            code: cb.code,
-            filename: cb.filename || exam.sourceName,
-            lang: cb.lang || exam.lang || 'Code',
-            context: cb.context || ''
+        if (exam.method === 'code') {
+          (exam.codeBlocks || []).forEach((cb, idx) => {
+            list.push({
+              id: `${exam.id}-cb-${idx}`,
+              examId: exam.id,
+              examTitle: exam.title,
+              category: exam.category,
+              badge: exam.category,
+              year: exam.year,
+              driveId: exam.driveId,
+              code: cb.code,
+              filename: cb.filename || exam.sourceName,
+              lang: cb.lang || exam.lang || 'Code',
+              context: cb.context || ''
+            });
           });
-        });
+        }
       });
     }
     return list;
@@ -260,15 +262,15 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
   if (subView.type === 'paper') {
     const activeExam = exams.find((e) => e.id === subView.id);
     if (activeExam) {
+      const hasVerifiedQuiz = isInteractive || activeExam.method === 'curated' || activeExam.method === 'code';
       return (
         <ExamPaperView
           exam={activeExam}
           subject={subject}
-          isInteractive={isInteractive}
-          initialTab={subView.tab || 'recreated'}
+          hasVerifiedQuiz={hasVerifiedQuiz}
           onBack={() => setSubView({ type: 'home' })}
-          onStartQuiz={() => setSubView({ type: 'quiz', kind: 'exam', id: activeExam.id })}
-          onViewAnswers={() => setSubView({ type: 'answers', kind: 'exam', id: activeExam.id })}
+          onStartQuiz={hasVerifiedQuiz ? () => setSubView({ type: 'quiz', kind: 'exam', id: activeExam.id }) : null}
+          onViewAnswers={hasVerifiedQuiz ? () => setSubView({ type: 'answers', kind: 'exam', id: activeExam.id }) : null}
         />
       );
     }
@@ -288,7 +290,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
           subjectCode={subject.code}
           onComplete={handleSaveQuizScore}
           onBack={() => setSubView({ type: 'home' })}
-          onOpenPaper={subView.kind === 'exam' ? () => setSubView({ type: 'paper', id: item.id, tab: 'recreated' }) : null}
+          onOpenPaper={subView.kind === 'exam' && (item.driveId || item.imageUrl) ? () => setSubView({ type: 'paper', id: item.id }) : null}
           onViewAnswers={subView.kind !== 'marathon' ? () => setSubView({ type: 'answers', kind: subView.kind, id: item.id }) : null}
         />
       );
@@ -307,7 +309,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
           subjectCode={subject.code}
           onBack={() => setSubView({ type: 'home' })}
           onStartQuiz={() => setSubView({ type: 'quiz', kind: subView.kind, id: item.id })}
-          onOpenPaper={subView.kind === 'exam' ? () => setSubView({ type: 'paper', id: item.id, tab: 'recreated' }) : null}
+          onOpenPaper={subView.kind === 'exam' && (item.driveId || item.imageUrl) ? () => setSubView({ type: 'paper', id: item.id }) : null}
         />
       );
     }

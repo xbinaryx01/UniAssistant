@@ -1,49 +1,29 @@
-import React, { useState, useMemo } from 'react';
+import React from 'react';
 import {
   ArrowLeft,
-  Printer,
   Eye,
-  EyeOff,
   Play,
   ExternalLink,
-  Calendar,
   BookOpen,
   FileText
 } from 'lucide-react';
-import CodeBlock from './CodeBlock';
 import ExamImagePreview from './ExamImagePreview';
 
+/**
+ * Reference-only viewer for the original exam paper scan (PDF / Image on Google Drive).
+ * Rewritten/recreated OCR papers have been removed — interactive practice lives in Quiz & Answers.
+ */
 export default function ExamPaperView({
   exam,
   subject,
-  isInteractive,
-  initialTab = 'recreated',
+  hasVerifiedQuiz = false,
   onBack,
   onStartQuiz,
   onViewAnswers
 }) {
-  const [paperTab, setPaperTab] = useState(initialTab);
-  const [showSolutions, setShowSolutions] = useState(false);
-
   const driveViewUrl = exam.driveId ? `https://drive.google.com/file/d/${exam.driveId}/view` : null;
   const drivePreviewUrl = exam.driveId ? `https://drive.google.com/file/d/${exam.driveId}/preview` : null;
-
-  const groupedSections = useMemo(() => {
-    const sections = [];
-    const map = new Map();
-    (exam.questions || []).forEach((q, idx) => {
-      const sec = q.section || 'Exam Questions';
-      if (!map.has(sec)) {
-        map.set(sec, []);
-        sections.push(sec);
-      }
-      map.get(sec).push({ ...q, num: idx + 1 });
-    });
-    return sections.map((name) => ({ name, items: map.get(name) }));
-  }, [exam]);
-
   const dateText = exam.date || exam.year || exam.category || '';
-  const isPractical = exam.track === 'Practical';
 
   return (
     <div>
@@ -57,7 +37,7 @@ export default function ExamPaperView({
             </button>
             <div style={{ minWidth: 0 }}>
               <div style={{ fontSize: 11, color: '#94a3b8', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                {subject.code} &middot; {dateText}
+                {subject.code} &middot; Original Exam Reference {dateText ? `· ${dateText}` : ''}
               </div>
               <div style={{ fontSize: 13.5, fontWeight: 700, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                 {exam.title}
@@ -66,51 +46,14 @@ export default function ExamPaperView({
           </div>
 
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 7 }}>
-            {!isInteractive && drivePreviewUrl && (
-              <div style={{ display: 'inline-flex', gap: 4, background: 'rgba(255,255,255,0.08)', padding: 3, borderRadius: 9 }}>
-                <button
-                  type="button"
-                  className={`btn btn-sm ${paperTab === 'recreated' ? 'btn-emerald' : 'btn-hero-ghost'}`}
-                  style={{ border: 'none', padding: '5px 10px' }}
-                  onClick={() => setPaperTab('recreated')}
-                >
-                  <FileText size={12} />
-                  <span>Recreated Paper</span>
-                </button>
-                <button
-                  type="button"
-                  className={`btn btn-sm ${paperTab === 'original' ? 'btn-emerald' : 'btn-hero-ghost'}`}
-                  style={{ border: 'none', padding: '5px 10px' }}
-                  onClick={() => setPaperTab('original')}
-                >
-                  <Eye size={12} />
-                  <span>Original Scan</span>
-                </button>
-              </div>
-            )}
-
-            <button
-              type="button"
-              className={`btn btn-sm ${showSolutions ? 'btn-emerald' : 'btn-hero-ghost'}`}
-              onClick={() => setShowSolutions((s) => !s)}
-            >
-              {showSolutions ? <EyeOff size={13} /> : <Eye size={13} />}
-              <span>{showSolutions ? 'Hide Key (Exam Mode)' : 'Show Answer Key'}</span>
-            </button>
-
-            <button type="button" className="btn btn-hero-ghost btn-sm" onClick={() => window.print()}>
-              <Printer size={13} />
-              <span>Print / PDF</span>
-            </button>
-
-            {onViewAnswers && (
+            {hasVerifiedQuiz && onViewAnswers && (
               <button type="button" className="btn btn-indigo btn-sm" onClick={onViewAnswers}>
                 <BookOpen size={13} />
                 <span>Answers</span>
               </button>
             )}
 
-            {onStartQuiz && (
+            {hasVerifiedQuiz && onStartQuiz && (
               <button type="button" className="btn btn-emerald btn-sm" onClick={onStartQuiz}>
                 <Play size={13} />
                 <span>Quiz</span>
@@ -119,7 +62,7 @@ export default function ExamPaperView({
 
             {driveViewUrl && (
               <a href={driveViewUrl} target="_blank" rel="noopener noreferrer" className="btn btn-hero-ghost btn-sm">
-                <span>Drive</span>
+                <span>Open Fullscreen</span>
                 <ExternalLink size={12} />
               </a>
             )}
@@ -127,8 +70,8 @@ export default function ExamPaperView({
         </div>
       </div>
 
-      <div className="container">
-        {!isInteractive && paperTab === 'original' && drivePreviewUrl ? (
+      <div className="container" style={{ paddingTop: 20, paddingBottom: 40 }}>
+        {drivePreviewUrl ? (
           <div className="drive-iframe-box">
             <div
               style={{
@@ -141,139 +84,37 @@ export default function ExamPaperView({
                 fontSize: 12.5
               }}
             >
-              <strong>Original Scan ({(exam.ext || 'FILE').toUpperCase()})</strong>
+              <strong style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                <Eye size={14} color="var(--accent)" />
+                <span>Original Exam Paper ({(exam.ext || 'PDF').toUpperCase()} — Reference Only)</span>
+              </strong>
               <a
                 href={driveViewUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                style={{ color: 'var(--indigo)', fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: 5 }}
+                style={{ color: 'var(--indigo)', fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: 5, whiteSpace: 'nowrap' }}
               >
-                <span>Open Fullscreen Scan</span>
+                <span>Open on Drive</span>
                 <ExternalLink size={13} />
               </a>
             </div>
             <iframe src={drivePreviewUrl} title={exam.title} className="drive-iframe" allow="autoplay" />
           </div>
+        ) : exam.imageUrl ? (
+          <ExamImagePreview
+            imageUrl={exam.imageUrl}
+            previewUrl={exam.previewUrl}
+            driveId={exam.driveId}
+            title={`Original Exam Paper — ${exam.title}`}
+          />
         ) : (
-          <article className="exam-sheet">
-            {/* Clean Compact Header — Date & Subject Only */}
-            <header className="exam-meta-strip">
-              <div>
-                <h1 className="exam-meta-subject">{subject.name}</h1>
-                <div className="exam-meta-date-row">
-                  <span className="card-meta-item">
-                    <Calendar size={13} color="var(--accent)" />
-                    <span>Date: {dateText}</span>
-                  </span>
-                  <span>&bull;</span>
-                  <span>{exam.title}</span>
-                </div>
-              </div>
-              <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
-                <span className={`badge ${isPractical ? 'badge-teal' : 'badge-indigo'}`}>
-                  {isPractical ? 'Practical Labs' : 'Theoretical'}
-                </span>
-                <span className="badge badge-emerald">{exam.badge || exam.category || 'Exam'}</span>
-              </div>
-            </header>
-
-            {/* Show main exam diagram/image right at the top when it's a visual exam */}
-            {!isInteractive && exam.isVisual && (exam.imageUrl || exam.previewUrl) && (
-              <div style={{ marginBottom: 22 }}>
-                <ExamImagePreview
-                  imageUrl={exam.imageUrl}
-                  previewUrl={exam.previewUrl}
-                  driveId={exam.driveId}
-                  title={`Diagram / Exam Image Preview — ${exam.title}`}
-                />
-              </div>
-            )}
-
-            {/* Structured Questions List */}
-            {groupedSections.map((sec) => (
-              <section key={sec.name} className="exam-q-section">
-                <h2 className="exam-q-heading">
-                  <span>{sec.name}</span>
-                  <span style={{ fontSize: 12, color: 'var(--ink-muted)', fontWeight: 600 }}>
-                    {sec.items.length} {sec.items.length === 1 ? 'Q' : 'Qs'}
-                  </span>
-                </h2>
-
-                {sec.items.map((it, qIdx) => (
-                  <div key={it.num} className="exam-q-item">
-                    <div className="exam-q-prompt">
-                      <strong style={{ marginInlineEnd: 6 }}>{qIdx + 1}.</strong>
-                      {it.q}
-                    </div>
-
-                    {it.code && (
-                      <CodeBlock
-                        code={it.code}
-                        filename={it.filename || `${subject.code}_Q${qIdx + 1}`}
-                        lang={it.lang || (subject.code === 'IOP302' ? 'Java' : 'Code')}
-                      />
-                    )}
-
-                    {/* Show inline image if question specifically references one (and not already duplicated above) */}
-                    {!exam.isVisual && it.imageUrl && (
-                      <ExamImagePreview
-                        imageUrl={it.imageUrl}
-                        previewUrl={it.previewUrl}
-                        driveId={exam.driveId}
-                        title={`Diagram / Exam Image Preview — Q${qIdx + 1}`}
-                      />
-                    )}
-
-                    {it.type === 'mcq' ? (
-                      <>
-                        <div className="exam-options-grid">
-                          {(it.options || []).map((opt, oi) => (
-                            <div
-                              key={oi}
-                              className={`exam-opt ${showSolutions && oi === it.ansIdx ? 'correct' : ''}`}
-                            >
-                              {opt}
-                            </div>
-                          ))}
-                        </div>
-                        {showSolutions && it.exp && (
-                          <div className="exam-answer-box">
-                            <strong>Explanation:</strong> {it.exp}
-                          </div>
-                        )}
-                      </>
-                    ) : showSolutions ? (
-                      <div className="exam-answer-box">
-                        <div style={{ fontSize: 11, fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--accent)', marginBottom: 6 }}>
-                          {it.code ? 'Verified Console Output:' : it.codeAnswer ? 'Verified Code Solution:' : 'Model Answer:'}
-                        </div>
-                        {it.codeAnswer ? (
-                          <CodeBlock
-                            code={it.answer}
-                            filename={it.filename || 'Solution.java'}
-                            lang={subject.code === 'IOP302' ? 'Java' : 'Code'}
-                          />
-                        ) : (
-                          <pre style={{ margin: 0, fontFamily: 'var(--font-mono)', fontSize: 12.5, whiteSpace: 'pre-wrap', wordBreak: 'break-word' }}>
-                            {it.answer}
-                          </pre>
-                        )}
-                        {it.exp && (
-                          <div style={{ marginTop: 8, fontSize: 12.5, color: 'var(--ink-secondary)' }}>
-                            {it.exp}
-                          </div>
-                        )}
-                      </div>
-                    ) : (
-                      <div className="exam-answer-lines">
-                        <div className="exam-blank-line" />
-                      </div>
-                    )}
-                  </div>
-                ))}
-              </section>
-            ))}
-          </article>
+          <div className="empty-state">
+            <FileText size={32} style={{ margin: '0 auto 10px', opacity: 0.4 }} />
+            <div style={{ fontWeight: 700, marginBottom: 6 }}>No external scan attached</div>
+            <div style={{ fontSize: 13 }}>
+              Use <strong>Quiz</strong> or <strong>Answers</strong> to study all questions directly.
+            </div>
+          </div>
         )}
       </div>
     </div>

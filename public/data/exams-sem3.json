@@ -4,13 +4,13 @@
       "id": "cal301-90d897f4",
       "driveId": "1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3",
       "year": "2025–2026",
-      "title": "2025-2026 — First Attempt",
+      "title": "2025–2026 Final Exam — 1st Attempt",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Math",
       "sourceName": "2025-2026.jpg",
       "sourcePath": "- Dr.Haval (2025-2026 Collection)  / Asila / Final / First Attempt  / 2025-2026.jpg",
@@ -18,52 +18,79 @@
       "questions": [
         {
           "type": "open",
-          "section": "",
-          "q": "ES ED) / or rstlneg hMler\nas Gites, / fn ae BB ;\na ; c\nee wome Ismail Khelil Lehn, 6 re: A ee a\nTERR ee 6 ———a—\nfa Technical Coflege of Computer ‘Academie yenr: 2025 — 2026 PO Fs on —_—\nioarepel eget oll Semester: Final Exam (AMompE iia) 108\nny Each question has only 5 marks. = an “aluay\nal. eal\n“oy 1- Use the transformation u = 3x + 2y, v = x + 4y to evaluate yy\nJ [@x? + 14xy + 8y?)dx dy over R, where R bounded by x —axis,\n: Z 2\nPal the y —axis and the linex +y = 1. ong\n= 2- Which of the following series converge, and diverge? Give reasons for oS\nyour answers? y st",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2025-2026.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3&sz=w1200",
+          "section": "Q1) Change of Variables — Double Integral (5 marks)",
+          "q": "Use the transformation u = 3x + 2y, v = x + 4y to evaluate ∬_R (3x² + 14xy + 8y²) dx dy, where R is bounded by the x-axis, the y-axis, and the line x + y = 1.",
+          "answer": "Notice 3x² + 14xy + 8y² = (3x + 2y)(x + 4y) = u·v.\nJacobian: ∂(u,v)/∂(x,y) = 3(4) − 2(1) = 10 → dx dy = (1/10) du dv.\nMapping vertices of R: (0,0)→(0,0), (1,0)→(3,1), (0,1)→(2,4).\nEvaluating (1/10) ∬ u·v du dv (or directly over triangle 0 ≤ x ≤ 1, 0 ≤ y ≤ 1−x):\n∬_R (3x² + 14xy + 8y²) dx dy = 3(1/12) + 14(1/24) + 8(1/12) = 3/12 + 7/12 + 8/12 = 18/12 = 3/2 = 1.5.",
+          "exp": "Direct check: ∫₀¹∫₀^(1−x) (3x² + 14xy + 8y²) dy dx = 3/2.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "is a) 7+ im2Gopaap in 2 = L\n) Dea sin2 5)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2025-2026.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3&sz=w1200",
+          "section": "Q2) Series Convergence (5 marks)",
+          "q": "Determine whether each series converges or diverges and justify:\na) 7 + Σ_{n=2}^∞ [ n / ((n − 1)(n + 1)) ]\nb) Σ_{n=1}^∞ sin(1/n)",
+          "answer": "a) Diverges. For large n, n / (n² − 1) ~ 1/n. By the Limit Comparison Test with the harmonic series Σ(1/n) (limit = 1 > 0), the series diverges.\n\nb) Diverges. Since lim_{n→∞} sin(1/n) / (1/n) = 1 > 0, by the Limit Comparison Test with the divergent harmonic series Σ(1/n), Σ sin(1/n) diverges.",
+          "exp": "Both diverge by Limit Comparison with the harmonic series Σ 1/n.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3/preview"
         },
         {
           "type": "open",
-          "section": "Q3",
-          "q": "Find and sketch the domain for the function f(x, y) = cos~1(y — x?).",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2025-2026.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3&sz=w1200",
+          "section": "Q3) Domain of Two-Variable Function (5 marks)",
+          "q": "Find and sketch the domain of f(x, y) = cos⁻¹(y − x²).",
+          "answer": "Since arccos(t) requires −1 ≤ t ≤ 1:\n−1 ≤ y − x² ≤ 1  ⇔  x² − 1 ≤ y ≤ x² + 1.\n\nSketch: The shaded band between the two upward-opening parabolas y = x² − 1 (bottom boundary) and y = x² + 1 (top boundary), including both curves.",
+          "exp": "Closed region between two shifted copies of y = x².",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3/preview"
         },
         {
           "type": "open",
-          "section": "Q4",
-          "q": "Find the derivative of f (x,y,z) = x* — xy? — z at p(1,1,0) in the\ndirection v = 2i — 3j + 6k. fal\n“A 5- Find the volume of the region that lies inside the sphere x2 + yet\ne z” = 2 and outside the cylinder, Bey? = 1.\nPip a :",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2025-2026.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3&sz=w1200",
+          "section": "Q4) Directional Derivative (5 marks)",
+          "q": "Find the directional derivative of f(x, y, z) = x³ − xy² − z at P(1, 1, 0) in the direction v = 2i − 3j + 6k.",
+          "answer": "∇f = ⟨3x² − y², −2xy, −1⟩.\nAt P(1, 1, 0): ∇f(1, 1, 0) = ⟨2, −2, −1⟩.\nUnit vector u = v / ||v|| = ⟨2, −3, 6⟩ / √(4 + 9 + 36) = ⟨2/7, −3/7, 6/7⟩.\nD_u f(1, 1, 0) = ∇f · u = (4 + 6 − 6) / 7 = 4/7.",
+          "exp": "Always normalize v to a unit vector u before taking the dot product.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "as argument of the complex number 4 — 4i.\nexpressing your answers in the\nme al of the series Sie (Sy\nisa Berles Dito (=>) .\n: Bai",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2025-2026.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3&sz=w1200",
+          "section": "Q5) Volume in Cylindrical Coordinates (5 marks)",
+          "q": "Find the volume of the region inside the sphere x² + y² + z² = 2 and outside the cylinder x² + y² = 1.",
+          "answer": "In cylindrical coordinates (r, θ, z): 1 ≤ r ≤ √2, 0 ≤ θ ≤ 2π, −√(2 − r²) ≤ z ≤ √(2 − r²).\nV = ∫₀^(2π) ∫₁^(√2) 2√(2 − r²) · r dr dθ\nLet w = 2 − r², dw = −2r dr → V = 2π ∫₀¹ √w dw = 2π [ (2/3) w^(3/2) ]₀¹ = 4π/3.",
+          "exp": "Clean substitution w = 2 − r².",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q6) Reversing Order of Integration (5 marks)",
+          "q": "Sketch the region and evaluate ∫₀^π ∫_x^π (sin y / y) dy dx.",
+          "answer": "Region: 0 ≤ x ≤ π, x ≤ y ≤ π (upper triangle above y = x).\nReverse order: 0 ≤ y ≤ π, 0 ≤ x ≤ y:\n∫₀^π ∫₀^y (sin y / y) dx dy = ∫₀^π (sin y / y) · y dy = ∫₀^π sin y dy = [−cos y]₀^π = 1 − (−1) = 2.",
+          "exp": "Switching integration order cancels the 1/y factor.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q7) Complex Roots (5 marks)",
+          "q": "Find the modulus and argument of 4 − 4i, then solve z⁵ = 4 − 4i in exponential form.",
+          "answer": "• Modulus: r = √(4² + (−4)²) = 4√2 = 2^(5/2).\n• Principal argument: θ = −π/4 (or 7π/4).\n• Roots of z⁵ = 2^(5/2) e^(i(−π/4 + 2kπ)) for k = 0, 1, 2, 3, 4:\n  z_k = √2 · e^(i(−π/20 + 2kπ/5)),  k = 0, 1, 2, 3, 4.",
+          "exp": "Notice (2^(5/2))^(1/5) = √2!",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q8) Radius & Interval of Convergence (5 marks)",
+          "q": "Find the radius and interval of convergence of Σ_{k=0}^∞ ((2x + 3) / 5)^k.",
+          "answer": "Geometric series with ratio r = (2x + 3) / 5. Converges iff |r| < 1:\n|(2x + 3) / 5| < 1  ⇔  −5 < 2x + 3 < 5  ⇔  −8 < 2x < 2  ⇔  −4 < x < 1.\n• Interval of convergence: (−4, 1) (diverges at both endpoints since |r| = 1).\n• Radius of convergence: R = (1 − (−4)) / 2 = 5/2 = 2.5.",
+          "exp": "Centered at x = −3/2 with radius 5/2.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2025–2026",
+      "date": "2025",
       "imageUrl": "https://drive.google.com/thumbnail?id=1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/1y_2HURNy4Ddy7WzI9g4xkJaQSpsQw8k3/preview",
       "isVisual": true
@@ -785,6 +812,100 @@
     }
   ],
   "DNM303": [
+    {
+      "id": "dnm303-final-2026-1st",
+      "title": "2026–2027 Final Exam — First Attempt",
+      "category": "Final",
+      "type": "final",
+      "badge": "Final",
+      "track": "Theoretical",
+      "year": "2026–2027",
+      "date": "21/12/2026",
+      "method": "curated",
+      "imageUrl": "./exams/dnm303-final-2026-1st.jpg",
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q1) True or False — Correct False Statements (4 Marks)",
+          "q": "1. A system that lets students submit exam answers has a functional requirement.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — submitting exam answers describes a specific behavior/feature the system must perform (a functional requirement).",
+          "imageUrl": null
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) True or False — Correct False Statements (4 Marks)",
+          "q": "2. \"The system must support 2,000 simultaneous students\" is a functional requirement.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — it is a NON-FUNCTIONAL requirement (specifically a performance / scalability / concurrency requirement).",
+          "imageUrl": null
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) True or False — Correct False Statements (4 Marks)",
+          "q": "3. \"The system should be fast\" is sufficiently precise to verify by testing.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — \"fast\" is vague and untestable. Correction: specify a measurable metric, e.g., \"The system must respond to 95% of requests within 2 seconds.\"",
+          "imageUrl": null
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) True or False — Correct False Statements (4 Marks)",
+          "q": "4. Separating business rules from screen code can improve maintainability.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — separation of concerns (e.g., MVC / layered architecture) allows UI changes without breaking business logic and vice versa.",
+          "imageUrl": null
+        },
+        {
+          "type": "open",
+          "section": "Q2) UML System Modeling (4 Marks)",
+          "q": "A hospital system lets patients book or cancel appointments, while receptionists manage doctors' schedules. Each appointment belongs to one patient and one doctor.\nDraw a Use Case Diagram (actors & use cases) and a Class Diagram (Patient, Doctor, Appointment with 1 attribute each and multiplicities).",
+          "answer": "Use Case Diagram:\n• Actor: Patient → Use Cases: Book Appointment, Cancel Appointment\n• Actor: Receptionist → Use Case: Manage Doctors' Schedules\n\nClass Diagram & Multiplicities:\n• Patient (patientId: int)  1 ──────── 0..*  Appointment (appointmentDate: DateTime)\n• Doctor (doctorId: int)   1 ──────── 0..*  Appointment (appointmentDate: DateTime)\n\nExplanation: Each Appointment belongs to exactly 1 Patient and 1 Doctor; a Patient or Doctor can have 0 or many (0..*) Appointments.",
+          "exp": "Clear UML actors, use cases, attributes, and 1-to-many multiplicities.",
+          "imageUrl": null
+        },
+        {
+          "type": "open",
+          "section": "Q3) Software Design Quality (4 Marks)",
+          "q": "An online store uses one large component for authentication, products, payments, orders, and reports. Changes are becoming difficult.\nIdentify two weaknesses, propose four focused components with responsibilities, and explain how this improves maintainability.",
+          "answer": "Two Weaknesses:\n1. Low cohesion (God Component / violates Single Responsibility Principle): unrelated features are mixed in one module.\n2. High coupling & fragile changes: modifying one feature (e.g., payments) risks breaking others (e.g., auth or reports), making testing and teamwork slow.\n\nFour Focused Components:\n1. AuthService — handles user login, registration, roles, and sessions/tokens.\n2. ProductCatalogService — manages product listings, pricing, categories, and inventory.\n3. OrderAndPaymentService (or OrderService + PaymentService) — creates orders, tracks order status, and processes payments.\n4. ReportingService — generates sales summaries and analytics reports.\n\nMaintainability Improvement:\nEach component has high cohesion and loose coupling, so bugs are isolated, unit testing is simpler, teams can work in parallel, and changing one component does not break the rest.",
+          "exp": "Apply Single Responsibility Principle, high cohesion, and low coupling.",
+          "imageUrl": null
+        },
+        {
+          "type": "open",
+          "section": "Q4) Software Architecture (4 Marks)",
+          "q": "A small team is developing an inventory system with a web application, backend, and database. Moderate growth is expected.\nDraw a three-tier architecture diagram. Choose monolithic or microservices architecture and justify with two reasons.",
+          "answer": "Three-Tier Architecture Diagram:\n[ Presentation Tier: Web Application (Browser / React UI) ]\n          ↕  HTTP / REST API\n[ Application / Logic Tier: Backend Server (Business Rules & API) ]\n          ↕  SQL / ORM\n[ Data Tier: Relational Database (Inventory Tables) ]\n\nArchitecture Choice: Monolithic Architecture (modular monolith).\nTwo Reasons:\n1. Small team & faster delivery: simpler to build, test, debug, and deploy as a single unit without DevOps/distributed-systems overhead.\n2. Moderate expected growth: does not require independent microservice scaling yet; a well-structured monolith handles moderate traffic easily and can be split later if needed.",
+          "exp": "Three-tier separates UI, business logic, and data storage; monolith fits small teams with moderate scale.",
+          "imageUrl": null
+        },
+        {
+          "type": "open",
+          "section": "Q5) Database & API Design (4 Marks)",
+          "q": "Customers place orders containing multiple products. Each order records the quantity of each purchased product.\nDraw an ER Diagram using Customer, Order, Product, and OrderItem (PKs, FKs, relationships only). Give REST methods and endpoints for listing products and creating an order.",
+          "answer": "ER Diagram (PKs, FKs & Relationships):\n• Customer (PK: customer_id)  1 ──< N  Order (PK: order_id, FK: customer_id)\n• Order (PK: order_id)        1 ──< N  OrderItem (PK: order_item_id [or composite (order_id, product_id)], FK: order_id, FK: product_id, quantity)\n• Product (PK: product_id)    1 ──< N  OrderItem\n\nREST API Endpoints:\n• List all products:  GET /api/products\n• Create a new order: POST /api/orders  (JSON body with customer_id and items: [{product_id, quantity}])",
+          "exp": "`OrderItem` resolves the many-to-many relationship between `Order` and `Product` and stores `quantity`.",
+          "imageUrl": null
+        }
+      ]
+    },
     {
       "id": "dnm303-9fdecdb5",
       "driveId": "1WOuayV8tGzVqyj1O6OdNaEFV7fZQ7mYg",
