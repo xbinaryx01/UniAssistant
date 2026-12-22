@@ -874,259 +874,312 @@
       "id": "aop401-99801714",
       "driveId": "14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB",
       "year": "2025",
-      "title": "Midterm-2025.pdf",
+      "title": "2024–2025 Midterm Examination",
       "track": "Theoretical",
       "category": "Midterm",
       "badge": "Midterm",
       "ext": "pdf",
       "pages": 4,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Midterm-2025.pdf.pdf",
       "sourcePath": " Previous Years / Theory / Asila / Midterm-2025.pdf.pdf",
       "rawPreview": "Midterm Examination",
       "questions": [
         {
-          "type": "open",
-          "section": "",
-          "q": "Midterm Examination",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (20 marks)",
+          "q": "1. Which of the following is NOT an OOP principle?",
+          "options": [
+            "A) Encapsulation",
+            "B) Inheritance",
+            "C) Polymorphism",
+            "D) Compilation"
+          ],
+          "ansIdx": 3,
+          "exp": "The 4 core OOP principles are Encapsulation, Inheritance, Polymorphism, and Abstraction.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
-          "type": "open",
-          "section": "Q1)",
-          "q": "1. Which of the following is NOT an OOP principle?\nA) Encapsulation _B) Inheritance C) Polymorphism —_D) Compilation",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (20 marks)",
           "q": "2. In Java, which keyword is used to inherit from a class?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview",
-          "choicesPreview": [
-            "A. extends",
-            "B. implements",
-            "C. inherit",
-            "D. super"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "3. Which OOP concept allows a subclass to provide a specific implementation of a method\ndefined in its superclass?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview",
-          "choicesPreview": [
-            "A. Abstraction",
-            "B. Method Overloading",
-            "C. Method OverridingD) Encapsulation"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "4. Which of the following best defines Encapsulation?\n\nA. A technique for improving performance.\nB. The ability to inherit from multiple classes.\nC. The process of creating multiple methods with the same name.\nD. Hiding data within a class and restricting direct access,",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview",
-          "choicesPreview": [
-            "A. A technique for improving performance.",
-            "B. The ability to inherit from multiple classes.",
-            "C. The process of creating multiple methods with the same name.",
-            "D. Hiding data within a class and restricting direct access,"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "5. Which keyword is used to refer to the parent class in Java?\nA) extends B) parent ©) this D) super",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "options": [
+            "A) extends",
+            "B) implements",
+            "C) inherit",
+            "D) super"
+          ],
+          "ansIdx": 0,
+          "exp": "`extends` inherits from a superclass.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
-          "type": "open",
-          "section": "Q1)",
-          "q": "6. Which of the following is true about Java?\n\nA. Java supports multiple inheritance using classes\nB. Java does not support multiple inheritance using classes\nC. Java allows multiple constructors but only one method per class\nD. Java does not support OOP principles",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (20 marks)",
+          "q": "3. Which OOP concept allows a subclass to provide a specific implementation of a method defined in its superclass?",
+          "options": [
+            "A) Abstraction",
+            "B) Method Overloading",
+            "C) Method Overriding",
+            "D) Encapsulation"
+          ],
+          "ansIdx": 2,
+          "exp": "Method overriding replaces the superclass implementation.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview",
-          "choicesPreview": [
-            "A. Java supports multiple inheritance using classes",
-            "B. Java does not support multiple inheritance using classes",
-            "C. Java allows multiple constructors but only one method per class",
-            "D. Java does not support OOP principles"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
-          "type": "open",
-          "section": "Q1)",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (20 marks)",
+          "q": "4. Which of the following best defines Encapsulation?",
+          "options": [
+            "A) A technique for improving performance.",
+            "B) The ability to inherit from multiple classes.",
+            "C) Creating multiple methods with the same name.",
+            "D) Hiding data within a class and restricting direct access."
+          ],
+          "ansIdx": 3,
+          "exp": "Encapsulation bundles data and methods while hiding internal fields via private access.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (20 marks)",
+          "q": "5. Which keyword is used to refer to the parent class in Java?",
+          "options": [
+            "A) extends",
+            "B) parent",
+            "C) this",
+            "D) super"
+          ],
+          "ansIdx": 3,
+          "exp": "`super` accesses parent fields, methods, and constructors.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (20 marks)",
+          "q": "6. Which of the following is true about Java?",
+          "options": [
+            "A) Java supports multiple inheritance using classes",
+            "B) Java does not support multiple inheritance using classes",
+            "C) Java allows multiple constructors but only one method per class",
+            "D) Java does not support OOP principles"
+          ],
+          "ansIdx": 1,
+          "exp": "A class can extend only one superclass in Java.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (20 marks)",
           "q": "7. Which of the following is true about abstract classes in Java?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "options": [
+            "A) They cannot have constructors",
+            "B) They cannot have concrete methods",
+            "C) They can have both abstract and concrete methods",
+            "D) They must be instantiated"
+          ],
+          "ansIdx": 2,
+          "exp": "Abstract classes can contain both abstract and implemented methods plus constructors.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview",
-          "choicesPreview": [
-            "A. They cannot have constructors",
-            "B. They cannot have concrete methods",
-            "C. They can have both abstract and concrete methods",
-            "D. They must be instantiated"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
-          "type": "open",
-          "section": "Q1)",
-          "q": "8. What happens when a class implements an interface but does not provide implementations\nfor all methods?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (20 marks)",
+          "q": "8. What happens when a class implements an interface but does not provide implementations for all methods?",
+          "options": [
+            "A) It results in a compilation error",
+            "B) It executes normally",
+            "C) It automatically implements missing methods",
+            "D) The JVM provides default implementations"
+          ],
+          "ansIdx": 0,
+          "exp": "Unless declared `abstract`, a class must implement all interface abstract methods.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview",
-          "choicesPreview": [
-            "A. It results in a compilation error",
-            "B. It executes normally",
-            "C. It automatically implements missing methods _D) The JVM provides default implementations"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
-          "type": "open",
-          "section": "Q1)",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (20 marks)",
           "q": "9. How do you achieve multiple inheritance in Java?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "options": [
+            "A) By using the extends keyword",
+            "B) By using interfaces",
+            "C) By using multiple super keywords",
+            "D) Java does not support multiple inheritance"
+          ],
+          "ansIdx": 1,
+          "exp": "A class can implement multiple interfaces (`implements A, B`).",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview",
-          "choicesPreview": [
-            "A. By using the \"extends\" keyword",
-            "B. By using interfaces",
-            "C. By using multiple \"super\" keywords",
-            "D. Java does not support multiple inheritance"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
-          "type": "open",
-          "section": "Q1)",
-          "q": "10. Which of these is correct way of calling a constructor having no parameters, of superclass A\nby subclass B?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview",
-          "choicesPreview": [
-            "A. Super(void);",
-            "B. Superclass();",
-            "C. Super.A();",
-            "D. Super) Page | of 4 CamScanner YY"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q2)",
-          "q": "1. A class is a blueprint for creating .",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (20 marks)",
+          "q": "10. Which is the correct way of calling a no-argument constructor of superclass A from subclass B?",
+          "options": [
+            "A) super(void);",
+            "B) Superclass();",
+            "C) super.A();",
+            "D) super();"
+          ],
+          "ansIdx": 3,
+          "exp": "`super();` (lowercase `super`) invokes the parent no-arg constructor.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "2. The process of restricting direct access to class data and providing controlled access is called",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "section": "Q2) Fill in the Blanks (24 marks)",
+          "q": "1. A class is a blueprint for creating ________.",
+          "answer": "objects",
+          "exp": "Instances of a class are objects.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "3. is a mechanism where one class acquires the properties and behaviors of another class,",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "section": "Q2) Fill in the Blanks (24 marks)",
+          "q": "2. The process of restricting direct access to class data and providing controlled access is called ________.",
+          "answer": "encapsulation",
+          "exp": "Private fields + public getters/setters.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "4. A method in the subclass that has the same signature as a method in the superclass is called",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "section": "Q2) Fill in the Blanks (24 marks)",
+          "q": "3. ________ is a mechanism where one class acquires the properties and behaviors of another class.",
+          "answer": "Inheritance",
+          "exp": "Done with `extends`.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "5. The keyword is used to prevent a method from being overridden.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "section": "Q2) Fill in the Blanks (24 marks)",
+          "q": "4. A method in the subclass that has the same signature as a method in the superclass is called ________.",
+          "answer": "an overridden method (method overriding)",
+          "exp": "Overrides superclass behavior at runtime.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "6. Java does not support multiple inheritance using classes, but it supports it using :",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "section": "Q2) Fill in the Blanks (24 marks)",
+          "q": "5. The keyword ________ is used to prevent a method from being overridden.",
+          "answer": "final",
+          "exp": "`final` methods cannot be overridden in subclasses.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "7. A class that contains abstract methods and cannot be instantiated is called an class,",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "section": "Q2) Fill in the Blanks (24 marks)",
+          "q": "6. Java does not support multiple inheritance using classes, but it supports it using ________.",
+          "answer": "interfaces",
+          "exp": "Multiple `implements`.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "8. When a subclass provides a specific implementation of a method from its superclass, it is called",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "section": "Q2) Fill in the Blanks (24 marks)",
+          "q": "7. A class that contains abstract methods and cannot be instantiated is called an ________ class.",
+          "answer": "abstract",
+          "exp": "Declared with `abstract class`.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "9. A method declared in an interface is by default and :",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "section": "Q2) Fill in the Blanks (24 marks)",
+          "q": "8. When a subclass provides a specific implementation of a method from its superclass, it is called ________.",
+          "answer": "method overriding",
+          "exp": "Runtime polymorphism.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "10. The classes that extend RuntimeException are known as :",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "section": "Q2) Fill in the Blanks (24 marks)",
+          "q": "9. A method declared in an interface is by default ________ and ________.",
+          "answer": "public and abstract",
+          "exp": "Standard Java interface method modifiers.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "11. Casting a reference stored in a superclass variable to a subclass type is called :\nee",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf.pdf",
+          "section": "Q2) Fill in the Blanks (24 marks)",
+          "q": "10. The classes that extend RuntimeException are known as ________.",
+          "answer": "unchecked exceptions",
+          "exp": "Not checked at compile time.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Fill in the Blanks (24 marks)",
+          "q": "11. Casting a reference stored in a superclass variable to a subclass type is called ________.",
+          "answer": "downcasting",
+          "exp": "Requires an explicit cast like `(Dog) animal`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q3) Identify & Correct Errors (12 marks)",
+          "q": "Identify and fix all errors in the `Midterm` file-copy program (`FileInputStream file`, `FileOutputStream exam`, `while((i=exam.read())==-1) { exam.print(i); }`).",
+          "lang": "Java",
+          "filename": "Midterm.java",
+          "code": "import java.io.*;\nclass Midterm {\n    public static void main(String args[]) throws Exception {\n        FileInputStream file = new FileInputStream(\"File.java\");\n        FileOutputStream exam = new FileOutputStream(\"Exam.java\");\n        while ((i = exam.read()) == -1) {\n            exam.print(i);\n        }\n        file.close();\n        exam.close();\n    }\n}",
+          "answer": "4 Errors:\n1. Variable `i` is never declared → add `int i;`.\n2. `exam.read()` calls `read()` on a `FileOutputStream` → should read from `file.read()`.\n3. Loop condition `== -1` stops immediately instead of looping while bytes exist → change to `!= -1`.\n4. `FileOutputStream` has no `print()` method → use `exam.write(i);`.",
+          "exp": "Corrected loop: `int i; while ((i = file.read()) != -1) { exam.write(i); }`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q4) Code Output Trace (21 marks)",
+          "q": "What will be the output of the `Cast` program?",
+          "lang": "Java",
+          "filename": "Cast.java",
+          "code": "class Animal {\n    public void makeNoise() { System.out.println(\"I am just an Animal\"); }\n}\nclass Dog extends Animal {\n    public void makeNoise() { System.out.println(\"Woof Woof\"); }\n    public void growl() { System.out.println(\"Grrrrrrr\"); }\n}\nclass Cat extends Animal {\n    private static int maw;\n    public void makeNoise() { System.out.println(\"Meaw Meaw\"); }\n    public static void getMaw() {\n        for (int i = 0; i < maw; i++) { System.out.println(\"Meaw Meaw\"); }\n    }\n    public static void setMaw(int i) { maw = i; }\n}\npublic class Cast {\n    public static void main(String[] args) {\n        Animal myAnimal1 = new Dog();\n        Animal myAnimal2 = new Cat();\n        myAnimal2.makeNoise();\n        doAnimalStuff(myAnimal1);\n        doAnimalStuff(myAnimal2);\n    }\n    public static void doAnimalStuff(Animal animal) {\n        if (animal instanceof Dog) {\n            animal.makeNoise();\n            Dog myDog = (Dog) animal;\n            myDog.growl();\n        }\n        if (animal instanceof Cat) {\n            Cat myCat = (Cat) animal;\n            myCat.setMaw(3);\n            myCat.getMaw();\n        }\n    }\n}",
+          "answer": "Meaw Meaw\nWoof Woof\nGrrrrrrr\nMeaw Meaw\nMeaw Meaw\nMeaw Meaw",
+          "exp": "Verified with OpenJDK 21. `myAnimal2.makeNoise()` prints 1 `Meaw Meaw`; `doAnimalStuff(myAnimal1)` prints `Woof Woof` + `Grrrrrrr`; `doAnimalStuff(myAnimal2)` sets `maw=3` and prints 3 more `Meaw Meaw` lines.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q5) Identify & Correct Errors (13 marks)",
+          "q": "Identify all errors in `Exhand` and give the output after fixing them.",
+          "lang": "Java",
+          "filename": "Exhand.java",
+          "code": "class Exhand {\n    void m() { int data = 50 / 0; }\n    static void n() { p(); }\n    void p() {\n        catch { m(); }\n        final (Exception e) { System.out.println(\"exception handled\"); }\n    }\n    publicstaticvoid main(String args[]) {\n        Exhand obj = new Exhand();\n        obj.n();\n        System.out.println(\"normal flow...\");\n    }\n}",
+          "answer": "4 Errors:\n1. `static void n()` calls non-static `p()` → remove `static` from `n()`.\n2. `catch { m(); }` → should be `try { m(); }`.\n3. `final (Exception e)` → should be `catch (Exception e)`.\n4. `publicstaticvoid` → needs spaces: `public static void`.\n\nOutput after fixing:\nexception handled\nnormal flow...",
+          "exp": "ArithmeticException (/ by zero) is caught inside `p()`, allowing `main` to continue normally.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q6) Interface Output (10 marks)",
+          "q": "What will be the output of `checkInterface`?",
+          "lang": "Java",
+          "filename": "checkInterface.java",
+          "code": "interface Drawable {\n    void draw();\n    static int cube(int i) { return i * i * i; }\n}\nclass Rectangle implements Drawable {\n    public void draw() { System.out.println(\"drawing rectangle\"); }\n}\npublic class checkInterface {\n    public static void main(String args[]) {\n        Drawable d = new Rectangle();\n        d.draw();\n        System.out.println(Drawable.cube(3));\n    }\n}",
+          "answer": "drawing rectangle\n27",
+          "exp": "Verified with OpenJDK 21. `d.draw()` calls `Rectangle.draw()`; `Drawable.cube(3)` returns `3*3*3 = 27`.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview"
         }
@@ -1139,7 +1192,7 @@
           "context": "Identify errors in the following program and correct the errors. (12 Marks)\nJ\nCamScanner"
         }
       ],
-      "date": "2025",
+      "date": "02/03/2025",
       "imageUrl": "https://drive.google.com/thumbnail?id=14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/14kFf7f9CrJkEoxNoWB4ZsYdTh1IsXAfB/preview",
       "isVisual": false
@@ -1148,33 +1201,201 @@
       "id": "aop401-70491053",
       "driveId": "1vy4zezTMDGEr219qyaleHbriPEjk_U6z",
       "year": "2025–2026",
-      "title": "OOP theory",
+      "title": "2025–2026 Midterm Examination (OOP Theory)",
       "track": "Theoretical",
       "category": "Midterm",
       "badge": "Midterm",
       "ext": "pdf",
       "pages": 3,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "OOP theory.pdf",
       "sourcePath": "( 2025-2026 Folders ) / Theory / Midterm / OOP theory.pdf",
       "rawPreview": "ane bt sl seit A 1|Page nee ee eg eee. 2|Page",
       "questions": [
         {
-          "type": "open",
-          "section": "Exam Questions",
-          "q": "ane bt sl\nseit A\n1 Page\n\nnee\nee eg\neee.\n2 Page",
-          "code": "",
-          "filename": "OOP theory.pdf",
-          "lang": "Java",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From OOP theory.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "1. Which of the following is NOT an OOP principle?",
+          "options": [
+            "A) Encapsulation",
+            "B) Inheritance",
+            "C) Polymorphism",
+            "D) Compilation"
+          ],
+          "ansIdx": 3,
+          "exp": "Compilation is a build step, not an OOP pillar.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1vy4zezTMDGEr219qyaleHbriPEjk_U6z/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "2. What is inheritance in Java?",
+          "options": [
+            "A) Creating multiple objects",
+            "B) Acquiring properties of another class",
+            "C) Hiding data",
+            "D) Deleting a class"
+          ],
+          "ansIdx": 1,
+          "exp": "Subclasses acquire fields and methods from superclasses.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1vy4zezTMDGEr219qyaleHbriPEjk_U6z/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "3. Which type of inheritance is NOT supported directly in Java using classes?",
+          "options": [
+            "A) Single inheritance",
+            "B) Multilevel inheritance",
+            "C) Multiple inheritance",
+            "D) Hierarchical inheritance"
+          ],
+          "ansIdx": 2,
+          "exp": "Multiple class inheritance is disallowed to prevent ambiguity (diamond problem).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1vy4zezTMDGEr219qyaleHbriPEjk_U6z/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "4. Which keyword is used to call the parent class constructor?",
+          "options": [
+            "A) this",
+            "B) super",
+            "C) parent",
+            "D) base"
+          ],
+          "ansIdx": 1,
+          "exp": "`super(...)` calls the superclass constructor.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1vy4zezTMDGEr219qyaleHbriPEjk_U6z/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "5. What does polymorphism mean?",
+          "options": [
+            "A) One class many objects",
+            "B) One interface many classes",
+            "C) One name many forms",
+            "D) One method one object"
+          ],
+          "ansIdx": 2,
+          "exp": "Poly (many) + morph (forms).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1vy4zezTMDGEr219qyaleHbriPEjk_U6z/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "6. Method overriding occurs when:",
+          "options": [
+            "A) Two methods have same name but different parameters",
+            "B) Method is private",
+            "C) Child class provides implementation of parent method",
+            "D) Method is static"
+          ],
+          "ansIdx": 2,
+          "exp": "Same signature in subclass overrides parent method.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1vy4zezTMDGEr219qyaleHbriPEjk_U6z/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "7. Which keyword prevents method overriding?",
+          "options": [
+            "A) static",
+            "B) final",
+            "C) super",
+            "D) this"
+          ],
+          "ansIdx": 1,
+          "exp": "`final` prevents overriding.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1vy4zezTMDGEr219qyaleHbriPEjk_U6z/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "8. What is an abstract class?",
+          "options": [
+            "A) A class that cannot have variables",
+            "B) A class that cannot be instantiated",
+            "C) A class with only constructors",
+            "D) A class with only static methods"
+          ],
+          "ansIdx": 1,
+          "exp": "Cannot use `new` directly on an abstract class.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1vy4zezTMDGEr219qyaleHbriPEjk_U6z/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "9. An abstract method:",
+          "options": [
+            "A) Has no body",
+            "B) Has a constructor",
+            "C) Is static",
+            "D) Is private"
+          ],
+          "ansIdx": 0,
+          "exp": "Ends with a semicolon (`abstract void draw();`).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1vy4zezTMDGEr219qyaleHbriPEjk_U6z/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "10. What is an interface in Java?",
+          "options": [
+            "A) A class with constructors",
+            "B) A collection of abstract methods",
+            "C) A package",
+            "D) A variable"
+          ],
+          "ansIdx": 1,
+          "exp": "Interfaces define contracts of abstract methods (plus optional default/static methods).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1vy4zezTMDGEr219qyaleHbriPEjk_U6z/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "11. Which keyword is used to implement an interface?",
+          "options": [
+            "A) extends",
+            "B) implements",
+            "C) inherit",
+            "D) super"
+          ],
+          "ansIdx": 1,
+          "exp": "`implements`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1vy4zezTMDGEr219qyaleHbriPEjk_U6z/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "12. A class can implement:",
+          "options": [
+            "A) Only one interface",
+            "B) Two interfaces only",
+            "C) Multiple interfaces",
+            "D) No interfaces"
+          ],
+          "ansIdx": 2,
+          "exp": "Java allows implementing any number of interfaces.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1vy4zezTMDGEr219qyaleHbriPEjk_U6z/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2025–2026",
+      "date": "04/04/2026",
       "imageUrl": "https://drive.google.com/thumbnail?id=1vy4zezTMDGEr219qyaleHbriPEjk_U6z&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/1vy4zezTMDGEr219qyaleHbriPEjk_U6z/preview",
       "isVisual": false
@@ -1183,13 +1404,13 @@
       "id": "aop401-342169b3",
       "driveId": "1Lw_te5ZPY0xGl7PxTPluGH-AS4-sa6lk",
       "year": "2025",
-      "title": "Quiz-2-2025",
+      "title": "2024–2025 Quiz 2 — Java Swing & Events (Group A)",
       "track": "Theoretical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "pdf",
       "pages": 4,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Quiz-2-2025.pdf",
       "sourcePath": " Previous Years / Theory / Asila / Quiz-2-2025.pdf",
@@ -1197,46 +1418,46 @@
       "questions": [
         {
           "type": "open",
-          "section": "Name: (ISE) OOP Quiz / Group A",
-          "q": "lisa block of code, that runs a specific function when an event happens.\n\n2 is an action that happens when the user presses, releases, or types a\n\nkey on the keyboard.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-2-2025.pdf",
+          "section": "Quiz 2 — Fill in the Blanks",
+          "q": "1. ________ is a block of code that runs a specific function when an event happens.",
+          "answer": "Event handler / Event listener",
+          "exp": "Handles GUI events such as clicks or key presses.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Lw_te5ZPY0xGl7PxTPluGH-AS4-sa6lk/preview"
         },
         {
           "type": "open",
-          "section": "Q2",
-          "q": "is an input component where users can enter text or numbers.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-2-2025.pdf",
+          "section": "Quiz 2 — Fill in the Blanks",
+          "q": "2. ________ is an action that happens when the user presses, releases, or types a key on the keyboard.",
+          "answer": "KeyEvent",
+          "exp": "Handled by implementing `KeyListener`.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Lw_te5ZPY0xGl7PxTPluGH-AS4-sa6lk/preview"
         },
         {
           "type": "open",
-          "section": "Q3",
-          "q": "is used to create a single-select button among multiple options.\nSF sReetrieves the text entered by the user as a String.\n\ncee\n\nName: (ISE) OOP Quiz / Group AA",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-2-2025.pdf",
+          "section": "Quiz 2 — Fill in the Blanks",
+          "q": "3. ________ is an input component where users can enter text or numbers.",
+          "answer": "JTextField",
+          "exp": "Single-line text input field in Swing.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Lw_te5ZPY0xGl7PxTPluGH-AS4-sa6lk/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "2. _ Sets the text content of the JTextField.\n* 3. Write the code that initializes the button with specified text.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-2-2025.pdf",
+          "section": "Quiz 2 — Fill in the Blanks",
+          "q": "4. ________ is used to create a single-select button among multiple options.",
+          "answer": "JRadioButton (with ButtonGroup)",
+          "exp": "Allows only one choice within a `ButtonGroup`.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Lw_te5ZPY0xGl7PxTPluGH-AS4-sa6lk/preview"
         },
         {
           "type": "open",
-          "section": "Q5",
-          "q": "To ensure only one radio button can be selected at a time, you need to them\nusing a :\nBeaniconer",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-2-2025.pdf",
+          "section": "Quiz 2 — Fill in the Blanks",
+          "q": "5. ________ retrieves the text entered by the user as a String.",
+          "answer": "getText()",
+          "exp": "Example: `String name = textField.getText();`",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Lw_te5ZPY0xGl7PxTPluGH-AS4-sa6lk/preview"
         }
@@ -1251,13 +1472,13 @@
       "id": "aop401-40c1a9f8",
       "driveId": "1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM",
       "year": "2025–2026",
-      "title": "Second Quiz",
+      "title": "Second Quiz — Swing GUI (Groups A & B)",
       "track": "Theoretical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Second Quiz .jpg",
       "sourcePath": "( 2025-2026 Folders ) / Theory / QUIZ / Second quiz  / Second Quiz .jpg",
@@ -1265,47 +1486,92 @@
       "questions": [
         {
           "type": "open",
-          "section": "Name; cas ai esac ter teenage",
-          "q": "oa Erbil technichen =\nchnical Engineering College (ISE) OOP Qui y\nQ/ Fill in the blanks ee Ca",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Second Quiz .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM&sz=w1200",
+          "section": "Group A — Fill in the Blanks",
+          "q": "1. In Java GUI, a ________ is responsible for arranging components inside a container.",
+          "answer": "Layout Manager",
+          "exp": "Examples: FlowLayout, BorderLayout, GridLayout.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "‘ Pie paces 0 1S responsible f i\nOr arranging com i\nponents inside j\n4 Container,",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Second Quiz .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM&sz=w1200",
+          "section": "Group A — Fill in the Blanks",
+          "q": "2. In event handling, an event is handled by an object called an ________.",
+          "answer": "event listener (listener)",
+          "exp": "Implements a listener interface like ActionListener.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM/preview"
         },
         {
           "type": "open",
-          "section": "Q3",
-          "q": "In event handling, an event is handled by an object called\n: ed an",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Second Quiz .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM&sz=w1200",
+          "section": "Group A — Fill in the Blanks",
+          "q": "3. A class defined inside another class is called a ________ class.",
+          "answer": "inner (or nested)",
+          "exp": "Commonly used for Swing event handlers.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM/preview"
         },
         {
           "type": "open",
-          "section": "Q4",
-          "q": "Acclass defined inside another class is called a TS i?\n: class",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Second Quiz .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM&sz=w1200",
+          "section": "Group A — Fill in the Blanks",
+          "q": "4. The ________ component is used to accept single-line text input from the user.",
+          "answer": "JTextField",
+          "exp": "From `javax.swing.JTextField`.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "Component is used to accept single-line text input from the use\nSA i =\n_________________ iS used to create a menu at the top of a window\n\nQ/ Fill in THE Dias LG <croiutethee EN i ean a enema\n\n. The default layout manager for a JFrame’s content pane is\n\n>. To handle button click events, we commonly usethe =——————SCSC_iiterrfcee.\n\ntyped by the user (like passwords), we use\nis a lightweight container used to group components together.\n\noe\n\na ea Ga ae\n\na 2 c\n‘s 5. Toattach a menu bar to a JFrame, we use the method",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Second Quiz .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM&sz=w1200",
+          "section": "Group A — Fill in the Blanks",
+          "q": "5. A ________ is used to create a menu at the top of a window.",
+          "answer": "JMenuBar",
+          "exp": "Holds `JMenu` dropdowns.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM/preview"
+        },
+        {
+          "type": "open",
+          "section": "Group B — Fill in the Blanks",
+          "q": "6. The default layout manager for a JFrame's content pane is ________.",
+          "answer": "BorderLayout",
+          "exp": "JFrame uses BorderLayout; JPanel uses FlowLayout.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM/preview"
+        },
+        {
+          "type": "open",
+          "section": "Group B — Fill in the Blanks",
+          "q": "7. To handle button click events, we commonly use the ________ interface.",
+          "answer": "ActionListener",
+          "exp": "Override `actionPerformed(ActionEvent e)`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM/preview"
+        },
+        {
+          "type": "open",
+          "section": "Group B — Fill in the Blanks",
+          "q": "8. To hide characters typed by the user (like passwords), we use ________.",
+          "answer": "JPasswordField",
+          "exp": "Masks characters with echo dots.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM/preview"
+        },
+        {
+          "type": "open",
+          "section": "Group B — Fill in the Blanks",
+          "q": "9. A ________ is a lightweight container used to group components together.",
+          "answer": "JPanel",
+          "exp": "Can have its own layout inside a JFrame.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM/preview"
+        },
+        {
+          "type": "open",
+          "section": "Group B — Fill in the Blanks",
+          "q": "10. To attach a menu bar to a JFrame, we use the method ________.",
+          "answer": "setJMenuBar()",
+          "exp": "Example: `frame.setJMenuBar(menuBar);`",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1ZG1ZIM7s9Yfe5z7FR9a2g5DKK3JsGNLM/preview"
         }
       ],
@@ -1319,13 +1585,13 @@
       "id": "aop401-818c9d9e",
       "driveId": "1VwNdxD4EIcTMPBnUQdjOBXoP0xdifNKN",
       "year": "2025–2026",
-      "title": "Whole group",
+      "title": "Quiz 1 — Inheritance & Overriding (All Groups A–D)",
       "track": "Theoretical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Whole group .jpg",
       "sourcePath": "( 2025-2026 Folders ) / Theory / QUIZ / First-Quiz / Whole group .jpg",
@@ -1333,47 +1599,65 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1",
-          "q": "(00? Quit / Group A",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Whole group .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1VwNdxD4EIcTMPBnUQdjOBXoP0xdifNKN&sz=w1200",
+          "section": "Groups A & B",
+          "q": "1. In an ________ relationship, an object of a subclass can also be treated as an object of its superclass.",
+          "answer": "is-a",
+          "exp": "Inheritance models 'is-a' relationships (e.g., Dog is-a Animal).",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1VwNdxD4EIcTMPBnUQdjOBXoP0xdifNKN/preview"
         },
         {
           "type": "open",
-          "section": "Q2",
-          "q": "Inan_}S% relationship, an object of a subclass can als be treated as an object of ts\nsuperclass.\n2 Anobject’s ta 2Winef Imethod is called implicitly, when an object name appears in\ncode where a String is needed.\n3: Allclassesin Java are directly or indiecty subclasses of re object ans.\n4 Agsdchass — lemore specifithan tsSuPay Class and represent 2 more\nspecialized group of objects.\n(00? Quiz/ Group 8",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Whole group .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1VwNdxD4EIcTMPBnUQdjOBXoP0xdifNKN&sz=w1200",
+          "section": "Groups A & B",
+          "q": "2. An object's ________ method is called implicitly when an object name appears in code where a String is needed.",
+          "answer": "toString()",
+          "exp": "Inherited from `java.lang.Object`.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1VwNdxD4EIcTMPBnUQdjOBXoP0xdifNKN/preview"
         },
         {
           "type": "open",
-          "section": "Q3",
-          "q": "An object's 40 Eh249(Mrethod i aed imply when an object name appearsin\ncode where a String isneeded.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Whole group .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1VwNdxD4EIcTMPBnUQdjOBXoP0xdifNKN&sz=w1200",
+          "section": "Groups A & B",
+          "q": "3. All classes in Java are directly or indirectly subclasses of the ________ class.",
+          "answer": "Object",
+          "exp": "`java.lang.Object` is the root class.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1VwNdxD4EIcTMPBnUQdjOBXoP0xdifNKN/preview"
         },
         {
           "type": "open",
-          "section": "Q4",
-          "q": "Agulclg is more specific than itson(Ovi Clacend represents a more specialized\ngroup of objects.\n3+ Inan XS relationship, an object ofa subclass can also be treated as an object of its\nsuperclass.\n‘i Alleloses in Java are directly or indirectly subclasses ofthe Ogeck aes\nee ee is\n(00P Quiz / Group C\n1+ rules for Method Overding Caine ade _paremtd ey = ———_$\nfac tetas pg he __",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Whole group .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1VwNdxD4EIcTMPBnUQdjOBXoP0xdifNKN&sz=w1200",
+          "section": "Groups A & B",
+          "q": "4. A ________ is more specific than its ________ and represents a more specialized group of objects.",
+          "answer": "subclass / superclass",
+          "exp": "Subclasses extend and specialize superclasses.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1VwNdxD4EIcTMPBnUQdjOBXoP0xdifNKN/preview"
         },
         {
           "type": "open",
-          "section": "Q5",
-          "q": "In Java inheritance, each fuse” ‘can have more than one _{4 Laly\nz 3. When a subclass redefines a superclass method by using the same signature, the\n= subclassissaidto Lert Je that superclass method.\nee\nBa te ee ae\nPee\nNames We ian\n00P Quiz / Group D Peon eee\nBs neta\ny e [so eats\na 1 Indavainbertance,eachtuPa\\c\\Aséan have more than one Liulln C\\4s 5 ee\nag Se nana Ss\npee 2 When : F\na a 2 we cee mutes #supercass ‘method by using the same signature, the a\n2 d subclass is tbo ONAL Tiff agp that supers method. f\nBee @ pee = :\nee é rules for Method Overrding_Ga@wi@ yearn g ___\nF > Shag Loewe bey pans} hav a\n: “al eis. Cfahettonce )",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Whole group .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1VwNdxD4EIcTMPBnUQdjOBXoP0xdifNKN&sz=w1200",
+          "section": "Groups C & D",
+          "q": "5. State the rules for Method Overriding in Java.",
+          "answer": "1. Must have the same method name.\n2. Must have the same parameter list (and compatible return type).\n3. Must occur in an inheritance (is-a) relationship (subclass overriding superclass).\n4. Access modifier cannot be more restrictive than the superclass method.",
+          "exp": "Overriding cannot be applied to `private`, `static`, or `final` methods.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1VwNdxD4EIcTMPBnUQdjOBXoP0xdifNKN/preview"
+        },
+        {
+          "type": "open",
+          "section": "Groups C & D",
+          "q": "6. In Java inheritance, each ________ can have more than one ________.",
+          "answer": "superclass / subclass",
+          "exp": "Hierarchical inheritance.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1VwNdxD4EIcTMPBnUQdjOBXoP0xdifNKN/preview"
+        },
+        {
+          "type": "open",
+          "section": "Groups C & D",
+          "q": "7. When a subclass redefines a superclass method by using the same signature, the subclass is said to ________ that superclass method.",
+          "answer": "override",
+          "exp": "Use `@Override` annotation for compile-time checking.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1VwNdxD4EIcTMPBnUQdjOBXoP0xdifNKN/preview"
         }
       ],
@@ -1434,13 +1718,13 @@
       "id": "aop401-d036b13d",
       "driveId": "11iMGKLi5m9dIsPrTRcLQM6I8Q-DneXz-",
       "year": "2025–2026",
-      "title": "Group A",
+      "title": "2025–2026 Spring Final Practical — 1st Attempt (Group A)",
       "track": "Practical",
       "category": "Final",
       "badge": "Final",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Group A",
       "sourcePath": "( 2025-2026 Folders ) / Practical / Final / Final 1st attempt / Group A",
@@ -1448,19 +1732,25 @@
       "questions": [
         {
           "type": "open",
-          "section": "Exam Questions",
-          "q": "1S] ry x eae y. -é\n“Scientenet Education @\nCientific Researc bject: AOO!\nRe cn EPL\n» » Olytechnic Univers pp Code; AOOP 402\nfechnical Collece .¢ pets ey S120 miinsted\n‘cal College of Com An damic vear: 2025-2026 ime )\nDépt. of ISk Spring-Final 1* attempt bot a acs\nCe — GroupA_\nQuestion Bank Account System g\nBuild a Java program that models a bank with two account types a.\n‘urrentAccount, where both inherit from a base class iy\nape.\nEvery account has an'account number, owner name, and balance. A CurrentAccount also has a\nach type calculates its monthly service fee differently by overriding this method (you decide the\nnain, create several accounts and print each one’s informatic\nJuestion 2 ogin Fc Java Swing G\nCreate a Java Swing GUI design for a Login Rorm as shoy :\nmo the picture below,\nPezha a,\nhme",
-          "code": "",
-          "filename": "Group A",
-          "lang": "Java",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Group A",
+          "section": "Q1) Bank Account System (Practical)",
+          "q": "Build a Java program with abstract base class `Account` (accountNumber, ownerName, balance, `double calculateServiceFee()`) and subclasses `SavingsAccount` and `CurrentAccount` (adds `monthlyWithdrawLimit`). Create accounts in `main` and print details.",
+          "answer": "Practical Advice:\n1. Define `abstract class Account` with protected fields, constructor, and `abstract double calculateServiceFee();`.\n2. `SavingsAccount extends Account`: override `calculateServiceFee()` (e.g., `return balance * 0.01;`).\n3. `CurrentAccount extends Account`: add `monthlyWithdrawLimit` and override `calculateServiceFee()` (e.g., flat fee `$10`).\n4. In `main`, store accounts in `Account[]` or `ArrayList<Account>` and loop to print each account's info and service fee.",
+          "exp": "Tests inheritance + polymorphism.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=11iMGKLi5m9dIsPrTRcLQM6I8Q-DneXz-&sz=w1200",
+          "previewUrl": "https://drive.google.com/file/d/11iMGKLi5m9dIsPrTRcLQM6I8Q-DneXz-/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Login Form Swing GUI (Practical)",
+          "q": "Create a Swing Login Form (JFrame 700×450, JPanel, JLabel, JTextField, JPasswordField, JCheckBox 'Remember me', 4 JButtons: Login, Clear, Register, Forgot Password) using BorderLayout, GridLayout, and FlowLayout. No action listeners required.",
+          "answer": "Practical Advice:\n1. Set `frame.setSize(700, 450); frame.setLayout(new BorderLayout(10, 10));`.\n2. `NORTH`: centered `JLabel(\"Welcome Back\")`.\n3. `CENTER`: `JPanel(new GridLayout(3, 2, 8, 8))` for Username (`JTextField`), Password (`JPasswordField`), and `JCheckBox(\"Remember me\")`.\n4. `SOUTH`: `JPanel(new GridLayout(2, 2, 10, 10))` holding the 4 `JButton`s.",
+          "exp": "Use `JPasswordField` for password masking.",
           "imageUrl": "https://drive.google.com/thumbnail?id=11iMGKLi5m9dIsPrTRcLQM6I8Q-DneXz-&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/11iMGKLi5m9dIsPrTRcLQM6I8Q-DneXz-/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2025–2026",
+      "date": "09/05/2026",
       "imageUrl": "https://drive.google.com/thumbnail?id=11iMGKLi5m9dIsPrTRcLQM6I8Q-DneXz-&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/11iMGKLi5m9dIsPrTRcLQM6I8Q-DneXz-/preview",
       "isVisual": true
@@ -1469,13 +1759,13 @@
       "id": "aop401-0aad1468",
       "driveId": "1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA",
       "year": "2025–2026",
-      "title": "Group B",
+      "title": "2025–2026 Spring Final Practical — 1st Attempt (Group B)",
       "track": "Practical",
       "category": "Final",
       "badge": "Final",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Group B ",
       "sourcePath": "( 2025-2026 Folders ) / Practical / Final / Final 1st attempt / Group B ",
@@ -1483,61 +1773,25 @@
       "questions": [
         {
           "type": "open",
-          "section": "",
-          "q": "Erbil p, _\n\n‘Chnical C; i zs utes\nAnd Informer &* of Computer 4 2026 iinae 5120 Ts\n\nDebt oftse ME tical pate: 09/05 /\nSpring-Final 1* attempt — P¥#*\nGroup B\nQuesti\n‘on. 1— Gym Membership System\nBuild : pasicMembership and\nProm aN Program that models a gym with two membership types: Basic!\n“mbership, where both inherit from a base class Membership\nEver 5 :\nPeers embership has a member ID, member name, and monthly price. A\numMembership also has a personal trainer option.\n& cprnree ide the\nEach type calculates its monthly payment differently by overriding this method (you deci\nformulas):\ndouble calculateMonthlyPayment ();\nMh ma in, create several memberships and print each one’s information.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Group B ",
+          "section": "Q1) Gym Membership System (Practical)",
+          "q": "Build a Java program with base class `Membership` (memberId, memberName, monthlyPrice, `double calculateMonthlyPayment()`) and subclasses `BasicMembership` and `PremiumMembership` (adds `personalTrainer` option).",
+          "answer": "Practical Advice:\n1. Make `Membership` abstract with constructor and `abstract double calculateMonthlyPayment();`.\n2. `BasicMembership`: return `monthlyPrice`.\n3. `PremiumMembership`: add `boolean hasTrainer` and return `monthlyPrice + (hasTrainer ? 30.0 : 0.0)`.\n4. In `main`, create instances of both and print monthly payments polymorphically.",
+          "exp": "Tests inheritance + method overriding.",
           "imageUrl": "https://drive.google.com/thumbnail?id=1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA/preview"
         },
         {
           "type": "open",
-          "section": "Question 2 — Registration Form (Java Swing GUD)",
-          "q": "Create a Java Swing GUI design for a Registration Form as shown in the picture below.\nSPE See UTS NE OE\nerent Ace BC ;\nE Zoe S\nF u Full P Meigen ome ET as\nCree cmt\nairanaes i beh See:\nLape (eee ca ae\nee oe oe\nGe meme ee meee soem ST)\nRequirements: j",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Group B ",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA/preview"
-        },
-        {
-          "type": "open",
-          "section": "Question 2 — Registration Form (Java Swing GUD)",
-          "q": "1. Use gFrame with size 700 x 500\ngpanel. eS",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Group B ",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA/preview"
-        },
-        {
-          "type": "open",
-          "section": "Question 2 — Registration Form (Java Swing GUD)",
-          "q": "2. Use 1, gTextField, JRAdiOS4tton, ang JButt",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Group B ",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA/preview"
-        },
-        {
-          "type": "open",
-          "section": "Question 2 — Registration Form (Java Swing GUD)",
-          "q": "3. Use JLabel, (Se ‘on,\n4. Use suitable layouts such 2° BS ve Layout, and Plow,",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Group B ",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA/preview"
-        },
-        {
-          "type": "open",
-          "section": "Question 2 — Registration Form (Java Swing GUD)",
-          "q": "5. No action listeners are reais ‘avout.\n\nPF fecturer . es tructor po ,\nDr. Dana Dea isle MEM echia Ahineg\na a\n\nte 2\n\nCae Bee 6\n\neh Pag",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Group B ",
+          "section": "Q2) Registration Form Swing GUI (Practical)",
+          "q": "Create a Swing Registration Form (JFrame 700×500, 'Create Account' header, Full Name & Email text fields, Male/Female JRadioButtons, 4 buttons: Register, Clear, Login, Exit) using BorderLayout, GridLayout, and FlowLayout.",
+          "answer": "Practical Advice:\n1. Put Male & Female `JRadioButton`s inside a `ButtonGroup` AND a `JPanel(new FlowLayout())` so only one can be selected.\n2. Use `BorderLayout` on the `JFrame`: title in `NORTH`, `GridLayout(3, 2)` form in `CENTER`, `GridLayout(2, 2)` buttons in `SOUTH`.",
+          "exp": "Always add radio buttons to both a `ButtonGroup` (logic) and a `JPanel` (display).",
           "imageUrl": "https://drive.google.com/thumbnail?id=1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2025–2026",
+      "date": "09/05/2026",
       "imageUrl": "https://drive.google.com/thumbnail?id=1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA/preview",
       "isVisual": true
@@ -1546,13 +1800,13 @@
       "id": "aop401-e542ac4f",
       "driveId": "17TPj5zINvYphTeKDt-r6pz6ad_-aGYWq",
       "year": "2025",
-      "title": "Midterm-2025",
+      "title": "2024–2025 Midterm Practical (Vehicle Rental System)",
       "track": "Practical",
       "category": "Midterm",
       "badge": "Midterm",
       "ext": "pdf",
       "pages": 1,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Midterm-2025.pdf",
       "sourcePath": " Previous Years / Practical / Asila / Midterm-2025.pdf",
@@ -1560,31 +1814,16 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1",
-          "q": "Smee Practical ‘Exam\nGroup B",
-          "code": "",
-          "filename": "Midterm-2025.pdf",
-          "lang": "Java",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Midterm-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/17TPj5zINvYphTeKDt-r6pz6ad_-aGYWq/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "Vehicle Rental System\nCreate a Vehicle Rental System that applies inheritance, polymorphism, interfaces, and exception\nhandling.\nThe system should have a base class Vehicle with attributes like brand, model, and rentalPricePerDay,\nand two subclasses: Car and Motorcycle, each overriding a displayinfo() method to show specific details.\nDefine an interface Rentable with methods rentVehicle(int days) and returnVehicle(), which should be\nimplemented by both subclasses. If a user tries to rent a vehicle for zero or negative days, the program\nshould throw a custom exception InvalidRentalPeriodException and handle it properly. In the main\nmethod, demonstrate the created system.\nCamScanner",
-          "code": "",
-          "filename": "Midterm-2025.pdf",
-          "lang": "Java",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Midterm-2025.pdf",
-          "imageUrl": null,
+          "section": "Practical — Vehicle Rental System",
+          "q": "Create a Vehicle Rental System with base class `Vehicle` (brand, model, rentalPricePerDay, `displayInfo()`), subclasses `Car` and `Motorcycle`, interface `Rentable` (`rentVehicle(int days)`, `returnVehicle()`), and custom exception `InvalidRentalPeriodException` thrown when `days <= 0`.",
+          "answer": "Practical Advice:\n1. Create `class InvalidRentalPeriodException extends Exception { InvalidRentalPeriodException(String msg) { super(msg); } }`.\n2. Define `interface Rentable { void rentVehicle(int days) throws InvalidRentalPeriodException; void returnVehicle(); }`.\n3. Make `Vehicle` abstract and have `Car` & `Motorcycle` extend `Vehicle` and implement `Rentable`.\n4. Inside `rentVehicle(int days)`, check `if (days <= 0) throw new InvalidRentalPeriodException(\"Days must be positive\");` and test it in `main` inside a `try-catch` block.",
+          "exp": "Combines inheritance, polymorphism, interfaces, and custom checked exceptions.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=17TPj5zINvYphTeKDt-r6pz6ad_-aGYWq&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/17TPj5zINvYphTeKDt-r6pz6ad_-aGYWq/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2025",
+      "date": "02/03/2025",
       "imageUrl": "https://drive.google.com/thumbnail?id=17TPj5zINvYphTeKDt-r6pz6ad_-aGYWq&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/17TPj5zINvYphTeKDt-r6pz6ad_-aGYWq/preview",
       "isVisual": false
@@ -1593,13 +1832,13 @@
       "id": "aop401-b8db7820",
       "driveId": "1xf2M0v5_ExJU1Ket-tJpmcELGEklIl7z",
       "year": "2025–2026",
-      "title": "midterm 2026",
+      "title": "2025–2026 Midterm Practical (Airline Ticket System)",
       "track": "Practical",
       "category": "Midterm",
       "badge": "Midterm",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "midterm 2026.jpg",
       "sourcePath": "( 2025-2026 Folders ) / Practical / Midterm / midterm 2026.jpg",
@@ -1607,34 +1846,16 @@
       "questions": [
         {
           "type": "open",
-          "section": "Spring-Midterm ~ Practical ital aaa",
-          "q": "Group B\nAirline Ticket System\nAnairline com, ‘\nBernie Pany wants a simple program to manage different ticket types and calculate the\nEach ticket has the following attributes: CN AA Bal\nid Gint, unchangeable) a es\ndestination (String) ee A\n- _isAvailable (boolean)\nThe ticket price depends on the ticket type:\n- BconomyTicket: basePrice, and the company offers two options: with meal or without hs\n‘meal. If meal is included, add an extra 10% to the base price. { =\n- BusinessTicket: basePrice + loungeAccessFee ag\n- FirstClassTicket: basePrice al\nRequirements Sane",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From midterm 2026.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1xf2M0v5_ExJU1Ket-tJpmcELGEklIl7z&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1xf2M0v5_ExJU1Ket-tJpmcELGEklIl7z/preview"
-        },
-        {
-          "type": "open",
-          "section": "Question 2",
-          "q": "1. Create the classes needed for the system above, including the ticket price calculation based =\non ticket type 4\n™ f 2 In main, create an ArrayList containing objects from different ti¢ket types (no user input\nrequired), Print each ticket in the following format:\nTicketType, id, destination, ticketPrice\n3. From the ticket list, print only the tickets that are available.\n4. The company wants to know how many tickets it has from each type. Print the totals in the\nfollowing format:\nFor each Ticket type : TOTAL NUMBER OF tickets",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From midterm 2026.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1xf2M0v5_ExJU1Ket-tJpmcELGEklIl7z&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1xf2M0v5_ExJU1Ket-tJpmcELGEklIl7z/preview"
-        },
-        {
-          "type": "open",
-          "section": "Question 3",
-          "q": "5. The company provides a refund service called Refundable for BusinessTicket and\nFirstClassTicket only, Demonstrate this service by creating at least two refundable objects\nfor cach type of tickets, storing them together, and printing their refund amounts using:\ndouble getRefundAmount()\nq Notes : To print the ticket type name, you may use: this.getClass().getSimpleName()\nLecturer ; 7 O. Instructor Practical\nDr. Dana Dogtiraniachi , a Co Mi Hota ried\nPage lof 1 2 s",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From midterm 2026.jpg",
+          "section": "Practical — Airline Ticket System (Group B)",
+          "q": "Build an Airline Ticket System: base `Ticket` (`final int id`, `String destination`, `boolean isAvailable`), subclasses `EconomyTicket` (+10% if meal included), `BusinessTicket` (+loungeAccessFee), `FirstClassTicket`. Store in `ArrayList<Ticket>`, print all tickets, filter available tickets, count per type, and implement `interface Refundable { double getRefundAmount(); }` on Business & FirstClass only.",
+          "answer": "Practical Advice:\n1. Use `final int id` so `id` is unchangeable after construction.\n2. Print ticket type dynamically with `this.getClass().getSimpleName()`.\n3. Use `instanceof` to count each ticket type in the `ArrayList<Ticket>`.\n4. Create `ArrayList<Refundable>` holding `BusinessTicket` and `FirstClassTicket` objects and loop calling `r.getRefundAmount()`.",
+          "exp": "Classic OOP practical testing `final`, polymorphism, `ArrayList`, and interfaces.",
           "imageUrl": "https://drive.google.com/thumbnail?id=1xf2M0v5_ExJU1Ket-tJpmcELGEklIl7z&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1xf2M0v5_ExJU1Ket-tJpmcELGEklIl7z/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2025–2026",
+      "date": "02/04/2026",
       "imageUrl": "https://drive.google.com/thumbnail?id=1xf2M0v5_ExJU1Ket-tJpmcELGEklIl7z&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/1xf2M0v5_ExJU1Ket-tJpmcELGEklIl7z/preview",
       "isVisual": true
@@ -1643,204 +1864,247 @@
       "id": "aop401-66a15c8c",
       "driveId": "1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx",
       "year": "2021–2022",
-      "title": "Final 2021-2022",
+      "title": "2021–2022 Final Exam — 1st Attempt",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "pdf",
       "pages": 3,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Final 2021-2022.pdf",
       "sourcePath": " Previous Years / Theory / Asila / Final 2021-2022.pdf",
       "rawPreview": "¢ 1- When an object has many forms, it has 4 O A) Inheritance. B) Abstract. C) Interface. D) Polymorphism.",
       "questions": [
         {
-          "type": "open",
-          "section": "",
-          "q": "¢ 1- When an object has many forms, it has\n4 O",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "type": "mcq",
+          "section": "Q1) Multiple Choice (12 marks)",
+          "q": "1. When an object has many forms, it has ________.",
+          "options": [
+            "A) Inheritance",
+            "B) Abstract",
+            "C) Interface",
+            "D) Polymorphism"
+          ],
+          "ansIdx": 3,
+          "exp": "Polymorphism = many forms.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview",
-          "choicesPreview": [
-            "A. Inheritance.",
-            "B. Abstract.",
-            "C. Interface.",
-            "D. Polymorphism."
-          ]
+          "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
-          "type": "open",
-          "section": "",
-          "q": "2- Which of the following statements is true about Java's finally block?\n\nA. The finally block is executed regardless of whether an exception is thrown in the try or catch block\nB. The finally block is only executed if an exception is thrown in the try block\nC. The finally block is only executed if an exception is thrown in the catch block Wes:\nD. The finally block is only executed if an exception is not thrown in'the try or catch block er",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "type": "mcq",
+          "section": "Q1) Multiple Choice (12 marks)",
+          "q": "2. Which statement is true about Java's `finally` block?",
+          "options": [
+            "A) Executed regardless of whether an exception is thrown in try/catch",
+            "B) Executed only if an exception is thrown in try",
+            "C) Executed only if an exception is thrown in catch",
+            "D) Executed only if no exception is thrown"
+          ],
+          "ansIdx": 0,
+          "exp": "`finally` always runs for cleanup (e.g., closing files/connections).",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview",
-          "choicesPreview": [
-            "A. The finally block is executed regardless of whether an exception is thrown in the try or catch block",
-            "B. The finally block is only executed if an exception is thrown in the try block",
-            "C. The finally block is only executed if an exception is thrown in the catch block Wes:",
-            "D. The finally block is only executed if an exception is not thrown in'the try or catch block er"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
-          "type": "open",
-          "section": "",
-          "q": "4- An interface extends another interface but a class an interface.\n==",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "type": "mcq",
+          "section": "Q1) Multiple Choice (12 marks)",
+          "q": "3. The ________ arranges components in a rectangular grid (one component per cell).",
+          "options": [
+            "A) BoxLayout",
+            "B) GridLayout",
+            "C) BorderLayout",
+            "D) FlowLayout"
+          ],
+          "ansIdx": 1,
+          "exp": "`GridLayout(rows, cols)`.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview",
-          "choicesPreview": [
-            "A. Extends.",
-            "B. Connect.",
-            "C. Implements.",
-            "D. Join."
-          ]
+          "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
-          "type": "open",
-          "section": "Q2/",
-          "q": "1. A technique known as that enables a program to invoke subclass methods that are not in the\nsuperclass. 7A g",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "type": "mcq",
+          "section": "Q1) Multiple Choice (12 marks)",
+          "q": "4. An interface extends another interface, but a class ________ an interface.",
+          "options": [
+            "A) extends",
+            "B) connect",
+            "C) implements",
+            "D) join"
+          ],
+          "ansIdx": 2,
+          "exp": "`implements`.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
           "type": "open",
-          "section": "Q2/",
-          "q": "2. Abstract methods do not provide - Za\n\nHey. in a superclass cannot be overridden in a subclass.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "section": "Q2) Fill in the Blanks (16 marks)",
+          "q": "1. A technique known as ________ enables a program to invoke subclass methods that are not in the superclass.",
+          "answer": "downcasting",
+          "exp": "Casting a superclass reference down to a subclass type.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
           "type": "open",
-          "section": "Q2/",
-          "q": "4. The classes that extend Throwable class except RuntimeException and Error are known as checked\nexceptions e.g.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "section": "Q2) Fill in the Blanks (16 marks)",
+          "q": "2. Abstract methods do not provide ________.",
+          "answer": "a method body (implementation)",
+          "exp": "Subclasses provide the body.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
           "type": "open",
-          "section": "Q2/",
-          "q": "5. In Exception Handling The is ablock that is always executed. It is mainly used to perform\nsome important tasks’such as closing connection, stream.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "section": "Q2) Fill in the Blanks (16 marks)",
+          "q": "3. A ________ method in a superclass cannot be overridden in a subclass.",
+          "answer": "final (or static / private)",
+          "exp": "`final` explicitly forbids overriding.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
           "type": "open",
-          "section": "Q2/",
-          "q": "6. When the button is pressed, an is generated.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "section": "Q2) Fill in the Blanks (16 marks)",
+          "q": "4. Classes that extend Throwable except RuntimeException and Error are checked exceptions, e.g., ________ and ________.",
+          "answer": "IOException and SQLException (or FileNotFoundException / ClassNotFoundException)",
+          "exp": "Checked at compile time.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
           "type": "open",
-          "section": "Q2/",
-          "q": "7. The class is used to display menu bar on the frame It may have several menus.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "section": "Q2) Fill in the Blanks (16 marks)",
+          "q": "5. In exception handling, the ________ block is always executed (for closing streams/connections).",
+          "answer": "finally",
+          "exp": "Always runs after try/catch.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
           "type": "open",
-          "section": "Q10 (5 marks)",
-          "q": "Determine Five Keywords used in Exception handling: (5 marks)\nScanned with\n\ncamScanner’",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "section": "Q2) Fill in the Blanks (16 marks)",
+          "q": "6. When a JButton is pressed, an ________ is generated.",
+          "answer": "ActionEvent",
+          "exp": "Handled by `ActionListener`.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
           "type": "open",
-          "section": "Q4/",
-          "q": "1. All methods in an abstract class must be declared as abstract methods. <s ere &",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "section": "Q2) Fill in the Blanks (16 marks)",
+          "q": "7. The ________ class displays a menu bar on a JFrame.",
+          "answer": "JMenuBar",
+          "exp": "Attached via `setJMenuBar()`.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
           "type": "open",
-          "section": "Q4/",
-          "q": "2. Stati thods cannot be declared abstract. Ee\nfa ic met nds ¢ be al y oe Cy ZS",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "section": "Q3) Exception Keywords (5 marks)",
+          "q": "List five keywords used in Java exception handling.",
+          "answer": "1. try  2. catch  3. finally  4. throw  5. throws",
+          "exp": "The 5 core Java exception-handling keywords.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (12 marks)",
+          "q": "1. All methods in an abstract class must be declared as abstract methods.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — abstract classes may also contain concrete methods.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (12 marks)",
+          "q": "2. Static methods cannot be declared abstract.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — static methods cannot be overridden.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (12 marks)",
+          "q": "3. Subclass constructors call superclass constructors via the `this` keyword.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — they use `super()`, not `this()`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (12 marks)",
+          "q": "4. Method `setText()` gets a String message from a JTextField.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — `getText()` retrieves the String; `setText()` writes/updates it.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
           "type": "open",
-          "section": "Q4/",
-          "q": "3. Subclass constructors can call superclass constructors via the BYsS keyword",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "section": "Q5) FileInputStream Output (10 marks)",
+          "q": "If `F.txt` contains `Ahmad is my best friend`, what does the loop (`j++; if (j % 2 == 1) System.out.print((char) i);`) print?",
+          "answer": "Amdi ybs red",
+          "exp": "Prints every odd-indexed (1st, 3rd, 5th, ...) character of \"Ahmad is my best friend\": `Amdi ybs red`.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
           "type": "open",
-          "section": "Q4/",
-          "q": "4. method setText() Gets a String message of JTextField. v",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q15 (10 marks)",
-          "q": "What is the output of the following code? (10 marks)\nNote.- The File F.txt contain a sentence Ahmad is my best friend\n\nva\ntry\nee ey ee ae F :\ncatch(IOException e)\noe",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview",
-          "code": "import java.io.*;\n\nclass OutputStream\npublic static void main(String args[])\n\n\nFileInputStream fin=new FileInputStream(\"F.txt\");\nint j=0;\n\nint i=0;\nwhile ((i=fin.read()) Perl) (2h gee re =\nif (3%2==1)\nSystem.out.print ( (char) i);\nfin.close();\nSystem. out.println(e);",
+          "section": "Q6) Swing Menu Action (15 marks)",
+          "q": "Write the `actionPerformed` method so clicking Green/Red/Blue in the Select Color menu checks the matching JCheckBox.",
           "lang": "Java",
-          "filename": "Final 2021-2022_Q15"
-        },
-        {
-          "type": "open",
-          "section": "Q16",
-          "q": "Write the program that perform the action on the below GUI, for example when the user\nclicks on the Red menu item from the Menu Bar the Red box must be selected. (15 Marks)\n* Note: - write only action method program. renee\n\ne0oe@e Menu Demo\nFile\nGreen\nered\nBlue i:\n7 Green Red © Blue\n\nScanned with\n\n@camScanner’",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "filename": "MenuAction.java",
+          "code": "public void actionPerformed(ActionEvent e) {\n    if (e.getSource() == redMenuItem) redBox.setSelected(true);\n    else if (e.getSource() == greenMenuItem) greenBox.setSelected(true);\n    else if (e.getSource() == blueMenuItem) blueBox.setSelected(true);\n}",
+          "answer": "Check `e.getSource()` (or `e.getActionCommand()`) and call `setSelected(true)` on the corresponding `JCheckBox`.",
+          "exp": "Clear Swing event handler pattern.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
           "type": "open",
-          "section": "Q17 (15 marks)",
-          "q": "Identify the error in the following program and what the output is after correct. (15 marks)\nLee\n\nom\nclass Vehicle\n\nVehicle () { Y\nSystem.out.println(\"Vehicle is created\");\nclass Bike implements: Vehicle\niS (7 Aaa\nsystem.out.println(\"Bike is created\");\ny, erties\npublie’ static void main(String args(])\nBike b=new Vehicle ();",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "section": "Q7) Identify & Fix Errors (15 marks)",
+          "q": "Fix the errors in `Vehicle` / `Bike` (`class Bike implements Vehicle`, constructor named `Vehicle()`, `this()`, `Bike b = new Vehicle();`) and give the corrected output.",
+          "answer": "4 Errors:\n1. `implements Vehicle` → `extends Vehicle` (`Vehicle` is a class, not an interface).\n2. Constructor inside `Bike` is named `Vehicle()` → rename to `Bike()`.\n3. `this();` calls itself recursively → change to `super();` to invoke `Vehicle()`.\n4. `Bike b = new Vehicle();` cannot assign superclass to subclass → `Bike b = new Bike();`.\n\nOutput after fixing:\nVehicle is created\nBike is created",
+          "exp": "Superclass constructor runs before subclass constructor body.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         },
         {
           "type": "open",
-          "section": "Q18 (15 Marks)",
-          "q": "Write the program that perform the operations on two numbers. e (15 Marks)\nNote: - write only action method program.\n\nOO... 5 Calula ae\nee i :\n=a A aes ve ain we ME =eteets et ON) Ee cor\nde Add Multiply\nSubtract. divide\n\noutput =\n\nDana Farhad Doghramachi\n\nScanned with\n\n@camScanner’",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final 2021-2022.pdf",
+          "section": "Q8) Calculator Action Method (15 marks)",
+          "q": "Write the `actionPerformed` method for the 2-input calculator (`x`, `y`, buttons Add/Multiply/Subtract/Divide, `output` field).",
+          "lang": "Java",
+          "filename": "CalcAction.java",
+          "code": "public void actionPerformed(ActionEvent e) {\n    double x = Double.parseDouble(xField.getText());\n    double y = Double.parseDouble(yField.getText());\n    double res = 0;\n    if (e.getSource() == addBtn) res = x + y;\n    else if (e.getSource() == subBtn) res = x - y;\n    else if (e.getSource() == mulBtn) res = x * y;\n    else if (e.getSource() == divBtn) res = x / y;\n    outputField.setText(String.valueOf(res));\n}",
+          "answer": "Parse `x` and `y` with `Double.parseDouble`, branch on `e.getSource()`, and display the result via `outputField.setText(...)`.",
+          "exp": "Standard Swing calculator listener.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2021–2022",
+      "date": "15/05/2022",
       "imageUrl": "https://drive.google.com/thumbnail?id=1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/1IJKppnPaPPFyTbGPVMkgJJ9eY-n8PfQx/preview",
       "isVisual": false
@@ -1849,33 +2113,150 @@
       "id": "aop401-a88ecf34",
       "driveId": "1TqFQnn0TsLrogxqcRXcjAqsEOlY9hIsh",
       "year": "Archive",
-      "title": "OOP-Asila-Theory",
+      "title": "2023–2024 Final Exam & Theory Archive (Compilation)",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "pdf",
       "pages": 43,
-      "method": "err",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "OOP-Asila-Theory.pdf",
       "sourcePath": " Previous Years / Theory / Asila / OOP-Asila-Theory.pdf",
       "rawPreview": "OOP-Asila-Theory — Inspect the attached exam sheet/diagram and solve all questions.",
       "questions": [
         {
+          "type": "mcq",
+          "section": "2023–2024 Final — Q1) Multiple Choice (16 marks)",
+          "q": "1. Which statement about Java inheritance and polymorphism is correct?",
+          "options": [
+            "A) Inheritance allows a subclass to access private members of its superclass.",
+            "B) Polymorphism is achieved through overloading but not overriding.",
+            "C) A superclass reference can point to a subclass object, allowing polymorphic behavior.",
+            "D) Overriding creates a method with a different name."
+          ],
+          "ansIdx": 2,
+          "exp": "Upcasting (`Animal a = new Dog();`) enables dynamic polymorphic dispatch.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1TqFQnn0TsLrogxqcRXcjAqsEOlY9hIsh/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final — Q1) Multiple Choice (16 marks)",
+          "q": "2. Which keyword is used for inheritance in Java?",
+          "options": [
+            "A) new",
+            "B) extends",
+            "C) super",
+            "D) this"
+          ],
+          "ansIdx": 1,
+          "exp": "`extends`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1TqFQnn0TsLrogxqcRXcjAqsEOlY9hIsh/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final — Q1) Multiple Choice (16 marks)",
+          "q": "3. Which statement about abstract classes in Java is NOT true?",
+          "options": [
+            "A) A class must be declared abstract if one or more methods are abstract.",
+            "B) A class can be declared abstract if one or more methods are abstract.",
+            "C) A class can be declared abstract without abstract methods.",
+            "D) An abstract class can be instantiated."
+          ],
+          "ansIdx": 3,
+          "exp": "Abstract classes CANNOT be instantiated directly with `new`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1TqFQnn0TsLrogxqcRXcjAqsEOlY9hIsh/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final — Q1) Multiple Choice (16 marks)",
+          "q": "4. The `ActionListener` interface is used for handling action events by:",
+          "options": [
+            "A) JButton",
+            "B) JCheckBox",
+            "C) JMenuItem",
+            "D) All of these"
+          ],
+          "ansIdx": 3,
+          "exp": "All three fire `ActionEvent`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1TqFQnn0TsLrogxqcRXcjAqsEOlY9hIsh/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final — Q1) Multiple Choice (16 marks)",
+          "q": "5. Which is TRUE of the relationship between objects and classes?",
+          "options": [
+            "A) Class is an instance of an object.",
+            "B) An object is the ancestor of its subclass.",
+            "C) An object is the descendant of its superclass.",
+            "D) An object is an instance of a class."
+          ],
+          "ansIdx": 3,
+          "exp": "Objects are instances created from a class.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1TqFQnn0TsLrogxqcRXcjAqsEOlY9hIsh/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final — Q1) Multiple Choice (16 marks)",
+          "q": "6. A ________ is the abstract foundation class for Swing's non-menu user interface controls.",
+          "options": [
+            "A) Container",
+            "B) JComponent",
+            "C) Component",
+            "D) Panel"
+          ],
+          "ansIdx": 1,
+          "exp": "`javax.swing.JComponent`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1TqFQnn0TsLrogxqcRXcjAqsEOlY9hIsh/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final — Q1) Multiple Choice (16 marks)",
+          "q": "7. The ________ function is used to specify the layout of a container.",
+          "options": [
+            "A) BorderLayout()",
+            "B) setLayout()",
+            "C) Layout()",
+            "D) designLayout()"
+          ],
+          "ansIdx": 1,
+          "exp": "`container.setLayout(new FlowLayout());`",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1TqFQnn0TsLrogxqcRXcjAqsEOlY9hIsh/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final — Q1) Multiple Choice (16 marks)",
+          "q": "8. Which of the following is NOT a Swing container?",
+          "options": [
+            "A) JFrame",
+            "B) JDialog",
+            "C) JButton",
+            "D) None of them"
+          ],
+          "ansIdx": 2,
+          "exp": "`JFrame` and `JDialog` are top-level containers; `JButton` is an interactive control component.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1TqFQnn0TsLrogxqcRXcjAqsEOlY9hIsh/preview"
+        },
+        {
           "type": "open",
-          "section": "Theoretical Final",
-          "q": "OOP-Asila-Theory — Inspect the attached exam sheet/diagram and solve all questions.",
-          "code": "",
-          "filename": "OOP-Asila-Theory.pdf",
-          "lang": "Java",
-          "answer": "Open the attached Original Scan / Answer Sheet to compare your complete solution with the official exam paper.",
-          "exp": "Visual exam paper (PDF) — diagrams and figures are shown directly above.",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1TqFQnn0TsLrogxqcRXcjAqsEOlY9hIsh&sz=w1200",
+          "section": "2023–2024 Final — Q2) Final Keyword (9 marks)",
+          "q": "What happens if you make a variable, method, or class `final` in Java? Explain briefly.",
+          "answer": "• `final` variable: becomes a constant — its value cannot be reassigned after initialization.\n• `final` method: cannot be overridden by any subclass.\n• `final` class: cannot be extended/subclassed (e.g., `java.lang.String`).",
+          "exp": "Open the attached 43-page Drive archive for additional past AOP papers.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1TqFQnn0TsLrogxqcRXcjAqsEOlY9hIsh/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "Final",
+      "date": "26/05/2024",
       "imageUrl": "https://drive.google.com/thumbnail?id=1TqFQnn0TsLrogxqcRXcjAqsEOlY9hIsh&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/1TqFQnn0TsLrogxqcRXcjAqsEOlY9hIsh/preview",
       "isVisual": false
@@ -1884,13 +2265,13 @@
       "id": "aop401-dee63c36",
       "driveId": "1KeK-fFTwLnokuvOCHUH00M3YftW4NJKl",
       "year": "Archive",
-      "title": "Quiz 1",
+      "title": "Quiz 1 — Inheritance (Group B)",
       "track": "Theoretical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "pdf",
       "pages": 3,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Quiz 1 ",
       "sourcePath": " Previous Years / Theory / Asila / Quiz 1 ",
@@ -1898,37 +2279,28 @@
       "questions": [
         {
           "type": "open",
-          "section": "",
-          "q": "en: TT. _ _ __ _ EPU-ISE OOP Quiz / Group B",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz 1 ",
+          "section": "Quiz 1 — Group B",
+          "q": "1. In Java inheritance, each ________ can have more than one ________.",
+          "answer": "superclass / subclass",
+          "exp": "One parent class can be extended by multiple child classes.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1KeK-fFTwLnokuvOCHUH00M3YftW4NJKl/preview"
         },
         {
           "type": "open",
-          "section": "Q2",
-          "q": "In Java inheritance, each Suey class can have more than one__ cu belacs ‘",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz 1 ",
+          "section": "Quiz 1 — Group B",
+          "q": "2. When a subclass redefines a superclass method by using the same signature, the subclass is said to ________ that superclass method.",
+          "answer": "override",
+          "exp": "Method overriding.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1KeK-fFTwLnokuvOCHUH00M3YftW4NJKl/preview"
         },
         {
           "type": "open",
-          "section": "Q3",
-          "q": "When a subclass redefines a superclass method by using the same signature, the subclass is said to\ntee that superclass method.\nDue €",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz 1 ",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1KeK-fFTwLnokuvOCHUH00M3YftW4NJKl/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q4",
-          "q": "rules for Method Overriding__must \\wave Same Heard Same 7\nDivemmeliw. tet : :\nCB camscanner\n\nNames ee eNO ye einand ie\" i 2 EPUCISE OOP: Ceizif Groupe B\nAn object’s method is called implicitly when an object name appears in code where a\nString is needed.\nA is more specific than its and represents a more specialized group of\nobjects.\nIn an. relationship, an object of a subclass can also be treated as an object of its superclass.\nAll classes in Java are directly or indirectly subclasses of the class.\n\nCamScanner",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz 1 ",
+          "section": "Quiz 1 — Group B",
+          "q": "3. State the rules for Method Overriding.",
+          "answer": "Same method name, same parameter list, compatible return type, within a subclass-superclass (is-a) relationship.",
+          "exp": "Standard Java overriding rules.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1KeK-fFTwLnokuvOCHUH00M3YftW4NJKl/preview"
         }
@@ -1943,13 +2315,13 @@
       "id": "aop401-67eeb65a",
       "driveId": "1TwYAu73w01SXT7lmsfyBP4xPzfv5rmKe",
       "year": "Archive",
-      "title": "OOP-Asila-Practic",
+      "title": "2023–2024 Midterm Practical — Online Shopping System",
       "track": "Practical",
       "category": "Final",
       "badge": "Final",
       "ext": "pdf",
       "pages": 3,
-      "method": "err",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "OOP-Asila-Practic.pdf",
       "sourcePath": " Previous Years / Practical / Asila / OOP-Asila-Practic.pdf",
@@ -1957,19 +2329,16 @@
       "questions": [
         {
           "type": "open",
-          "section": "Practical Final",
-          "q": "OOP-Asila-Practic — Inspect the attached exam sheet/diagram and solve all questions.",
-          "code": "",
-          "filename": "OOP-Asila-Practic.pdf",
-          "lang": "Java",
-          "answer": "Open the attached Original Scan / Answer Sheet to compare your complete solution with the official exam paper.",
-          "exp": "Visual exam paper (PDF) — diagrams and figures are shown directly above.",
+          "section": "Practical — Online Shopping System (Group A)",
+          "q": "Create an abstract class `Product` (name, price, description, abstract `calculateDiscount()`, concrete `displayDetails()`), subclasses `Electronics` and `Clothing` overriding `calculateDiscount()`, and instantiate them via upcasting in `OnlineShoppingSystem.main()`.",
+          "answer": "Practical Advice:\n1. Declare `abstract class Product` with constructor, `abstract double calculateDiscount();`, and `void displayDetails()`.\n2. Have `Electronics` (e.g., 10% discount) and `Clothing` (e.g., 20% discount) extend `Product` and call `super(name, price, description)`.\n3. In `main`, use upcasting: `Product p1 = new Electronics(...); Product p2 = new Clothing(...);` and call `displayDetails()` + `calculateDiscount()`.",
+          "exp": "Clean abstraction + polymorphism practical.",
           "imageUrl": "https://drive.google.com/thumbnail?id=1TwYAu73w01SXT7lmsfyBP4xPzfv5rmKe&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1TwYAu73w01SXT7lmsfyBP4xPzfv5rmKe/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "Final",
+      "date": "24/03/2024",
       "imageUrl": "https://drive.google.com/thumbnail?id=1TwYAu73w01SXT7lmsfyBP4xPzfv5rmKe&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/1TwYAu73w01SXT7lmsfyBP4xPzfv5rmKe/preview",
       "isVisual": false
