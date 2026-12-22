@@ -2082,6 +2082,308 @@ public class Main {
           true
         )
       ]
+    },
+
+    // =========================================================================
+    // 18. 2026–2027 Final Practical — 1st Attempt (Group A: Library Book System)
+    // =========================================================================
+    {
+      id: 'iop-2026-2027-final-1st-practical-a',
+      year: '2026–2027',
+      title: '2026–2027 Final Practical — 1st Attempt (Group A: Library Book System)',
+      track: 'Practical',
+      category: 'Final',
+      badge: 'Final',
+      date: '08/12/2026',
+      code: 'OOP (A)',
+      lecturer: 'Dr. Dana Farhad, Glena Azeez, Hezha Ahmad',
+      questions: [
+        openQ(
+          'Steps 1–3: Book Class, Constructor & Methods',
+          'Write a class called Book with:\n1) 4 attributes: int id, String name, boolean available, String[] authors.\n2) Constructor taking (id, name, available, authors) and assigning them to the class attributes.\n3) Three methods inside Book:\n   A. getAuthorCount(): int — returns the number of authors.\n   B. printAuthors(): void — prints each author in the format: Author: author name\n   C. hasAuthor(String authorName): boolean — returns true if the book has the given author, otherwise false.',
+          `class Book {
+    int id;
+    String name;
+    boolean available;
+    String[] authors;
+
+    public Book(int id, String name, boolean available, String[] authors) {
+        this.id = id;
+        this.name = name;
+        this.available = available;
+        this.authors = authors;
+    }
+
+    public int getAuthorCount() {
+        return authors.length;
+    }
+
+    public void printAuthors() {
+        for (int i = 0; i < authors.length; i++) {
+            System.out.println("Author: " + authors[i]);
+        }
+    }
+
+    public boolean hasAuthor(String authorName) {
+        for (int i = 0; i < authors.length; i++) {
+            if (authors[i].equalsIgnoreCase(authorName)) {
+                return true;
+            }
+        }
+        return false;
+    }
+}`,
+          '',
+          'Use equalsIgnoreCase() (or equals()) rather than == when comparing String author names in Java.',
+          'Book.java',
+          false,
+          true
+        ),
+        openQ(
+          'Steps 4–7: LibraryDemo Complete Runnable Program',
+          'Create a second class named LibraryDemo with main():\n4) Create an ArrayList of books and add at least 2 Book objects.\n5) Display Results: print all books including author count and author names.\n6) Display Available Books: print available books only.\n7) Search Books:\n   • Print books written by a given author (e.g. "James Gosling").\n   • Search for a book by its ID and print its information, or print "Not found".',
+          `import java.util.ArrayList;
+
+class Book {
+    int id;
+    String name;
+    boolean available;
+    String[] authors;
+
+    public Book(int id, String name, boolean available, String[] authors) {
+        this.id = id;
+        this.name = name;
+        this.available = available;
+        this.authors = authors;
+    }
+
+    public int getAuthorCount() {
+        return authors.length;
+    }
+
+    public void printAuthors() {
+        for (int i = 0; i < authors.length; i++) {
+            System.out.println("Author: " + authors[i]);
+        }
+    }
+
+    public boolean hasAuthor(String authorName) {
+        for (int i = 0; i < authors.length; i++) {
+            if (authors[i].equalsIgnoreCase(authorName)) {
+                return true;
+            }
+        }
+        return false;
+    }
+}
+
+public class LibraryDemo {
+    public static void main(String[] args) {
+        // 4. Create an ArrayList of books and add at least 2 Book objects
+        ArrayList<Book> books = new ArrayList<>();
+        books.add(new Book(101, "The Java Language", true, new String[]{"James Gosling", "Bill Joy"}));
+        books.add(new Book(102, "Clean Code", false, new String[]{"Robert C. Martin"}));
+        books.add(new Book(103, "Java OOP Essentials", true, new String[]{"James Gosling", "Dana Farhad"}));
+
+        // 5. Display Results (all books, author count, and author names)
+        System.out.println("=== All Books ===");
+        for (Book b : books) {
+            System.out.println("ID: " + b.id + " | Name: " + b.name + " | Available: " + b.available + " | Authors Count: " + b.getAuthorCount());
+            b.printAuthors();
+        }
+
+        // 6. Display Available Books only
+        System.out.println("\\n=== Available Books ===");
+        for (Book b : books) {
+            if (b.available) {
+                System.out.println("ID: " + b.id + " | Name: " + b.name + " | Authors Count: " + b.getAuthorCount());
+            }
+        }
+
+        // 7a. Search Books by Author
+        String searchAuthor = "James Gosling";
+        System.out.println("\\n=== Books by " + searchAuthor + " ===");
+        for (Book b : books) {
+            if (b.hasAuthor(searchAuthor)) {
+                System.out.println("ID: " + b.id + " | Name: " + b.name);
+            }
+        }
+
+        // 7b. Search for a book by ID (or print "Not found")
+        int searchId = 102;
+        System.out.println("\\n=== Search Book by ID: " + searchId + " ===");
+        boolean found = false;
+        for (Book b : books) {
+            if (b.id == searchId) {
+                System.out.println("Found -> ID: " + b.id + " | Name: " + b.name + " | Available: " + b.available);
+                b.printAuthors();
+                found = true;
+                break;
+            }
+        }
+        if (!found) {
+            System.out.println("Not found");
+        }
+    }
+}`,
+          '',
+          'Compiled & verified on OpenJDK 21: prints all 3 books with authors, filters to 2 available books (101 & 103), matches 2 books by "James Gosling", and finds book ID 102 (prints "Not found" if no ID matches).',
+          'LibraryDemo.java',
+          false,
+          true
+        )
+      ]
+    },
+
+    // =========================================================================
+    // 19. 2026–2027 Final Practical — 1st Attempt (Group B: School Staff System)
+    // =========================================================================
+    {
+      id: 'iop-2026-2027-final-1st-practical-b',
+      year: '2026–2027',
+      title: '2026–2027 Final Practical — 1st Attempt (Group B: School Staff System)',
+      track: 'Practical',
+      category: 'Final',
+      badge: 'Final',
+      date: '08/12/2026',
+      code: 'OOP (B)',
+      lecturer: 'Dr. Dana Farhad, Glena Azeez, Hezha Ahmad',
+      questions: [
+        openQ(
+          'Steps 1–3: Teacher Class, Constructor & Methods',
+          'Write a class called Teacher with:\n1) 4 attributes: int id, String name, boolean fullTime, String[] subjects.\n2) Constructor taking (id, name, fullTime, subjects) and assigning them to the class attributes.\n3) Three methods inside Teacher:\n   A. getSubjectCount(): int — returns the number of subjects.\n   B. printSubjects(): void — prints each subject in the format: Subject: subject name\n   C. teachesSubject(String subject): boolean — returns true if the teacher teaches the given subject, otherwise false.',
+          `class Teacher {
+    int id;
+    String name;
+    boolean fullTime;
+    String[] subjects;
+
+    public Teacher(int id, String name, boolean fullTime, String[] subjects) {
+        this.id = id;
+        this.name = name;
+        this.fullTime = fullTime;
+        this.subjects = subjects;
+    }
+
+    public int getSubjectCount() {
+        return subjects.length;
+    }
+
+    public void printSubjects() {
+        for (int i = 0; i < subjects.length; i++) {
+            System.out.println("Subject: " + subjects[i]);
+        }
+    }
+
+    public boolean teachesSubject(String subject) {
+        for (int i = 0; i < subjects.length; i++) {
+            if (subjects[i].equalsIgnoreCase(subject)) {
+                return true;
+            }
+        }
+        return false;
+    }
+}`,
+          '',
+          'No Scanner is needed — instantiate Teacher objects directly in SchoolDemo and use equalsIgnoreCase() inside teachesSubject().',
+          'Teacher.java',
+          false,
+          true
+        ),
+        openQ(
+          'Steps 4–7: SchoolDemo Complete Runnable Program',
+          'Create a second class named SchoolDemo with main():\n4) Create an ArrayList of teachers and add at least 2 Teacher objects.\n5) Display Results: print all teachers including subject count and subject names.\n6) Display Full-time Teachers: print full-time teachers only.\n7) Search Teachers:\n   • Print teachers who teach a given subject (e.g. "Java").\n   • Search for a teacher by its ID and print its information, or print "Not found".',
+          `import java.util.ArrayList;
+
+class Teacher {
+    int id;
+    String name;
+    boolean fullTime;
+    String[] subjects;
+
+    public Teacher(int id, String name, boolean fullTime, String[] subjects) {
+        this.id = id;
+        this.name = name;
+        this.fullTime = fullTime;
+        this.subjects = subjects;
+    }
+
+    public int getSubjectCount() {
+        return subjects.length;
+    }
+
+    public void printSubjects() {
+        for (int i = 0; i < subjects.length; i++) {
+            System.out.println("Subject: " + subjects[i]);
+        }
+    }
+
+    public boolean teachesSubject(String subject) {
+        for (int i = 0; i < subjects.length; i++) {
+            if (subjects[i].equalsIgnoreCase(subject)) {
+                return true;
+            }
+        }
+        return false;
+    }
+}
+
+public class SchoolDemo {
+    public static void main(String[] args) {
+        // 4. Create an ArrayList of teachers and add at least 2 Teacher objects
+        ArrayList<Teacher> teachers = new ArrayList<>();
+        teachers.add(new Teacher(201, "Dr. Dana Farhad", true, new String[]{"Java", "OOP", "Data Structures"}));
+        teachers.add(new Teacher(202, "Glena Azeez", false, new String[]{"Web Design", "Java"}));
+        teachers.add(new Teacher(203, "Hezha Ahmad", true, new String[]{"Database", "Networking"}));
+
+        // 5. Display Results (all teachers, subject count, and subject names)
+        System.out.println("=== All Teachers ===");
+        for (Teacher t : teachers) {
+            System.out.println("ID: " + t.id + " | Name: " + t.name + " | Full-time: " + t.fullTime + " | Subjects Count: " + t.getSubjectCount());
+            t.printSubjects();
+        }
+
+        // 6. Display Full-time Teachers only
+        System.out.println("\\n=== Full-time Teachers ===");
+        for (Teacher t : teachers) {
+            if (t.fullTime) {
+                System.out.println("ID: " + t.id + " | Name: " + t.name + " | Subjects Count: " + t.getSubjectCount());
+            }
+        }
+
+        // 7a. Search Teachers by Subject
+        String searchSubject = "Java";
+        System.out.println("\\n=== Teachers Teaching " + searchSubject + " ===");
+        for (Teacher t : teachers) {
+            if (t.teachesSubject(searchSubject)) {
+                System.out.println("ID: " + t.id + " | Name: " + t.name);
+            }
+        }
+
+        // 7b. Search for a teacher by ID (or print "Not found")
+        int searchId = 202;
+        System.out.println("\\n=== Search Teacher by ID: " + searchId + " ===");
+        boolean found = false;
+        for (Teacher t : teachers) {
+            if (t.id == searchId) {
+                System.out.println("Found -> ID: " + t.id + " | Name: " + t.name + " | Full-time: " + t.fullTime);
+                t.printSubjects();
+                found = true;
+                break;
+            }
+        }
+        if (!found) {
+            System.out.println("Not found");
+        }
+    }
+}`,
+          '',
+          'Compiled & verified on OpenJDK 21: lists all 3 teachers with subject counts, filters to 2 full-time teachers (201 & 203), finds 2 teachers teaching "Java", and locates teacher ID 202 (prints "Not found" if ID does not exist).',
+          'SchoolDemo.java',
+          false,
+          true
+        )
+      ]
     }
   ];
 };

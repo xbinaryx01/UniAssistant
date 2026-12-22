@@ -83,10 +83,10 @@ window.EPU_CURRICULUM = {
           href: 'sem3/oop-java.html',
           lecturer: 'Dr. Dana Farhad Doghramachi',
           storageKey: 'epu_iop302_portal_v1',
-          totalItems: 30,
-          statsLabel: '15 Theoretical · 8 Practical Labs · 44 Code Output Qs',
+          totalItems: 32,
+          statsLabel: '15 Theoretical · 10 Practical Labs · 44 Code Output Qs',
           tags: ['Java OOP', 'Theoretical', 'Practical Lab', 'Finals', 'Midterms', 'Quizzes'],
-          desc: 'Complete 2016–2027 EPU IOOP archive separating 15 Theoretical papers (finals, midterms, quizzes & 44 OpenJDK-verified code-output traces) and 8 Practical coding lab finals with full Java solutions.'
+          desc: 'Complete 2016–2027 EPU IOOP archive separating 15 Theoretical papers (finals, midterms, quizzes & 44 OpenJDK-verified code-output traces) and 10 Practical coding lab finals with full Java solutions.'
         },
         { code: 'CAL301', name: 'Calculus 2', theory: 3, practical: 0, ects: 7, lang: 'English', status: 'soon', desc: 'Integration techniques, series, sequences, and multivariable calculus.' },
         { code: 'DNM303', name: 'Design New Media', theory: 1, practical: 2, ects: 4, lang: 'English', status: 'soon', desc: 'Visual communication, graphic design principles, and digital media production.' },
