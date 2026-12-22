@@ -37,7 +37,7 @@
         {
           "type": "open",
           "section": "",
-          "q": "a. Estimate the integral with n = 4 steps and find an uppet\nb. Evaluate the integral directly and find |Er|- mate the\n\n: ie ; to approx!\na. Estimate the minimum number of subintervals needed Pp\nintegrals with an error of magnitude less than 10“.\n\n(3 Marks)",
+          "q": "a. Estimate the integral with n = 4 steps and find an uppet\nb. Evaluate the integral directly and find Er - mate the\n\n: ie ; to approx!\na. Estimate the minimum number of subintervals needed Pp\nintegrals with an error of magnitude less than 10“.\n\n(3 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2025",
           "imageUrl": "https://drive.google.com/thumbnail?id=13Ob9Y2XlBM7O-G-TZXQ-9-QOsaH56HGE&sz=w1200",
@@ -72,7 +72,7 @@
         },
         {
           "type": "open",
-          "section": "7- Find the following:",
+          "section": "",
           "q": "(8M\na. 2 ify = xsin(vz) 7)\n\n« 1+sinx—cosx\nx20 1-sinx-cosx",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2025",
@@ -113,7 +113,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "4 ae 7b £ pie :",
+          "section": "",
           "q": "2024-2025 Fall gemester\nFinal Bxam-2*Atiempt\nAnswer the following.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Calculus-2nd-2025.pdf",
@@ -123,7 +123,7 @@
         {
           "type": "open",
           "section": "Q2",
-          "q": "A pyramid 3 m high has a square base that is 3 m on a side. The cross-\nsection of the pyramid perpendicular to the altitude x m down from the\nvertex is a square x m ona side. Find the volume of the pyramid. (4 Marks)\n2 If f2, (8 + 1) det. Using the trapezoidal rule:\n\nA. Estimate the integral with n = 4 steps and find an upper bound for |Er\nB. Evaluate the integral directly and find |Er|.\nC. Estimate the minimum number of subintervals needed to approximate the",
+          "q": "A pyramid 3 m high has a square base that is 3 m on a side. The cross-\nsection of the pyramid perpendicular to the altitude x m down from the\nvertex is a square x m ona side. Find the volume of the pyramid. (4 Marks)\n2 If f2, (8 + 1) det. Using the trapezoidal rule:\n\nA. Estimate the integral with n = 4 steps and find an upper bound for Er\nB. Evaluate the integral directly and find Er .\nC. Estimate the minimum number of subintervals needed to approximate the",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Calculus-2nd-2025.pdf",
           "imageUrl": null,
@@ -182,7 +182,7 @@
         {
           "type": "open",
           "section": "",
-          "q": "te >)\nLecturer Name: ~ Dr. Haval M. Mohammed Salih\nPage | of t",
+          "q": "te >)\nLecturer Name: ~ Dr. Haval M. Mohammed Salih\nPage of t",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Calculus-2nd-2025.pdf",
           "imageUrl": null,
@@ -284,7 +284,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "2023 ~ 2024 '",
+          "section": "",
           "q": "Midterm Examination j\nQI) Find the first and second derivatives of the following functions:\n(6 Marks)\n2 2,\n' cosx",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm-2023.pdf",
@@ -321,7 +321,7 @@
         {
           "type": "open",
           "section": "Q5",
-          "q": "Find the areas of the regions enclosed by the lines and curves, of the\nfollowing: (3+4 Marks)\n2- f(x) =x? -2x andy=x.\ngoood Luck\n: —“Yy\nZO4 i/ :\nLocturor Name: Swar ©. Alimed\nPage | of |\nCamScanner",
+          "q": "Find the areas of the regions enclosed by the lines and curves, of the\nfollowing: (3+4 Marks)\n2- f(x) =x? -2x andy=x.\ngoood Luck\n: —“Yy\nZO4 i/ :\nLocturor Name: Swar ©. Alimed\nPage of CamScanner",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm-2023.pdf",
           "imageUrl": null,
@@ -352,7 +352,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "a =. Date 230/U",
+          "section": "",
           "q": "vita -neering College ae CAL:\nSUON System Engineering Dep. Code = CAL:\nMid-term Examination\nQI/ Find the derivatives of the function G5 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm-2022.pdf",
@@ -445,7 +445,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "0. DE '\\S'S",
+          "section": "",
           "q": "d neat ytd",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-2nd-2024.pdf",
@@ -454,7 +454,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ With the use of Karnaugh Map, find the followi",
+          "section": "",
           "q": "1- Circle all PIs.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-2nd-2024.pdf",
@@ -463,7 +463,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ With the use of Karnaugh Map, find the followi",
+          "section": "",
           "q": "2- Specify which one of them is EPI and which is not?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-2nd-2024.pdf",
@@ -472,7 +472,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ With the use of Karnaugh Map, find the followi",
+          "section": "",
           "q": "3- Complete the minimization to find the minimal SOP.\nF(A,B,C,D)= (abed+abéd+abed+abed+abéd) (85 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-2nd-2024.pdf",
@@ -531,7 +531,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "scene Resales ad",
+          "section": "",
           "q": "Erbil Polytechnie University ] irae ce\nInformation Systems Engineering Dep.\n2023 — 2024\nee Y yey OS ren Final Examination a\nQU/Re draw the following circuit using the minimum number of (NAND gates) only.\n' (28 Marks)\nes\n(Q2/ Find the following: (24 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-Theory-2023.pdf",
@@ -540,7 +540,7 @@
         },
         {
           "type": "open",
-          "section": "scene Resales ad",
+          "section": "",
           "q": "3- The result of adding these three numbers: (1101101), (10010) and (0010) is?\neit eed arnt ee oe ie sei",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-Theory-2023.pdf",
@@ -600,7 +600,7 @@
         {
           "type": "open",
           "section": "Q2/ Find F using SOP:",
-          "q": "Peel a eras\nof o| of 1\nof of af i\nof i] of 0\nPol iy af 1)\n1{ of of 0\nHietol-1\n‘31 Marks)\ntar} pee",
+          "q": "Peel a eras\nof o of 1\nof of af i\nof i] of 0\nPol iy af 1)\n1{ of of 0\nHietol-1\n‘31 Marks)\ntar} pee",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm-Theory-2023.pdf",
           "imageUrl": null,
@@ -643,7 +643,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "ae | aa\nBedroom [\n330 \\y\ni 1 Bedroom “/* 5\nDoor=\nSE 1.00\nee Stair=\na Gea eal _.\nss Garden=\ni AS” 100\n. Ea + Hall ako neon\nD>. nee\nKy Donut+Path=\nHot Kitchen SLI Cham+Fillet=\nce - Cham+Fillet=\nI) 2000\n2.50 i Label+name=\n4.60: 4.00\nKitchen 520 Living Room\n7.00\nGarage anaes\nania SERERER RRS a8\nf oe soe\n7 OUT=0.5",
+          "q": "ae aa\nBedroom [\n330 \\y\ni 1 Bedroom “/* 5\nDoor=\nSE 1.00\nee Stair=\na Gea eal _.\nss Garden=\ni AS” 100\n. Ea + Hall ako neon\nD>. nee\nKy Donut+Path=\nHot Kitchen SLI Cham+Fillet=\nce - Cham+Fillet=\nI) 2000\n2.50 i Label+name=\n4.60: 4.00\nKitchen 520 Living Room\n7.00\nGarage anaes\nania SERERER RRS a8\nf oe soe\n7 OUT=0.5",
           "code": "",
           "filename": "Final 2025 . ",
           "lang": "AutoCAD",
@@ -677,7 +677,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Research",
+          "section": "",
           "q": "Department/ Information System Eng.\n\nStage: First Stage\nAutoCAD\nMid Term Examination\n\nHawkar Jabbar\n\nEman Samir",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm-2025",
@@ -710,7 +710,7 @@
         {
           "type": "open",
           "section": "Pn supject: enginvering urawing",
-          "q": "a ooeee university bake with AutoCAD\nFinal Semester Practical Exam.\nQI/ Draw the below drawing using AutoCAD, note that units are in centimeters.\n(20.40)\nson\ni 40\nRa rol Eheo 405\n0. * 740 reo 149%\nP90 Rr20 60-2 | >\n[3 Hr LS I\n=e R20 1.0\nEne\nie) 13.6.5) @\n1.0-—. if 1.0 & TD\na9 i\nMohammed Adham\nics} CamScanner\n\nMid-term Examination\nInes Ooi Abdul rekman 7 oD",
+          "q": "a ooeee university bake with AutoCAD\nFinal Semester Practical Exam.\nQI/ Draw the below drawing using AutoCAD, note that units are in centimeters.\n(20.40)\nson\ni 40\nRa rol Eheo 405\n0. * 740 reo 149%\nP90 Rr20 60-2 >\n[3 Hr LS I\n=e R20 1.0\nEne\nie) 13.6.5) @\n1.0-—. if 1.0 & TD\na9 i\nMohammed Adham\nics} CamScanner\n\nMid-term Examination\nInes Ooi Abdul rekman 7 oD",
           "code": "",
           "filename": "2020-Midterm-Final.pdf",
           "lang": "AutoCAD",
@@ -721,7 +721,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Draw the below drawing using AutoCAD.",
+          "section": "",
           "q": "P2(10,15) poy\nVn i} P2(18.15) _p1(21.8)\n4 A-- + ZION /\nRISA ] ZI /\nPer \\Y NI 24.asy\n6 0 ns nT .——\n20 : ca\nele 3-Jr- 3 s\npain eg 8\nTr _ Som 7\nZEN 140864\nThe \\\\ {CP Hee OS\nKe / rt fa \\ } 4 i\\ 20\ny Ai (10.8) ff ak .\nRa0-\" (20.6)\nics} CamScanner",
           "code": "",
           "filename": "2020-Midterm-Final.pdf",
@@ -855,7 +855,7 @@
         {
           "type": "open",
           "section": "Q4 (8 Marks)",
-          "q": "What are the none-verbal communication skills that are important in a aieereeet (8 Marks)\n1 -Jake witey DO. Reehl C iy:\n5 |S bal ¥ | cell AVA ¢ ee elh Wide aegis\nRl 5. caSe~I Clothes fe\n¥ 9919S j20dS 35195 dass 1958\nNN iz: IIS ylorisgS 5 a yi. \\asale:\n9 Ga ese oben Oe Bee J ao UW (8 Marks\nBp eer hace SV ce a\nsi ‘ : 7) cohi\nj2-opeiwey & eve\nA] 3- Sieills ;\na : cae\nSS ie Co] Sel goat:\nbeget Siecoe Ali ~ a wiecinascocacaae Sa ta.\ncamscanner",
+          "q": "What are the none-verbal communication skills that are important in a aieereeet (8 Marks)\n1 -Jake witey DO. Reehl C iy:\n5 S bal ¥ cell AVA ¢ ee elh Wide aegis\nRl 5. caSe~I Clothes fe\n¥ 9919S j20dS 35195 dass 1958\nNN iz: IIS ylorisgS 5 a yi. \\asale:\n9 Ga ese oben Oe Bee J ao UW (8 Marks\nBp eer hace SV ce a\nsi ‘ : 7) cohi\nj2-opeiwey & eve\nA] 3- Sieills ;\na : cae\nSS ie Co] Sel goat:\nbeget Siecoe Ali ~ a wiecinascocacaae Sa ta.\ncamscanner",
           "code": "",
           "filename": "Midterm-2023.pdf",
           "lang": "General",
@@ -924,7 +924,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1/Use",
+          "section": "",
           "q": "1. I have booked my flight and I…………………………..travel next week . (6 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2021.pdf",
@@ -933,7 +933,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Use",
+          "section": "",
           "q": "2. She is a talented students and ……………………….speak five languages .",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2021.pdf",
@@ -942,7 +942,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Use",
+          "section": "",
           "q": "3. I haven’t decided yet. I…………………………..postpone the trip.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2021.pdf",
@@ -951,7 +951,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Use",
+          "section": "",
           "q": "4. I’m afraid I …………………………….share the number with you .",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2021.pdf",
@@ -960,7 +960,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Use",
+          "section": "",
           "q": "5. You……………………………turn off your mobile when inside the class.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2021.pdf",
@@ -969,7 +969,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Use",
+          "section": "",
           "q": "6. Sorry, you………………….……be able to register tomorrow. The deadline is today.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2021.pdf",
@@ -1334,7 +1334,7 @@
         {
           "type": "open",
           "section": "college of Computer and Informatic Eng.",
-          "q": "rm\n\nClass: First\nDate: |&/ 6/2025\nTime: 1:30 hour\nsecond Semester\n\ntion System Engineering Depart.\n\nFinal Exam ~2¢nttempt",
+          "q": "rm\n\nClass: First\nDate: &/ 6/2025\nTime: 1:30 hour\nsecond Semester\n\ntion System Engineering Depart.\n\nFinal Exam ~2¢nttempt",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st & 2nd-Theory & Practical-2024.pdf",
           "imageUrl": null,
@@ -1342,7 +1342,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Vending Machine Program Using Functions.",
+          "section": "",
           "q": "Instructions: Write a C++ Program that simulates a sim\n\nk ple vending machine using two different\nfunctions:\n\n¢ —showMenu() — displays the menu and returns the user’s choice.\n\n* — buyltem(int choice) - Processes the user’s selection, handles payment, and displays results.\nProgram Requirements: The vending machine offers the following items:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st & 2nd-Theory & Practical-2024.pdf",
@@ -1351,7 +1351,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Vending Machine Program Using Functions.",
+          "section": "",
           "q": "1. Water - 1000 1QD",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st & 2nd-Theory & Practical-2024.pdf",
@@ -1360,7 +1360,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Vending Machine Program Using Functions.",
+          "section": "",
           "q": "2. Soda - 1500 1QD",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st & 2nd-Theory & Practical-2024.pdf",
@@ -1369,8 +1369,17 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Vending Machine Program Using Functions.",
-          "q": "3. Juice - 4000 1QD\n4, Exit\nYour program should: Continuously show the menu using a loop until the user selects Exit (option 4).\nUse showMenu() to get the user’s choice. Use buyltem(choice) to handle the transaction. Ask the user to enter\nmoney. Check if enough money was inserted. If enough, print a confirmation and return change if applicable.\nIf not enough, show an error message. Use if-else statements only (no switch).",
+          "section": "",
+          "q": "3. Juice - 4000 1QD",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Final-1st & 2nd-Theory & Practical-2024.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1dIubJ_K-y9El3jG2MHAK4HSIoqebiIRe/preview"
+        },
+        {
+          "type": "open",
+          "section": "",
+          "q": "4. Exit\nYour program should: Continuously show the menu using a loop until the user selects Exit (option 4).\nUse showMenu() to get the user’s choice. Use buyltem(choice) to handle the transaction. Ask the user to enter\nmoney. Check if enough money was inserted. If enough, print a confirmation and return change if applicable.\nIf not enough, show an error message. Use if-else statements only (no switch).",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st & 2nd-Theory & Practical-2024.pdf",
           "imageUrl": null,
@@ -1431,7 +1440,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "a CNN NELLIE EV",
+          "section": "",
           "q": "QI\\ Write just all steps about Cout Command output for below program. (20 marks)\n\nint sfun(int n)\nt Q2\\ Write a CPP program to find this series operation (don’t use function)\n14.24:3-44:5464-7-8+... 0. cece ce cece eens (+ or- )n (20 marks)\nolPpegsy\nCamScanner",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-Theory-2023.pdf",
@@ -1553,7 +1562,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "oes",
+          "section": "",
           "q": "phe Le Noy Art Midterm Exam\nQU What aré e Output oF below programs: (40 marks)\ncase 1: cout << \"One\";~ He ef\ncase 2: cout << \"Two\"; meee\ninti=1; ) Intx= 10;\nH Q2\\ Write a program C++ for find max number from 3 numbers (using nested switch case",
           "code": "int main() {int main() {\n{ [1] | int p;\ninta= : bool a = true;\nic itch(a) | bool b= false;\ncase 3: cout<<\"Three\"; p= ((x &y) + (a +b);\ndefault: cout<<\"Four\"; cout << p;\n} return 0;\nreturn 0;}\n}\nint main() { int main() { ;\nfor(; i <= 5; i++) ( do{\ncout<<i; 3Y5 cout << x;\n} oe x-+; } while (x > 10);\nreturn 0;} retum 03}\n! just) and don’t use math function. (30 Marks)",
           "filename": "Midterm-Theory-2023_Q1",
@@ -1784,7 +1793,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "—— =",
+          "section": "",
           "q": "Names iia\nEPU i CH [A sis ear toe\nJ 89 6 a\n5 ay eae\npostspone Midterm Exam __ Practical (B)",
           "code": "",
           "filename": "Midterm-Practical-(A)(B)-2023.pdf",
@@ -1797,7 +1806,7 @@
         {
           "type": "open",
           "section": "Q1",
-          "q": "write c++ program to check string array include character and number and symbol then\ncheck number of symbol and sum of number in array? (15 marks)\nCamScanner\n\nNome 2\n\nEPU, | CH\n\npostspone Midterm Exam _ Practical (A)\nQi\\ = program . cheek ay string array include character and number then check\nnumber of character and sum er in array?. (15. marks)\nCamScanner",
+          "q": "write c++ program to check string array include character and number and symbol then\ncheck number of symbol and sum of number in array? (15 marks)\nCamScanner\n\nNome 2\n\nEPU, CH\n\npostspone Midterm Exam _ Practical (A)\nQi\\ = program . cheek ay string array include character and number then check\nnumber of character and sum er in array?. (15. marks)\nCamScanner",
           "code": "",
           "filename": "Midterm-Practical-(A)(B)-2023.pdf",
           "lang": "C++",

@@ -18,7 +18,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "— ne et",
+          "section": "",
           "q": "Final Examination 4 Lx.\n‘Qi/ Select the correct answer from the following multiple choices [60 Marks\nT=. The received power in the LOS scenario is calculated as:\nAe PreGreGne paige B-PriGreGes Grant C-PreGreGnx Gz D-nonof them",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -27,7 +27,7 @@
         },
         {
           "type": "open",
-          "section": "— ne et",
+          "section": "",
           "q": "2- The phenomena occurs when a source of signal (Tx) is moving with respectto an observer (Rx), it is called:\nA- Multipath B- Doppler C- Reflection D- Diffraction",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -36,7 +36,7 @@
         },
         {
           "type": "open",
-          "section": "— ne et",
+          "section": "",
           "q": "3- Inthe doppler, if thereceiver mores toward a renames; the received frequency is calculated as:\nA Saale Be ale c Ep, DIZ fy,",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -45,7 +45,7 @@
         },
         {
           "type": "open",
-          "section": "— ne et",
+          "section": "",
           "q": "4- Inthe 128-QAM modulation scheme, the number of bits that transmit per each symbol are:\nA- n=3 bits B- n=4 bits C-n=6 bits D-n=7 bits\n5+ One of the following cluster sizes cannot be designed based on the i and j values:\nA- 4cells percluster B-7cells percluster C- 12 cells per cluster D- 18 cells per cluster",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -54,7 +54,7 @@
         },
         {
           "type": "open",
-          "section": "— ne et",
+          "section": "",
           "q": "6- In the GSM architecture, BSC is a node from:\nA- MS B- NSS C-BSS D-OSS",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -63,7 +63,7 @@
         },
         {
           "type": "open",
-          "section": "— ne et",
+          "section": "",
           "q": "7- The module that consists of subscription information including IMSI it is called:\nA- Base station B-BSC C- SIM D- ME\n'8- The call establishment process is handled by:\nA- BSS B-NSS C-MS D-OSS",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -72,7 +72,7 @@
         },
         {
           "type": "open",
-          "section": "— ne et",
+          "section": "",
           "q": "9- Inthe GSM architecture, the A-Interface is between:\nA- MS-BTS B-BSC-Core C- BTS-BSC D- MSC-HLR:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -81,7 +81,7 @@
         },
         {
           "type": "open",
-          "section": "— ne et",
+          "section": "",
           "q": "10- In GSM, all the switching process and connections between subscribers is managed by:\nA- MSC B- BSC C-BTS D-HLR",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -90,7 +90,7 @@
         },
         {
           "type": "open",
-          "section": "— ne et",
+          "section": "",
           "q": "11- The subscriber database that contains a record for each subscriber, with information about the individually\navailable services is:\nA- HLR B-MSS C-MGW D-BSC",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -99,7 +99,7 @@
         },
         {
           "type": "open",
-          "section": "— ne et",
+          "section": "",
           "q": "12- Each MSC has an associated node of this type, which holds the record of each subscriber that is currently served\nby the MSC. These records are only copies of the original records; the node is:\nA- HLR B- VLR ‘C-MSC D-MGW",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -108,7 +108,7 @@
         },
         {
           "type": "open",
-          "section": "— ne et",
+          "section": "",
           "q": "13- The real LTE which is called LTE-A(advanced) is started at release:\nA- R8& B-R10 C-RI3 D-RI4",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -117,7 +117,7 @@
         },
         {
           "type": "open",
-          "section": "— ne et",
+          "section": "",
           "q": "14- It controls the high-level operation of the mobile, by sending its signalling messages about issues such as security\nand the management of data streams:\nA- S-GW B-P-GW (C- MME D-HSS",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -195,7 +195,7 @@
         {
           "type": "open",
           "section": "Q5",
-          "q": "Sketch three clusters for 21 carrier frequencies which are organized in two seven cells\neach cell has three sectors.\n: Dr. Salar Kheder Shaikhah\ni Page lof! | 4",
+          "q": "Sketch three clusters for 21 carrier frequencies which are organized in two seven cells\neach cell has three sectors.\n: Dr. Salar Kheder Shaikhah\ni Page lof! 4",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm(2025-2026).pdf",
           "imageUrl": null,
@@ -301,7 +301,7 @@
         {
           "type": "open",
           "section": "Q4",
-          "q": "Convert the data in point (1) to Polar-NRZ-I Signal considering:\nNo inversion: Next bit 0,\nBit rate is 2,\nPlot the digital signal in figure2.\nmeas . i\ney) —\nof\nLecturers: | >-\nMs. Nven M. Amman\nMs. Glena\n, , \\ Dr, Salar Kheder Shaikha\nPage | of\nem a\nics} CamScanner",
+          "q": "Convert the data in point (1) to Polar-NRZ-I Signal considering:\nNo inversion: Next bit 0,\nBit rate is 2,\nPlot the digital signal in figure2.\nmeas . i\ney) —\nof\nLecturers: >-\nMs. Nven M. Amman\nMs. Glena\n, , \\ Dr, Salar Kheder Shaikha\nPage of\nem a\nics} CamScanner",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm-2026.pdf",
           "imageUrl": null,
@@ -333,7 +333,7 @@
         {
           "type": "open",
           "section": "ae ‘Academie year: 2024-2029",
-          "q": "‘Midterm Examination\nNOTE:25 MARKS FOR EACH. |UESTION",
+          "q": "‘Midterm Examination\nNOTE:25 MARKS FOR EACH. UESTION",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila (2024-2025).pdf",
           "imageUrl": null,
@@ -377,7 +377,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Choose",
+          "section": "",
           "q": ". Four voice channels (BW=4EE2) 2° combined using FDM with « guard band 2kHz, the link bandwidth is:\nAp 22kile B24 KHZ C- 16kHz D- 20 kHz",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila (2024-2025).pdf",
@@ -386,7 +386,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Choose",
+          "section": "",
           "q": "2. Ti Link has following specifications: ;\n‘Aj 24 Channels with 64kbps B- 24 Channels with 4kbps C- 32 Channels with 64kbps_D- ‘None of them",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila (2024-2025).pdf",
@@ -395,7 +395,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Choose",
+          "section": "",
           "q": "4. Cansists af two conductors, each with ifs ov plastic insulation, twisted together:\nA Coaxial B-UTP C- Fiber Optic D-None of them\n- 4. Ifyou want a cable with lower stienvation and better quality, which of the following © preferred?\n‘A~ UTP Gauge 18 B- STP Gauge 18 C-UTP Gauge 26 ‘D- STP Gauge 26\nWhich of the following fiber optic types 's used for the single mode:\nAp 50/25 B- 62.5/125 C1125 p- 100/125\n6 The frequency range of the UHF which is the range of mobile communications:\n‘A- 3-30 MHz 8-30-30 MHz C-300MH2-3GHz 0-330 GHz",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila (2024-2025).pdf",
@@ -404,7 +404,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Choose",
+          "section": "",
           "q": "7. The correct representasion for the LOS of a received signal where both Gry. and Grx 8° constant is:\nHee # rw ‘a 2\nEe era pict 2\nee as = Pax Gna B-Prx = Pregqat C: Pax = Pra Gane D- Pee = Prego?\n‘$- Itis aunique number for mobile phones to identify the 3GPP and iDEN phones:\nA- IMSI B-MSISDN C-TMSIN D- IMEI\nJ. BSS consists of two main modules:\n‘A- BTS & BSC B- MS & BTS Ms. & BSC pe ME & BTS\nModern BTSs that they us RRU do not have following hardware:\nA- Antenna _ oS BRU C- Feeders D- Rack\n9/ Four voice channels are multiplexed using TDM. The user data rate for each one is es ae -\naftiplexing unit is 2 bits at 4 time. Find: {20 Marks\n{- Input time slot interval\n2 Link data rate",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila (2024-2025).pdf",
@@ -432,7 +432,7 @@
         {
           "type": "open",
           "section": "Q3/",
-          "q": "3. Frequency reuse is 7\nSkeich the clusters, determine the required carrier frequencies for them and distribute on. the cells.\nSketch GSM architecture, mention all i\nnodes and interfé ‘ ct\neg: ‘aces among them. Write functions of one of the\n20 Marks\n, May the odds be ever in your favor\nr Dr. Salar | thodew <I\nPage | of | ne a",
+          "q": "3. Frequency reuse is 7\nSkeich the clusters, determine the required carrier frequencies for them and distribute on. the cells.\nSketch GSM architecture, mention all i\nnodes and interfé ‘ ct\neg: ‘aces among them. Write functions of one of the\n20 Marks\n, May the odds be ever in your favor\nr Dr. Salar thodew <I\nPage of ne a",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila (2024-2025).pdf",
           "imageUrl": null,
@@ -560,7 +560,7 @@
         {
           "type": "open",
           "section": "Q3-",
-          "q": "if the length of the cable in in Gauge is 3 km at 100 kHz.\nSETS ES 26 gmoe\nPoaieane om\ni “ie\n2 Some\n10\n1 10 100 1000\n1042)\nLecturer Name:\nDr. Salar Kheder Shaikhah\n” Page | of 1\n\n_aastry of Higher Education & Sem. : 6\nMid-term Examination\nNote: 30 marks for each of QI and Q3, and 40 marks for Q2.\nvau A/ Draw a block diagram to show FDM (Multiplexing and Demultiplexing) configuration.\nQUB/ Consider four users are multiplexed using TDM, data rate of each user is 1Mbps, two bits\nof each user are multiplexed at a time, find following;\n1, Input slot duration",
+          "q": "if the length of the cable in in Gauge is 3 km at 100 kHz.\nSETS ES 26 gmoe\nPoaieane om\ni “ie\n2 Some\n10\n1 10 100 1000\n1042)\nLecturer Name:\nDr. Salar Kheder Shaikhah\n” Page of 1\n\n_aastry of Higher Education & Sem. : 6\nMid-term Examination\nNote: 30 marks for each of QI and Q3, and 40 marks for Q2.\nvau A/ Draw a block diagram to show FDM (Multiplexing and Demultiplexing) configuration.\nQUB/ Consider four users are multiplexed using TDM, data rate of each user is 1Mbps, two bits\nof each user are multiplexed at a time, find following;\n1. Input slot duration",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila.pdf",
           "imageUrl": null,
@@ -587,7 +587,7 @@
         {
           "type": "open",
           "section": "Q3-",
-          "q": "7. Let the cells be omni-directional, j=2, i=1.\n“@ op ted 5 Foy = Aoo MHZ\nae é =\nme GG. + odin if Me\nCe Vix\né met ar\n— Se A\nKms . =a ee f\nVegi 2” > Lecture:\nLWs Somn + 3600S Dr. Salar Kheder Shaikhah\n* £65 i\n. Page | of | gy se\nCry I\nVix s loo Kmlh > ler « ——— # 21. (hiss\n3600 a",
+          "q": "7. Let the cells be omni-directional, j=2, i=1.\n“@ op ted 5 Foy = Aoo MHZ\nae é =\nme GG. + odin if Me\nCe Vix\né met ar\n— Se A\nKms . =a ee f\nVegi 2” > Lecture:\nLWs Somn + 3600S Dr. Salar Kheder Shaikhah\n* £65 i\n. Page of gy se\nCry I\nVix s loo Kmlh > ler « ——— # 21. (hiss\n3600 a",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila.pdf",
           "imageUrl": null,
@@ -763,7 +763,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "i : aay : Time: 0",
+          "section": "",
           "q": "Qi: Apply complex numbers to determine the times (only two specific times) at *\nwhich the hour and minute hands of a clock lie in opposite directions, forming\nan angle of (radians). [25%",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm(2025-2026).pdf",
@@ -867,7 +867,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "FIXED POINT\n\n𝑥3 = 𝑒 −0.69220 = 0.50047 𝑥4 = 𝑒 −0.50047 = 0.60624\n\n𝑥5 = 𝑒 −0.60624 = 0.54539 𝑥6 = 𝑒 −0.54539 = 0.57961\n\n𝑥7 = 𝑒 −0.57961 = 0.56011 𝑥8 = 𝑒 −0.56011 = 0.57120\n\n𝑥9 = 𝑒 −0.57120 = 0.56484 𝑥10 = 𝑒 −0.56484 = 0.56845\n\n𝑥11 = 𝑒 −0.56845 = 0.56640 𝑥12 = 𝑒 −0.56640 = 0.56756\n\n𝑥13 = 𝑒 −0.56756 = 0.56690 𝑥14 = 𝑒 −0.56690 = 0.56728\n\n1 1 0.36787 0.63213 −\n2 0.36787 0.69220 0.32433 0.513074\n3 0.69220 0.50047 0.49173 1.51614\n4 0.50047 0.60624 0.10577 0.215097\n5 0.60624 0.54539 0.06085 0.57530\n6 0.54539 0.56011 0.03422 0.562366\n7 0.57961 0.56011 0.0195 0.324079\n8 0.56011 0.57120 0.01109 0.56871\n9 0.57120 0.56484 0.00636 0.57348\n10 0.56484 0.56845 0.0061 0.95911\n11 0.56845 0.56640 0.002 0.3278\n12 0.56640 0.56756 0.00116 0.58\n13 0.56756 0.56690 0.00066 0.57\n14 0.56690 0.56728 0.00038 0.575757\n\n10 | P a g e\n\nHome Work 2: - secant\n\nUse the secant method to estimate the root of 𝑓(𝑥) = 𝑒 −𝑥 − 𝑥 start with initial estimate of 𝑥1 = 0 and 𝑥0 =\n\nSolution: Recall that the true root is 0.56714329\n\n𝑥1 = 0 − 1 −0.63212−1 = 0.61270\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.61270 − 0.61270 = −0.07081\n\n1−0.61270\n𝑥2 = 0.61270 − (−0.07081) = 0.563847\n−0.63212−(−0.07081)\n\n𝑥𝑖 = 0.563847 𝑥𝑖−1 = 0.61270\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.563847 − 0.563847 = 0.005168\n\n𝑓(𝑥𝑖−1 ) = 𝑒 −0.61270 − 0.61270 = −0.070814\n0.61270−0.563847\n𝑥3 = 0.563847 − 0.005168 = 0.567169\n−0.070814−0.005168\n\n𝑥𝑖 = 0.567169 𝑥𝑖−1 = 0.563847\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.567169 − 0.567169 = −0.000041\n\n𝑓(𝑥𝑖−1 ) = 𝑒 −0.563847 − 0.563847 = 0.0051688\n0.563847−0.567169\n𝑥4 = 0.567169 − (−0.000041) 0.0051688−(−0.000041) = 0.567142\n\nRoot=0.567142\n\n1 0 1 1 −0.63212 0.61270\n2 0.61270 1 −0.07081 −0.63212 0.563847\n3 0.563847 0.61270 0.005168 −0.07081 0.567169\n4 0.567169 0.563847 −0.000041 0.005168 0.567142\n\nHome Work1:- (Newton-Raphon)\n\n11 | P a g e\n\nApply newton method to the equation 𝑓(𝑥) = 𝑥 3 + 𝑥 − 1=0 give 𝑥0 =1 take 4 iteration\n\n12 | P a g e\n\nHome Work: - Secant\n\n5iteration 𝑥0 = 1\n\n2−1.1\n𝑥2 = 1.1 − (−0.369) 9−(−0.369) = 1.135446686\n\n𝑥𝑖 = 1.135446686 𝑥𝑖−1 1.1\n\n𝑓(𝑥𝑖 ) = (1.135446686)3 + 3(1.135446686) − 5 = −0.1297975913\n\n1.1−1.135446686\n𝑥3 = 1.135446686 − (−0.1297975913) −0.369−(−0.1297975913) = 1.154681001\n\n𝑥𝑖 = 1.154681001 𝑥𝑖−1 = 1.135446686\n\n𝑓(𝑥𝑖 ) = (1.154681001)3 + 3(1.154681001) − 5 = 0.003565572644\n\n𝑓(𝑥𝑖−1 ) = (1.135446686)3 + 3(1.1354466862) − 5 = −0.1297975913\n1.135446686−1.154681001\n𝑥4 = 1.154681001 − 0.003565572644 −0.1297975913−0.003565572644 = 1.154166756\n\n13 | P a g e\n\n𝑥𝑖 = 1.154166756 𝑥𝑖−1 = 1.154681001\n\n𝑓(𝑥𝑖 ) = (1.154166756)3 + 3(1.154166756) − 5 = −0.00003315682569\n\n𝑓(𝑥𝑖−1 ) = (1.154681001)3 + 3(1.154681001) − 5 = 0.0035655572644\n1.154681001−1.154166756\n𝑥5 = 1.154166756 − (−0.00003315682569) 0.0035655572644−(−0.00003315682569) =\n1.154171494\n\nRoot=1.154171494\n𝑓(𝑥) = (1.154171494) + 3(1.154171494) − 5 = −8.26576 ∗ 10−9\n\n2 1.1 2 −0.369 9 1.135446686\n3 1.135446686 1.1 −0.1297975913 −0.369 1.154681001\n4 1.154681001 1.135446686 0.003565446647 −0.1297975913 1.154166756\n5 1.154166756 1.154681001 −0.00003315682569 0.003565446647 1.154171494\n\n14 | P a g e\n\nBisection Method\n\nlog 2 2 log 2\n\n1 1 1.5 1.25 -1 0.25 -0.4375\n\n2 1.25 1.5 1.375 -0.4375 0.25 - 0.109375\n\n3 1.375 1.5 1.4375 -0.109375 0.25 0.06640\n\n4 1.375 1.4375 1.40625 -0.10037 0.06640 - 0.02246\n\n5 1.40625 1.4375 1.421875 -0.02246 0.06640 0.0217285\n\n6 1.40625 1.421875 1.4140625 -0.02246 0.021728 - 0.000427\n\nResult = C\n\n1.4140625\n\n15 | P a g e\n\nBisection Method 2\n\nlog( )\n0.01\nlog 2\n\n0 0 2 1 -1 5.3890 0.718281\n1 0 1 0.5 -1 0.718281 -0.351278\n2 0.5 1 0.75 -0.351278 0.718281 0.1170000\n\n3 0.5 0.75 0.625 -0.35127 0.1170000 -0.131754\n4 0.625 0.75 0.6875 0.131754 0.1170000 -0.011262\n5 0.6875 0.75 0.71875 -0.01126 0.1170000 0.051866\n6 0.6875 0.71875 0.703125 -0.01126 0.051866 0.0200555\n7 0.6875 0.703125 0.6953125 -0.01126 0.020055 4.33533\n\nIs result = c\n0.6953125\n\n16 | P a g e",
+          "q": "FIXED POINT\n\n𝑥3 = 𝑒 −0.69220 = 0.50047 𝑥4 = 𝑒 −0.50047 = 0.60624\n\n𝑥5 = 𝑒 −0.60624 = 0.54539 𝑥6 = 𝑒 −0.54539 = 0.57961\n\n𝑥7 = 𝑒 −0.57961 = 0.56011 𝑥8 = 𝑒 −0.56011 = 0.57120\n\n𝑥9 = 𝑒 −0.57120 = 0.56484 𝑥10 = 𝑒 −0.56484 = 0.56845\n\n𝑥11 = 𝑒 −0.56845 = 0.56640 𝑥12 = 𝑒 −0.56640 = 0.56756\n\n𝑥13 = 𝑒 −0.56756 = 0.56690 𝑥14 = 𝑒 −0.56690 = 0.56728\n\n1 1 0.36787 0.63213 −\n2 0.36787 0.69220 0.32433 0.513074\n3 0.69220 0.50047 0.49173 1.51614\n4 0.50047 0.60624 0.10577 0.215097\n5 0.60624 0.54539 0.06085 0.57530\n6 0.54539 0.56011 0.03422 0.562366\n7 0.57961 0.56011 0.0195 0.324079\n8 0.56011 0.57120 0.01109 0.56871\n9 0.57120 0.56484 0.00636 0.57348\n10 0.56484 0.56845 0.0061 0.95911\n11 0.56845 0.56640 0.002 0.3278\n12 0.56640 0.56756 0.00116 0.58\n13 0.56756 0.56690 0.00066 0.57\n14 0.56690 0.56728 0.00038 0.575757\n\n10 P a g e\n\nHome Work 2: - secant\n\nUse the secant method to estimate the root of 𝑓(𝑥) = 𝑒 −𝑥 − 𝑥 start with initial estimate of 𝑥1 = 0 and 𝑥0 =\n\nSolution: Recall that the true root is 0.56714329\n\n𝑥1 = 0 − 1 −0.63212−1 = 0.61270\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.61270 − 0.61270 = −0.07081\n\n1−0.61270\n𝑥2 = 0.61270 − (−0.07081) = 0.563847\n−0.63212−(−0.07081)\n\n𝑥𝑖 = 0.563847 𝑥𝑖−1 = 0.61270\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.563847 − 0.563847 = 0.005168\n\n𝑓(𝑥𝑖−1 ) = 𝑒 −0.61270 − 0.61270 = −0.070814\n0.61270−0.563847\n𝑥3 = 0.563847 − 0.005168 = 0.567169\n−0.070814−0.005168\n\n𝑥𝑖 = 0.567169 𝑥𝑖−1 = 0.563847\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.567169 − 0.567169 = −0.000041\n\n𝑓(𝑥𝑖−1 ) = 𝑒 −0.563847 − 0.563847 = 0.0051688\n0.563847−0.567169\n𝑥4 = 0.567169 − (−0.000041) 0.0051688−(−0.000041) = 0.567142\n\nRoot=0.567142\n\n1 0 1 1 −0.63212 0.61270\n2 0.61270 1 −0.07081 −0.63212 0.563847\n3 0.563847 0.61270 0.005168 −0.07081 0.567169\n4 0.567169 0.563847 −0.000041 0.005168 0.567142\n\nHome Work1:- (Newton-Raphon)\n\n11 P a g e\n\nApply newton method to the equation 𝑓(𝑥) = 𝑥 3 + 𝑥 − 1=0 give 𝑥0 =1 take 4 iteration\n\n12 P a g e\n\nHome Work: - Secant\n\n5iteration 𝑥0 = 1\n\n2−1.1\n𝑥2 = 1.1 − (−0.369) 9−(−0.369) = 1.135446686\n\n𝑥𝑖 = 1.135446686 𝑥𝑖−1 1.1\n\n𝑓(𝑥𝑖 ) = (1.135446686)3 + 3(1.135446686) − 5 = −0.1297975913\n\n1.1−1.135446686\n𝑥3 = 1.135446686 − (−0.1297975913) −0.369−(−0.1297975913) = 1.154681001\n\n𝑥𝑖 = 1.154681001 𝑥𝑖−1 = 1.135446686\n\n𝑓(𝑥𝑖 ) = (1.154681001)3 + 3(1.154681001) − 5 = 0.003565572644\n\n𝑓(𝑥𝑖−1 ) = (1.135446686)3 + 3(1.1354466862) − 5 = −0.1297975913\n1.135446686−1.154681001\n𝑥4 = 1.154681001 − 0.003565572644 −0.1297975913−0.003565572644 = 1.154166756\n\n13 P a g e\n\n𝑥𝑖 = 1.154166756 𝑥𝑖−1 = 1.154681001\n\n𝑓(𝑥𝑖 ) = (1.154166756)3 + 3(1.154166756) − 5 = −0.00003315682569\n\n𝑓(𝑥𝑖−1 ) = (1.154681001)3 + 3(1.154681001) − 5 = 0.0035655572644\n1.154681001−1.154166756\n𝑥5 = 1.154166756 − (−0.00003315682569) 0.0035655572644−(−0.00003315682569) =\n1.154171494\n\nRoot=1.154171494\n𝑓(𝑥) = (1.154171494) + 3(1.154171494) − 5 = −8.26576 ∗ 10−9\n\n2 1.1 2 −0.369 9 1.135446686\n3 1.135446686 1.1 −0.1297975913 −0.369 1.154681001\n4 1.154681001 1.135446686 0.003565446647 −0.1297975913 1.154166756\n5 1.154166756 1.154681001 −0.00003315682569 0.003565446647 1.154171494\n\n14 P a g e\n\nBisection Method\n\nlog 2 2 log 2\n\n1 1 1.5 1.25 -1 0.25 -0.4375\n\n2 1.25 1.5 1.375 -0.4375 0.25 - 0.109375\n\n3 1.375 1.5 1.4375 -0.109375 0.25 0.06640\n\n4 1.375 1.4375 1.40625 -0.10037 0.06640 - 0.02246\n\n5 1.40625 1.4375 1.421875 -0.02246 0.06640 0.0217285\n\n6 1.40625 1.421875 1.4140625 -0.02246 0.021728 - 0.000427\n\nResult = C\n\n1.4140625\n\n15 P a g e\n\nBisection Method 2\n\nlog( )\n0.01\nlog 2\n\n0 0 2 1 -1 5.3890 0.718281\n1 0 1 0.5 -1 0.718281 -0.351278\n2 0.5 1 0.75 -0.351278 0.718281 0.1170000\n\n3 0.5 0.75 0.625 -0.35127 0.1170000 -0.131754\n4 0.625 0.75 0.6875 0.131754 0.1170000 -0.011262\n5 0.6875 0.75 0.71875 -0.01126 0.1170000 0.051866\n6 0.6875 0.71875 0.703125 -0.01126 0.051866 0.0200555\n7 0.6875 0.703125 0.6953125 -0.01126 0.020055 4.33533\n\nIs result = c\n0.6953125\n\n16 P a g e",
           "code": "",
           "filename": "Root Finding Method - Questions - Part 1.pdf",
           "lang": "MATLAB",
@@ -902,7 +902,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "Engineering Analysis\n\nRoot Finding-Bisection\n\nExample\n\n1 1.5 5 3.25 +7.75 -15 -0.5625\n2 1.5 3.25 2.375 +7.75 -0.5625 +4.359375\n3 2.375 3.25 2.8125 +4.359375 -0.5625 +2.0898438\n4 2.8125 3.25 3.03125 +2.0898438 -0.5625 +0.8115234\n5 3.03125 3.25 3.140625 +0.8115234 -0.5625 +0.1364746\n6 3.140625 3.25 3.1953125 +0.1364746 -0.5625 -0.2100220\n7 3.140625 3.1953125 3.1679688 +0.1364746 -0.2100220 -0.0360260\n8 3.140625 3.1679688 3.1542969 +0.1364746 -0.0360260 +0.0504112\n9 3.1542969 3.1679688 3.1611328 -0.0360260 +0.0504112 +0.0072393\n\n1|Page Special to the Princes Group\n\nEngineering Analysis\n\nRoot Finding (Newton)\n\nExample:\n\n𝑥2 − 2 −1.000000\n𝑥1 = 𝑥𝑛 − = 1.000000 − = 1.500000\n2𝑥 2.000000\n\n𝑥2 − 2 0.250000\n𝑥2 = 𝑥𝑛 − = 1.500000 − = 1.416667\n2𝑥 3.000000\n\n𝑥2 − 2 0.006945\n𝑥3 = 𝑥𝑛 − = 1.416667 − = 1.414216\n2𝑥 2.833334\n\n1 1.000000 -1.000000 2.000000 -0.500000 1.500000\n2 1.500000 0.250000 3.000000 0.083333 1.416667\n3 1.416667 0.006945 2.833334 0.002451 1.414216\n1.414216\n\n2|Page Special to the Princes Group\n\nEngineering Analysis\n\nExample 2:\n\nFind the +Ve solution of 2𝑆𝑖𝑛 𝑥 = 𝑥\n\nSolution:\n\n0 2 3.48318 1.83229 1.90100\n1 1.90100 3.12470 1.64847 1.89552\n\n2 1.89552 3.10500 1.63805 1.89550\n\n3 1.89550 3.10493 1.63806 1.89549\n\n3|Page Special to the Princes Group\n\nEngineering Analysis\n\nHome Work: Apply Newton method to the equation 𝑓(𝑥) = 𝑥 3 + 𝑥 − 1 = 0\nGiven X0=1 taken 4 iteration and find out the accuracy.\n\nSolution:\n\n(0.682328)3 + 0.682328 − 1 = 4.70168151 ∗ 10−7\n𝐷7 = 0.0000004\n\nn Xn f f’ Xn+1\nX1 1 1 4 0.75\nX2 0.75 0.171875 2.6875 0.686046\nX3 0.686046 0.008938 2.411977 0.682339\nX4 0.682339 0.000026 2.396760 0.682327\n\n4|Page Special to the Princes Group\n\nEngineering Analysis\n\nRoot Finding (Secant)\n\nExample\n\nUse the secant method to estimate the root of 𝑓(𝑥𝑖 ) = 𝑥 2 − 2 after 5 iteration\nusing 𝑥0 = 3 , 𝑥1 = 2 , show your final absolute error.\n\n(1.6 − 1.44444)\n𝑥3 = 1.44444 − 0.086419753 = 1.416058394\n(0.56 − 0.086419753)\n\n(1.44444 − 1.416058394)\n𝑥4 = 1.416058394 − 0.005221375 = 1.414233059\n(0.086419753 − 0.005221375)\n\n(1.416058394 − 1.414233059)\n𝑥5 = 1.414233059 − 0.000055146 1.414213575\n(0.005221375 − 0.000055146)\n\n2 1.6 2 0.56 2 1.444\n3 1.44444 1.6 0.086419753 0.56 1.416058394\n4 1.416058394 1.44444 0.005221375 0.086419753 1.414233059\n5 1.414233059 1.416058394 0.000055146 0.005221375 1.414213575\n\n5|Page Special to the Princes Group\n\nEngineering Analysis\n\nHome Work 1: - Secant\n\n5 iteration 𝑥0 = 1\n\n2−1.1\n𝑥2 = 1.1 − (−0.369) 9−(−0.369) = 1.135446686\n\n𝑥𝑖 = 1.135446686 𝑥𝑖−1 = 1.1\n\n𝑓(𝑥𝑖 ) = (1.135446686)3 + 3(1.135446686) − 5 = −0.1297975913\n\n1.1−1.135446686\n𝑥3 = 1.135446686 − (−0.1297975913) −0.369−(−0.1297975913) = 1.154681001\n\n𝑥𝑖 = 1.154681001 𝑥𝑖−1 = 1.135446686\n\n𝑓(𝑥𝑖 ) = (1.154681001)3 + 3(1.154681001) − 5 = 0.003565572644\n\n𝑓(𝑥𝑖−1 ) = (1.135446686)3 + 3(1.1354466862) − 5 = −0.1297975913\n1.135446686−1.154681001\n𝑥4 = 1.154681001 − 0.003565572644 −0.1297975913−0.003565572644 = 1.154166756\n\n6|Page Special to the Princes Group\n\nEngineering Analysis\n\n𝑥𝑖 = 1.154166756 𝑥𝑖−1 = 1.154681001\n\n𝑓(𝑥𝑖 ) = (1.154166756)3 + 3(1.154166756) − 5 = −0.00003315682569\n\n𝑓(𝑥𝑖−1 ) = (1.154681001)3 + 3(1.154681001) − 5 = 0.0035655572644\n1.154681001−1.154166756\n𝑥5 = 1.154166756 − (−0.00003315682569) 0.0035655572644−(−0.00003315682569) =\n1.154171494\n\nRoot=1.154171494\n𝑓(𝑥) = (1.154171494) + 3(1.154171494) − 5 = −8.26576 ∗ 10−9\n\n2 1.1 2 −0.369 9 1.135446686\n3 1.135446686 1.1 −0.1297975913 −0.369 1.154681001\n4 1.154681001 1.135446686 0.003565446647 −0.1297975913 1.154166756\n5 1.154166756 1.154681001 −0.00003315682569 0.003565446647 1.154171494\n\n7|Page Special to the Princes Group\n\nEngineering Analysis\n\nHome Work 2: Secant\n\nProblem Statement: Use the Secant method to estimate the root of 𝑓(𝑥) =\n𝑒 −1 − 𝑥 start with initial estimates of 𝑥 − 1 = 0 and 𝑥𝑜 = 1\n\n𝑟𝑜𝑜𝑡 = 0.56714329\n\n𝑥1 = 0 − 1 = 0.61270\n−063212 − 1\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.61270 − 0.61270 = −0.07081\n\n1 − 0.61270\n𝑥2 = 0.61270 − (−0.07081) = 0.563847\n−0.63212 − (−0.07081)\n\n𝑥𝑖 = 0.563847 𝑥𝑖 − 1 = 0.61270\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.563847 − 0.563847 = −0.005168\n𝑓(𝑥𝑖 − 1) = 𝑒 −0.61270 − 0.61270 = −0.070814\n\n0.61270 − 0.563847\n𝑥3 = 0.563847 − 0.005168 = 0.0.567169\n−0.070814 − 0.005168\n\n𝑥𝑖 = 0.567169 𝑥𝑖 − 1 = 0.563847\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.567169 − 0.567169 = −0.000041\n𝑓(𝑥𝑖 − 1) = 𝑒 −0.563847 − 0.563847 = −0.0051688\n0.563847 − 0.567169\n𝑥4 = 0.567169 − (−0.000041) = 0.0567142\n−0.0051688 − (−0.000041)\n\n8|Page Special to the Princes Group\n\nEngineering Analysis\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.567142 − 0.567142 = −0.000002\n\n𝑅𝑜𝑜𝑡 = 0.567142\n\ni xi Xi-1 f(xi) F(xi-1) Xi+1\n\n1 0 1 1 -0.63212 0.61270\n\n2 0.61270 1 -0.07081 -0.63212 0.563847\n\n3 0.563847 0.61270 0.005168 -0.07081 0.567169\n\n4 0.567169 0.563847 -0.000041 0.005168 0.567142\n\n9|Page Special to the Princes Group\n\nEngineering Analysis\n\nRoot Finding (Fixed-Point)\n\n𝑥𝑛 1.618056\n𝑥𝑛 1.618026\n𝑥𝑛 1.618037\n𝑥𝑛 1.666667 1 1\n𝑥𝑛 1.618033\n... [Truncated — view Original Scan for full document",
+          "q": "Engineering Analysis\n\nRoot Finding-Bisection\n\nExample\n\n1 1.5 5 3.25 +7.75 -15 -0.5625\n2 1.5 3.25 2.375 +7.75 -0.5625 +4.359375\n3 2.375 3.25 2.8125 +4.359375 -0.5625 +2.0898438\n4 2.8125 3.25 3.03125 +2.0898438 -0.5625 +0.8115234\n5 3.03125 3.25 3.140625 +0.8115234 -0.5625 +0.1364746\n6 3.140625 3.25 3.1953125 +0.1364746 -0.5625 -0.2100220\n7 3.140625 3.1953125 3.1679688 +0.1364746 -0.2100220 -0.0360260\n8 3.140625 3.1679688 3.1542969 +0.1364746 -0.0360260 +0.0504112\n9 3.1542969 3.1679688 3.1611328 -0.0360260 +0.0504112 +0.0072393\n\n1 Page Special to the Princes Group\n\nEngineering Analysis\n\nRoot Finding (Newton)\n\nExample:\n\n𝑥2 − 2 −1.000000\n𝑥1 = 𝑥𝑛 − = 1.000000 − = 1.500000\n2𝑥 2.000000\n\n𝑥2 − 2 0.250000\n𝑥2 = 𝑥𝑛 − = 1.500000 − = 1.416667\n2𝑥 3.000000\n\n𝑥2 − 2 0.006945\n𝑥3 = 𝑥𝑛 − = 1.416667 − = 1.414216\n2𝑥 2.833334\n\n1 1.000000 -1.000000 2.000000 -0.500000 1.500000\n2 1.500000 0.250000 3.000000 0.083333 1.416667\n3 1.416667 0.006945 2.833334 0.002451 1.414216\n1.414216\n\n2 Page Special to the Princes Group\n\nEngineering Analysis\n\nExample 2:\n\nFind the +Ve solution of 2𝑆𝑖𝑛 𝑥 = 𝑥\n\nSolution:\n\n0 2 3.48318 1.83229 1.90100\n1 1.90100 3.12470 1.64847 1.89552\n\n2 1.89552 3.10500 1.63805 1.89550\n\n3 1.89550 3.10493 1.63806 1.89549\n\n3 Page Special to the Princes Group\n\nEngineering Analysis\n\nHome Work: Apply Newton method to the equation 𝑓(𝑥) = 𝑥 3 + 𝑥 − 1 = 0\nGiven X0=1 taken 4 iteration and find out the accuracy.\n\nSolution:\n\n(0.682328)3 + 0.682328 − 1 = 4.70168151 ∗ 10−7\n𝐷7 = 0.0000004\n\nn Xn f f’ Xn+1\nX1 1 1 4 0.75\nX2 0.75 0.171875 2.6875 0.686046\nX3 0.686046 0.008938 2.411977 0.682339\nX4 0.682339 0.000026 2.396760 0.682327\n\n4 Page Special to the Princes Group\n\nEngineering Analysis\n\nRoot Finding (Secant)\n\nExample\n\nUse the secant method to estimate the root of 𝑓(𝑥𝑖 ) = 𝑥 2 − 2 after 5 iteration\nusing 𝑥0 = 3 , 𝑥1 = 2 , show your final absolute error.\n\n(1.6 − 1.44444)\n𝑥3 = 1.44444 − 0.086419753 = 1.416058394\n(0.56 − 0.086419753)\n\n(1.44444 − 1.416058394)\n𝑥4 = 1.416058394 − 0.005221375 = 1.414233059\n(0.086419753 − 0.005221375)\n\n(1.416058394 − 1.414233059)\n𝑥5 = 1.414233059 − 0.000055146 1.414213575\n(0.005221375 − 0.000055146)\n\n2 1.6 2 0.56 2 1.444\n3 1.44444 1.6 0.086419753 0.56 1.416058394\n4 1.416058394 1.44444 0.005221375 0.086419753 1.414233059\n5 1.414233059 1.416058394 0.000055146 0.005221375 1.414213575\n\n5 Page Special to the Princes Group\n\nEngineering Analysis\n\nHome Work 1: - Secant\n\n5 iteration 𝑥0 = 1\n\n2−1.1\n𝑥2 = 1.1 − (−0.369) 9−(−0.369) = 1.135446686\n\n𝑥𝑖 = 1.135446686 𝑥𝑖−1 = 1.1\n\n𝑓(𝑥𝑖 ) = (1.135446686)3 + 3(1.135446686) − 5 = −0.1297975913\n\n1.1−1.135446686\n𝑥3 = 1.135446686 − (−0.1297975913) −0.369−(−0.1297975913) = 1.154681001\n\n𝑥𝑖 = 1.154681001 𝑥𝑖−1 = 1.135446686\n\n𝑓(𝑥𝑖 ) = (1.154681001)3 + 3(1.154681001) − 5 = 0.003565572644\n\n𝑓(𝑥𝑖−1 ) = (1.135446686)3 + 3(1.1354466862) − 5 = −0.1297975913\n1.135446686−1.154681001\n𝑥4 = 1.154681001 − 0.003565572644 −0.1297975913−0.003565572644 = 1.154166756\n\n6 Page Special to the Princes Group\n\nEngineering Analysis\n\n𝑥𝑖 = 1.154166756 𝑥𝑖−1 = 1.154681001\n\n𝑓(𝑥𝑖 ) = (1.154166756)3 + 3(1.154166756) − 5 = −0.00003315682569\n\n𝑓(𝑥𝑖−1 ) = (1.154681001)3 + 3(1.154681001) − 5 = 0.0035655572644\n1.154681001−1.154166756\n𝑥5 = 1.154166756 − (−0.00003315682569) 0.0035655572644−(−0.00003315682569) =\n1.154171494\n\nRoot=1.154171494\n𝑓(𝑥) = (1.154171494) + 3(1.154171494) − 5 = −8.26576 ∗ 10−9\n\n2 1.1 2 −0.369 9 1.135446686\n3 1.135446686 1.1 −0.1297975913 −0.369 1.154681001\n4 1.154681001 1.135446686 0.003565446647 −0.1297975913 1.154166756\n5 1.154166756 1.154681001 −0.00003315682569 0.003565446647 1.154171494\n\n7 Page Special to the Princes Group\n\nEngineering Analysis\n\nHome Work 2: Secant\n\nProblem Statement: Use the Secant method to estimate the root of 𝑓(𝑥) =\n𝑒 −1 − 𝑥 start with initial estimates of 𝑥 − 1 = 0 and 𝑥𝑜 = 1\n\n𝑟𝑜𝑜𝑡 = 0.56714329\n\n𝑥1 = 0 − 1 = 0.61270\n−063212 − 1\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.61270 − 0.61270 = −0.07081\n\n1 − 0.61270\n𝑥2 = 0.61270 − (−0.07081) = 0.563847\n−0.63212 − (−0.07081)\n\n𝑥𝑖 = 0.563847 𝑥𝑖 − 1 = 0.61270\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.563847 − 0.563847 = −0.005168\n𝑓(𝑥𝑖 − 1) = 𝑒 −0.61270 − 0.61270 = −0.070814\n\n0.61270 − 0.563847\n𝑥3 = 0.563847 − 0.005168 = 0.0.567169\n−0.070814 − 0.005168\n\n𝑥𝑖 = 0.567169 𝑥𝑖 − 1 = 0.563847\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.567169 − 0.567169 = −0.000041\n𝑓(𝑥𝑖 − 1) = 𝑒 −0.563847 − 0.563847 = −0.0051688\n0.563847 − 0.567169\n𝑥4 = 0.567169 − (−0.000041) = 0.0567142\n−0.0051688 − (−0.000041)\n\n8 Page Special to the Princes Group\n\nEngineering Analysis\n\n𝑓(𝑥𝑖 ) = 𝑒 −0.567142 − 0.567142 = −0.000002\n\n𝑅𝑜𝑜𝑡 = 0.567142\n\ni xi Xi-1 f(xi) F(xi-1) Xi+1\n\n1 0 1 1 -0.63212 0.61270\n\n2 0.61270 1 -0.07081 -0.63212 0.563847\n\n3 0.563847 0.61270 0.005168 -0.07081 0.567169\n\n4 0.567169 0.563847 -0.000041 0.005168 0.567142\n\n9 Page Special to the Princes Group\n\nEngineering Analysis\n\nRoot Finding (Fixed-Point)\n\n𝑥𝑛 1.618056\n𝑥𝑛 1.618026\n𝑥𝑛 1.618037\n𝑥𝑛 1.666667 1 1\n𝑥𝑛 1.618033\n... [Truncated — view Original Scan for full document",
           "code": "",
           "filename": "Root Finding Method - Questions - Part 2.pdf",
           "lang": "MATLAB",
@@ -936,7 +936,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "ty",
+          "section": "",
           "q": "ser ep\nQI: Expansion Analysis [20%\nSolve the following equation for x using the first 3 terms of the Maclaurin series of\nthe exponential function below: Z z\nGana <",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025)",
@@ -982,7 +982,7 @@
         {
           "type": "open",
           "section": "Q3: Fourier Analysis [40%] a -",
-          "q": "3. Compute the components do, dp, and b,? Show the steps and reasons for any\nassumption. ( “26 | US 0\nne _",
+          "q": "3. Compute the components do, dp, and b,? Show the steps and reasons for any\nassumption. ( “26 US 0\nne _",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025)",
           "imageUrl": "https://drive.google.com/thumbnail?id=1Ilttv7Lw0FzDpeDpWqbRlcd8BNAk6IwQ&sz=w1200",
@@ -991,7 +991,7 @@
         {
           "type": "open",
           "section": "Q3: Fourier Analysis [40%] a -",
-          "q": "4. For the samples n= 1,2, 3, 4,5, 6,7, write the frequency w, (x —axis) and\n(amplitude ay, (y,~axis),and show your results ina table and graphically\ns Ns even\nI ASR” coi\n-4 yu p ~ heviZew >\n2 4 i +) fr x\nIsmael Abdulrahman\nBei 3 ia\nS k e ye cpa §\nSx >| < Se) O55\nS22 ae Iga G-S~2S +e\n= sic 4-5)",
+          "q": "4. For the samples n= 1,2, 3, 4,5, 6,7, write the frequency w, (x —axis) and\n(amplitude ay, (y,~axis),and show your results ina table and graphically\ns Ns even\nI ASR” coi\n-4 yu p ~ heviZew >\n2 4 i +) fr x\nIsmael Abdulrahman\nBei 3 ia\nS k e ye cpa §\nSx > < Se) O55\nS22 ae Iga G-S~2S +e\n= sic 4-5)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025)",
           "imageUrl": "https://drive.google.com/thumbnail?id=1Ilttv7Lw0FzDpeDpWqbRlcd8BNAk6IwQ&sz=w1200",
@@ -1082,7 +1082,7 @@
         {
           "type": "open",
           "section": "Q3: Numerical Analysis [25%]",
-          "q": "Use the Newton-Raphson method to estimate the root of f@)=e*=-x= o G6_\nemploying an initial guess of Xo = 0. Show your steps in a table with 3 columns\nas follows: (1) é, (2) x, (3) €&; = Ix, — x;|. Repeat the procedure until S\niterations. Show all your numerical results with 9 digits after the decimal oe\nand then check that your result is correct, v4",
+          "q": "Use the Newton-Raphson method to estimate the root of f@)=e*=-x= o G6_\nemploying an initial guess of Xo = 0. Show your steps in a table with 3 columns\nas follows: (1) é, (2) x, (3) €&; = Ix, — x; . Repeat the procedure until S\niterations. Show all your numerical results with 9 digits after the decimal oe\nand then check that your result is correct, v4",
           "code": "",
           "filename": "Final (2023-2024).jpg",
           "lang": "MATLAB",
@@ -1094,7 +1094,7 @@
         {
           "type": "open",
           "section": "Q4: System Analysis [25%]",
-          "q": "Solve the following linear system using Gauss-Seidel iterative method. Do 5\niterations starting from the initial values x =[1 1 1]?. Show all your\nVisa N _humerical results with 6 digits’after the decimal point.\nqo =m + 4xs= 39 OR,= ky MS = >?\nee Xe 4 Soe, Ax - xz +03 = 2S\nhae | me mt s\nte =x, + 4x, —x3 = —45 Ks - Me - K 32-45\nKa27 7 Be\nei Ky = OX, + X2 433°\nTe = ‘ % me 4y\n“i xe +X; 1 2/\nJ of Y\nBy = Ate s\nr a os\n. 9 2 ee\nis gewl..",
+          "q": "Solve the following linear system using Gauss-Seidel iterative method. Do 5\niterations starting from the initial values x =[1 1 1]?. Show all your\nVisa N _humerical results with 6 digits’after the decimal point.\nqo =m + 4xs= 39 OR,= ky MS = >?\nee Xe 4 Soe, Ax - xz +03 = 2S\nhae me mt s\nte =x, + 4x, —x3 = —45 Ks - Me - K 32-45\nKa27 7 Be\nei Ky = OX, + X2 433°\nTe = ‘ % me 4y\n“i xe +X; 1 2/\nJ of Y\nBy = Ate s\nr a os\n. 9 2 ee\nis gewl..",
           "code": "",
           "filename": "Final (2023-2024).jpg",
           "lang": "MATLAB",
@@ -1170,7 +1170,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "ee ———",
+          "section": "",
           "q": "REECIED Subject! Eng. Analysis\nQI: Laplace transform (£) and differential equation [25%\nSolve the differential equations @\" —y=t) using Laplace transform\nassuming your initial values are y(0) = Land y'(0) = 1.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 5.jpg",
@@ -1234,7 +1234,7 @@
         {
           "type": "open",
           "section": "Q2: Fourier Analysis [25%",
-          "q": "7) ho rea\n= a0; e NS ee in? LA\nfe. n=3 nat ;\n2b=4 2\nJ Fig. 1 Waveform and amplitude spectra in Q2\n. ‘ te\ni ~; Page | of 2",
+          "q": "7) ho rea\n= a0; e NS ee in? LA\nfe. n=3 nat ;\n2b=4 2\nJ Fig. 1 Waveform and amplitude spectra in Q2\n. ‘ te\ni ~; Page of 2",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 5.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1IWJDKx2M05gor_DLbyZzWYi09B_9fMca&sz=w1200",
@@ -1383,7 +1383,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "i, Set os a ewe 7",
+          "section": "",
           "q": "sad \" a\nBAaTIVIORE«\nMisty of Higher Educatlon & Scene = aaa:\nReseorh\nSite Engineering Anat\nre Pajecin Unbery a) CRT 4\nel Tecnkcal rgnewing Clementon eer 2021-2002 fee SM\nOt. olnematon Sem Erpreng—Matam Exmnatin, Oo, S0/04/2\nSole one ale enemas\nQt rags L\nivi -&+ Whats the Laplace ransform () for he following? 16%) iz\nea Tf OO Groh ry? ey aN :\nBL Whatis the nyse Laplace transform (74) forthe following? [18%\n2 ae Tati ara a ea\nphen en sentence iS",
           "code": "",
           "filename": "2.jpg",
@@ -1443,7 +1443,7 @@
         {
           "type": "open",
           "section": "Section 1",
-          "q": "Se PETONM OCR, which enables you to copy, edit and search text from scanned PDF documents) (55s\na lets st ~~ oe\n“ Note: Answer all the questions a\nsie | QI: Find Taylor series of f(x) = e?*, showing 5 terms around the following ¢\nJ points: a = 0,a = =1, anda = 1. [20%] ‘",
+          "q": "Se PETONM OCR, which enables you to copy, edit and search text from scanned PDF documents) (55s\na lets st ~~ oe\n“ Note: Answer all the questions a\nsie QI: Find Taylor series of f(x) = e?*, showing 5 terms around the following ¢\nJ points: a = 0,a = =1, anda = 1. [20%] ‘",
           "code": "",
           "filename": "3.jpg",
           "lang": "MATLAB",
@@ -1537,7 +1537,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "t Class: Third Class\n1 Time :3 Urs.\nj QUE heir graphs on [- 4, 4], when\n) 20 marks)\n| inverse of the function: (12 marks)\nPy ct ae\ni on: (lO marks)\n5 a 3\na7 nie”\nq Pel eo ©\nerence equation: _ jp, (18marks)\nen 2 2.00008\n1 ‘conditions yo = 0. |S\nsosx = x with an accuracy up to five decimal\not oy aN (20 marks)\nthelsecant method starting from\n(4D). £m (20 marks)\nZ—— SSS 7\nies\nrer\nDoghramachi\nSERRE SAY\n\nlass: Third\nubject: Engineering Analysis\nime : 3 Hours\nite: 9/6/2088 -\node: ISE 304\nieee) yk\nson [3 3R g\nZ| af @\n4 (20 marks)\nfons yo= 0, yi = 0. - ‘a\nJ (15 marks)\n1, with'an accuracy up ervey imal places.\n’ ZC a (15 marks)\nse of the function:\naomadts)\nf i a Of\nFas ie\n(10 marks)\ns the Z-Transform F (Z) of the\n(10 marks) i\nrom xor1, x1=2 with an\n(20 marks)\n= == oa eee",
+          "q": "t Class: Third Class\n1 Time :3 Urs.\nj QUE heir graphs on [- 4, 4], when\n) 20 marks) inverse of the function: (12 marks)\nPy ct ae\ni on: (lO marks)\n5 a 3\na7 nie”\nq Pel eo ©\nerence equation: _ jp, (18marks)\nen 2 2.00008\n1 ‘conditions yo = 0. S\nsosx = x with an accuracy up to five decimal\not oy aN (20 marks)\nthelsecant method starting from\n(4D). £m (20 marks)\nZ—— SSS 7\nies\nrer\nDoghramachi\nSERRE SAY\n\nlass: Third\nubject: Engineering Analysis\nime : 3 Hours\nite: 9/6/2088 -\node: ISE 304\nieee) yk\nson [3 3R g\nZ af @\n4 (20 marks)\nfons yo= 0, yi = 0. - ‘a\nJ (15 marks)\n1. with'an accuracy up ervey imal places.\n’ ZC a (15 marks)\nse of the function:\naomadts)\nf i a Of\nFas ie\n(10 marks)\ns the Z-Transform F (Z) of the\n(10 marks) i\nrom xor1, x1=2 with an\n(20 marks)\n= == oa eee",
           "code": "",
           "filename": "Asila Analysis.pdf",
           "lang": "MATLAB",
@@ -1573,7 +1573,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "sm _ ——",
+          "section": "",
           "q": "Information Systems Engineering Dept. Dele : pre) 7 05/2026\n(2025 - 2026) :\nQI) Answer 24 marks)\n1) —----——- diagrams show how, where, and when data are used or changed in an information system, but\nthey do not show the definition, structure, and relationships within the data.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -1588,7 +1588,7 @@
         },
         {
           "type": "open",
-          "section": "sm _ ——",
+          "section": "",
           "q": "2) In Systems Development Life Cycle (SDLC) the system requirements are studied and structured in\n—— phase,",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -1603,7 +1603,7 @@
         },
         {
           "type": "open",
-          "section": "sm _ ——",
+          "section": "",
           "q": "3) Project Risk Factors: - Project size, Project structure, ........ group and...... group.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -1618,7 +1618,7 @@
         },
         {
           "type": "open",
-          "section": "sm _ ——",
+          "section": "",
           "q": "5) Binary and Higher-Degree of\n\nA. 1:N relationships Represented by Create another relation .\nB. M:N relationships Represented by Create another relation .\nC. 1:1 relationships Represented by Create another relation.\nD. N:1 relationships Represented by Create another relation.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -1633,7 +1633,7 @@
         },
         {
           "type": "open",
-          "section": "sm _ ——",
+          "section": "",
           "q": "6) A weak entity is an entity that can't be uniquely identified by its attributes alone and\n\nA. it don’t use a foreign key in conjunction with its attributes to create a primary key. Typically, the\nB. it must use a foreign key in conjunction with its attributes to create a primary key. Typically, the\nC. it must use a foreign key in conjunction with its attributes to create a primary key. Typically, the\nD. it must not use a foreign key in conjunction with its attributes to create a primary key. Typically,",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -1712,7 +1712,7 @@
         {
           "type": "open",
           "section": "Q13",
-          "q": "Convert the following ER diagram into the Relational Data Model for the is owned by relation between\nSole owner account and Owner only by USEING Visio (Crow's Foo! database notation). 32 marks)\neG :\n4 2\nSole Owner |_™ 7, owned \\,1 —_\ni Account by <_ssv >\naml —\n~~ AcctNo :\nSO crater ax\n— C address >\nJoint Owner |_™ 75 owneas_™\nAccount by Ta “i\n= Is issued\nBeats’ cane\n- balance > 1 C€ardNe >\nBank Card| ¢ PIN >\nrr el\nmone en nen een n ene n ene n en nen n enn n ene nee eee ee eee ete nee en ene eee ee eee eee\nGoodluck\n. ry il\noe assist. Lectr.\n“et Mrs. Najat Yohana Danha\nAN ior",
+          "q": "Convert the following ER diagram into the Relational Data Model for the is owned by relation between\nSole owner account and Owner only by USEING Visio (Crow's Foo! database notation). 32 marks)\neG :\n4 2\nSole Owner _™ 7, owned \\,1 —_\ni Account by <_ssv >\naml —\n~~ AcctNo :\nSO crater ax\n— C address >\nJoint Owner _™ 75 owneas_™\nAccount by Ta “i\n= Is issued\nBeats’ cane\n- balance > 1 C€ardNe >\nBank Card ¢ PIN >\nrr el\nmone en nen een n ene n ene n en nen n enn n ene nee eee ee eee ete nee en ene eee ee eee eee\nGoodluck\n. ry il\noe assist. Lectr.\n“et Mrs. Najat Yohana Danha\nAN ior",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
           "imageUrl": null,
@@ -1780,7 +1780,7 @@
         {
           "type": "open",
           "section": "Q2)Select one_branch only. (26 Marks)",
-          "q": "A. What is The equivalent Microsoft Visio representation for the following ER - notation (STUDENT).\nSTUDENT\nStudent 10\nStudent.Name\nStudent_Campus_Address\nStudent_Campus_Phone\nB, “Identifying all the entities you need, Draw all of them in the diagram\" is the first Tip for\ndesigning the diagram, Determine the other tips that you must follow to design a diagram .\n(3) smn ne EES 3)\nConvert the following Er diagram into the relational data model ,use Visio(Crow;s Foot DB notation ).\n— | — Managef be | EMpLoree\nMasave by\n—~C mm > Ce\n¢ om) peer (trots) (( rdaress >)\n¢ Gendee i ior\nPoor",
+          "q": "A. What is The equivalent Microsoft Visio representation for the following ER - notation (STUDENT).\nSTUDENT\nStudent 10\nStudent.Name\nStudent_Campus_Address\nStudent_Campus_Phone\nB, “Identifying all the entities you need, Draw all of them in the diagram\" is the first Tip for\ndesigning the diagram, Determine the other tips that you must follow to design a diagram .\n(3) smn ne EES 3)\nConvert the following Er diagram into the relational data model ,use Visio(Crow;s Foot DB notation ).\n— — Managef be EMpLoree\nMasave by\n—~C mm > Ce\n¢ om) peer (trots) (( rdaress >)\n¢ Gendee i ior\nPoor",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm(2025-2026).pdf",
           "imageUrl": null,
@@ -1856,8 +1856,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "- — =",
-          "q": "The company has an Employee Management System database with pre-populated data. All\nconstraints and table relationships are properly defined to ensure dafa integrity.\nDepartments_1 ee se\nEDEPT_ID. DEPT_NAME’ | DOCATION!\n(yo HR HEAD OFFICE\n2 IT | ERBIL ee\n3 _ SALES BAGHDAD _\nEmployees_1\nEMPLID»: | FIRSTI\\j LASTER EMAID HIRED ATE YSAUARY] (DEPTD:\nPEA NAMESEENAMES\\(f09 Bani SRE CSPOT RRNA gies See AY\n101 | Sara | Ali sara@companv.c | 01-JAN-24 | 800 1\nee ee as Se\n102 | Omar | Hassan | omar@company. | 15-FEB-24 | 1200 2\n103 Lina Kareem | lina@company.co | 10-MAR-24 |, 900 2\nenero ove eae, 5 aa SL ba Eee\n104 Ahmed |Imad___| S | O1JAN-25 /700 13\n105 Zahra Said Natit | 05-May-25 330 in mae\nQU/Create and jsiser} the above tables with the same dala), considering aff constraints) (5Marks)\nx ar tn, see TT Nes os cae",
+          "section": "",
+          "q": "The company has an Employee Management System database with pre-populated data. All\nconstraints and table relationships are properly defined to ensure dafa integrity.\nDepartments_1 ee se\nEDEPT_ID. DEPT_NAME’ DOCATION!\n(yo HR HEAD OFFICE\n2 IT ERBIL ee\n3 _ SALES BAGHDAD _\nEmployees_1\nEMPLID»: FIRSTI\\j LASTER EMAID HIRED ATE YSAUARY] (DEPTD:\nPEA NAMESEENAMES\\(f09 Bani SRE CSPOT RRNA gies See AY\n101 Sara Ali sara@companv.c 01-JAN-24 800 1\nee ee as Se\n102 Omar Hassan omar@company. 15-FEB-24 1200 2\n103 Lina Kareem lina@company.co 10-MAR-24 , 900 2\nenero ove eae, 5 aa SL ba Eee\n104 Ahmed Imad___ S O1JAN-25 /700 13\n105 Zahra Said Natit 05-May-25 330 in mae\nQU/Create and jsiser} the above tables with the same dala), considering aff constraints) (5Marks)\nx ar tn, see TT Nes os cae",
           "code": "",
           "filename": "Midterm-2026.pdf",
           "lang": "UML",
@@ -1917,7 +1917,7 @@
         {
           "type": "open",
           "section": "Q7/Erase departments located in Erbil. ( Marks) Che <4",
-          "q": "i SS AT ai Awe, 0%\nZe S Nfs\noth elf\nAssist Lecturer: Najat Yohana Assist Lecturer: Chnar Mustafa\n_ Sega\nAssist Lecturer: Barzan Rashid\nPage | ofl\nics} CamScanner",
+          "q": "i SS AT ai Awe, 0%\nZe S Nfs\noth elf\nAssist Lecturer: Najat Yohana Assist Lecturer: Chnar Mustafa\n_ Sega\nAssist Lecturer: Barzan Rashid\nPage ofl\nics} CamScanner",
           "code": "",
           "filename": "Midterm-2026.pdf",
           "lang": "UML",
@@ -1951,7 +1951,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Information",
+          "section": "",
           "q": "Code = ISD602\n(2024 — 2025) - Midterm Theoretical Examination\n(OLD FMM tte foes ee os mars)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025).pdf",
@@ -1960,8 +1960,17 @@
         },
         {
           "type": "open",
-          "section": "Information",
-          "q": "1. The E-R model is expressed in terms of : ........, Relationships or associations among those\nentities and ......... or properties A ae\n2, Each entity in the diagram representa... tn the DataBase\na ship between a strong entity and a weak entity is called a... -\nJ. cseeneeenreneeece# th Process of analyzing an organization’s activities for making products and/or\n= ae to determine where value is added and costs are incurred.\n. Project Risk Factors:- Project size, Project structure ,.......- group and .....- BrOup-",
+          "section": "",
+          "q": "1. The E-R model is expressed in terms of : ........, Relationships or associations among those\nentities and ......... or properties A ae",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Midterm (2024-2025).pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1bpTs5_oKNnPy3qQ0LMR_sQBAp7ZBHWkg/preview"
+        },
+        {
+          "type": "open",
+          "section": "",
+          "q": "2. Each entity in the diagram representa... tn the DataBase\na ship between a strong entity and a weak entity is called a... -\nJ. cseeneeenreneeece# th Process of analyzing an organization’s activities for making products and/or\n= ae to determine where value is added and costs are incurred.\n. Project Risk Factors:- Project size, Project structure ,.......- group and .....- BrOup-",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025).pdf",
           "imageUrl": null,
@@ -2078,7 +2087,7 @@
         {
           "type": "open",
           "section": "Q4) answer _s= =e __@7_ marks)",
-          "q": "A. “ Sdentifying all the entities you need. Draw all of them in the diagram” is the first Tip fo\"\n“designing the diagram, Determine the second ,third and fourth tips that you must follow\nB Az the long lana Dat mal wth Vito notation Gx, Crow's Fant database\nnotation) into a simple ER diagram\nSOLE OWNER ACCOUNT\natance |\nea\nNise: ‘owen owenby a eel )\nl [__owNER\na es, ae ea\n(aN ees|\n2 [| Aaaress 7\nGoodluck,\noe\nassist.Lect. Mrs, Najat Yohana Danha",
+          "q": "A. “ Sdentifying all the entities you need. Draw all of them in the diagram” is the first Tip fo\"\n“designing the diagram, Determine the second ,third and fourth tips that you must follow\nB Az the long lana Dat mal wth Vito notation Gx, Crow's Fant database\nnotation) into a simple ER diagram\nSOLE OWNER ACCOUNT\natance ea\nNise: ‘owen owenby a eel )\nl [__owNER\na es, ae ea\n(aN ees 2 [ Aaaress 7\nGoodluck,\noe\nassist.Lect. Mrs, Najat Yohana Danha",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025).pdf",
           "imageUrl": null,
@@ -2109,7 +2118,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "Students ( ID , Name , DID , Age , Stage )\nDepartments ( DID , Dname ).",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: ISD_Mid_term_Exam_4-4-2024.pdf",
@@ -2118,7 +2127,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "2. Write the statement to add a relationship between two tables after creating a table\n(2 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: ISD_Mid_term_Exam_4-4-2024.pdf",
@@ -2127,7 +2136,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "3. After deleting any department must be the students in this department are deletes\n(2 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: ISD_Mid_term_Exam_4-4-2024.pdf",
@@ -2136,7 +2145,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "5. The accepted student must be under 18 years old. (2 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: ISD_Mid_term_Exam_4-4-2024.pdf",
@@ -2145,7 +2154,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "6. Changing the stage for every student over 15 years old to the third stage.\n(2 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: ISD_Mid_term_Exam_4-4-2024.pdf",
@@ -2154,7 +2163,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "7. Delete all data from the student table.. (2 Marks)\n\nArticle's Lecturer Laboratory Assistant",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: ISD_Mid_term_Exam_4-4-2024.pdf",
@@ -2163,7 +2172,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "1. CREATE TABLE Students ( ID NUMBER PRIMARY KEY,\nName VARCHAR(255), DID NUMBER, Age NUMBER,\nStage NUMBER, FOREIGN KEY (DID) REFERENCES Departments(DID));\n\nALTER TABLE Students ADD CONSTRAINT fk_department\nALTER TABLE Students ADD CONSTRAINT fk_department\nFOREIGN KEY (DID) REFERENCES Departments(DID) on delete cascade\nALTER TABLE Students\nOr",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: ISD_Mid_term_Exam_4-4-2024.pdf",
@@ -2175,7 +2184,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "Employee ( ID , Name , Salary , UID )\nUnits ( UID , Dname ).",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: ISD_Mid_term_Exam_4-4-2024.pdf",
@@ -2184,7 +2193,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "2. Write the statement to add a relationship between two tables after creating a table\n(2 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: ISD_Mid_term_Exam_4-4-2024.pdf",
@@ -2193,7 +2202,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "3. After deleting any unit, the employee must stay with the empty unit (2 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: ISD_Mid_term_Exam_4-4-2024.pdf",
@@ -2202,7 +2211,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "4. The employees table must not accept an employee whose salary more than",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: ISD_Mid_term_Exam_4-4-2024.pdf",
@@ -2211,7 +2220,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "6. Change the size of the salary to 15 numbers. (2 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: ISD_Mid_term_Exam_4-4-2024.pdf",
@@ -2220,7 +2229,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "7. Delete the relationship between those two tables. (2 Marks)\n\nArticle's Lecturer Laboratory Assistant\n\nALTER TABLE Employees ADD CONSTRAINT fk_unit FOREIGN KEY (UnitID)\nALTER TABLE Employees\nALTER TABLE Employees\nALTER TABLE Employees",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: ISD_Mid_term_Exam_4-4-2024.pdf",
@@ -2380,8 +2389,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "Zz +",
-          "q": "Minise, 5\nErbi a 5\nbit Polytechnic University PERU Semester; Gth\n2 l8formation yt, ae Time : One Hrs.\nEngineering dept, Date: Thurs., 09/03/2023\n(2029 2023). theoretioas Examination hath : ee i\nie COTS eet s| SeAbi4\n= | 1) Fill the follow: 3\n- 5 marks\n4 I 2. iss i Tn ee\nGa Analysis isthe process ofdiscovering discrepancies between {0 oF more sets of data flow\ndiagrams or discrepancies within a Single DED,\n7 2) Data-f dis i\nRen tn dS nth weet w reese\n= | 3) In SS : NAT Ato... ad rel lationships within the data.\n/ ) Information Systems Analysis and Design isa gpmien f\"Eanizationaley ecasssed tock¥eleng\n= | sales . alg er based information syste} ‘. Used by a team Of business and systems\nSbatke ne Strenchune\n4, re attributes which are able to Store more than one value are known as... Attributes. (i.e. an\nattribute that may take on more than one value for each entity instance),\n- 2) Which Sentence is the right? (35 marks)\n4 1) One of two DED Suidelines that applied in DED: -\na. The inputs to a rocess are not different from the outputs of that rocess.\ni pi Pt\ni b. The inputs to a process are different from the outputs of that data store.\n. G& The inputs to 4 process are different from the Outputs of that process.",
+          "section": "",
+          "q": "Minise, 5\nErbi a 5\nbit Polytechnic University PERU Semester; Gth\n2 l8formation yt, ae Time : One Hrs.\nEngineering dept, Date: Thurs., 09/03/2023\n(2029 2023). theoretioas Examination hath : ee i\nie COTS eet s SeAbi4\n= 1) Fill the follow: 3\n- 5 marks\n4 I 2. iss i Tn ee\nGa Analysis isthe process ofdiscovering discrepancies between {0 oF more sets of data flow\ndiagrams or discrepancies within a Single DED,\n7 2) Data-f dis i\nRen tn dS nth weet w reese\n= 3) In SS : NAT Ato... ad rel lationships within the data.\n/ ) Information Systems Analysis and Design isa gpmien f\"Eanizationaley ecasssed tock¥eleng\n= sales . alg er based information syste} ‘. Used by a team Of business and systems\nSbatke ne Strenchune\n4. re attributes which are able to Store more than one value are known as... Attributes. (i.e. an\nattribute that may take on more than one value for each entity instance),\n- 2) Which Sentence is the right? (35 marks)\n4 1) One of two DED Suidelines that applied in DED: -\na. The inputs to a rocess are not different from the outputs of that rocess.\ni pi Pt\ni b. The inputs to a process are different from the outputs of that data store.\n. G& The inputs to 4 process are different from the Outputs of that process.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 5.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1WwvnL13H_alR3y5YFm8hNdRJD8xLFW_R&sz=w1200",
@@ -2458,7 +2467,7 @@
         {
           "type": "open",
           "section": "= A. What is the equivalent ER notati Ei",
-          "q": "following Visio representation, \"© STUDENT) forthe suet | aS :\n(eeu\n= a $ ay PK { Student 10 =!\nJj Qawcnnl hare\nyo aeiyheeen\n+ hes re ees —=\n—3 B. Answer: - in the following ER-diagram determine how many?\n2 —1) Entities {\n—4 $023 Pk 2023\n2 —3) Multivalued Attribute ft\n= i = Sa renee 7\n: = e Degree of the relationship",
+          "q": "following Visio representation, \"© STUDENT) forthe suet aS :\n(eeu\n= a $ ay PK { Student 10 =!\nJj Qawcnnl hare\nyo aeiyheeen\n+ hes re ees —=\n—3 B. Answer: - in the following ER-diagram determine how many?\n2 —1) Entities {\n—4 $023 Pk 2023\n2 —3) Multivalued Attribute ft\n= i = Sa renee 7\n: = e Degree of the relationship",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From 7.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1jIo5TzAw9ab1d01gPo2Wwzp_BOoDcL4S&sz=w1200",
@@ -2467,7 +2476,7 @@
         {
           "type": "open",
           "section": "",
-          "q": "—_ i we\none\nam bet\n— : ‘DEPARTMENT\n= : Emptoys/.\n4 sat OS\" Ge) om?\nif Sen\nat | a aera\nEe aa meee\n| = a , ee ee ee — SE Visio notation (Le.\n\n° iS a = 2 al U! ae\na aaaiic ding into the Retaiocal Daa mote\n—OO——ee\n7 ae coast :\n\n. elu 4\nFr nar an signa of he tae\n2 nba\na = ect, rs Najat Yotuana Da\naria",
+          "q": "—_ i we\none\nam bet\n— : ‘DEPARTMENT\n= : Emptoys/.\n4 sat OS\" Ge) om?\nif Sen\nat a aera\nEe aa meee = a , ee ee ee — SE Visio notation (Le.\n\n° iS a = 2 al U! ae\na aaaiic ding into the Retaiocal Daa mote\n—OO——ee\n7 ae coast :\n\n. elu 4\nFr nar an signa of he tae\n2 nba\na = ect, rs Najat Yotuana Da\naria",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From 7.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1jIo5TzAw9ab1d01gPo2Wwzp_BOoDcL4S&sz=w1200",
@@ -2498,8 +2507,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "4 \\ Nee rie",
-          "q": "N ’ a 3\n\\ ee,\nSX aoe ”\nAQ\npsa wae 6\ng ior ee\n= sation Bcc ter Module: Information Systems\n5 rc = fa -\n\"Bineering College 124\neae ae Final Exam, — 1st Attempt.\nee =\nOr wi a. i\n‘ ies ne Statement to answer the uestions below, then answer each question in its sequence -\nGe bist femID | ItemName » Price y\nus ECTS (CID , CName ) ,\ny * Sales (SID, cip >TtemID , Quantity , SDate )\nmond\n= 1. Create the above tables (3 Marks)",
+          "section": "",
+          "q": "N ’ a 3\n\\ ee,\nSX aoe ”\nAQ\npsa wae 6\ng ior ee\n= sation Bcc ter Module: Information Systems\n5 rc = fa -\n\"Bineering College 124\neae ae Final Exam, — 1st Attempt.\nee =\nOr wi a. i\n‘ ies ne Statement to answer the uestions below, then answer each question in its sequence -\nGe bist femID ItemName » Price y\nus ECTS (CID , CName ) ,\ny * Sales (SID, cip >TtemID , Quantity , SDate )\nmond\n= 1. Create the above tables (3 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(B).jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1yR04WD-FALVonOSSbOciRjmph7DU3DHF&sz=w1200",
@@ -2507,7 +2516,7 @@
         },
         {
           "type": "open",
-          "section": "4 \\ Nee rie",
+          "section": "",
           "q": "2. Adda 'elationship between tables after creating a table. (3 Marks )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(B).jpg",
@@ -2516,7 +2525,7 @@
         },
         {
           "type": "open",
-          "section": "4 \\ Nee rie",
+          "section": "",
           "q": "3. When you delete an item, every sales item that depends on it must be Set to empty. (2 Marks )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(B).jpg",
@@ -2525,7 +2534,7 @@
         },
         {
           "type": "open",
-          "section": "4 \\ Nee rie",
+          "section": "",
           "q": "4. Each Customer on the Same buying must be allowed to buy less than 5 number of the same item one sale.\n(2 Marks )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(B).jpg",
@@ -2534,7 +2543,7 @@
         },
         {
           "type": "open",
-          "section": "4 \\ Nee rie",
+          "section": "",
           "q": "5. For each table write One SQL statement of entering data (2 Marks )\n; 2 Marks",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(B).jpg",
@@ -2543,8 +2552,8 @@
         },
         {
           "type": "open",
-          "section": "4 \\ Nee rie",
-          "q": "6. Change the name of one of the customers you entereq ( )\nu have those below tables depend on him answer the questions in [IERYeyL\n¥G2/|inl yours ys tSrnIV SUInaveNna=eare ar ertee",
+          "section": "",
+          "q": "6. Change the name of one of the customers you entereq ( )\nu have those below tables depend on him answer the questions in [IERYeyL\n¥G2/ inl yours ys tSrnIV SUInaveNna=eare ar ertee",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(B).jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1yR04WD-FALVonOSSbOciRjmph7DU3DHF&sz=w1200",
@@ -2602,7 +2611,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Minist 5",
+          "section": "",
           "q": "TY of higher Education & Seientif; LBs ‘\nErbi ic esearch KuSts As cs 4\nTbil Polytechnic Universi Class ;3r 0 KM\nversity f \" Semester ; gt\nErbil i _ si i\nInf i 4 in\nformation systems Engineering dept, Pa + Wel 14/06/2023\node: 1$D602\n2022 -\n2023) - Final Exam, — 2st Attempt,\n1/ Select the right choice(s):\n\" (30 Marks\na) In Pine Valley Furnitu\ny s ire development 2\n: — processes be represented.So, nn oY ate thatthe logie within\njequence diagram. :\nq a ees ee am. was chosen for modeling the logic.",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From 6.jpg",
@@ -2612,7 +2621,7 @@
         {
           "type": "open",
           "section": "Question 2",
-          "q": "3) Decision T; nglish was chosen for modeling the logic.\nce OE fables was chosen for modeling the logic.\n5, ivity diagram was chosen for modeling the logic.",
+          "q": "3) Decision T; nglish was chosen for modeling the logic.\nce OE fables was chosen for modeling the logic.\n5. ivity diagram was chosen for modeling the logic.",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From 6.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1keVB3GwS-gAvV-shN3vQwIAcgHWh7JRC&sz=w1200",
@@ -2638,7 +2647,7 @@
         },
         {
           "type": "open",
-          "section": "4) C : i iP",
+          "section": "",
           "q": "a of instances of entity B that can (or must) be associated with each",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From 6.jpg",
@@ -2697,8 +2706,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "a —— EE SSE",
-          "q": "2. oS Xo DR!\n/ 2L Dp ;\nKS el ;\nVS ae —_\n: Semester: 6\nTF Information Systems men 2022-2023 Code: 1SD602 ee)\n— Deane a7 Final Exam, ~ 1* Attempt. LISD) rt\n. S 0 Marks)\noo ee. 4\nba Orne evidence suggests that reuse can be effective, especially for object classes. For example, Ca S 2\n=| laboratory study found that reuse of object class libraries resulted in increased productivity, reduced defect\ndensity, and reduced rework,\n=| 2) Some evidence suggests that reuse can be effective, especially for object classes. For example, one\n_| laboratory study found that reuse of object class libraries resulted in increased productivity, increased g\ndefect density, and reduced rework. 4",
+          "section": "",
+          "q": "2. oS Xo DR!\n/ 2L Dp ;\nKS el ;\nVS ae —_\n: Semester: 6\nTF Information Systems men 2022-2023 Code: 1SD602 ee)\n— Deane a7 Final Exam, ~ 1* Attempt. LISD) rt\n. S 0 Marks)\noo ee. 4\nba Orne evidence suggests that reuse can be effective, especially for object classes. For example, Ca S 2\n= laboratory study found that reuse of object class libraries resulted in increased productivity, reduced defect\ndensity, and reduced rework,\n= 2) Some evidence suggests that reuse can be effective, especially for object classes. For example, one\n_ laboratory study found that reuse of object class libraries resulted in increased productivity, increased g\ndefect density, and reduced rework. 4",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From 8.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1AxPoja_H0jarJwEoKCiGh0O11za6S-eh&sz=w1200",
@@ -2792,7 +2801,7 @@
       "questions": [
         {
           "type": "open",
-          "section": ", . 0 i aaa",
+          "section": "",
           "q": "= Vz ey sees a las\na ‘ Is N ie\na : SN \"\n! we Seal\nducation Pa ilyaa SiS dislis 55Si1; Semester: gth\ntic Research Be SUYTECHNIC UNIVERSITY Module: Information Systems\nBae ten Systems Engineering 2022-2093 a ina / 2024\nSPartment Final Exam, — ys Attempt, Code:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(A).jpg",
@@ -2801,7 +2810,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "° Items ( ItemID 5 ItemName Price )\n° Customers (CID , CName Ve\n° Sales (SID » CID , Itemip » Quatity , SDate )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(A).jpg",
@@ -2810,7 +2819,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "1. Create the above tables (3 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(A).jpg",
@@ -2819,7 +2828,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "2. Adda relationship between tables after Creating a table. (3 Marks )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(A).jpg",
@@ -2828,7 +2837,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "3. When you deleted any items, automatically deleted all ItemID jn Sale table. (2 Marks )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(A).jpg",
@@ -2837,7 +2846,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "4. Each Customer on the Same day must be allowed to buy the same item one time. (2 Marks )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(A).jpg",
@@ -2846,7 +2855,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "5. For each table write one SQL Statement of entering data. (@2 Marks )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(A).jpg",
@@ -2855,7 +2864,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "6. Increase the Price of one Of the items you entered by 1000 dinars. (2 Marks )\nSO2intyour=ysten you have those below tables depend on him answer the questions jn PLSQL.\nEMPLOYEES 5 DEPARTMENTS",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(A).jpg",
@@ -2864,7 +2873,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "1. Write a SQL Statement to display all employees that they get the Same salary as “Steven Markle”.\n(3 Marks)\nfs i ich I itl I 10000 .",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(A).jpg",
@@ -2873,8 +2882,8 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
-          "q": "2. Write SQL statement to display this result elon, ier ea hemp ce with salary above 1000 (3 Marks)\nA | Last NAME HawelSALARY)\nkone $17,000.00\n” Greenberg $12,000.00\nfide gd\nNajat Yohana Laboratory Assistant",
+          "section": "",
+          "q": "2. Write SQL statement to display this result elon, ier ea hemp ce with salary above 1000 (3 Marks)\nA Last NAME HawelSALARY)\nkone $17,000.00\n” Greenberg $12,000.00\nfide gd\nNajat Yohana Laboratory Assistant",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Fianl-4 Group(A).jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1NHicYuRe-PVl2padOH_qZqj-W8DGcA_O&sz=w1200",
@@ -2905,7 +2914,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "eee",
+          "section": "",
           "q": "& Scientific Researeh Be 2esrsttowc inns Module: Information Systems\nDepartment 2022 -2023 Code: 1SD602\nQI/ Write an SQL stat\na atement to ans tl i o] ion ini ence :\nStudent (ID , Name, DID, BinDey a questions below, then answer each question in its sequence\nDepatmet (DID , Dname )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-3.jpg",
@@ -2914,7 +2923,7 @@
         },
         {
           "type": "open",
-          "section": "eee",
+          "section": "",
           "q": "1. Create the above tables. (2 Marks )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-3.jpg",
@@ -2923,7 +2932,7 @@
         },
         {
           "type": "open",
-          "section": "eee",
+          "section": "",
           "q": "2. Write\n2 nie the statement to create a relationship between two tables and if you delete the data\n. tom the main table must delete all data from another table which is dependent on it. (3 Marks )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-3.jpg",
@@ -2932,7 +2941,7 @@
         },
         {
           "type": "open",
-          "section": "eee",
+          "section": "",
           "q": "3. The ID must be automatically incremented. (2 Marks )\n4 The system must not admit students under 18 years of age; (1 Mark)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-3.jpg",
@@ -2941,7 +2950,7 @@
         },
         {
           "type": "open",
-          "section": "eee",
+          "section": "",
           "q": "5. Write an SQL statement for data entry for each table. (2 Marks )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-3.jpg",
@@ -2950,7 +2959,7 @@
         },
         {
           "type": "open",
-          "section": "eee",
+          "section": "",
           "q": "6. Change the birthday of a student that you entered . (2 Marks )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-3.jpg",
@@ -3010,7 +3019,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "TS \\nw—_\nFinal Examination\nWrite SQL command to answer the questions\nCreate table as shown below. (Department, employees)\nDep_no must incremented automatically in table (department) 7\nInsert all data in department table\nMake relationship between both tables\nInsert just 6 records in table(employees). 1/\nShow all employees that has (1600, 1250, 800) salary.\nChange the JONES's Salary to '3000' .\nDelete each employees in department 20\nIncrease employees’ salaries by 25% for a one year.\nShow all data in field( emp_no, emp_name) sorted by ENAME that dep_no=10\n20 management\n7 0 30. customerCare\n5 sae an on al i\n75 a’\na ah\n7 Oe [10\n; nn). «17 ine : ne\n7902 Analysis || Z\nae a\nae Assist: Nven Maseh Amman\nee Goal —",
+          "q": "TS \\nw—_\nFinal Examination\nWrite SQL command to answer the questions\nCreate table as shown below. (Department, employees)\nDep_no must incremented automatically in table (department) 7\nInsert all data in department table\nMake relationship between both tables\nInsert just 6 records in table(employees). 1/\nShow all employees that has (1600, 1250, 800) salary.\nChange the JONES's Salary to '3000' .\nDelete each employees in department 20\nIncrease employees’ salaries by 25% for a one year.\nShow all data in field( emp_no, emp_name) sorted by ENAME that dep_no=10\n20 management\n7 0 30. customerCare\n5 sae an on al i\n75 a’\na ah\n7 Oe [10\n; nn). «17 ine : ne\n7902 Analysis  Z\nae a\nae Assist: Nven Maseh Amman\nee Goal —",
           "code": "",
           "filename": "Final-1.jpg",
           "lang": "UML",
@@ -3044,7 +3053,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "2020-2021 ISD",
+          "section": "",
           "q": "PRINCES GROUP\n\nDefine Information Systems Analysis and Design\nTypes of Information Systems and Systems Development\n*Transaction Processing Systems (TPS)\nProcess orientation(direction)\n*Management Information Systems (MIS)\nData orientation\n*Decision Support Systems (DSS)\nDesigned to help decisionmakers\n\nShow task durations Show task dependencies\nShow time overlap Do not show time overlap, but show parallelism\nShow slack time in duration Show slack time in boxes\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021\n\nISD 2020-2021",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila-ISD.pdf",
@@ -3154,8 +3163,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "Bo a rrr",
-          "q": "Department/ Information System Eng. Code :303\nUse SQL to answer question\nStudent Check “pe iw Department\nID [Name | Sage [Did [ Wark [iBT DName\n1 aS | Sl | ae\n46 evi\n#4 HIL_WAY\n4 |Kawan Nut [3 [4 [35 [a] Mechanic\n» Q\\ Write SQL commands to create the above tables with below steps. (10 marks)",
+          "section": "",
+          "q": "Department/ Information System Eng. Code :303\nUse SQL to answer question\nStudent Check “pe iw Department\nID [Name Sage [Did [ Wark [iBT DName\n1 aS Sl ae\n46 evi\n#4 HIL_WAY\n4 Kawan Nut [3 [4 [35 [a] Mechanic\n» Q\\ Write SQL commands to create the above tables with below steps. (10 marks)",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From Final-2.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1fHQQMhtf9TUqC179Ixwm6U3osJuDT9qK&sz=w1200",
@@ -3164,7 +3173,7 @@
         {
           "type": "open",
           "section": "Question 2",
-          "q": "1. Depending on the above tables, create the tables with all the requirements as\nF shown. < s .\n; 2. The instances of the Stage filed, must be between 1 and 4. Sheck _— —\n3, The value of the attribute (Name) must not be accept the null value. U1 (8S\n4, The name of the Students must not be duplicate in the same eee L\n_5- The values of the ID’s must be increment it aut Se Ae “Nek o\n4& Insert data as shown on the above tables. inser e , aS Ww =",
+          "q": "1. Depending on the above tables, create the tables with all the requirements as\nF shown. < s .\n; 2. The instances of the Stage filed, must be between 1 and 4. Sheck _— —\n3. The value of the attribute (Name) must not be accept the null value. U1 (8S\n4. The name of the Students must not be duplicate in the same eee L\n_5- The values of the ID’s must be increment it aut Se Ae “Nek o\n4& Insert data as shown on the above tables. inser e , aS Ww =",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From Final-2.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1fHQQMhtf9TUqC179Ixwm6U3osJuDT9qK&sz=w1200",
@@ -3173,7 +3182,7 @@
         {
           "type": "open",
           "section": "Question 3",
-          "q": "7. Delete the ISE department. altey Joble Pe ee ~ - G\ni ‘ jeld, which is greater\ng. Change the instance of the Mark fie eae Se ecadeld eVee\\ient\n9, Show the students with them stage\nNote: If you know 90 to 100 is Excellent.\nWish you success\nfloc",
+          "q": "7. Delete the ISE department. altey Joble Pe ee ~ - G\ni ‘ jeld, which is greater\ng. Change the instance of the Mark fie eae Se ecadeld eVee\\ient\n9. Show the students with them stage\nNote: If you know 90 to 100 is Excellent.\nWish you success\nfloc",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From Final-2.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1fHQQMhtf9TUqC179Ixwm6U3osJuDT9qK&sz=w1200",
@@ -3204,8 +3213,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "Rte: SHY",
-          "q": "71°F Sunny Ly\n& Scientific Researcl ride rs.\nDepartment/ Information System Eng. ’\nTD Name grade | Salary | MnagerIl\nI Ali Kamal {A ea\n2 Slim Nuri (2\n3 Sara Qadir = 2 | X 2000 | ya =i\nMoin f | Io eens\ne 5m ‘Shaima Salim 33 | 1500 | SEK zi\nAG | Farman Ali 1 B Vee 3007) 2 |\nSe SULO TNE Dee NO 2. Mae We EN 9 [ii — eal\n= Ds eR Te re\nQ\\ Write SQL command to create the above table with below steps.",
+          "section": "",
+          "q": "71°F Sunny Ly\n& Scientific Researcl ride rs.\nDepartment/ Information System Eng. ’\nTD Name grade Salary MnagerIl\nI Ali Kamal {A ea\n2 Slim Nuri (2\n3 Sara Qadir = 2 X 2000 ya =i\nMoin f Io eens\ne 5m ‘Shaima Salim 33 1500 SEK zi\nAG Farman Ali 1 B Vee 3007) 2 Se SULO TNE Dee NO 2. Mae We EN 9 [ii — eal\n= Ds eR Te re\nQ\\ Write SQL command to create the above table with below steps.",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From Midterm2.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1i-87khtMpmorB2Fbqw9t2WqI1TO1z1Ia&sz=w1200",
@@ -3282,7 +3291,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "ane .\nid oa Ee ee Ce\n& Infor mo: : ate - iting\nf yrmation Systems Engineering Dep. (2015-2016) Dat ‘Th, 3/6 / 2016 | sae\ni (Qi) Define only :- : (20 Marks) | i IY",
+          "q": "ane .\nid oa Ee ee Ce\n& Infor mo: : ate - iting\nf yrmation Systems Engineering Dep. (2015-2016) Dat ‘Th, 3/6 / 2016 sae\ni (Qi) Define only :- : (20 Marks) i IY",
           "code": "",
           "filename": "Asila-ISD2.pdf",
           "lang": "UML",
@@ -3322,7 +3331,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "Gv m-|aea nsf 8S ZO are +e soe\nelim\n\naD Ga Gove)\n\nod og. feet\n\nAS oS\n\nal = erie | a) = eo SS\n\nae o ey\n\noo nan =\n\nSe “ES o",
+          "q": "Gv m- aea nsf 8S ZO are +e soe\nelim\n\naD Ga Gove)\n\nod og. feet\n\nAS oS\n\nal = erie a) = eo SS\n\nae o ey\n\noo nan =\n\nSe “ES o",
           "code": "",
           "filename": "1.jpg",
           "lang": "UML",
@@ -3357,7 +3366,7 @@
         {
           "type": "open",
           "section": "Q4",
-          "q": "Use the above Er-diagram in Q3 and Convert the Work on relation between Project and employee (ONLY)\ninto the Relational Data model USE Visio notation (i.e. Crow's Foot database notation).\nemployee at a time - .\nassist. Lectr. Mrs. Najat Y. Danha i\nEby Presee Cxaae\ny, Ene mu \\ex\nFke| Qe - Ye P\n—_—— ee Pha",
+          "q": "Use the above Er-diagram in Q3 and Convert the Work on relation between Project and employee (ONLY)\ninto the Relational Data model USE Visio notation (i.e. Crow's Foot database notation).\nemployee at a time - .\nassist. Lectr. Mrs. Najat Y. Danha i\nEby Presee Cxaae\ny, Ene mu \\ex\nFke Qe - Ye P\n—_—— ee Pha",
           "code": "",
           "filename": "10.jpg",
           "lang": "UML",
@@ -3391,7 +3400,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "3)",
+          "section": "",
           "q": "tive, especially for object classes. For example,\none laboratory study found that reuse of obj ibrari i ivi\nject cla: eased productivity\ny radcced defect density, and eens A ss libraries resulted in decré Pp ty",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 11.jpg",
@@ -3400,7 +3409,7 @@
         },
         {
           "type": "open",
-          "section": "3)",
+          "section": "",
           "q": "4) Sone ie Suggests that reuse can be not effective, especially for object classes. For\nexamp! le, one laboratory Study found that reuse of object class libraries resulted in increased\nproductivity, reduced defect density, and reduced rework.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 11.jpg",
@@ -3409,7 +3418,7 @@
         },
         {
           "type": "open",
-          "section": "3)",
+          "section": "",
           "q": "5) Some evidence suggests that Outsourcing can be effective, especially for object classes. For\nexample, one laboratory study found that reuse of object class libraries resulted in increased\nproductivity, reduced defect density, and reduced rework, :",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 11.jpg",
@@ -3418,7 +3427,7 @@
         },
         {
           "type": "open",
-          "section": "3)",
+          "section": "",
           "q": "2) Fill the follow: ©) 28 marks\n1) ~~----weeence : the process Of converting complex data structures into simple, stable data\nstructures.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 11.jpg",
@@ -3427,7 +3436,7 @@
         },
         {
           "type": "open",
-          "section": "3)",
+          "section": "",
           "q": "2) Unary relationship: a telationship between the instances of one entity type.Also called a +4+=\nrelationship, , ipev",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 11.jpg",
@@ -3436,7 +3445,7 @@
         },
         {
           "type": "open",
-          "section": "3)",
+          "section": "",
           "q": "3) Typical---------:- Sponsor, Funding Body ,Customer, Suppliers ,End User , SE/Environmental\nAgency,Maintenance Team, Neighbours/Community/Shareholders, Fusion Community and\nInterfaces. :",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 11.jpg",
@@ -3445,7 +3454,7 @@
         },
         {
           "type": "open",
-          "section": "3)",
+          "section": "",
           "q": "4) Deliverable — an end product of an -1-iS-<-\\ phase. ji",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 11.jpg",
@@ -3454,7 +3463,7 @@
         },
         {
           "type": "open",
-          "section": "3)",
+          "section": "",
           "q": "5) Relational database model: data tepresented as a set of related tables or 4122-7 ‘Fits",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 11.jpg",
@@ -3463,7 +3472,7 @@
         },
         {
           "type": "open",
-          "section": "3)",
+          "section": "",
           "q": "6) Systems Analyst Characteristics for Successfull Requirements Determination Dine eats sent™\n--, Relaxing constraints, Attention to details and Reframing . ONS",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 11.jpg",
@@ -3532,7 +3541,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "BE are 1\nete Bal (Ss Leh | EL\n4 pel ee em | ea eg >\n: m\\\\bo] | Ely Bi\nTA Cope A\nFie th | ak)\na A et\nna aes\nSE . aeenn\n“AN ea le",
+          "q": "BE are 1\nete Bal (Ss Leh EL\n4 pel ee em ea eg >\n: m\\\\bo] Ely Bi\nTA Cope A\nFie th ak)\na A et\nna aes\nSE . aeenn\n“AN ea le",
           "code": "",
           "filename": "2.jpg",
           "lang": "UML",
@@ -3567,7 +3576,7 @@
         {
           "type": "open",
           "section": "ow, where, and when ....-.... are used or changed",
-          "q": "Ot Show teens een relationships within the data.\n1s Anal} is and Design is a Comple» organizational......... . Used to «.-.\nuter-based information systems. Used by a team of business 4 ou s\nf 2s W rich are able to store more than one value are known as ......... Attributes. (Le. an\n> that may take on more than one value for each entity instance). a\nVhich sentence is the right? marks So, ;\n— ; pu\nae) “es guidelines that applied in DFD: - ;\nme 2) puts to a process are not- diffrent from the outputs of that process.\nPF The inputs to a process are(different from the outputs of that data store.\nae . ‘The inputs to a process are different from the outputs of that process.\naes | The inputs to a source are different from the outputs of that process.",
+          "q": "Ot Show teens een relationships within the data.\n1s Anal} is and Design is a Comple» organizational......... . Used to «.-.\nuter-based information systems. Used by a team of business 4 ou s\nf 2s W rich are able to store more than one value are known as ......... Attributes. (Le. an\n> that may take on more than one value for each entity instance). a\nVhich sentence is the right? marks So, ;\n— ; pu\nae) “es guidelines that applied in DFD: - ;\nme 2) puts to a process are not- diffrent from the outputs of that process.\nPF The inputs to a process are(different from the outputs of that data store.\nae . ‘The inputs to a process are different from the outputs of that process.\naes The inputs to a source are different from the outputs of that process.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 3.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1ApVRjVu_2cIYXxXIV4Xd0aeBQA_IkpOP&sz=w1200",
@@ -3584,7 +3593,7 @@
         },
         {
           "type": "open",
-          "section": "3) A sfrong entity",
+          "section": "",
           "q": "sad has a primary key, meaning that it can be uniquely identified by its attributes alone.\n. has a primary key, meaning that it cannot be uniquely identified by its attributes alone.\n¢. has nota primary key, meaning that it car be uns juely identified by its attributes alone.\nd. isan entity that can't be uniquely ic! ibutes alone.\n) System requirements “locked in” after being cami change) in ......\na. SDLC. oo\nBb, Joint Application Design (JAD)\n(c.) Traditional Waterfall SDLC\npid Application Development (RAD) Methodology to radically ....\nbased on objects rather than data or processes.\n- specify or review system requirements\n‘used as Diagramming tools enable graphical representation.\nlecrease design and implementation time. a\n’ ee\na a . ‘] janaalll\nrs ee pe Tt",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 3.jpg",
@@ -3616,7 +3625,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "‘hi ngle fase",
+          "section": "",
           "q": "fi is and Desian nplex organizational BYECE sed\nfeaienens\nhas a primary key, meting tha it cannot beunTquely tented hit\npat primary Key, meaning that i ean be uniquely identified by sates\nisan entity that ean be uniquely idearfed by fis atrbutes ao\nSystem requirements “locked in alter being determined (can't change) in\nDL\nb. Joint Application Design (JAD)\nraditccal WaeRRSDLe\n)- Rapid Application DevelpmentiRAD) Methodology to ddically",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 4.jpg",
@@ -3657,8 +3666,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "aurci 9: yaa",
-          "q": "ae eae . the number of entity types that participate ina relationship. 5\n= | Cardinaiity: the number of entity types that participate in a relationship.\n$) Degree: the number of entity types that participate in entity .\n2s snality: the number of entities that participate in a relationship .\n4)- Cardinality: p\napse\n— \"@)owe-tow diagrams show how, where, and when data are used or changed in an information system, but\n=| they do not show the definition, structure, ‘and relationships within the data.",
+          "section": "",
+          "q": "ae eae . the number of entity types that participate ina relationship. 5\n= Cardinaiity: the number of entity types that participate in a relationship.\n$) Degree: the number of entity types that participate in entity .\n2s snality: the number of entities that participate in a relationship .\n4)- Cardinality: p\napse\n— \"@)owe-tow diagrams show how, where, and when data are used or changed in an information system, but\n= they do not show the definition, structure, ‘and relationships within the data.",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From 9.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1rn6VKPh1kwibiDB77NDstIF9YAJs6Jsv&sz=w1200",
@@ -3667,7 +3676,7 @@
         {
           "type": "open",
           "section": "Question 2",
-          "q": "2) Data-flow diagrams don't show how, where, and when data are used or changed in an information\nsystem, but they show the definition, structure, and relationships within the data.\nt iP’\n3), Data-flow diagrams show how, where, and when relation are used or changed in an information system,\na * ‘but they do not show the definition, structure, and relationships within the data.\n= | 4) Data-flow diagrams show how, where, and when rules are used or changed in an information system.\nbut they do not show the definition, structure, and relationships within the data.\nEY a5 24 marks",
+          "q": "2) Data-flow diagrams don't show how, where, and when data are used or changed in an information\nsystem, but they show the definition, structure, and relationships within the data.\nt iP’\n3), Data-flow diagrams show how, where, and when relation are used or changed in an information system,\na * ‘but they do not show the definition, structure, and relationships within the data.\n= 4) Data-flow diagrams show how, where, and when rules are used or changed in an information system.\nbut they do not show the definition, structure, and relationships within the data.\nEY a5 24 marks",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From 9.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1rn6VKPh1kwibiDB77NDstIF9YAJs6Jsv&sz=w1200",
@@ -3743,7 +3752,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "i Tet eet, Mi gk SEER ——— ——sFEe\na CM yl OS _ ee , oe: ss 2 oe\ncS NY eS ee i\nf 7- 2 SEES cE aS\n4 QE sevebw (ia |\\abee\n> YS n mn 5 e eRe 7\n: . & SS geese 8 = e222 i>\nBe % * -S 37 RP E28 » ele ek BEzES\ngE NN = woo F (5 5 # 3 Hee BeSea =\n3? ~~ SG S Sos 5 2712 S$ p 208 8S |p Beets) &\né ~ ~ eo2o 3 wu (8 o@ & BB 8 g BBS = <“Z\na . ae es ee A 2 ¢ ¢ —\\ ae e Eea & i\nn= So) fy fB iS = lee g| Eee & =\n§ ~ HE ge 2 se § sO & ss 12) Bes s\n= sie £2 23 8 = Bee ee) ae 3\n= XS Fe Sin oo of = Ge ee es ie a Ee a.\nwe OS Ss . SRS GS Se ee = Q Ee al\n3 S & Pee 2 Ss a Se S| & =\n5S A o 2 35 2 8 =\nyy > gs Seta © = 0 =\nas ee 8 es a Sees a\n5 - 8 soe 8 8 6 \\a 519 = AP\n= 4 ‘Sas 788 85 &\\2 x 23 ee\n=F SS ¥ 5 §$ as 8 3 8 a2 »\n2 re eS Ss a ON fein pours Blea” O.ky => Se\nee. ‘ oe ‘jo lf «\\|o 8 g ‘ws\n5M SS aN si 31S S$|b Ss Z =f\naS = a ifs | sae 2 ah\na ~ S 5 |% \\w ls 2 s rai\nNi Sa '® le |e jlevaesg¢a my\nNy s |e 3 je g 3) ee2538 ‘4\nS g\\3 2/3 8 8 a8 e\n5 — e O RS 1) (RS Sa | a\nfe R $524 8 il ge325°\ngs 3 3 3 Ass’ a\nai @ ore Ez) Sek\ng MS s o 8 z 5\nEy @ we a 3\nhad SS c & = A 2\ng 3 @ o a 7\n2 ~ 2 S\nS was a Sw 2\nS + eR KF EF SE 3\n. . a ~ 2. ae 7p eee",
+          "q": "i Tet eet, Mi gk SEER ——— ——sFEe\na CM yl OS _ ee , oe: ss 2 oe\ncS NY eS ee i\nf 7- 2 SEES cE aS\n4 QE sevebw (ia \\abee\n> YS n mn 5 e eRe 7\n: . & SS geese 8 = e222 i>\nBe % * -S 37 RP E28 » ele ek BEzES\ngE NN = woo F (5 5 # 3 Hee BeSea =\n3? ~~ SG S Sos 5 2712 S$ p 208 8S p Beets) &\né ~ ~ eo2o 3 wu (8 o@ & BB 8 g BBS = <“Z\na . ae es ee A 2 ¢ ¢ —\\ ae e Eea & i\nn= So) fy fB iS = lee g Eee & =\n§ ~ HE ge 2 se § sO & ss 12) Bes s\n= sie £2 23 8 = Bee ee) ae 3\n= XS Fe Sin oo of = Ge ee es ie a Ee a.\nwe OS Ss . SRS GS Se ee = Q Ee al\n3 S & Pee 2 Ss a Se S & =\n5S A o 2 35 2 8 =\nyy > gs Seta © = 0 =\nas ee 8 es a Sees a\n5 - 8 soe 8 8 6 \\a 519 = AP\n= 4 ‘Sas 788 85 &\\2 x 23 ee\n=F SS ¥ 5 §$ as 8 3 8 a2 »\n2 re eS Ss a ON fein pours Blea” O.ky => Se\nee. ‘ oe ‘jo lf «\\ o 8 g ‘ws\n5M SS aN si 31S S$ b Ss Z =f\naS = a ifs sae 2 ah\na ~ S 5 % \\w ls 2 s rai\nNi Sa '® le e jlevaesg¢a my\nNy s e 3 je g 3) ee2538 ‘4\nS g\\3 2/3 8 8 a8 e\n5 — e O RS 1) (RS Sa a\nfe R $524 8 il ge325°\ngs 3 3 3 Ass’ a\nai @ ore Ez) Sek\ng MS s o 8 z 5\nEy @ we a 3\nhad SS c & = A 2\ng 3 @ o a 7\n2 ~ 2 S\nS was a Sw 2\nS + eR KF EF SE 3\n. . a ~ 2. ae 7p eee",
           "code": "",
           "filename": "Midterm.jpg",
           "lang": "UML",
@@ -3814,8 +3823,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "Ee —",
-          "q": "Information System » 2027 - 2026\n\nEngineering Dep. | Final Term Examination jek AN?",
+          "section": "",
+          "q": "Information System » 2027 - 2026\n\nEngineering Dep. Final Term Examination jek AN?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
           "imageUrl": null,
@@ -3824,7 +3833,7 @@
         {
           "type": "open",
           "section": "Q1\\",
-          "q": "1, The Dalvik Virtual Machine (DVM) executes compiled Java code directly without any intermediate\ntransformation. F",
+          "q": "1. The Dalvik Virtual Machine (DVM) executes compiled Java code directly without any intermediate\ntransformation. F",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
           "imageUrl": null,
@@ -3869,7 +3878,7 @@
         {
           "type": "open",
           "section": "Q1\\",
-          "q": "7. The ‘onResume()'|method isa good place to reload user data that was saved in ‘onPause()* because it Is\ncalled every time the Activity becomes interactive again”",
+          "q": "7. The ‘onResume()' method isa good place to reload user data that was saved in ‘onPause()* because it Is\ncalled every time the Activity becomes interactive again”",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
           "imageUrl": null,
@@ -3923,7 +3932,7 @@
         {
           "type": "open",
           "section": "Q13 (30 Mark)",
-          "q": "Find errors in this xml code and correct all of them? (30 Mark)\n<ImageView j\nandroid:id=\"@+(d/imageView\" _\nand rth 00d\nand roid:height=\"\"100dp\"\nand roid:src=\"@drawable/ic_launcher\"\nand roid:scaleType=\"centerCrop\"/>\n<TextView\nand Saredrecer :\nand roid:layout_Width=\"wrap_content\"\nand roid:layout_height=\"match_parent\"\nandroid: :text=\"Description\"\nand roid:gravity=\"middle|center\"\nand rold:layout_weight=\"1\"/>\n<CheckBox\nand rldid<\"@+}d/checkBox\"\nand roid:layout_width=\"wrap_content\"\nand roid:layout_height=\"Wwrap_content” ‘\nandroid:checked=\"yes\"\nandroidstext=\"Select\"/> :\n<andi rok sppeompstwidget Toole ir\nandrold:id=\"@+id/toolbar\"\nandroid:layout_Width=\"match_parent\"\nandroid: :layout_height=\" ?attr/actionBarSize\"\nandroid:backgrdund=\"?attr/colorPrimary\"\napp:text=\"My Toolbar\"\napp slayout_constra intTop_toTopOf=\"parent\"/>\n<SeekBar :\nandroid:id=\"@+id/seekBar\"\nandrold: slayout_Width=\"match, |_parent\"\nandroid:layout_height=\"wrap_content\"\nandroid:maxValue=\"100\" .\nandrold:progressValue=\"50\"/>\n<TextView\nandroid:layout_width=\"match_parent\"\nand roid:layout_height=\"wrai p_content\"\nand: roid:text=|'Card Title\"\nandroid:text_btyle=\"bold\"\nandi roid:textS|ze=\"18sp\"/>\n<ListView :\nandroid:id=\"@+Jd/listView\" :\nandroid:layout_Wwidth=\"match_parent\" Scerecegeeeeneraess\nandroid:layout_hejght=\"0dp\" ee a\nandroid:layout_welght=\"1\" ne ke re aa wa\nandroid:divider>\"CCCCCC\" . a ie\nMohammed Qasim Kamal",
+          "q": "Find errors in this xml code and correct all of them? (30 Mark)\n<ImageView j\nandroid:id=\"@+(d/imageView\" _\nand rth 00d\nand roid:height=\"\"100dp\"\nand roid:src=\"@drawable/ic_launcher\"\nand roid:scaleType=\"centerCrop\"/>\n<TextView\nand Saredrecer :\nand roid:layout_Width=\"wrap_content\"\nand roid:layout_height=\"match_parent\"\nandroid: :text=\"Description\"\nand roid:gravity=\"middle center\"\nand rold:layout_weight=\"1\"/>\n<CheckBox\nand rldid<\"@+}d/checkBox\"\nand roid:layout_width=\"wrap_content\"\nand roid:layout_height=\"Wwrap_content” ‘\nandroid:checked=\"yes\"\nandroidstext=\"Select\"/> :\n<andi rok sppeompstwidget Toole ir\nandrold:id=\"@+id/toolbar\"\nandroid:layout_Width=\"match_parent\"\nandroid: :layout_height=\" ?attr/actionBarSize\"\nandroid:backgrdund=\"?attr/colorPrimary\"\napp:text=\"My Toolbar\"\napp slayout_constra intTop_toTopOf=\"parent\"/>\n<SeekBar :\nandroid:id=\"@+id/seekBar\"\nandrold: slayout_Width=\"match, _parent\"\nandroid:layout_height=\"wrap_content\"\nandroid:maxValue=\"100\" .\nandrold:progressValue=\"50\"/>\n<TextView\nandroid:layout_width=\"match_parent\"\nand roid:layout_height=\"wrai p_content\"\nand: roid:text= 'Card Title\"\nandroid:text_btyle=\"bold\"\nandi roid:textS ze=\"18sp\"/>\n<ListView :\nandroid:id=\"@+Jd/listView\" :\nandroid:layout_Wwidth=\"match_parent\" Scerecegeeeeneraess\nandroid:layout_hejght=\"0dp\" ee a\nandroid:layout_welght=\"1\" ne ke re aa wa\nandroid:divider>\"CCCCCC\" . a ie\nMohammed Qasim Kamal",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
           "imageUrl": null,
@@ -4075,7 +4084,7 @@
         {
           "type": "open",
           "section": "Q14 (30 Mark)",
-          "q": "Find errors in this xml code and correct all of them? (30 Mark)\n<MultiLineText\nandroid:id=\"@+id/editText\"\nandroid:width=\"100dp\"\nandroid:layout_height=\"wrap_content\"\nandroid:inputType=\"textMultiLine\"\nandroid:ems=\"10dp\"\nandroid:clickable=\"false”\n\n<Button\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content\"\nandroid:text=\"LOAD\"\nandroid:on_click=\"loadConstraintLayout\"/>\n\n<Switch\nandroid:id=\"switch1\"\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content\"\nandroid:layout_marginTop=\"48dp\"\n\nandroid:checked=\"yes\"\nandroid:textShow=\"true\"\nandroid:text=\"Switch\"\nandroid:colorText=\"#ff0000\"/>\n\n<com.google.android.material.floatingactionbutton.FloatingActionButton\nandroid:id=\"@+id/fab\"\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content\"\nandroid:layout_gravity=\"bottom_end\"\nandroid:layout_margin=\"16gp\"\nandroid:src=\"@android:drawable/ic_dialog_email\"\napp:layout_constraintBottom_toBottomOf=\"parent\"\napp:layout_constraintEnd_toEndOf=\"parent\"/>\n\n--!<**Error 1: Incorrect tag name. Multiline Text is a TextView with inputType>--\n< TextView**\nandroid:id=\"@+id/editText\"\n<!—incorrect layout_width-->\nandroid:layout_width=\"match_parent\"\nandroid:layout_height=\"wrap_content\"\nandroid:inputType=\"textMultiLine\"\n<!—incorrect there is dp for ems-->\nandroid:ems=\"10\"/>\n<Button\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content\"\nandroid:text=\"LOAD\"\n--!<** Error 5: Incorrect attribute name. Should be 'onClick>-- '\nandroid:onClick=\"loadConstraintLayout\"**\n<!—incorrect it will make button unclickable it should be true-->\nandroid:enabled=\"true\"\n\n<switch\n--!<** Error 1: Missing @+id for new ID>--\nandroid:id=\"@+id/switch1**\"\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content\"\nandroid:layout_marginTop=\"48dp\"\n<!—incorrect it should true not yes-->\nandroid:checked=\"true\"\n--!<** Error 2: Incorrect attribute. Should be 'android:showText>-- '\nandroid:showText=\"true**\"\nandroid:text=\"Switch\"\n--!<** Error 3: Incorrect attribute. Should be 'android:textColor>-- '\nandroid:textColor=\"#ff0000\"** />\n\n<com.google.android.material.floatingactionbutton.FloatingActionButton\nandroid:id=\"@+id/fab\"\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content\"\n\nError 3: Incorrect attribute for setting image. Should be 'app:srcCompat>-- '\nandroid:layout_gravity=\"bottom|end\"\n\nandroid:layout_margin=\"16dp\"\n--!<** Error 3: Incorrect attribute for setting image. Should be 'app:srcCompat>-- '\napp:srcCompat=\"@android:drawable/ic_dialog_email**\"\napp:layout_constraintBottom_toBottomOf=\"parent\"\napp:layout_constraintEnd_toEndOf=\"parent\"/>",
+          "q": "Find errors in this xml code and correct all of them? (30 Mark)\n<MultiLineText\nandroid:id=\"@+id/editText\"\nandroid:width=\"100dp\"\nandroid:layout_height=\"wrap_content\"\nandroid:inputType=\"textMultiLine\"\nandroid:ems=\"10dp\"\nandroid:clickable=\"false”\n\n<Button\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content\"\nandroid:text=\"LOAD\"\nandroid:on_click=\"loadConstraintLayout\"/>\n\n<Switch\nandroid:id=\"switch1\"\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content\"\nandroid:layout_marginTop=\"48dp\"\n\nandroid:checked=\"yes\"\nandroid:textShow=\"true\"\nandroid:text=\"Switch\"\nandroid:colorText=\"#ff0000\"/>\n\n<com.google.android.material.floatingactionbutton.FloatingActionButton\nandroid:id=\"@+id/fab\"\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content\"\nandroid:layout_gravity=\"bottom_end\"\nandroid:layout_margin=\"16gp\"\nandroid:src=\"@android:drawable/ic_dialog_email\"\napp:layout_constraintBottom_toBottomOf=\"parent\"\napp:layout_constraintEnd_toEndOf=\"parent\"/>\n\n--!<**Error 1: Incorrect tag name. Multiline Text is a TextView with inputType>--\n< TextView**\nandroid:id=\"@+id/editText\"\n<!—incorrect layout_width-->\nandroid:layout_width=\"match_parent\"\nandroid:layout_height=\"wrap_content\"\nandroid:inputType=\"textMultiLine\"\n<!—incorrect there is dp for ems-->\nandroid:ems=\"10\"/>\n<Button\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content\"\nandroid:text=\"LOAD\"\n--!<** Error 5: Incorrect attribute name. Should be 'onClick>-- '\nandroid:onClick=\"loadConstraintLayout\"**\n<!—incorrect it will make button unclickable it should be true-->\nandroid:enabled=\"true\"\n\n<switch\n--!<** Error 1: Missing @+id for new ID>--\nandroid:id=\"@+id/switch1**\"\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content\"\nandroid:layout_marginTop=\"48dp\"\n<!—incorrect it should true not yes-->\nandroid:checked=\"true\"\n--!<** Error 2: Incorrect attribute. Should be 'android:showText>-- '\nandroid:showText=\"true**\"\nandroid:text=\"Switch\"\n--!<** Error 3: Incorrect attribute. Should be 'android:textColor>-- '\nandroid:textColor=\"#ff0000\"** />\n\n<com.google.android.material.floatingactionbutton.FloatingActionButton\nandroid:id=\"@+id/fab\"\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content\"\n\nError 3: Incorrect attribute for setting image. Should be 'app:srcCompat>-- '\nandroid:layout_gravity=\"bottom end\"\n\nandroid:layout_margin=\"16dp\"\n--!<** Error 3: Incorrect attribute for setting image. Should be 'app:srcCompat>-- '\napp:srcCompat=\"@android:drawable/ic_dialog_email**\"\napp:layout_constraintBottom_toBottomOf=\"parent\"\napp:layout_constraintEnd_toEndOf=\"parent\"/>",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: mid term_question answer_2025-2026.pdf",
           "imageUrl": null,
@@ -4314,7 +4323,7 @@
         {
           "type": "open",
           "section": "rbil Polytechnic University pa Time: : 2hrs.",
-          "q": "Final Term Examination\nQa\\ Put T on right answer and F on wrong question and correct it? (20 Mark)\n‘1, layout_weight property can assign portions that add up to 100dp in total of screen’ 4\n2. (MainActivity extends AppCompatActivity) The extends keyword means that our class called\nMainActivity will be of the type ThreadAcivity ¢ s\n3, setAlpha used to apply transparency toa textview component\n4, <activity android:name=\".MainActivity’> denotes that itis an attribute of the activity, showing that this\nactivity isthe one which should run wher the appis stopped ¢\n5, There isan entire range of tools needed ta develop for Android this whole suite of requirements is\ni collectively known as the ‘Android Software Programming Kit (SPK) 4\n«6. android:Jayout_topMargin sn attribute of a button\n7 onUpdateOptionsMenu used to auto generate a menu list item ©\nPy RadioButton need to geta reference to the actual object that the int id to distinguish which option is\nselected T",
+          "q": "Final Term Examination\nQa\\ Put T on right answer and F on wrong question and correct it? (20 Mark)\n‘1, layout_weight property can assign portions that add up to 100dp in total of screen’ 4\n2. (MainActivity extends AppCompatActivity) The extends keyword means that our class called\nMainActivity will be of the type ThreadAcivity ¢ s\n3. setAlpha used to apply transparency toa textview component\n4. <activity android:name=\".MainActivity’> denotes that itis an attribute of the activity, showing that this\nactivity isthe one which should run wher the appis stopped ¢\n5. There isan entire range of tools needed ta develop for Android this whole suite of requirements is\ni collectively known as the ‘Android Software Programming Kit (SPK) 4\n«6. android:Jayout_topMargin sn attribute of a button\n7 onUpdateOptionsMenu used to auto generate a menu list item ©\nPy RadioButton need to geta reference to the actual object that the int id to distinguish which option is\nselected T",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2024-2025.pdf",
           "imageUrl": null,
@@ -4323,7 +4332,7 @@
         {
           "type": "open",
           "section": "Q2",
-          "q": "ic, launcher_foreground and ic Jauncher_ background are used by Android to adapt/mask other\ngraphics 7\nap. Android resources include resources such as images, sound, and user interface layouts that are\n\" kept in separate files\na } aa\\ Describe and show difference with example between LinearLayout and TableLayout? (20\nrk)\nF ays is ii fa Sherine is taid out, write xml code of ul element and\nwrite java code with imported classes using TextView as result of hangi\n‘on value of seekbars? (30 Mark) changing color based\niy n,\n; pene) l Develop Mobile Develop Mabile\nMe ives as\n+ arr e av pets ve ar Sealey\"\nied Red\nLuks it: =e\nease een x\ni: Page | of 2\n\nQa\\ Fi : ne\nina ers this xml code and co\nView rrect all\nandroid: width a» Of them? (30 Mark)\nandroid: height ronan\nse aVOUL_constraintBorion Stee”\naPPrlayout constrain” ; Fa ottomOt=*parent”/ y\nPen eeYOUL constraintverteal orn Ml alendawiew\ntools:layout_editor Siinerorn. eae\nlsicompat=\"sample/avatars ite\nolstignore=\"MissingConstraints*\n<Switch\nandroid:id=\"switch1\"\nandroid: width layout =\"wrap_content*”\nandroid: height layout =\"wrap content\"\nandroid:layout_margintop=\"52dp\"\nandroid:rotationT=\"-25\"\nandroid:text=\"Switch\"”\nappilayout_constraintTop_toBottomO=\" @+id/scrollview2\"\ntools:layout_editor_absolutex=\"150dp\" />\n<RadioGroup\nandroid:layout_width=\"wrap_content®™\nandroid:layout_helght=\"wrap_content””\ntools:layout_editor_absolutex=\"193dp\"_\ntools:layout_editor_absoluteY=\"166dp\" >\n<RadioButton 7\"\nandroid:id=\"@+id/radioButton B:\ndroid:layout_width=\"match_parent\ngndroid:layout sis rine content\nndroidminwidtie\"s00os,\n‘android:text=\"RadioButton” />—\nd SS\n“<RadioBut foe ide\" Osis radioBution2\"\nandi midslayout_width=\"match_parent\"\nt aid layout heleht=\"WraP_content\nandroid:text™ ee\nandroid:text-color=\n</iadioGrour”\n: <8cr0ll VIE ngcrollView2\"\n' ie “width: layout =\"308dp\"\nandroid’ height layout =\"166dp”\nandroig yout._marginTop=\"S2dp\"”\nspranvnt_eaietrneTo” 1081190 @idmage voy oe\nfoolsavaut editor uaa — Oe ee\noo earkayou rs TREY —\njandroid:layout_width=“match parents ena ocak =\nandroidlayout height=\"wrap conten LAS dip ante tose\nSdroidview=\"vertical” /s Qosranr kaw’\nVL aperaiee Mohay _Ueturer\nnp ae |. ‘ol ammed z\nih ' Qasim Kamal\neM Page 2 op",
+          "q": "ic, launcher_foreground and ic Jauncher_ background are used by Android to adapt/mask other\ngraphics 7\nap. Android resources include resources such as images, sound, and user interface layouts that are\n\" kept in separate files\na } aa\\ Describe and show difference with example between LinearLayout and TableLayout? (20\nrk)\nF ays is ii fa Sherine is taid out, write xml code of ul element and\nwrite java code with imported classes using TextView as result of hangi\n‘on value of seekbars? (30 Mark) changing color based\niy n,\n; pene) l Develop Mobile Develop Mabile\nMe ives as\n+ arr e av pets ve ar Sealey\"\nied Red\nLuks it: =e\nease een x\ni: Page of 2\n\nQa\\ Fi : ne\nina ers this xml code and co\nView rrect all\nandroid: width a» Of them? (30 Mark)\nandroid: height ronan\nse aVOUL_constraintBorion Stee”\naPPrlayout constrain” ; Fa ottomOt=*parent”/ y\nPen eeYOUL constraintverteal orn Ml alendawiew\ntools:layout_editor Siinerorn. eae\nlsicompat=\"sample/avatars ite\nolstignore=\"MissingConstraints*\n<Switch\nandroid:id=\"switch1\"\nandroid: width layout =\"wrap_content*”\nandroid: height layout =\"wrap content\"\nandroid:layout_margintop=\"52dp\"\nandroid:rotationT=\"-25\"\nandroid:text=\"Switch\"”\nappilayout_constraintTop_toBottomO=\" @+id/scrollview2\"\ntools:layout_editor_absolutex=\"150dp\" />\n<RadioGroup\nandroid:layout_width=\"wrap_content®™\nandroid:layout_helght=\"wrap_content””\ntools:layout_editor_absolutex=\"193dp\"_\ntools:layout_editor_absoluteY=\"166dp\" >\n<RadioButton 7\"\nandroid:id=\"@+id/radioButton B:\ndroid:layout_width=\"match_parent\ngndroid:layout sis rine content\nndroidminwidtie\"s00os,\n‘android:text=\"RadioButton” />—\nd SS\n“<RadioBut foe ide\" Osis radioBution2\"\nandi midslayout_width=\"match_parent\"\nt aid layout heleht=\"WraP_content\nandroid:text™ ee\nandroid:text-color=\n</iadioGrour”\n: <8cr0ll VIE ngcrollView2\"\n' ie “width: layout =\"308dp\"\nandroid’ height layout =\"166dp”\nandroig yout._marginTop=\"S2dp\"”\nspranvnt_eaietrneTo” 1081190 @idmage voy oe\nfoolsavaut editor uaa — Oe ee\noo earkayou rs TREY —\njandroid:layout_width=“match parents ena ocak =\nandroidlayout height=\"wrap conten LAS dip ante tose\nSdroidview=\"vertical” /s Qosranr kaw’\nVL aperaiee Mohay _Ueturer\nnp ae . ‘ol ammed z\nih ' Qasim Kamal\neM Page 2 op",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2024-2025.pdf",
           "imageUrl": null,
@@ -4587,7 +4596,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "re.",
+          "section": "",
           "q": "College NG? 2\nInformation System 2024 - 2023 bey,\nEngineering Dep. Final Term FXamination =\nee\neQi\\eutT oa tighta, cs ge qUGSEIOR and correct 12 OMAR)\ngut Weight pr sign portions that add up to sofa total of screen\nthe emulator m ne or a real device must be attacKed in debugging mode\nVista for console to work. =, ie ae",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2023-2024.pdf",
@@ -4596,8 +4605,8 @@
         },
         {
           "type": "open",
-          "section": "re.",
-          "q": "3. onStop where We release system resources | > ark\n4. <activity android:name=\",Mainactivity'> denotes that it is an attribute ofthe activity,\n____ Showing that this Activity is the one which shouild run when the app is stopp ad Sj Stated",
+          "section": "",
+          "q": "3. onStop where We release system resources > ark\n4. <activity android:name=\",Mainactivity'> denotes that it is an attribute ofthe activity,\n____ Showing that this Activity is the one which shouild run when the app is stopp ad Sj Stated",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2023-2024.pdf",
           "imageUrl": null,
@@ -4605,7 +4614,7 @@
         },
         {
           "type": "open",
-          "section": "re.",
+          "section": "",
           "q": "5. There is an entire range of tools needed to develop for Android this whole st He oF\nrequirements is collectively known as the Android Software Praigrrn g Kit (SF\n: <— Devers",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2023-2024.pdf",
@@ -4614,7 +4623,7 @@
         },
         {
           "type": "open",
-          "section": "re.",
+          "section": "",
           "q": "6. android:layout_topMargin is an attribute of a button E %\naes Be icine Pena lem",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2023-2024.pdf",
@@ -4623,7 +4632,7 @@
         },
         {
           "type": "open",
-          "section": "re.",
+          "section": "",
           "q": "7. onCreateOptionsMenu is used to generate the- main ; (f",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2023-2024.pdf",
@@ -4632,8 +4641,8 @@
         },
         {
           "type": "open",
-          "section": "re.",
-          "q": "8. ScrollView cohiiave olen Mert ¢l pit ha. aa\nS$. ic_launcher_foreground and ic_launcher background are used by Android to h\nadapt/mask other graphics | j\n40.Android resources include resources such as images, sound, and user interface i\nlayouts that are kept in separate files ~)",
+          "section": "",
+          "q": "8. ScrollView cohiiave olen Mert ¢l pit ha. aa\nS$. ic_launcher_foreground and ic_launcher background are used by Android to h\nadapt/mask other graphics j\n40.Android resources include resources such as images, sound, and user interface i\nlayouts that are kept in separate files ~)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2023-2024.pdf",
           "imageUrl": null,
@@ -4651,7 +4660,7 @@
         {
           "type": "open",
           "section": "Q8",
-          "q": "Create this design and consider SeekBar is laid out, write xm! code of ui element and\nwrite java code with imported classes using TextView as result of changing color based on\nI value of seekbars? (30 Mark)\n\" | udaay\ngreen Fe eae se\n7 De Davee tcaile Weveiop Mobile\n, ee | he\nEs .\nf ry i a =”\nMi\nhe aed Red\npe ie\n<a K\n— = ES\nf f\ni Page 1.0\nOO Le\n\naa cVtens 2? = :\nPiguet ita: wee eieterma:.",
+          "q": "Create this design and consider SeekBar is laid out, write xm! code of ui element and\nwrite java code with imported classes using TextView as result of changing color based on\nI value of seekbars? (30 Mark)\n\" udaay\ngreen Fe eae se\n7 De Davee tcaile Weveiop Mobile\n, ee he\nEs .\nf ry i a =”\nMi\nhe aed Red\npe ie\n<a K\n— = ES\nf f\ni Page 1.0\nOO Le\n\naa cVtens 2? = :\nPiguet ita: wee eieterma:.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2023-2024.pdf",
           "imageUrl": null,
@@ -4660,7 +4669,7 @@
         {
           "type": "open",
           "section": "Q9 (30 Mark)",
-          "q": "Find errors in this xml code and correct ai] of tem (30 Mark)\n<Image_View Seow ! ae\nandroid: width =\"match_parent\" + Ayia\nandroid: height layout =\"content_wrap\" +. eights uy sa\nappilayout_constraintBottom_toBottomor \"parent\" \" (YP Gutent ne\napp. layout constraintTop_toBottomofe\"i/calendar Views ns ih Beer\n»Ppilayout_constraintVertical bias=\"0.564\" ae i —— aie\ntoolsilayoutseditér. 7 a 9 [077 ee\nAe pete ee em Sic oritut = QrtedsS% SaviPle | auays”?\nie 7 tools:ignores\" Missi straints’) a a\n<Switch Fe .\nX android:id=\"switcha\" ¥ Orel / Switch +” fi\nX android: width layout =\"wrap_content™ \\aSeut lieth ee\nX android: height _layout=\"wrap content\" la )eAt chelahts (aie\nLAndroid:layout_margintop=\"soup\"\nX android:rotationt=\"-25\" (iatewe: =257\n/android:text=\"Switch\"\nppilayout_constraintTop_toBottomOfe\"@ +id/scrollView2\"\nX tools:layout_editor_absolutex=\"150dp\" /= AEP ee Geo\n<RatingBar :\nea ida at cra etl Lita ba\nX android: width layout =\"wrap_content\" |asad_wilh? Bi gi ae\nX android: height_layout=\"wrap content\" \\a ecko height = ate s\nCandroid:layout_marginTop=\"48dp\"\n(indroid:max=\"5\" ‘ 1\nX android:rates\"3\" Ya m5)\nXX android: sizeStep=\"1\" StePsi ve\nFae intton. tobottamot\"o ttt swtena”\nx tools:layout_editor_absolutex=\"85dp\" /> qf? ae z\n<Scroll View eo :\nX androidsid=\"scrollView2\" QA] SevellVi'ew2 ”?\nPo android: width layout =\"s08dp\" — \\a you Lwichth\nA pitioid: height _layout =\"i66dp\" Nec. “helght\n‘“android:layout, | arginTop=\"52dp\" V4\nGpp:layout_constrainttop_toBottomOf=\" er gens = Tg am\nIA f20!s:layout_editor_absolutex=\"5adp'> F = hig\n) shinearLayout ! a Phas Mesh\ngiidroid:layout_width=\"match parent” | wi\nandroid:layout_height=\"wrap_ \" 33 _\noN teeeelaae ct = p_content' ie Beet Cal as\nIdroid:view=\"\"yartical\" /> BV cnt ene a i i Pos wk\nliview> Ne ier\n. ae oe\nee NON nn KO ‘\n% ls A fecturer\nq fi Mohammed Qasim Kamal\n: Page ae",
+          "q": "Find errors in this xml code and correct ai] of tem (30 Mark)\n<Image_View Seow ! ae\nandroid: width =\"match_parent\" + Ayia\nandroid: height layout =\"content_wrap\" +. eights uy sa\nappilayout_constraintBottom_toBottomor \"parent\" \" (YP Gutent ne\napp. layout constraintTop_toBottomofe\"i/calendar Views ns ih Beer\n»Ppilayout_constraintVertical bias=\"0.564\" ae i —— aie\ntoolsilayoutseditér. 7 a 9 [077 ee\nAe pete ee em Sic oritut = QrtedsS% SaviPle auays”?\nie 7 tools:ignores\" Missi straints’) a a\n<Switch Fe .\nX android:id=\"switcha\" ¥ Orel / Switch +” fi\nX android: width layout =\"wrap_content™ \\aSeut lieth ee\nX android: height _layout=\"wrap content\" la )eAt chelahts (aie\nLAndroid:layout_margintop=\"soup\"\nX android:rotationt=\"-25\" (iatewe: =257\n/android:text=\"Switch\"\nppilayout_constraintTop_toBottomOfe\"@ +id/scrollView2\"\nX tools:layout_editor_absolutex=\"150dp\" /= AEP ee Geo\n<RatingBar :\nea ida at cra etl Lita ba\nX android: width layout =\"wrap_content\" asad_wilh? Bi gi ae\nX android: height_layout=\"wrap content\" \\a ecko height = ate s\nCandroid:layout_marginTop=\"48dp\"\n(indroid:max=\"5\" ‘ 1\nX android:rates\"3\" Ya m5)\nXX android: sizeStep=\"1\" StePsi ve\nFae intton. tobottamot\"o ttt swtena”\nx tools:layout_editor_absolutex=\"85dp\" /> qf? ae z\n<Scroll View eo :\nX androidsid=\"scrollView2\" QA] SevellVi'ew2 ”?\nPo android: width layout =\"s08dp\" — \\a you Lwichth\nA pitioid: height _layout =\"i66dp\" Nec. “helght\n‘“android:layout, arginTop=\"52dp\" V4\nGpp:layout_constrainttop_toBottomOf=\" er gens = Tg am\nIA f20!s:layout_editor_absolutex=\"5adp'> F = hig\n) shinearLayout ! a Phas Mesh\ngiidroid:layout_width=\"match parent” wi\nandroid:layout_height=\"wrap_ \" 33 _\noN teeeelaae ct = p_content' ie Beet Cal as\nIdroid:view=\"\"yartical\" /> BV cnt ene a i i Pos wk\nliview> Ne ier\n. ae oe\nee NON nn KO ‘\n% ls A fecturer\nq fi Mohammed Qasim Kamal\n: Page ae",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2023-2024.pdf",
           "imageUrl": null,
@@ -4840,7 +4849,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "ae = Semester: (6*)",
+          "section": "",
           "q": "Department 5\nis Final Exam ~ 1\" Attempt Zz",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2021-2022.pdf",
@@ -4877,7 +4886,16 @@
         {
           "type": "open",
           "section": "Q1\\",
-          "q": "5. Scalable pixels means that when the user changes the font size settings on their\nAndroid device, the font will mantally rescale itself £ , gla Snamical lS,\n&. Padding only affects the Ul elefnent itself, but margin can affectother widgets in the\nlayout ~~ eye = ahi:\n7, ScrollView can have two direct child layout rare aa am ARb Whe",
+          "q": "5. Scalable pixels means that when the user changes the font size settings on their\nAndroid device, the font will mantally rescale itself £ , gla Snamical lS,\n&. Padding only affects the Ul elefnent itself, but margin can affectother widgets in the\nlayout ~~ eye = ahi:",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Final 2021-2022.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19_4N0glW6FrVrnvlLlMQ1vXOpaTcH0GQ/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1\\",
+          "q": "7. ScrollView can have two direct child layout rare aa am ARb Whe",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2021-2022.pdf",
           "imageUrl": null,
@@ -4904,7 +4922,7 @@
         {
           "type": "open",
           "section": "Q8 (20 Mark)",
-          "q": "Find errors in this xml code and correct all of them? (20 Mark)\n<Switch\nandroid:id=\"@+id/switch1\"\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content!\ny android;layout_marginTop=\"48dp\"\nandroid:checked=\"true\"\nandroid:textShow=\"true” Show Renee\nandroid:text=\"Switch”\nandroid:colorText=\"###0000\"/> ferx 4 Falla\n<RadioButton on\nandroid:id=\"@+id/radioButton\"\nandroid:leyout_width=\"wrap_content\"\nandroid:layout_height=\"Wwrap_content\"\nandroid:layout_marginTop=\"72dp\"\nandroid:name=\"RadioButton\" teach :\nandroid:sizeText=\"30sp\"/> tench §\\ Ze\n<RadioButton\nandroid:id=\"@+id/radioButton2\" .\nandroid:layout_width=\"wrap_content\" a\nandroid:layout_height=\"wrap_content\"\nandroid:layout_marginTop=\"32dp\"\nandroid:checked=\"true\" a\nandroid:click=\"true\" Clickable =\nandroid:text=\"RadioButton\" ek\nandroid:alignmentText=\"textEnd\"/> | ence A] Iynes wb Z\n<SeekBar\nandroid:id=\"@+id/seekBar2\" sae\nandroid:layout_width=\"300dp\" ie\nandroid:layout_height=\"wrap_content\" 3\nandroid:layout_paddingTop=\"52dp\" lout Mex ore Te\nandroid:max=\"200\"\nandroid:progressable=\"3\"/> Pedess. HW, ;\n<RatingBar 2 Fi\nandroid;id=\"@+id/ratingBar2\" 2\nandroid:layout_width=\"wrap_content” =\nandroid:layout_height=\"Wwrap_content\" SNe ES\nandroid:layout_marginTop=\"52dp\" aaa ree Pia,\nandroid:starNum=\"7\" NM wn Shy N94 sie FP\nandroid:ratable=\"4\" (a).\nMohammed Qasim Kamal\nie PINT\nSs",
+          "q": "Find errors in this xml code and correct all of them? (20 Mark)\n<Switch\nandroid:id=\"@+id/switch1\"\nandroid:layout_width=\"wrap_content\"\nandroid:layout_height=\"wrap_content!\ny android;layout_marginTop=\"48dp\"\nandroid:checked=\"true\"\nandroid:textShow=\"true” Show Renee\nandroid:text=\"Switch”\nandroid:colorText=\"###0000\"/> ferx 4 Falla\n<RadioButton on\nandroid:id=\"@+id/radioButton\"\nandroid:leyout_width=\"wrap_content\"\nandroid:layout_height=\"Wwrap_content\"\nandroid:layout_marginTop=\"72dp\"\nandroid:name=\"RadioButton\" teach :\nandroid:sizeText=\"30sp\"/> tench §\\ Ze\n<RadioButton\nandroid:id=\"@+id/radioButton2\" .\nandroid:layout_width=\"wrap_content\" a\nandroid:layout_height=\"wrap_content\"\nandroid:layout_marginTop=\"32dp\"\nandroid:checked=\"true\" a\nandroid:click=\"true\" Clickable =\nandroid:text=\"RadioButton\" ek\nandroid:alignmentText=\"textEnd\"/> ence A] Iynes wb Z\n<SeekBar\nandroid:id=\"@+id/seekBar2\" sae\nandroid:layout_width=\"300dp\" ie\nandroid:layout_height=\"wrap_content\" 3\nandroid:layout_paddingTop=\"52dp\" lout Mex ore Te\nandroid:max=\"200\"\nandroid:progressable=\"3\"/> Pedess. HW, ;\n<RatingBar 2 Fi\nandroid;id=\"@+id/ratingBar2\" 2\nandroid:layout_width=\"wrap_content” =\nandroid:layout_height=\"Wwrap_content\" SNe ES\nandroid:layout_marginTop=\"52dp\" aaa ree Pia,\nandroid:starNum=\"7\" NM wn Shy N94 sie FP\nandroid:ratable=\"4\" (a).\nMohammed Qasim Kamal\nie PINT\nSs",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2021-2022.pdf",
           "imageUrl": null,
@@ -5086,7 +5104,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "shite",
+          "section": "",
           "q": "Final Exam- Attempt- Code : PMO6o1",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -5095,7 +5113,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "the statement is False please correct the statement: (25 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -5104,7 +5122,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "4. Efficiency focuses on minimizing inputs while achieving outputs.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -5113,7 +5131,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "2. Top managers supervise daily operational activities.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -5122,7 +5140,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "3. Non-programmed decisions are used for new and complex situations.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -5131,7 +5149,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "4. Organizing includes defining authority and responsibility.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -5140,7 +5158,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "5. Empowerment decreases employee motivation.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
@@ -5305,7 +5323,7 @@
         {
           "type": "open",
           "section": "Q4/A-",
-          "q": "3) Which leadership style is most effective here? Fem 82 | i057 tc | ron\nSoa cAb Van aes Wea ae Fae Ser.\niat Oe\nDr.Media Ibrahim Ali Areen Jamal Hamad\nics} CamScanner",
+          "q": "3) Which leadership style is most effective here? Fem 82 i057 tc ron\nSoa cAb Van aes Wea ae Fae Ser.\niat Oe\nDr.Media Ibrahim Ali Areen Jamal Hamad\nics} CamScanner",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st(2025-2026).pdf",
           "imageUrl": null,
@@ -5336,7 +5354,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "a y Bi",
+          "section": "",
           "q": "1 igher Educa abject: Principles of\nScientific Men EEE or Management and\nExbil Polytechni rea Organisation\n‘ion System Engineering Den Code : PMOGo1\n‘Acaddemic year: 2024-2025\nFinal Exam-7Atiempt\nee the following true/false questions: indicate whether the statement is True-or False. If you think\nfatement is False please correct the statement: (24 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final (2024-2025).pdf",
@@ -5346,7 +5364,7 @@
         },
         {
           "type": "open",
-          "section": "a y Bi",
+          "section": "",
           "q": "1. A divisional structure groups jobs based on employee skills and qualifications",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final (2024-2025).pdf",
@@ -5355,7 +5373,7 @@
         },
         {
           "type": "open",
-          "section": "a y Bi",
+          "section": "",
           "q": "2. The administrative model assumes that managers always have complete and perfect information. it",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final (2024-2025).pdf",
@@ -5364,8 +5382,8 @@
         },
         {
           "type": "open",
-          "section": "a y Bi",
-          "q": "3. Middle managers are responsible for supervising first-line managers and ensuring departmental\ngoals are met. /\n4, Referent power is based on a leader's personal traits that inspire admiration and respect from:\nfollowers./",
+          "section": "",
+          "q": "3. Middle managers are responsible for supervising first-line managers and ensuring departmental\ngoals are met. /",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final (2024-2025).pdf",
           "imageUrl": null,
@@ -5373,8 +5391,8 @@
         },
         {
           "type": "open",
-          "section": "a y Bi",
-          "q": "5. A structured interview involves casual conversation without predetermined questions. | ii",
+          "section": "",
+          "q": "4. Referent power is based on a leader's personal traits that inspire admiration and respect from:\nfollowers./",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final (2024-2025).pdf",
           "imageUrl": null,
@@ -5382,7 +5400,16 @@
         },
         {
           "type": "open",
-          "section": "a y Bi",
+          "section": "",
+          "q": "5. A structured interview involves casual conversation without predetermined questions. ii",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Final (2024-2025).pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1CwfOZ3vr9XAL7Qoihw25YwtX1A2RCwW0/preview"
+        },
+        {
+          "type": "open",
+          "section": "",
           "q": "6. Transactional leadership is characterized by the use ‘of rewards and punishments rather than\npersonal vision.\nfe anes pee De a",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final (2024-2025).pdf",
@@ -5392,7 +5419,7 @@
         {
           "type": "open",
           "section": "Q2/ Fill in the gaps for the following : (24 Marks",
-          "q": "1. Inthe model of decision-making, managers attempt to choose the best alternative\nassuming full information is available.\n2 refers to the process of assigning specific tasks to individuals or teams 10 achieve\norganizational goals.\n3, In management, refers to measuring performance and taking corrective actions when\nnecessary.\n4, Human Resource Planning requires managers to forecast both and human\nresource needs.\n5, Empowerment helps increase employees and by involving them in\ndecision-making.",
+          "q": "1. Inthe model of decision-making, managers attempt to choose the best alternative\nassuming full information is available.\n2 refers to the process of assigning specific tasks to individuals or teams 10 achieve\norganizational goals.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final (2024-2025).pdf",
           "imageUrl": null,
@@ -5401,7 +5428,7 @@
         {
           "type": "open",
           "section": "Q2/ Fill in the gaps for the following : (24 Marks",
-          "q": "6. In Vroom’s Expectancy Theory, refers to the perceived likelihood that effort will lead to\nperformance.\nPage | of\n\n(24 Marks)\n£03) Choose he corset eon fresh of th fOUCWNE, Ley\naie «rthe informational category in a mandi",
+          "q": "3. In management, refers to measuring performance and taking corrective actions when\nnecessary.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final (2024-2025).pdf",
           "imageUrl": null,
@@ -5410,7 +5437,43 @@
         {
           "type": "open",
           "section": "Q2/ Fill in the gaps for the following : (24 Marks",
-          "q": "4) To promote agreement am Hees ae\nb) To delay decision-making until 1s is reached\nCoe ie ozs teams to entique each other's proposed alternatives\nee ee\nA human cognitive liniations ht reste dsision-making\n-d) An ethical rule in hiring processes\n4, Which of the following selection methods measures actual job performance?",
+          "q": "4. Human Resource Planning requires managers to forecast both and human\nresource needs.",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Final (2024-2025).pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1CwfOZ3vr9XAL7Qoihw25YwtX1A2RCwW0/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2/ Fill in the gaps for the following : (24 Marks",
+          "q": "5. Empowerment helps increase employees and by involving them in\ndecision-making.",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Final (2024-2025).pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1CwfOZ3vr9XAL7Qoihw25YwtX1A2RCwW0/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2/ Fill in the gaps for the following : (24 Marks",
+          "q": "6. In Vroom’s Expectancy Theory, refers to the perceived likelihood that effort will lead to\nperformance.\nPage of\n\n(24 Marks)\n£03) Choose he corset eon fresh of th fOUCWNE, Ley\naie «rthe informational category in a mandi",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Final (2024-2025).pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1CwfOZ3vr9XAL7Qoihw25YwtX1A2RCwW0/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2/ Fill in the gaps for the following : (24 Marks",
+          "q": "4) To promote agreement am Hees ae\nb) To delay decision-making until 1s is reached\nCoe ie ozs teams to entique each other's proposed alternatives\nee ee\nA human cognitive liniations ht reste dsision-making\n-d) An ethical rule in hiring processes",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Final (2024-2025).pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1CwfOZ3vr9XAL7Qoihw25YwtX1A2RCwW0/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2/ Fill in the gaps for the following : (24 Marks",
+          "q": "4. Which of the following selection methods measures actual job performance?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final (2024-2025).pdf",
           "imageUrl": null,
@@ -5459,7 +5522,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Class. : 6th Sem",
+          "section": "",
           "q": "Midterm Exam\n0.1/For the following true/false questions: indicate whether the statement is True or False. If you think\nthe statement is False please correct the statement; (25 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025).pdf",
@@ -5469,7 +5532,7 @@
         },
         {
           "type": "open",
-          "section": "Class. : 6th Sem",
+          "section": "",
           "q": "1. The administrative model of decision-making suggests that managers operate with complete\ninformation.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025).pdf",
@@ -5478,7 +5541,7 @@
         },
         {
           "type": "open",
-          "section": "Class. : 6th Sem",
+          "section": "",
           "q": "2. A differentiation strategy typically requires a more flexible organizational structure.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025).pdf",
@@ -5487,8 +5550,8 @@
         },
         {
           "type": "open",
-          "section": "Class. : 6th Sem",
-          "q": "3. The Delphi technique is a decision-making process where managers meet face-to-face to discuss\nalternatives.\n4, Ina matrix structure, employees can report to multiple managers at the same time.",
+          "section": "",
+          "q": "3. The Delphi technique is a decision-making process where managers meet face-to-face to discuss\nalternatives.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025).pdf",
           "imageUrl": null,
@@ -5496,7 +5559,16 @@
         },
         {
           "type": "open",
-          "section": "Class. : 6th Sem",
+          "section": "",
+          "q": "4. Ina matrix structure, employees can report to multiple managers at the same time.",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Midterm (2024-2025).pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1WB1JHh4ItuFY_k3MDSTH-2THHhtcslTT/preview"
+        },
+        {
+          "type": "open",
+          "section": "",
           "q": "5. Organizational learning helps improve members” ability to understand the organization goals and\nits environment.\neo Se eee",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025).pdf",
@@ -5515,7 +5587,7 @@
         {
           "type": "open",
           "section": "Q2/ Fill in the gaps for the following : (25 Marks",
-          "q": "2. is a management function where leaders monitor performance, compare it to goals, and\ntake corrective action when necessary.\n3, Inan organization, refers to grouping employees based on their specific skills and\nexpertise to improve efficiency.",
+          "q": "2. is a management function where leaders monitor performance, compare it to goals, and\ntake corrective action when necessary.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025).pdf",
           "imageUrl": null,
@@ -5524,7 +5596,25 @@
         {
           "type": "open",
           "section": "Q2/ Fill in the gaps for the following : (25 Marks",
-          "q": "4. refers to a manager's belief that they have more control over outcomes than they\nactually do.\n5, In decision-making, a decision is made in response to a new or unusual situation\nwithout pre-established rules.\nPage I of 2",
+          "q": "3. Inan organization, refers to grouping employees based on their specific skills and\nexpertise to improve efficiency.",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Midterm (2024-2025).pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1WB1JHh4ItuFY_k3MDSTH-2THHhtcslTT/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2/ Fill in the gaps for the following : (25 Marks",
+          "q": "4. refers to a manager's belief that they have more control over outcomes than they\nactually do.",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Midterm (2024-2025).pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1WB1JHh4ItuFY_k3MDSTH-2THHhtcslTT/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2/ Fill in the gaps for the following : (25 Marks",
+          "q": "5. In decision-making, a decision is made in response to a new or unusual situation\nwithout pre-established rules.\nPage I of 2",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025).pdf",
           "imageUrl": null,
@@ -5551,7 +5641,7 @@
         {
           "type": "open",
           "section": "Q3/",
-          "q": "4) Representativeness_b) Prior hypothesis bias ¢) Bounded rationality d) Anchoring bias\n3, Whatis the primary advantage of a divisional organizational structure?",
+          "q": "4) Representativeness_b) Prior hypothesis bias ¢) Bounded rationality d) Anchoring bias",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025).pdf",
           "imageUrl": null,
@@ -5560,7 +5650,16 @@
         {
           "type": "open",
           "section": "Q3/",
-          "q": "2) High specialization in functions _b) Improved coordination across different products or\nregions c) Simplified reporting lines 4) Increased efficiency within departments\n4, A manager who motivates employees, sets a clear direction, and communicates effectively is\nperforming which management function?",
+          "q": "3. Whatis the primary advantage of a divisional organizational structure?",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Midterm (2024-2025).pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1WB1JHh4ItuFY_k3MDSTH-2THHhtcslTT/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q3/",
+          "q": "2) High specialization in functions _b) Improved coordination across different products or\nregions c) Simplified reporting lines 4) Increased efficiency within departments\n4. A manager who motivates employees, sets a clear direction, and communicates effectively is\nperforming which management function?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2024-2025).pdf",
           "imageUrl": null,
@@ -5606,7 +5705,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "i. ie Date: 93",
+          "section": "",
           "q": "is (2023\nms 6th Senet 2024 Code: PMogos\n? \"Mid-Term Exam\nQU For the f\n‘Ollowin;\n; ig :\nYou think th We/false questions: ind\nstatement is False please pine ee the statement is True or False. If\nlement:\n3 cs (30 Marks)\n1 Organizing j\n8 Involves di ini Pe",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2023-2024) [1].jpg",
@@ -5616,7 +5715,7 @@
         },
         {
           "type": "open",
-          "section": "i. ie Date: 93",
+          "section": "",
           "q": "2. Managers are 1 “termining the direction and vision of the organization.\nesponsi ne\nits goals noe as Supervising the use of an organization’s resources to meet",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2023-2024) [1].jpg",
@@ -5625,7 +5724,7 @@
         },
         {
           "type": "open",
-          "section": "i. ie Date: 93",
+          "section": "",
           "q": "3. i: A\n; Coercive Power is based on the manager's ability to give or withhold rewards.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2023-2024) [1].jpg",
@@ -5634,7 +5733,7 @@
         },
         {
           "type": "open",
-          "section": "i. ie Date: 93",
+          "section": "",
           "q": "4. Decisional Toles of managers include being a figurehead, leader, and liaison.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2023-2024) [1].jpg",
@@ -5643,7 +5742,7 @@
         },
         {
           "type": "open",
-          "section": "i. ie Date: 93",
+          "section": "",
           "q": "5. Human skills are the ability to understand and control people's behavior.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2023-2024) [1].jpg",
@@ -5652,7 +5751,7 @@
         },
         {
           "type": "open",
-          "section": "i. ie Date: 93",
+          "section": "",
           "q": "6. Leadership styles vary and differ across cultures.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2023-2024) [1].jpg",
@@ -5694,7 +5793,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "¢ 3 5 ~|\\ 2 hg EOE OE wo F\n5 = = 2 | 2 22.5 Si5 Sao\n5 = = e a B28 38 fF\nae g 5 : $ = 282256 §\n= & =| BEtaEs Be\nSS et. 2 5 2 = 5 -|: iB TA ee one a\nEos = ee a | 2 EFS585\n: a 9 5 4-3 4 2 So ie PE |e |e) 8)\nSs god <2 g Sip je 2! e\nSS 388 £22 : | Emeiee|2 | s\nZ S a 2 5 ut lo isi sj .\nz a 38 gam rat bs Bi aici .\nBBE ESS ERAS zalil leleisl\nre: 5 [24] §: Seae88\nE = 2 ZSS595\nfoegueae meee Y\nRP Ee esse geen s\n, ge ci Bsiege \\\\.2\n$2888 Mecsas es |Si\n= EES. LEE\neee 2 Sad\nji heal a ees\n: 6 ane",
+          "q": "¢ 3 5 ~ \\ 2 hg EOE OE wo F\n5 = = 2 2 22.5 Si5 Sao\n5 = = e a B28 38 fF\nae g 5 : $ = 282256 §\n= & = BEtaEs Be\nSS et. 2 5 2 = 5 - : iB TA ee one a\nEos = ee a 2 EFS585\n: a 9 5 4-3 4 2 So ie PE e e) 8)\nSs god <2 g Sip je 2! e\nSS 388 £22 : Emeiee 2 s\nZ S a 2 5 ut lo isi sj .\nz a 38 gam rat bs Bi aici .\nBBE ESS ERAS zalil leleisl\nre: 5 [24] §: Seae88\nE = 2 ZSS595\nfoegueae meee Y\nRP Ee esse geen s\n, ge ci Bsiege \\\\.2\n$2888 Mecsas es Si\n= EES. LEE\neee 2 Sad\nji heal a ees\n: 6 ane",
           "code": "",
           "filename": "Midterm (2023-2024) [2].jpg",
           "lang": "General",
@@ -5729,7 +5828,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "oP A Sm OB o 3 2 5 5 ;\ngS < > eA Y ne = cP) is] oO ed\n=o NS aa 2 s ® 7 z\nSe we ex o =I > : :\nod 3\nED EENS wae g- § Py 3 Hy , 4\neho 53 = 2 a \\~ & < a 3 oe Pp\n228098 =) . o = 3\nSSEERS al “a rs 3 3) ras cS oOo 6\n28E88 ~ o Bo og & 2 = 2 as\nvo a) ; oO te) & rs :\n8 ° P=) n Sen a oO at tl 8\n7 3) oie ; 6 :\n: er ie 2 % & aS\nray 2 2 <4 a 3 =I 2 S 5 2\n% FE ar 1 on iz) = 2 : E 4\no 3 a2 gk 2S eae §| E\nNE = = ES > SE g 8 a\nr aie = Se S o a =) ‘Oo roy te\no a) a Pas = 3 z . 3 e\nx oa) 8 6 °3 | 5 m af\nrr) zo 2 Bae 8 a 5 2 E zis -\ni) oO a | E\noO wo n oo Fs & © = can a :\nS| os 3 ee Oe Ae oS : i i\ncoe 28 2 a aides o # 2 3\noO} FD a aes &«¢ieé oy cS «} 3.64 Z g 43\nz go. 8 a. BS Ss A % a) i\nahs #26 2 & ane 5) o Of > So 8\noo § 8S & § s tes ee og 2 pee > e%\nEE E st x 9 oO ¢ ~ 3\nc > > Oo Bam oR | | 46s . 3\n° ao dD ot rr x o® .5 5 E : E :\n(Thien hg = ~ ee Ge 8 EF “24 & § og & : = a 8\nFiat 22 zee eh egeig |g = 22\n3222 a 25 = Re Ney - ala qe 2 CBee: 23 :\nee iar Y a hy & > ~ az)\nwes 'd Et a\nSook £38 os : : : es:\na ie S 2 aS C; a er) ‘ bast? q\nTus § ao ees ~~ > . a So\nT@&so = 5 8\nE25 g&\nc-o oo\nSsceges\neSsEsse\nee Reaece",
+          "q": "oP A Sm OB o 3 2 5 5 ;\ngS < > eA Y ne = cP) is] oO ed\n=o NS aa 2 s ® 7 z\nSe we ex o =I > : :\nod 3\nED EENS wae g- § Py 3 Hy , 4\neho 53 = 2 a \\~ & < a 3 oe Pp\n228098 =) . o = 3\nSSEERS al “a rs 3 3) ras cS oOo 6\n28E88 ~ o Bo og & 2 = 2 as\nvo a) ; oO te) & rs :\n8 ° P=) n Sen a oO at tl 8\n7 3) oie ; 6 :\n: er ie 2 % & aS\nray 2 2 <4 a 3 =I 2 S 5 2\n% FE ar 1 on iz) = 2 : E 4\no 3 a2 gk 2S eae § E\nNE = = ES > SE g 8 a\nr aie = Se S o a =) ‘Oo roy te\no a) a Pas = 3 z . 3 e\nx oa) 8 6 °3 5 m af\nrr) zo 2 Bae 8 a 5 2 E zis -\ni) oO a E\noO wo n oo Fs & © = can a :\nS os 3 ee Oe Ae oS : i i\ncoe 28 2 a aides o # 2 3\noO} FD a aes &«¢ieé oy cS «} 3.64 Z g 43\nz go. 8 a. BS Ss A % a) i\nahs #26 2 & ane 5) o Of > So 8\noo § 8S & § s tes ee og 2 pee > e%\nEE E st x 9 oO ¢ ~ 3\nc > > Oo Bam oR  46s . 3\n° ao dD ot rr x o® .5 5 E : E :\n(Thien hg = ~ ee Ge 8 EF “24 & § og & : = a 8\nFiat 22 zee eh egeig g = 22\n3222 a 25 = Re Ney - ala qe 2 CBee: 23 :\nee iar Y a hy & > ~ az)\nwes 'd Et a\nSook £38 os : : : es:\na ie S 2 aS C; a er) ‘ bast? q\nTus § ao ees ~~ > . a So\nT@&so = 5 8\nE25 g&\nc-o oo\nSsceges\neSsEsse\nee Reaece",
           "code": "",
           "filename": "Final (2022-2023) [1].jpg",
           "lang": "General",
@@ -5810,8 +5909,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "s 4 pg: Se 3",
-          "q": "e Y “ peters i\nfest\niG , ee\n= : tat ee\na ee = ig ae “ge\n: ee = ae 3 til er Ra : ¢\nSB Q < s oO) g 5.\nS 0 h 2 ; ; ee OR eh\n— ' ~ ghar et: ey ya) ere\n30 & Set er a. + r) 2 Gg way, Tee\n23 } 3 tb 3 3 ey $s ‘ Picea ag es\n‘ 3 Bg i 3\nos &r 2% “= =o 3 _ Ramee, OS\n— a) Bis ; = me io hy SS\nSe Si oe e oO —J , ie ce! at\nete. 6 Re s S 5 ey heal Ded oe ne\nPe fsa & > © S 2 6 8 : eis\nid o= a OF c ee fe eee\nBm. aie g ~~ © fe) a pe: 2} alla\n3 Ss rt) 3 a 3 5 a od oo) a oe ee\nace 2 = Sy ea, emma ~ Sicier fF?\nsSsERS a 2a ¢ ie _——\nOoOEZFQO a — “SY %& : re ee\n2 Se oS “ae 3 2 ee\n3 382 8 72 I.\n& o UY w Ey big 2: a\nHe] Vv s . Be eee\n3 6 S —) ie C-] | eee\nSSB oS eae\nS 3 —) > a \" n es rie pit, a Boe: = id E\nana + all | owe ae N ee os enna ae :\n= o - i nt Bem! came ee Qa oS\nE ces Get at “ ‘ ee pices ila 3 =| é\nos Se hee E 3 : a ees Ss | :\n——— N i i a = = cr &. 1 ee easy PF o | us oo\n. N = ee ena ar ee + 2 ata 3 =? Soi + . wed he é\n_— a i ¥ es § = 4 4 ‘SC i — eevee ee 2 ae ~~ i — f Se 3 i\ns = ~< 1 ny { ‘ > a po Pega an Pe =i f ’ a i\nos the = Hel S a ee eee = ~=S Bat Sopp is ¢ i =| 4 j\n32 aes = it r 1. a eee | ir ; - a\nCele Ms wo MEE * e~ ee eae A t -\n= Clie al ee ~ a. ° Pee 4 Be eee Sale ie ~~ ae va { 3\nhoa - i i. oO) g a > a a acer . fx. ty vy) i 5 t\ni . &: oer ee «a ek = Bo 2 ae ae\n(he eee Fe Ol Ug BUS & Oe fb,\nig ge anti i 0 eS ieee Ad ae — fF Ss Se 2” ; ;\n: te 3S &« 2S os. = oS wee ee i :\na - © o-= BE BSB & GS B\nSgr beep mens ™ Ser ge et to re <i | gg 2s oo\nJ Ce a ete oo) ee CO Fey oT me ae 6 s\neco 4 Ap tee f gi 4k. aa ‘ad et isn i tay 7\nee eee ef ee ee ee a j j",
+          "section": "",
+          "q": "e Y “ peters i\nfest\niG , ee\n= : tat ee\na ee = ig ae “ge\n: ee = ae 3 til er Ra : ¢\nSB Q < s oO) g 5.\nS 0 h 2 ; ; ee OR eh\n— ' ~ ghar et: ey ya) ere\n30 & Set er a. + r) 2 Gg way, Tee\n23 } 3 tb 3 3 ey $s ‘ Picea ag es\n‘ 3 Bg i 3\nos &r 2% “= =o 3 _ Ramee, OS\n— a) Bis ; = me io hy SS\nSe Si oe e oO —J , ie ce! at\nete. 6 Re s S 5 ey heal Ded oe ne\nPe fsa & > © S 2 6 8 : eis\nid o= a OF c ee fe eee\nBm. aie g ~~ © fe) a pe: 2} alla\n3 Ss rt) 3 a 3 5 a od oo) a oe ee\nace 2 = Sy ea, emma ~ Sicier fF?\nsSsERS a 2a ¢ ie _——\nOoOEZFQO a — “SY %& : re ee\n2 Se oS “ae 3 2 ee\n3 382 8 72 I.\n& o UY w Ey big 2: a\nHe] Vv s . Be eee\n3 6 S —) ie C-] eee\nSSB oS eae\nS 3 —) > a \" n es rie pit, a Boe: = id E\nana + all owe ae N ee os enna ae :\n= o - i nt Bem! came ee Qa oS\nE ces Get at “ ‘ ee pices ila 3 = é\nos Se hee E 3 : a ees Ss :\n——— N i i a = = cr &. 1 ee easy PF o us oo\n. N = ee ena ar ee + 2 ata 3 =? Soi + . wed he é\n_— a i ¥ es § = 4 4 ‘SC i — eevee ee 2 ae ~~ i — f Se 3 i\ns = ~< 1 ny { ‘ > a po Pega an Pe =i f ’ a i\nos the = Hel S a ee eee = ~=S Bat Sopp is ¢ i = 4 j\n32 aes = it r 1. a eee ir ; - a\nCele Ms wo MEE * e~ ee eae A t -\n= Clie al ee ~ a. ° Pee 4 Be eee Sale ie ~~ ae va { 3\nhoa - i i. oO) g a > a a acer . fx. ty vy) i 5 t\ni . &: oer ee «a ek = Bo 2 ae ae\n(he eee Fe Ol Ug BUS & Oe fb,\nig ge anti i 0 eS ieee Ad ae — fF Ss Se 2” ; ;\n: te 3S &« 2S os. = oS wee ee i :\na - © o-= BE BSB & GS B\nSgr beep mens ™ Ser ge et to re <i gg 2s oo\nJ Ce a ete oo) ee CO Fey oT me ae 6 s\neco 4 Ap tee f gi 4k. aa ‘ad et isn i tay 7\nee eee ef ee ee ee a j j",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2022-2023) [1].jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1j2yac5xmJajQ-BkCqPy_7X8a7IEYjpxf&sz=w1200",
@@ -5820,7 +5919,7 @@
         {
           "type": "open",
           "section": "",
-          "q": "5 2 ee eS i ek & Bc Be inp oer\ni Sb Bewe be * Bc 8B 6 2 2s Tie\nCi aheme Sisk Bee oe Be je Se\n. re % “el Oe 2 D — » Be : tial “eae ~d ; f ax ;\n@ . Oma oH ta ts 1. ee\nj . i , ; 2 . i oe, ae Paes ee <a Rix, (one se ie ise \\ 5 E ; i\nc= AL fe 4a oN oe EL ec\ny i] : 5 3 ‘ ea, a micnmer ty ere gk I OS og fe «\na 4 Aye i SSS in Se a ea ey enema a Ms } & =\ni so. a = ; Pea ee ie Sree eeeencga a) Rt > A : } Nr”\nan eb ay ua TADS Saemu Rete Sear Sigs ates\nSes Eye UN ee\n‘ TOE Mee ews FO le pa ile\n: nee ats Ag 1 Goa ey eine a Se ier oF ic Pa\na 7 | ; aro Was ci re ip ea io ss bee eae ues ec saedieaee tee es 4 eae oe\n“ a =: | Penn Ummetne wan Pay Geae ri Ui iy eh\n; SS a al VIMEO SESSE! RE = YE Comm ah in ihe. Pc iain erg tie\n’ 4 ! = : ee ase ? ea pete ase ue Calas aes my ee ‘ awe es eeece d ute aaa\nte = & ; essen eines tec ae eid ee es. igs\n; ; i fa) “ai Pits i aia os Se eae . mt ee\nie oS SS ARINT S98 Se ee lpg —",
+          "q": "5 2 ee eS i ek & Bc Be inp oer\ni Sb Bewe be * Bc 8B 6 2 2s Tie\nCi aheme Sisk Bee oe Be je Se\n. re % “el Oe 2 D — » Be : tial “eae ~d ; f ax ;\n@ . Oma oH ta ts 1. ee\nj . i , ; 2 . i oe, ae Paes ee <a Rix, (one se ie ise \\ 5 E ; i\nc= AL fe 4a oN oe EL ec\ny i] : 5 3 ‘ ea, a micnmer ty ere gk I OS og fe «\na 4 Aye i SSS in Se a ea ey enema a Ms } & =\ni so. a = ; Pea ee ie Sree eeeencga a) Rt > A : } Nr”\nan eb ay ua TADS Saemu Rete Sear Sigs ates\nSes Eye UN ee\n‘ TOE Mee ews FO le pa ile\n: nee ats Ag 1 Goa ey eine a Se ier oF ic Pa\na 7 ; aro Was ci re ip ea io ss bee eae ues ec saedieaee tee es 4 eae oe\n“ a =: Penn Ummetne wan Pay Geae ri Ui iy eh\n; SS a al VIMEO SESSE! RE = YE Comm ah in ihe. Pc iain erg tie\n’ 4 ! = : ee ase ? ea pete ase ue Calas aes my ee ‘ awe es eeece d ute aaa\nte = & ; essen eines tec ae eid ee es. igs\n; ; i fa) “ai Pits i aia os Se eae . mt ee\nie oS SS ARINT S98 Se ee lpg —",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm (2022-2023) [1].jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1j2yac5xmJajQ-BkCqPy_7X8a7IEYjpxf&sz=w1200",
@@ -5851,8 +5950,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "; ¢ . 4 Marks",
-          "q": "( Qa According to Fiedler’s Contingency below Model : (24 Marks)\nLeader-\nRontons [oe | le Masao!\n) Sees ents howe | filter 119\ni SSS\nPower\nLeadershij Very\npen a ae Unfavorable",
+          "section": "",
+          "q": "( Qa According to Fiedler’s Contingency below Model : (24 Marks)\nLeader-\nRontons [oe le Masao!\n) Sees ents howe filter 119\ni SSS\nPower\nLeadershij Very\npen a ae Unfavorable",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From Midterm (2022-2023) [2].jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=16cLq52wcTkutMhUSbTojskwuQrnyXO2n&sz=w1200",
@@ -5937,7 +6036,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Define the following terms:",
+          "section": "",
           "q": "A- Decision Making Management: The process by managers is selecting a course of\naction from among available alternatives.\n\nB- Organizational design: managers make specific choices resulting in a given\norganizational structure.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Managment Question &Answer.pdf",
@@ -6096,7 +6195,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Define the following:",
+          "section": "",
           "q": "A. Management: The process of using organizational resources to achieve the\norganization’s goals by... (Planning, Organizing, Leading, and Controlling).\nB. Leader: The person utilizes the influence.\nC. Decision Making Management The process by managers is selecting a course of\naction from among available alternatives.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Managment Question &Answer.pdf",
@@ -6143,7 +6242,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "FREESE reece emcee",
+          "section": "",
           "q": "' Exam: Second Season, i Tyne\nf Oy 91)\nez Ui\neS Answer all the Questions Ligeas Poy\ny QI / Define decision making and by diagram, the decision making steps? (25 Marks) - re *\ne a Ss =e\ni Q2 / List the building group creativity and explain one of them in detail? (25 Marks) ) &\nbe eter aaa es\nie ee Poa\na e : oo ike ae\n. Q3 / Why the decision-making has risky in administrative model? (25 Marks) Pos",
           "code": "",
           "filename": "Asila Management.pdf",
@@ -6199,7 +6298,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Define Planning & 3 steps?",
+          "section": "",
           "q": "Planning is the process used by managers to identify and select appropriate goals and courses of action\nfor an organization.\n\n3 steps to good planning :\n\n•Which goals should be pursued? Vision\n\n•How should the goal be accomplished? Mission\n\n•How should resources be allocated?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Management 17-18 midterm answers.pdf",
@@ -6209,7 +6308,43 @@
         {
           "type": "open",
           "section": "Q2/ List & briefly explain the resources of power?",
-          "q": "1. Reward power\n2. Coercive power\n3. Referent power\n4. Expert power\n5. Legitimate power\n\n• Legitimate Power: manager’s authority resulting by their management position in the firm.\n• Reward Power: based on the manager’s ability to give or withhold rewards.\n• Coercive Power: based in ability to punish others.\n• Expert Power: based on special skills of leader.\n• Referent Power: results from personal characteristics of the leader which earn worker’s respect,\nloyalty and admiration.",
+          "q": "1. Reward power",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Management 17-18 midterm answers.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tDgNzjYfqMK7kzBmeDbXhsaZhhVQ4ydf/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2/ List & briefly explain the resources of power?",
+          "q": "2. Coercive power",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Management 17-18 midterm answers.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tDgNzjYfqMK7kzBmeDbXhsaZhhVQ4ydf/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2/ List & briefly explain the resources of power?",
+          "q": "3. Referent power",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Management 17-18 midterm answers.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tDgNzjYfqMK7kzBmeDbXhsaZhhVQ4ydf/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2/ List & briefly explain the resources of power?",
+          "q": "4. Expert power",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Management 17-18 midterm answers.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tDgNzjYfqMK7kzBmeDbXhsaZhhVQ4ydf/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2/ List & briefly explain the resources of power?",
+          "q": "5. Legitimate power\n\n• Legitimate Power: manager’s authority resulting by their management position in the firm.\n• Reward Power: based on the manager’s ability to give or withhold rewards.\n• Coercive Power: based in ability to punish others.\n• Expert Power: based on special skills of leader.\n• Referent Power: results from personal characteristics of the leader which earn worker’s respect,\nloyalty and admiration.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Management 17-18 midterm answers.pdf",
           "imageUrl": null,

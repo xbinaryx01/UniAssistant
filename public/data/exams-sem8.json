@@ -27,7 +27,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "1) In Boolean retrieval, what is the time complexity of the standard Intersection (Merge) algorithm\nused to merge two postings lists of lengths x and y?\na) O(x * y) b) Ollog(x+y)) iG) oe) d) O(1)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026)",
@@ -36,7 +36,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "2) Which of the following best describes Lemmatization in the context of linguistic preprocessing?\na) Acrude heuristic process that chops off the ends of words to improve recall.\n) Using a vocabulary and morphological analysis to return the dictionary base form of a word.\nJ Converting all characters in a document to lowercase,\nd) Mapping phonetic speling mistakes to their correct form.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026)",
@@ -45,7 +45,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "3) To speed up the intersection of massive postings lists, we can use skip pointers. What is the\nrecommended heuristic for placing skip pointers in a postings list of length P?\na) Place them at intervals of P/2.\n&)) Place them at evenly-spaced intervals of the square root of P.\n) Place them at intervals of log(P)\nd) Place them only at the very beginning and very end of the list.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026)",
@@ -54,7 +54,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "4) Which data structure handles general wildcard queries (e.g., m*n) by appending a special end-of-\nterm symbol $ and generating all possible rotations of the term?\n\nA. The Positional index\nB. The keram index\nD. The Permuterm Index",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026)",
@@ -68,7 +68,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "5) In phonetic correction, the Soundex algorithm converts terms to a 4-character hash, Which of the\nfollowing operations is a standard step in this algorithm? = i\n\nA. Remove all vowels completely before processing.\nB. Change letters like A, E,1, 0, U, H, W, and Y to.\nC. Reverse the string before hashing.\nD. Convert all consonants to the digit 1.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026)",
@@ -83,7 +83,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "6) What is a primary reason why Single-Pass In-Memory Indexing (SPIMI) scales better than Blocked\nSort-Based Indexing (BSB1)? .\n\nA. SPIMI uses the MapReduce architecture natively,\nC. SPIMI does not write any intermediate blocks to disk.\nD. SPIMI requires an exact vocabulary map stored on a separate server, »",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026)",
@@ -97,7 +97,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "7) In dynamic indexing, what is the primary advantage of Logarithmic Merging\nIndex?\n\nA. Itentirely eliminates the need for an invalidation bit vector\nB. It processes queries significantly faster than an auxiliary index. ;\nC. Itintroduces a hierarchy of indexes so that postings percolate up, meaning each posting is",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026)",
@@ -111,7 +111,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "4) Itallows the main index to be stored entirely in RAM",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026)",
@@ -120,7 +120,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "8) Which statistical law is used to estimate vocabulary size as a function of collection size (M = KT*b)?\n\nA. Zipf's Law\nC. Moore's Law\nD. The Rule of 30",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026)",
@@ -134,7 +134,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "9) When compressing a postings file, why do search engines encode the \"gaps\" between document\nIDs rather than the absolute document IDs? ic\na) Gaps automatically provide phonetic hashing\nb) Gaps allow for immediate proximity searches without a positional index.\n) Gaps for frequent terms are very small numbers, which require significantly fewer bits to encode,\nsaving massive amounts of disk space.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026)",
@@ -143,7 +143,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "4) Gaps allow the system to bypass the Merge algorithm.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026)",
@@ -152,7 +152,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "10) Aside from simply taking up less space on a hard drive, what is a major, sometimes counterintuitive\nperformance benefit of compressing an inverted index?\n\nA. Iteliminates the need for linguistic preprocessing like stemming and lemmatization.\nB. Itallows the system to completely bypass the standard Intersection (Merge) algorithm.\nD. Itautomatically converts all complex wildcard queries into exact-match Boolean queries,",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026)",
@@ -167,7 +167,7 @@
         {
           "type": "open",
           "section": "Q14",
-          "q": "Process the documents below through the linguistic pipeline by applying the following steps strictly\nin order and write the outcomes for each phase: (30 Marks)\nDoc 4: The search engines searched fast. A searcher searches the web. ¢ s\nOR Eg at si re)\nDoc 2: Fast searching is a standard. Web standards speed up engines. <\nsear — aN enn\nprope £5141 fash |\n\nA. Tokenize the documents. Gyre Ay\nC. Remove stop words: the, are, a, is, up.\nD. Apply stemming by removing es, ed, and ing at the end of a word sequentially",
+          "q": "Process the documents below through the linguistic pipeline by applying the following steps strictly\nin order and write the outcomes for each phase: (30 Marks)\nDoc 4: The search engines searched fast. A searcher searches the web. ¢ s\nOR Eg at si re)\nDoc 2: Fast searching is a standard. Web standards speed up engines. <\nsear — aN enn\nprope £5141 fash A. Tokenize the documents. Gyre Ay\nC. Remove stop words: the, are, a, is, up.\nD. Apply stemming by removing es, ed, and ing at the end of a word sequentially",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026)",
           "imageUrl": null,
@@ -203,7 +203,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Minist FE",
+          "section": "",
           "q": "austry of Higher E x\nInformation a tearing College Time thr\n‘ation Systems Engineering Dep, Date + 30/3/02\nne Fill in the blanks with the correct term. (40 Marks)\n- The process of chopping character streams into distinct pieces while throwing away ”,\npunctuation is called _Ta\\evi du» f/ =\nj. 2 (tx Se,\nDa, For disk-resident dictionaries, G7\" are often preferred over standard binary\ntrees because they collapse multiple levels into one, minimizing slow disk seeks.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm Exam (2025-2026).pdf",
@@ -212,7 +212,7 @@
         },
         {
           "type": "open",
-          "section": "Minist FE",
+          "section": "",
           "q": "3. To handle a leading wildcard query like *mon, a system can efficiently find the matching\nprefix by using a__invev\\r/ B-tree.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm Exam (2025-2026).pdf",
@@ -221,8 +221,8 @@
         },
         {
           "type": "open",
-          "section": "Minist FE",
-          "q": "4. Reducing all letters ina document to lower case to improve matching is a normalization\ntechnique known as __¢aJ)¢= Sel Ateg\nLavi!\n5, Ina (eww 1€ index used for general wildcard queries, a special end-of-term symbol\nis appended, and all rotations of the term are generated and a\nNg. The central data structure used by modern search engines to avoid linearly scanning\ntext is the 2 b= / index.\n7 aAK- 2 Ve\" is a sequence of exactly k characters, used as an alternative to the\nrotated term index for processing wildcard queries.",
+          "section": "",
+          "q": "4. Reducing all letters ina document to lower case to improve matching is a normalization\ntechnique known as __¢aJ)¢= Sel Ateg\nLavi!",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm Exam (2025-2026).pdf",
           "imageUrl": null,
@@ -230,8 +230,17 @@
         },
         {
           "type": "open",
-          "section": "Minist FE",
-          "q": "8. The minimum number of insert, delete, and replace operations required to transform\ncone string into another Is called they it 4 Vie ; fei wie\n7 F > wui-\ni 9. TO speed UP the intersection of long postings lists, we can add ee jump over\n4 q non-matching entries.\nistic for placing these shortcuts i: 1\nstandard heuree’t Pe cuts is to space them evenh\nOe 2 postings lst of length P, ly at intervals of\nink ft\naa ?\nBeil = Ws :\nhall = Lh yh . Ui\ny | ia ve :\n— Pagel of 2",
+          "section": "",
+          "q": "5. Ina (eww 1€ index used for general wildcard queries, a special end-of-term symbol\nis appended, and all rotations of the term are generated and a\nNg. The central data structure used by modern search engines to avoid linearly scanning\ntext is the 2 b= / index.\n7 aAK- 2 Ve\" is a sequence of exactly k characters, used as an alternative to the\nrotated term index for processing wildcard queries.",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: MidTerm Exam (2025-2026).pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1RnhoU4LD_3zwv5fMvioGIZ3soswcjBoy/preview"
+        },
+        {
+          "type": "open",
+          "section": "",
+          "q": "8. The minimum number of insert, delete, and replace operations required to transform\ncone string into another Is called they it 4 Vie ; fei wie\n7 F > wui-\ni 9. TO speed UP the intersection of long postings lists, we can add ee jump over\n4 q non-matching entries.\nistic for placing these shortcuts i: 1\nstandard heuree’t Pe cuts is to space them evenh\nOe 2 postings lst of length P, ly at intervals of\nink ft\naa ?\nBeil = Ws :\nhall = Lh yh . Ui\ny ia ve :\n— Pagel of 2",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm Exam (2025-2026).pdf",
           "imageUrl": null,
@@ -298,8 +307,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "$ 2025-2026 1/57",
-          "q": "Final Practica Sat\nTactical Examination / ih a 1\nQt/ Write a Java program that: q od\nP (0 marks)\nRequirements: 3 4 Z 4\n1, Accept from user\ne > Total Retrieved Documents —\n2 \"Relevant Retrieved Documents\n- » Total Relevant Documents .\n7 2. Validate: :\n> Relevant Retrieved < Retiteved .\n‘i ° Relevant Retrieved < Total Relevant\n— 3. Compute: ye\\\\iveo!_ folevn* J\na EF o Precision =) ———y ) jew et y ” :\n= o Recall , ite\n= o Fl-Score vere! elem) Sar, Vay\ni 4. Display: = aa\no Allresults clearly\no Interpretation:\n= Precision > 0.7 — High, otherwise Low\n+ Recall >0.7 — High, otherwise Low 1\n| 2/Write a Java program using Buffered Wi\ni § 1\nRequirements: : 1\n+ Createa filenamed ir results.txt )\n+ Store: \\ 1\nq o Precision o\no Recall\n| _ o Fl-score\n} + Each value must be written on a new line\nrea 4,\n: Page Lof3 j\nj \" i\nee\na oe\n\nfs 4\ni . oF\ni & a :\niF a , 4\na rite a Java program using BufferedReader: , “\n. ja f\nan fF Requirements:\nae F ye\na a » Read the file ir_results.txt oo\n‘ + Display all contents line by line P\nie « Iffile adt-found — display proper ae\nbg q\n. : Q4/ Combined System &\nwa *\nWrite a Java program that: @\nd 2 pf\n= Requirements; i\nj ‘ j",
+          "section": "",
+          "q": "Final Practica Sat\nTactical Examination / ih a 1\nQt/ Write a Java program that: q od\nP (0 marks)\nRequirements: 3 4 Z 4\n1. Accept from user\ne > Total Retrieved Documents —\n2 \"Relevant Retrieved Documents\n- » Total Relevant Documents .\n7 2. Validate: :\n> Relevant Retrieved < Retiteved .\n‘i ° Relevant Retrieved < Total Relevant\n— 3. Compute: ye\\\\iveo!_ folevn* J\na EF o Precision =) ———y ) jew et y ” :\n= o Recall , ite\n= o Fl-Score vere! elem) Sar, Vay\ni 4. Display: = aa\no Allresults clearly\no Interpretation:\n= Precision > 0.7 — High, otherwise Low\n+ Recall >0.7 — High, otherwise Low 1 2/Write a Java program using Buffered Wi\ni § 1\nRequirements: : 1\n+ Createa filenamed ir results.txt )\n+ Store: \\ 1\nq o Precision o\no Recall _ o Fl-score\n} + Each value must be written on a new line\nrea 4,\n: Page Lof3 j\nj \" i\nee\na oe\n\nfs 4\ni . oF\ni & a :\niF a , 4\na rite a Java program using BufferedReader: , “\n. ja f\nan fF Requirements:\nae F ye\na a » Read the file ir_results.txt oo\n‘ + Display all contents line by line P\nie « Iffile adt-found — display proper ae\nbg q\n. : Q4/ Combined System &\nwa *\nWrite a Java program that: @\nd 2 pf\n= Requirements; i\nj ‘ j",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026).pdf",
           "imageUrl": null,
@@ -339,7 +348,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "- v2",
+          "section": "",
           "q": "(Fall Semestg;. Midterm Exam), s\nQi/ For the following collection of documents: Garis)\n= DI Juformation retrieval is the process », es :\nDZ: Reirieval models use vocabulary Ce a large collections\nD3: Posting lists help in efficient retrieval of documents: d\nWrite a Java-code to determine below tasks:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm(2025-2026).pdf",
@@ -348,7 +357,7 @@
         },
         {
           "type": "open",
-          "section": "- v2",
+          "section": "",
           "q": "1. Construct the Term Vocabulary for the above document collection. :",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm(2025-2026).pdf",
@@ -357,7 +366,7 @@
         },
         {
           "type": "open",
-          "section": "- v2",
+          "section": "",
           "q": "2. Remove common stop words suich as: (is, tie, of from, in, to)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm(2025-2026).pdf",
@@ -366,8 +375,17 @@
         },
         {
           "type": "open",
-          "section": "- v2",
-          "q": "3. Create the Inverted Index for the remaining terms.\n4, For each term in the vocabulary, generate is corresponding Posting List in the form:\n‘Term — {Document IDs)",
+          "section": "",
+          "q": "3. Create the Inverted Index for the remaining terms.",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: MidTerm(2025-2026).pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1CG4wpO_YGoNHcs6AatHZrnomPB-e63As/preview"
+        },
+        {
+          "type": "open",
+          "section": "",
+          "q": "4. For each term in the vocabulary, generate is corresponding Posting List in the form:\n‘Term — {Document IDs)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm(2025-2026).pdf",
           "imageUrl": null,
@@ -707,7 +725,7 @@
         },
         {
           "type": "open",
-          "section": "Q1 / Consider these documents:",
+          "section": "",
           "q": "• Doc1 break through drug for schizophrenia\n• Doc2 new schizophrenia drug\n• Doc3 new approach for treatment of schizophrenia\n• Doc4 new hopes for schizophrenia patients\nA. Draw the term-document incidence matrix for this document collection\nB. Draw the inverted index representation for this collection.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -1162,7 +1180,7 @@
         },
         {
           "type": "open",
-          "section": "1. File Uploads:",
+          "section": "",
           "q": "• User uploads:\no A resume file (TXT format)\no A job description file (TXT format)\n• The app should also use a static file called StopWords.txt.",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From Project Final.pdf",
@@ -1171,7 +1189,7 @@
         },
         {
           "type": "open",
-          "section": "2. GUI Features:",
+          "section": "",
           "q": "• Simple GUI with:\no Labels and buttons\no File choosers for Resume and Job Description\no A “Match” button to start processing\no A result label showing the similarity percentage",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From Project Final.pdf",
@@ -1180,7 +1198,7 @@
         },
         {
           "type": "open",
-          "section": "3. Back-End Processing:",
+          "section": "",
           "q": "• Read files and process content:\no Remove stop words\no Convert to lowercase\no Tokenize and count term frequencies\n• Compute cosine similarity\n• Display result as a match score percentage\n• Show matched keywords between the resume and job description.\n\nCriteria Marks\nGUI design and usability 20%\nCorrect file handling and text parsing 20%\nImplementation of IR techniques 30%\nAccurate similarity calculation 15%\nReport and explanation 15%",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From Project Final.pdf",
@@ -1214,7 +1232,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Ministry of Hi i",
+          "section": "",
           "q": "met igher Educatio1 sa] Ve\npartment/ Information System Ei Code :1S501\n2025-2026 Sha ttempt\nFinall Exam ttempt\nQU) Choose the\ning: 20 marks)\n1 Write correct oF best alternative in the following: (20\nay pranesty ofan occurs when an unauhorized person ceaes fake data, and which security\ninterruption; damages sc, i\ndam: nm, damages A; 5 i ; :\n= ne! Availability Dy Fai B) Interception; damages Confidentiality C) Modification:\nTeaang 19 the presentation ion; damages Integrity ae\nA) ia ee » Which of the following computer assets are categorizes\n‘i as docume: Pa\napplications like word proce ot aid class projects B) Network Bo © Commercial",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026).pdf",
@@ -1223,7 +1241,7 @@
         },
         {
           "type": "open",
-          "section": "Ministry of Hi i",
+          "section": "",
           "q": "3- Howisa i eulscraphee ane D) Computer devices like disk drives aod memory\nBayrAtealsicesin the getens aeeeamacle Be Vulnerability-Threat-Control paragia\nERGO tS Cale lees oe ba ete ee Faplementation, that might\nd to cause loss or harm B) A i ‘that has the potential to cause 1Oss or harm\n) The intentional moificaton of fae of circus sion D) An event out of human control\nFora system to be considered \"Ay; ae He meet three specific criteria. Which of the\nfollowing is NOT one of those cri ailable,\" it must ps\nAA) Precise B) Usable C) Capable D) Tine\npable D) Timel\nS- Human threats are categorized into two aes What type of human threat involves honest\nES mistakes like spilling a drink on a laptop?\nes eae (Accidental) B) Malicious (Random) C) Malicious (Directed) D) Nonhuman r\nmente Wh pine who you are talking to by observing traffic flows, but is not changing\n% at of attack is thi\nprc taels 8) ave iAtuck C) Fabrication D) Denial of Sevice\nKR nm hat Is the definition of Access Control according to the presentation?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026).pdf",
@@ -1237,7 +1255,7 @@
         },
         {
           "type": "open",
-          "section": "Ministry of Hi i",
+          "section": "",
           "q": "9. Which of the following is considered \"something you know\" in a aon\nth 2",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026).pdf",
@@ -1252,7 +1270,7 @@
         },
         {
           "type": "open",
-          "section": "Ministry of Hi i",
+          "section": "",
           "q": "10- What is a \"false acceptance error\" (type 2 error) in biometric systems?\nA) Whena system falsely identifies an unknown iiser'as a known user 1B) When a system falsely\nrejects a known user C) When a user forgets their password D) When a user loses physical token",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026).pdf",
@@ -1316,7 +1334,16 @@
         {
           "type": "open",
           "section": "Q4) (30 Marks)",
-          "q": "3. Round 1 Output: After completing the complex function (fix) for Round 1 and applying the\nSwitch (SW) function, what is the 8-bit intermediate state of the data? ae\n4, Final Ciphertext: After completing Round 2 and applying the Inverse Initial Permutatio)\n(1p +), what is your final 8-bit ciphertext?\nS-DES Reference Tables\nKey Generation Permutations\nP10 (10 bits) = (3,5, 2,7, 4, 10,1,9,8,6) PB (Bbits)= (6,3, 7.4.8.5, 10.9)\nData Path Permutations ‘\nIP (8 bits Initial Permutation) EP Expansion/Permutation (4 bits to 8 bits)\nP4 (4-bit Permutation) (2, 4, 3, 1) IP+ (8 bits Inverse Initial Permutation)\nS-Box 0 (Sp Matrix) $-Box 1 (S, Matrix\nofa fo] se | ofo {a {2ts\nifs f2ya[o] 1[2 pols Ts\nsts [atsal2| 3 |n2u lain some 3m\nurer\nDr. Omar Shirko Mustafa\nPage 2 of",
+          "q": "3. Round 1 Output: After completing the complex function (fix) for Round 1 and applying the\nSwitch (SW) function, what is the 8-bit intermediate state of the data? ae",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Final Exam (2025-2026).pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/144tXzFXiDyfkiqY7kjEGrcg-lPgqGopC/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q4) (30 Marks)",
+          "q": "4. Final Ciphertext: After completing Round 2 and applying the Inverse Initial Permutatio)\n(1p +), what is your final 8-bit ciphertext?\nS-DES Reference Tables\nKey Generation Permutations\nP10 (10 bits) = (3,5, 2,7, 4, 10,1,9,8,6) PB (Bbits)= (6,3, 7.4.8.5, 10.9)\nData Path Permutations ‘\nIP (8 bits Initial Permutation) EP Expansion/Permutation (4 bits to 8 bits)\nP4 (4-bit Permutation) (2, 4, 3, 1) IP+ (8 bits Inverse Initial Permutation)\nS-Box 0 (Sp Matrix) $-Box 1 (S, Matrix\nofa fo] se ofo {a {2ts\nifs f2ya[o] 1[2 pols Ts\nsts [atsal2 3 n2u lain some 3m\nurer\nDr. Omar Shirko Mustafa\nPage 2 of",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam (2025-2026).pdf",
           "imageUrl": null,
@@ -1447,7 +1474,7 @@
         {
           "type": "open",
           "section": "Q2)",
-          "q": "Cipher. Using the provided Miecryption matrix, decrypt the message back into plaintext.(20 marks)\nDecryption Matrix (ie):\n15 17\n20 9\nReference Table (A=0 to Z=25): A=0, B=1, C=2, D=3, E=4, F=5, G=6, H=7, 1-8, J=9,\nK=10, L=11, M=12, N=13, O=14, P=15, Q=16, R=17, S=18, T=19, U=20, V=21,\nW=22, X=23, Y=24, Z=2\nPage | of 2\n\na aaa ries . m0 Mares\nYou are a cryptanalyst analyzing an'RSA eneryption system. You have intercepted the ciphertext\n(c=8) Through some digging, you discovered the two prime numbers used by the system are (p=3)\nand (q=11). You also know. the public exponent is (e=3).\n1. ‘Find the RSA modulus n and Euler's totient function 9).",
+          "q": "Cipher. Using the provided Miecryption matrix, decrypt the message back into plaintext.(20 marks)\nDecryption Matrix (ie):\n15 17\n20 9\nReference Table (A=0 to Z=25): A=0, B=1, C=2, D=3, E=4, F=5, G=6, H=7, 1-8, J=9,\nK=10, L=11, M=12, N=13, O=14, P=15, Q=16, R=17, S=18, T=19, U=20, V=21,\nW=22, X=23, Y=24, Z=2\nPage of 2\n\na aaa ries . m0 Mares\nYou are a cryptanalyst analyzing an'RSA eneryption system. You have intercepted the ciphertext\n(c=8) Through some digging, you discovered the two prime numbers used by the system are (p=3)\nand (q=11). You also know. the public exponent is (e=3).\n1. ‘Find the RSA modulus n and Euler's totient function 9).",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam-second trail (2025-2026).pdf",
           "imageUrl": null,
@@ -1474,7 +1501,7 @@
         {
           "type": "open",
           "section": "Q4) (30 Marks)",
-          "q": "You are analyzing a legacy system that uses Simplified DES (S-DES) to encrypt 8-bit blocks of data.\nYou have extracted a 10-bit raw key from the system's memory: Key = 1010000010. You also\nBercertel an 8-bit plaintext message waiting to be encrypted: Plaintext = 01110010.\n‘sing the standard S-DES reference tables provided below, perform the encryption algorithm to\nfind the final ciphertext,\nQuestions:\n1. “Key Generation: Determine the two 8-bit subkeys, ky and ka.\n2. ‘Initial Permutation: What is the 8-bit state of the data immediately after applying the\nInitial Permutation (IP) to the plaintext?\n3. ‘Round I Output; After completing the complex function (fx) for Round 1 and applying the\nSwitch’ (SW) function, what is the 8-bit intermediate state of the data?\n4. ‘Final Ciphertext: After completing Round 2 and applying the Inverse Initial Permutation\n(iP +), what is your final 8-bit ciphertext?\nS-DES Reference Tables ‘\nKey Generation Permutations\n(P40 (10 bits) = (3, 5, 2, 7, 4, 10, 1,9,8,6) PB (Sbits)=(6, 3, 7,4, 8, 5, 10, 9)\nData Path Permutations\nIP (8 bits Initial Permutation) EP Expansion/Permutation (4 bits to 8 bits)\nP4 (4-bit Permutation) (2, 4, 3, 1) IP (8 bits Inverse Initial Permutation)\nS-Box 0 (Sp Matrix) S-Box 4 (S; Matrix\nooo | ot [10 | 14 | [oo [oot | to | 14\nof 1 fo fs [2 | ofots+f2y{ a\nee ee 1f2[o}s{s\n2fo [2 [4 [3 | 2[s folio\ns[3 [a fa] | s[2]ifots\nLecturer pike\nDr.Omar Shirko Mustafa",
+          "q": "You are analyzing a legacy system that uses Simplified DES (S-DES) to encrypt 8-bit blocks of data.\nYou have extracted a 10-bit raw key from the system's memory: Key = 1010000010. You also\nBercertel an 8-bit plaintext message waiting to be encrypted: Plaintext = 01110010.\n‘sing the standard S-DES reference tables provided below, perform the encryption algorithm to\nfind the final ciphertext,\nQuestions:\n1. “Key Generation: Determine the two 8-bit subkeys, ky and ka.\n2. ‘Initial Permutation: What is the 8-bit state of the data immediately after applying the\nInitial Permutation (IP) to the plaintext?\n3. ‘Round I Output; After completing the complex function (fx) for Round 1 and applying the\nSwitch’ (SW) function, what is the 8-bit intermediate state of the data?\n4. ‘Final Ciphertext: After completing Round 2 and applying the Inverse Initial Permutation\n(iP +), what is your final 8-bit ciphertext?\nS-DES Reference Tables ‘\nKey Generation Permutations\n(P40 (10 bits) = (3, 5, 2, 7, 4, 10, 1,9,8,6) PB (Sbits)=(6, 3, 7,4, 8, 5, 10, 9)\nData Path Permutations\nIP (8 bits Initial Permutation) EP Expansion/Permutation (4 bits to 8 bits)\nP4 (4-bit Permutation) (2, 4, 3, 1) IP (8 bits Inverse Initial Permutation)\nS-Box 0 (Sp Matrix) S-Box 4 (S; Matrix\nooo ot [10 14 [oo [oot to 14\nof 1 fo fs [2 ofots+f2y{ a\nee ee 1f2[o}s{s\n2fo [2 [4 [3 2[s folio\ns[3 [a fa] s[2]ifots\nLecturer pike\nDr.Omar Shirko Mustafa",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Exam-second trail (2025-2026).pdf",
           "imageUrl": null,
@@ -1505,8 +1532,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "NN",
-          "q": "istry of Higher Bducatio Class: Fourth\neter afer ga a) Sti tration\na a nic University shah conte\nlege/Exbil Technical Engineerin, sadenié 5.2026 ime :\nDepartment Information Syotete Eng. ferrmnht ld pnteaicrtn Date +29 /03/2026\nQI) Choose the correct or best alternative in the following: (20 marks) if\n1, An organization suffers a hardware and data breach where both standard disk drives am\nproprietary class projects are destroyed. According to the asset value model, how are the class\nProjects classified compared to the disk drives?\n\nA. Both are considered easily replaceable.\nB. Both are considered unique and irreplaceable.\nC. The disk drives are unique, while the class projects are easily replaceable.\nD. The disk drives are easily replaceable, while the class projects are unique and irreplaceable.",
+          "section": "",
+          "q": "istry of Higher Bducatio Class: Fourth\neter afer ga a) Sti tration\na a nic University shah conte\nlege/Exbil Technical Engineerin, sadenié 5.2026 ime :\nDepartment Information Syotete Eng. ferrmnht ld pnteaicrtn Date +29 /03/2026\nQI) Choose the correct or best alternative in the following: (20 marks) if\n1. An organization suffers a hardware and data breach where both standard disk drives am\nproprietary class projects are destroyed. According to the asset value model, how are the class\nProjects classified compared to the disk drives?\n\nA. Both are considered easily replaceable.\nB. Both are considered unique and irreplaceable.\nC. The disk drives are unique, while the class projects are easily replaceable.\nD. The disk drives are easily replaceable, while the class projects are unique and irreplaceable.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm Exam (2025-2026).pdf",
           "imageUrl": null,
@@ -1520,7 +1547,7 @@
         },
         {
           "type": "open",
-          "section": "NN",
+          "section": "",
           "q": "3. During a corporate espionage operation, an attacker successfully taps into a network cable and\nreads sensitive emails as they are transmitted, without delaying or altering the original messages.\nWhich act of harm occurred, and what security property was primarily damaged?\n\nA. Interception; Confidentiality\nB. Modification; Integrity\nC. Interruption; Availability\nD. Fabrication; Nonrepudiation",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm Exam (2025-2026).pdf",
@@ -1535,7 +1562,7 @@
         },
         {
           "type": "open",
-          "section": "NN",
+          "section": "",
           "q": "4. An attacker uses a malicious tool to overwhelm a target server, causing the system to freeze up\nindefinitely and preventing legitimate users from logging in. Which specific criteria of\n\"Availability\" has been violated?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm Exam (2025-2026).pdf",
@@ -1550,7 +1577,7 @@
         },
         {
           "type": "open",
-          "section": "NN",
+          "section": "",
           "q": "5. A financial institution wants to implement a system that ensures a client cannot later claim they\nnever authorized a specific, high-value wire transfer. Which security property does this\nrequirement describe?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm Exam (2025-2026).pdf",
@@ -1564,7 +1591,7 @@
         },
         {
           "type": "open",
-          "section": "NN",
+          "section": "",
           "q": "6. A rogue employee accesses the company's financial database and introduces entirely fake,\nunauthorized data entries to trigger automatic bonus payments to themselves. Which act of harm\ndoes this represent, and which security property is damaged? ?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm Exam (2025-2026).pdf",
@@ -1579,8 +1606,8 @@
         },
         {
           "type": "open",
-          "section": "NN",
-          "q": "7. gsi. successfully intercepts a network packet in transit, alters the destination account e\nnumber for a bank transfer to their ae) ane eenee the altered packet back in etwork ‘ ie\n. This is an example of what kind of attack? i ‘ eh\nSane ‘Attack (Meddling) B) Nonhuman Threat C) Passive Attack (Spying) D) Cryptanalys; F af\nPage | of 2 mi)\nRea\nfi.\nRe\n\nwhile performing routine maintenance on a 5\nS Jacncally unplugs a critical network switen, Heeb ibratlvbasoos i” rage iad ee\nacct threat classified? inging the internal network down. How is this\n\nA. Human threat (Benign intent/Accidental)\nC. Human threat (Malicious intent, Directed)\nD. Human threat (Malicious intent, Random)",
+          "section": "",
+          "q": "7. gsi. successfully intercepts a network packet in transit, alters the destination account e\nnumber for a bank transfer to their ae) ane eenee the altered packet back in etwork ‘ ie\n. This is an example of what kind of attack? i ‘ eh\nSane ‘Attack (Meddling) B) Nonhuman Threat C) Passive Attack (Spying) D) Cryptanalys; F af\nPage of 2 mi)\nRea\nfi.\nRe\n\nwhile performing routine maintenance on a 5\nS Jacncally unplugs a critical network switen, Heeb ibratlvbasoos i” rage iad ee\nacct threat classified? inging the internal network down. How is this\n\nA. Human threat (Benign intent/Accidental)\nC. Human threat (Malicious intent, Directed)\nD. Human threat (Malicious intent, Random)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm Exam (2025-2026).pdf",
           "imageUrl": null,
@@ -1593,7 +1620,7 @@
         },
         {
           "type": "open",
-          "section": "NN",
+          "section": "",
           "q": "10. An intelligence officer has intercepted a heavily encrypted enemy message. They do not possess\nthe decryption key, but they are applying complex mathematics to break the code and reveal the\nunderlying secret. What specific discipline of cryptology are they practicing?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm Exam (2025-2026).pdf",
@@ -1658,8 +1685,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "ee eee",
-          "q": "QU/ Secure Multi-Layer Message Authentication System\nA secure communication system applies with multiple protection layers before sending a massage, You\nare required to implement a Python program that simulates this secure transmission system. Use\nfollowing: (Plaintext: SECURITY, Key; ALPHA) AS AN INPUT.\nSystem Rules:\nStep 1 — Adaptive Encryption: Encrypt the plaintext using the following rule: j\n+ Characters in even positions (0,2,4,...)\n— encrypt using Caesar Cipher (shift =) uy -\n+ Characters in odd positions (1,3,5,...)\n— enerypt using Vigenére Cipher using the given key.\n+ Store result as: encrypted_message\nStep 2— Dynamic Hash Creation: Create a hash input using: ,\nencrypted_message+ reversed_key (AHPLA) + length_of plaintext\nexample: HASH_INPUT = encrypted + key[::-1] + len(plaintext)\nGenerate SHA2S6 hash and Store as: generated_hash\nStep 3 — Transmission Verification\nSimulate receiver verification:\n1, Recalculate the hash using received data,",
+          "section": "",
+          "q": "QU/ Secure Multi-Layer Message Authentication System\nA secure communication system applies with multiple protection layers before sending a massage, You\nare required to implement a Python program that simulates this secure transmission system. Use\nfollowing: (Plaintext: SECURITY, Key; ALPHA) AS AN INPUT.\nSystem Rules:\nStep 1 — Adaptive Encryption: Encrypt the plaintext using the following rule: j\n+ Characters in even positions (0,2,4,...)\n— encrypt using Caesar Cipher (shift =) uy -\n+ Characters in odd positions (1,3,5,...)\n— enerypt using Vigenére Cipher using the given key.\n+ Store result as: encrypted_message\nStep 2— Dynamic Hash Creation: Create a hash input using: ,\nencrypted_message+ reversed_key (AHPLA) + length_of plaintext\nexample: HASH_INPUT = encrypted + key[::-1] + len(plaintext)\nGenerate SHA2S6 hash and Store as: generated_hash\nStep 3 — Transmission Verification\nSimulate receiver verification:\n1. Recalculate the hash using received data,",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm(2025-2026) 2.pdf",
           "imageUrl": null,
@@ -1779,7 +1806,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Date",
+          "section": "",
           "q": "Code\n26/2/2019\nISE 405\n\nQI\nAl How can create the RsA key Generation write the steps and explain with example?\n(15 Marks)\nB Write the Top 10 Cybererime Prevention Tips?\n(10 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -1816,7 +1843,7 @@
         {
           "type": "open",
           "section": "Q3",
-          "q": "Total string = 79 , length Plain Key 9\nRow-table 7 9 / 9 = 9.8 = 9*9-81\n\nEmptycolumn 81-79 2 last column\n\nPlain Key= K U R DIS TA N\nIndex Key 4 9 6 2 3 7 8 15\nTHE M O STP O\nT A MoNGT |HE\nK URD SISF O\noT B A L L B EC\no us E THE K U\nR D S |H A V E N o\nIN D E P E N D E\nNT ST A T E\n\nW0= 1101 0111 W1= 0010 10000\nw2= WO XOR RCON(1) XOR SUBNIB (ROTNIB (W1)\nROT NIB = 1000 0010\n\nSUBNIB= 6 A =0110 1010\nXOR RCON(1)= 1000 0000\n= 1110 1010\n\nXOR WO0 1101 0111\nw3 =W1 xOR W2 =O010 1000 XOR 0011 1101 0001 0101\n\nw4- W2 XOR RCON(1) XOR SUBNIB (ROTNIB (W3)\nROT NIB = 0101 0001\n\nSUBNIB= 14 =0001 0100\nXOR RCON(1)= 0011 0000\n0010 0100\nWS = W3 XOR W4 = 0001 0101 XOR O001 1001 = 0000 1100",
+          "q": "Total string = 79 , length Plain Key 9\nRow-table 7 9 / 9 = 9.8 = 9*9-81\n\nEmptycolumn 81-79 2 last column\n\nPlain Key= K U R DIS TA N\nIndex Key 4 9 6 2 3 7 8 15\nTHE M O STP O\nT A MoNGT HE\nK URD SISF O\noT B A L L B EC\no us E THE K U\nR D S H A V E N o\nIN D E P E N D E\nNT ST A T E\n\nW0= 1101 0111 W1= 0010 10000\nw2= WO XOR RCON(1) XOR SUBNIB (ROTNIB (W1)\nROT NIB = 1000 0010\n\nSUBNIB= 6 A =0110 1010\nXOR RCON(1)= 1000 0000\n= 1110 1010\n\nXOR WO0 1101 0111\nw3 =W1 xOR W2 =O010 1000 XOR 0011 1101 0001 0101\n\nw4- W2 XOR RCON(1) XOR SUBNIB (ROTNIB (W3)\nROT NIB = 0101 0001\n\nSUBNIB= 14 =0001 0100\nXOR RCON(1)= 0011 0000\n0010 0100\nWS = W3 XOR W4 = 0001 0101 XOR O001 1001 = 0000 1100",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
           "imageUrl": null,
@@ -1825,7 +1852,7 @@
         {
           "type": "open",
           "section": "Q5",
-          "q": "transposition key is \"FORTH3829\nTo create Table\nt r a n s p o s\n\nGermen Cipher\nA DF GVX\nF DEGI K\nGL M N PQ s\nV U V wxYZ\nX 0 14 5 67\n\nC.T\nFF\n\nUNESCo\nF G GF A A\nA D AF G D\nDGAGFG\nA D G|FG X\nvvG X A G\nF D G D GX\nF G G|F F D\nF D AFF G\n\nAGFGAGFFF, GAAGGGGGAF, GDGDVDDGDF,\nADGXGXFDG, FFGFXDFFFF, FADAVFFFFG\n\no ligher Fcuration\nRtitic Resenh\nQolles b i l UTehnicul\nment nturmationEngineering\nSubjcct: Security information\nTime : 3 Ilrs.\nAcalemic \\ear 201s 2019 Cole :ISE 405\nFinal Eaanination /\nAttem\n\ns e the (German Cipher\nto deeryption this\nmessage\nAGFGAGEFEGAGGGGGAFGDGUVDDGDEADGNGNFDGFFGEXDFFFFEADAVFFFFG\"\nThe &oy\nplain-wnt UNESCO md Use the\ntransosition key =\n\nFORTI13829\n(15 Marks)\n\ndeeryptiou this message \"MABFEPZOL\" and the key is (13 =\n16 10)\nnd use\n\n(25 Marks)\n\nic ht IP =\"}Pin DES atgorithm 64bit Use piain\ntex=\"ENGINEER\" each word 8-bit?\n(20 Marks)\n\n4Use the Cipher Block Chaining (CBC) to encryption this message EIND A CABLE\"\neachfword\n4-bit (Key = 4132 and IV= 1001)\n(20 Marks)\n\nACO CGHTj F Lm\n$ s e Liner Feed Back Cipher toencryption this message I MISS VOU\n\nthe Value el=3,e2=6,al=4, a2-2\n(20 Marks)\n\nsTNV W2 2Y2\n1 3 19 2s 2o 21 22\n\noralion System Eng,\nCode ISE 405\nMid Term Examination\nSeid\n\nAow can ereate the RSA key Generation write the\nsteps and explain with example? (15 Marks)\n\nDeerypt ihis message (4£), using S-DES algorithm? (25 Marks)\nKey (l101100100), P8= [637485 1091,P4-[24311, EP-[41232341], IP= [26314857), IP\"={41357286\n\n2 10\nwwwwe\n\n03 Using the TRANSPOSITION CIPHER tode ¥Dt this\nmessage \" POHFEKNDMAOT)AFHETO\nPATPIKOORINOREOCUOEELMRBSSDSSSGILHVETTPTSBEENEHUAUTUDNT\" ard te\nRNSI.TA\n(15 Marks)\nplain key is \"KURDISTAN\"\n\n041 Using S-ASE algorithm key\ngeneration\n1B\n\nL C\n\n(20 Marks)\nENGINEERING\"\nSYSTEMS\nCIPHER to encrypt this message\n\"FORTH3829\" and cipher\ntransposition key is\n\nlostane\nKureron 0ukamed Hiaade\n\nAan\n\nDepartment/Information System Eng. Academic ycar:2018-2019 Code ISE 405\n\nAD rEv*\nthis message\nQI Use the German Cipher to decryption\n\"pepdifrfiyaefhotAtppeprpngoiAplyyprfybyoeprspdvperd\nThe key plain-text= UNESCO and Use the transposition key\nFORTH3829\n\n(15 Marks)\nand the key is =\n021 Use the Hill Cipher to decryptionthis message \"MABFEPZOL\" 20 17 15\n\nand use table GCD to find (e).\n(25 Marks)",
+          "q": "transposition key is \"FORTH3829\nTo create Table\nt r a n s p o s\n\nGermen Cipher\nA DF GVX\nF DEGI K\nGL M N PQ s\nV U V wxYZ\nX 0 14 5 67\n\nC.T\nFF\n\nUNESCo\nF G GF A A\nA D AF G D\nDGAGFG\nA D G FG X\nvvG X A G\nF D G D GX\nF G G F F D\nF D AFF G\n\nAGFGAGFFF, GAAGGGGGAF, GDGDVDDGDF,\nADGXGXFDG, FFGFXDFFFF, FADAVFFFFG\n\no ligher Fcuration\nRtitic Resenh\nQolles b i l UTehnicul\nment nturmationEngineering\nSubjcct: Security information\nTime : 3 Ilrs.\nAcalemic \\ear 201s 2019 Cole :ISE 405\nFinal Eaanination /\nAttem\n\ns e the (German Cipher\nto deeryption this\nmessage\nAGFGAGEFEGAGGGGGAFGDGUVDDGDEADGNGNFDGFFGEXDFFFFEADAVFFFFG\"\nThe &oy\nplain-wnt UNESCO md Use the\ntransosition key =\n\nFORTI13829\n(15 Marks)\n\ndeeryptiou this message \"MABFEPZOL\" and the key is (13 =\n16 10)\nnd use\n\n(25 Marks)\n\nic ht IP =\"}Pin DES atgorithm 64bit Use piain\ntex=\"ENGINEER\" each word 8-bit?\n(20 Marks)\n\n4Use the Cipher Block Chaining (CBC) to encryption this message EIND A CABLE\"\neachfword\n4-bit (Key = 4132 and IV= 1001)\n(20 Marks)\n\nACO CGHTj F Lm\n$ s e Liner Feed Back Cipher toencryption this message I MISS VOU\n\nthe Value el=3,e2=6,al=4, a2-2\n(20 Marks)\n\nsTNV W2 2Y2\n1 3 19 2s 2o 21 22\n\noralion System Eng,\nCode ISE 405\nMid Term Examination\nSeid\n\nAow can ereate the RSA key Generation write the\nsteps and explain with example? (15 Marks)\n\nDeerypt ihis message (4£), using S-DES algorithm? (25 Marks)\nKey (l101100100), P8= [637485 1091,P4-[24311, EP-[41232341], IP= [26314857), IP\"={41357286\n\n2 10\nwwwwe\n\n03 Using the TRANSPOSITION CIPHER tode ¥Dt this\nmessage \" POHFEKNDMAOT)AFHETO\nPATPIKOORINOREOCUOEELMRBSSDSSSGILHVETTPTSBEENEHUAUTUDNT\" ard te\nRNSI.TA\n(15 Marks)\nplain key is \"KURDISTAN\"\n\n041 Using S-ASE algorithm key\ngeneration\n1B\n\nL C\n\n(20 Marks)\nENGINEERING\"\nSYSTEMS\nCIPHER to encrypt this message\n\"FORTH3829\" and cipher\ntransposition key is\n\nlostane\nKureron 0ukamed Hiaade\n\nAan\n\nDepartment/Information System Eng. Academic ycar:2018-2019 Code ISE 405\n\nAD rEv*\nthis message\nQI Use the German Cipher to decryption\n\"pepdifrfiyaefhotAtppeprpngoiAplyyprfybyoeprspdvperd\nThe key plain-text= UNESCO and Use the transposition key\nFORTH3829\n\n(15 Marks)\nand the key is =\n021 Use the Hill Cipher to decryptionthis message \"MABFEPZOL\" 20 17 15\n\nand use table GCD to find (e).\n(25 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
           "imageUrl": null,
@@ -1860,7 +1887,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Please find the GCD and inverse of",
+          "section": "",
           "q": "a) (29,17)\nb) (888,54)\n(20 marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -2000,8 +2027,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "fg GAB 2 -",
-          "q": "PF dedea C6 BD 24 EFS CRO ww seeps\nBE Av) Fu 62/28 9a\na J eee al\nApply 1° & 2 step of tipical 0M\"\nof ae Sabsrution pyre y ;\nede]\nPeery\nPe fu eves aa ee\n‘ fir pspee]—°\nBp \\12/ FI] Be pe [4\nie a J\n7 g” grep shift you\nel Va teal\n\nQl Dectyy this message “WE” Using Asli ci pM\nThe éaceypt ‘ iS [\nID S\nab i 5 5 478 Se, Weenie. 14\n: Ek S Wel. Sie mee. ¥2\n> y ON NW XO\nta ee ah ee Le fe \\ Bb = UN eR\nes 22\n5 87 LF \\ 6\neel Bk es = NaS —\n=. Be 363 aGB\nose ll =\nee = ee oF — 665 E\neat: (=e 3 a ‘a ay\n5 | \\2094 bes, L ue\n26 = C.\\2tny —> & =/ 2b —W2e\n2% 2- (4)4 42 ———> Ro tr-l(S!Q\ny lw = aKa\nZ 22 — Ss\nPree\n26241) IF xq\niQe CO wane z\n? <8 pe atl\na = CAN ae > ala\n\n(20°) mellalie",
+          "section": "",
+          "q": "PF dedea C6 BD 24 EFS CRO ww seeps\nBE Av) Fu 62/28 9a\na J eee al\nApply 1° & 2 step of tipical 0M\"\nof ae Sabsrution pyre y ;\nede]\nPeery\nPe fu eves aa ee\n‘ fir pspee]—°\nBp \\12/ FI] Be pe [4\nie a J\n7 g” grep shift you\nel Va teal\n\nQl Dectyy this message “WE” Using Asli ci pM\nThe éaceypt ‘ iS [\nID S\nab i 5 5 478 Se, Weenie. 14\n: Ek S Wel. Sie mee. ¥2\n> y ON NW XO\nta ee ah ee Le fe \\ Bb = UN eR\nes 22\n5 87 LF \\ 6\neel Bk es = NaS —\n=. Be 363 aGB\nose ll =\nee = ee oF — 665 E\neat: (=e 3 a ‘a ay\n5 \\2094 bes, L ue\n26 = C.\\2tny —> & =/ 2b —W2e\n2% 2- (4)4 42 ———> Ro tr-l(S!Q\ny lw = aKa\nZ 22 — Ss\nPree\n26241) IF xq\niQe CO wane z\n? <8 pe atl\na = CAN ae > ala\n\n(20°) mellalie",
           "code": "",
           "filename": "Quizes.pdf",
           "lang": "Security",
@@ -2012,8 +2039,8 @@
         },
         {
           "type": "open",
-          "section": "Q/ Decrypt +his messawie DE bs USI Ay Al Ciphe",
-          "q": "j 2 rf 1 .\nThe encr4pt } 3) i¢ (_ é S\nott s AFF RUS Bee eee\nORNS ONS able a. eee\nnen an & = @6-(2)q\n3 CSS ds N= Qeqyd\nes C26-riq J is\n= lee 26 (294 ‘ )\n= Ae 26 = acy YY aay\nie Reta\nT 3) f Soe\nie aoa (ee eo ‘ey\nas Sa 14 + ie | = ee \\o\nel als !",
+          "section": "",
+          "q": "j 2 rf 1 .\nThe encr4pt } 3) i¢ (_ é S\nott s AFF RUS Bee eee\nORNS ONS able a. eee\nnen an & = @6-(2)q\n3 CSS ds N= Qeqyd\nes C26-riq J is\n= lee 26 (294 ‘ )\n= Ae 26 = acy YY aay\nie Reta\nT 3) f Soe\nie aoa (ee eo ‘ey\nas Sa 14 + ie = ee \\o\nel als !",
           "code": "",
           "filename": "Quizes.pdf",
           "lang": "Security",
@@ -2244,7 +2271,7 @@
         {
           "type": "open",
           "section": "",
-          "q": "«none of them be\n8, Which ICMPV6 type is Router Advertisement? F\na) 133.) 13\ne) 135, d) 136. ‘e) none of them\nhe . we listic home experience.\ncee revi separ an meron hom apes\n¢)It completely eliminates the need fo TR wooly lei ae\n‘d) Itis a cheaper alternative to traditional on alae ad Say\n‘e) none of them AK, : apie in in er\n5 cuca clneintiemeoae? 9\n— 10, Besides energy savings, what ne posi does an I-eabe se ACs eee ene il\na a) It can be used as a wireless access point for the ent Ee ME Ret, oe\nlege 6) It can provide high-resolution occupancy data to control other systems like HVAC and sgcurity.)\nSe ene pe electely on aa An onpyeleeore! Ga etites\noe can display advertisi 2s. as etal é\n‘e) none of them pie 4 ie. wi D i eas y\ni 7 I. The last address of 2001:db8:0:8::/6 lis: by a ; eS Ee\n8) 2001:dbs-0-000b:ermeMeMTATM, 001 db 8:0:0008 8 RE ATED qe\n2 oe ia\n— 9) 2001:d68:0:0007: er rent nr o sonogram ¢) none of them 4\n= 5 eden : F",
+          "q": "«none of them be\n8. Which ICMPV6 type is Router Advertisement? F\na) 133.) 13\ne) 135, d) 136. ‘e) none of them\nhe . we listic home experience.\ncee revi separ an meron hom apes\n¢)It completely eliminates the need fo TR wooly lei ae\n‘d) Itis a cheaper alternative to traditional on alae ad Say\n‘e) none of them AK, : apie in in er\n5 cuca clneintiemeoae? 9\n— 10, Besides energy savings, what ne posi does an I-eabe se ACs eee ene il\na a) It can be used as a wireless access point for the ent Ee ME Ret, oe\nlege 6) It can provide high-resolution occupancy data to control other systems like HVAC and sgcurity.)\nSe ene pe electely on aa An onpyeleeore! Ga etites\noe can display advertisi 2s. as etal é\n‘e) none of them pie 4 ie. wi D i eas y\ni 7 I. The last address of 2001:db8:0:8::/6 lis: by a ; eS Ee\n8) 2001:dbs-0-000b:ermeMeMTATM, 001 db 8:0:0008 8 RE ATED qe\n2 oe ia\n— 9) 2001:d68:0:0007: er rent nr o sonogram ¢) none of them 4\n= 5 eden : F",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm Exam (2025-2026).pdf",
           "imageUrl": null,
@@ -2262,7 +2289,7 @@
         {
           "type": "open",
           "section": "Q4",
-          "q": "Complete the following statement with the comet term.\neee:\nMsusa technology, 4\nOT focuses on connecting \"things\" to a network, while = : Danica the ‘\n1 of Industry 4.0, the goal is for machines to eventually predict failures and oint\nnan intervention is no longer necessary. ‘\n‘ i i\n/o4 subnet inside 2001:db8:1000:/60 1 E\n2 a ok.\n_— Pro Oe a\nsi | =",
+          "q": "Complete the following statement with the comet term.\neee:\nMsusa technology, 4\nOT focuses on connecting \"things\" to a network, while = : Danica the ‘\n1 of Industry 4.0, the goal is for machines to eventually predict failures and oint\nnan intervention is no longer necessary. ‘\n‘ i i\n/o4 subnet inside 2001:db8:1000:/60 1 E\n2 a ok.\n_— Pro Oe a\nsi =",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: MidTerm Exam (2025-2026).pdf",
           "imageUrl": null,
@@ -2293,7 +2320,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "g-",
+          "section": "",
           "q": "‘A) Polling the server. B) Periodic pin, a Sending an uplink message) D) Seann:\na — ling for downlink",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -2302,7 +2329,7 @@
         },
         {
           "type": "open",
-          "section": "g-",
+          "section": "",
           "q": "9- Which technology uses \"chirps\" for encoding information?\nA)WiFi B)ZigBee \\ Wen tp) BLE",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -2311,7 +2338,7 @@
         },
         {
           "type": "open",
-          "section": "g-",
+          "section": "",
           "q": "10- IEEE 802.15.4 networks can support haw samydevier® theory?\nA) 16 B) 128 €)256 \\ - D) 65,535\nee ae et",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -2320,7 +2347,7 @@
         },
         {
           "type": "open",
-          "section": "g-",
+          "section": "",
           "q": "11- Which of the following is NOT defi LokaW AT ver) —_D) Security mechanisms",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -2334,7 +2361,7 @@
         },
         {
           "type": "open",
-          "section": "g-",
+          "section": "",
           "q": "12. Whe? these technologies is most commonly used for smart grit\nAy ZigBee B) Wi-Fi C) IEEE 1901.2 D) Bluetooth ;«\nFigen ; long-range sub-GHz ication?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -2343,7 +2370,7 @@
         },
         {
           "type": "open",
-          "section": "g-",
+          "section": "",
           "q": "13- Which technology is optimized for.dense-depjaym -nts and long-rang z communication’ q",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -2357,7 +2384,7 @@
         },
         {
           "type": "open",
-          "section": "g-",
+          "section": "",
           "q": "14- What does LoRaWAN use to join a network securely? ne an ae",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -2371,8 +2398,8 @@
         },
         {
           "type": "open",
-          "section": "g-",
-          "q": "15- What is a primary advantage of subnetting IPy6 addresses using nibble boundaries?\nA) It allows more devices per subnet_B).ltavaids the need for CIDR notation\n) Ieimproves prefix legibility and reduces configuration errors.) D) It shortens the-address length | 1\neae a : pean ee a =I",
+          "section": "",
+          "q": "15- What is a primary advantage of subnetting IPy6 addresses using nibble boundaries?\nA) It allows more devices per subnet_B).ltavaids the need for CIDR notation\n) Ieimproves prefix legibility and reduces configuration errors.) D) It shortens the-address length 1\neae a : pean ee a =I",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
           "imageUrl": null,
@@ -2380,7 +2407,7 @@
         },
         {
           "type": "open",
-          "section": "g-",
+          "section": "",
           "q": "16. tp-che coment of Px deplonucicn spimtsrarkey ailteregee between 6PE and 6VEE?\n‘A) 6PE supports dual stack core routers, OVPE does not (By GVPE supports ee\n“PErouters. 6PE doesnot) ©) 6PE uses IS-IS protocol, 6VPE uses OSPF. D) 0VPE isnot\ncompatible with MPLS i )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -2389,7 +2416,7 @@
         },
         {
           "type": "open",
-          "section": "g-",
+          "section": "",
           "q": "17- Which IPv6 deployment scenariauses protocol 1D 41 for encapsulating IPv6 packets in IPv4?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -2403,7 +2430,7 @@
         },
         {
           "type": "open",
-          "section": "g-",
+          "section": "",
           "q": "19- Which layer in the OSI model does LoRaWAN operate of directly? = if\nA) Application and Transport B) Data Link and Network: ©) MAC and Apptication:</P) PHY and!\new es ll\n2-‘The IEEE 802.15.4 sifndard defines how many channels in the 2.4 GHz band?\nCA) TL, BY 14, (oa) D)20\nProf, Dr. Shavan Askar\n4 a “a\n\n/ y of Higher Education & Scientific ‘ ‘ Gomes: &\nbil Polytechnic Universi Subject ss Bias\naS 1 «ne A 20k 9 Fimitcan code) 710T8oz\nYer Ato AZ vad -\n‘ 1pv6 address (2A1B-:EF59:BB31::/48). This address is to be\ntee) is assigned an PV\" ich consists of 70 buildings. Each building contains 40\n; : <3 beadgarte fe oe\ndepartments. ie : é\nYou are required to perform hierarchical subnettiig at two Te Come\napproach as explained below:\n+ First level for buildings, ie A\n* Second level for departments within each .\nAnswer the following questions (address with",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -2412,7 +2439,7 @@
         },
         {
           "type": "open",
-          "section": "g-",
+          "section": "",
           "q": "1- The address of the 60th building is alee",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
@@ -2431,7 +2458,7 @@
         {
           "type": "open",
           "section": "Q2)",
-          "q": "1- IEEE 802.1 1ah is alsoknownas; m 5 3\nA)LoRa. . B) Hakow. | ©) Wi-SUN. D) ZigWave f ;",
+          "q": "1- IEEE 802.1 1ah is alsoknownas; m 5 3\nA)LoRa. . B) Hakow. ©) Wi-SUN. D) ZigWave f ;",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All.pdf",
           "imageUrl": null,
@@ -2505,7 +2532,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "be: - , - : see Blinn Tia Marist =o -z\nFy Pag See : ’\noe ca : 7 :\ni a] G x\n— hte a : ute\nDb « wees Sp. ;\nas ee Se & 4\na 3 e2~ss3es GY = E\n22 SseSsus §& § 5\n« sus Ess a = =\nay o543% © a\nTHE geal e = 5 Gy i\nHe ESSEGE Ss 3 K\nS~asa § it \" So | '\nag ae ¥ Y 4 GS 4 ray r=\nt aon > he wo oe 2 f\n9 £6g 3 Oa S es rs) 74 5\npa a. | S a 4\n= - Seabee & 85 S58 G\nBee: SGea5E = Gs 3,29\n1s es mBiRag cag © 68 2 feo Fg i | in\nBy 6 = woe $s a 2 3 ue\n5 eaaseug 4 se S53 £ 3 r\nSf494 Seo 2 Ure aS 5 Se DEESiEEEEEETEeEnmEneem comme\nabe wots bs at Zee Ss Be e = 2 . ' SiS Kes\n» § wm e8e8es § Sfe8ts < 2 ES i\n- Pagps=o “ eo skse= & g &\np>» | BeBe 8S SeHecyer . F ¢ !\n; | nNPeese = SPESes ¥ z\n> om ev2ea4f SE&Exs5 E62 o =\nr “ar ESS 23598s = &\n. \"2.2 mae pu Sgece = &\nb OD hs eS Syetse = S ¢\n| Pim ge2Fsh , Sukesa = 3 | i\n2 Se B4aE See Pes cc e& 2 ; : ;\nae“ 8 Pv @ & —_— o 2 8 o tod oat\nee ee S SS oe Ss = ah” a ;\n; ; y, 2, aeons S&S ae 2G 2 #a@ 8 ;\n% <j Sse2secgte 3 & BeSseen 2 4 <\nt ~ESGSS S&S F2ESeE Se\nt 2. Soe\n: Pr We ea”\n= io $ ss\noF Tes .\ni iA\nia L >\nwi at lm ; ;",
+          "q": "be: - , - : see Blinn Tia Marist =o -z\nFy Pag See : ’\noe ca : 7 :\ni a] G x\n— hte a : ute\nDb « wees Sp. ;\nas ee Se & 4\na 3 e2~ss3es GY = E\n22 SseSsus §& § 5\n« sus Ess a = =\nay o543% © a\nTHE geal e = 5 Gy i\nHe ESSEGE Ss 3 K\nS~asa § it \" So '\nag ae ¥ Y 4 GS 4 ray r=\nt aon > he wo oe 2 f\n9 £6g 3 Oa S es rs) 74 5\npa a. S a 4\n= - Seabee & 85 S58 G\nBee: SGea5E = Gs 3,29\n1s es mBiRag cag © 68 2 feo Fg i in\nBy 6 = woe $s a 2 3 ue\n5 eaaseug 4 se S53 £ 3 r\nSf494 Seo 2 Ure aS 5 Se DEESiEEEEEETEeEnmEneem comme\nabe wots bs at Zee Ss Be e = 2 . ' SiS Kes\n» § wm e8e8es § Sfe8ts < 2 ES i\n- Pagps=o “ eo skse= & g &\np>» BeBe 8S SeHecyer . F ¢ !\n; nNPeese = SPESes ¥ z\n> om ev2ea4f SE&Exs5 E62 o =\nr “ar ESS 23598s = &\n. \"2.2 mae pu Sgece = &\nb OD hs eS Syetse = S ¢ Pim ge2Fsh , Sukesa = 3 i\n2 Se B4aE See Pes cc e& 2 ; : ;\nae“ 8 Pv @ & —_— o 2 8 o tod oat\nee ee S SS oe Ss = ah” a ;\n; ; y, 2, aeons S&S ae 2G 2 #a@ 8 ;\n% <j Sse2secgte 3 & BeSseen 2 4 <\nt ~ESGSS S&S F2ESeE Se\nt 2. Soe\n: Pr We ea”\n= io $ ss\noF Tes .\ni iA\nia L >\nwi at lm ; ;",
           "code": "",
           "filename": "Quiz-Group(B).jpg",
           "lang": "C++ / Arduino",
@@ -2541,7 +2568,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "fm",
+          "section": "",
           "q": "The following ACL (True or False",
           "code": "",
           "filename": "Midterm Exam(2025-2026)",

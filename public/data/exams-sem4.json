@@ -426,7 +426,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "A . TSity",
+          "section": "",
           "q": "Information § : lege : AOP401\nystems Engineering Dent Code\n2025 - 2026\nFinal Examination -Fattemp\nQU Choose the opti he statement. (24 marks)\nSe the option that most accurately completes the",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1",
@@ -477,7 +477,7 @@
         {
           "type": "open",
           "section": "Q6",
-          "q": "What is the main difference between an interface and an abstract class in Java? Ty.\nA i 's; abstract classes cannot Td\n. A class can implement multiple interfaces but extend only one abstract Clam. Vi i\nC. Abstract classes cannot have any method implementations= Td\nD. Interfaces support runtime polymorphism; abstract classes do not, J |",
+          "q": "What is the main difference between an interface and an abstract class in Java? Ty.\nA i 's; abstract classes cannot Td\n. A class can implement multiple interfaces but extend only one abstract Clam. Vi i\nC. Abstract classes cannot have any method implementations= Td\nD. Interfaces support runtime polymorphism; abstract classes do not, J",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1",
           "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
@@ -676,7 +676,7 @@
         {
           "type": "open",
           "section": "Q13 (2 marks)",
-          "q": "What will be the output of the following Java program? (2 marks)\nabstract class Animal\nString name;\nAnimal (String name)\nthis.name = name;\nAbstract void sound();\nvoid describe()\nsystem.out.printin(name + \" is an animal”);\ny} a\n: class Cat extends Animal\nCat (String name) { sunsets |:\nfj Ci System.out-PrintL ‘ 5\neoverride era a\noid describe () { systemaoueyertntinnane WTS a cat)\nelie class Main { : a\npoe ie cents eee Parga y\nFeces, Cee ead ) Dog (\"Rex\") | ng,\n: a.describe() i\nan sound ()7\nt is\n1S :\nSM &Miwel",
+          "q": "What will be the output of the following Java program? (2 marks)\nabstract class Animal\nString name;\nAnimal (String name)\nthis.name = name;\nAbstract void sound();\nvoid describe()\nsystem.out.printin(name + \" is an animal”);\ny} a\n: class Cat extends Animal\nCat (String name) { sunsets :\nfj Ci System.out-PrintL ‘ 5\neoverride era a\noid describe () { systemaoueyertntinnane WTS a cat)\nelie class Main { : a\npoe ie cents eee Parga y\nFeces, Cee ead ) Dog (\"Rex\") ng,\n: a.describe() i\nan sound ()7\nt is\n1S :\nSM &Miwel",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 2",
           "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
@@ -717,7 +717,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "(20 marks)",
+          "section": "",
           "q": "CaN Overt, “\n“ide a private method ofits parent las",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 3",
@@ -726,7 +726,7 @@
         },
         {
           "type": "open",
-          "section": "(20 marks)",
+          "section": "",
           "q": "2. The\n: Super () call;\nall\nI'm a constrictor must be the first statement in that constructor.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 3",
@@ -735,7 +735,7 @@
         },
         {
           "type": "open",
-          "section": "(20 marks)",
+          "section": "",
           "q": "3. Method i\nWerToang san example of compile ime (oat) polymoobism\n: el are all part of the Java Swing library\nSs that implements an interface must provide implementations for all interface methods.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 3",
@@ -744,7 +744,7 @@
         },
         {
           "type": "open",
-          "section": "(20 marks)",
+          "section": "",
           "q": "7. Polymorphism inereases code flexibility. £",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 3",
@@ -753,7 +753,7 @@
         },
         {
           "type": "open",
-          "section": "(20 marks)",
+          "section": "",
           "q": "6. An abstract cla:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 3",
@@ -762,7 +762,7 @@
         },
         {
           "type": "open",
-          "section": "(20 marks)",
+          "section": "",
           "q": "8. The @override annotation is mandatory when overriding a method in Java. €",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 3",
@@ -771,7 +771,7 @@
         },
         {
           "type": "open",
-          "section": "(20 marks)",
+          "section": "",
           "q": "9. Constructors are inherited by subclasses in Java™",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 3",
@@ -780,7 +780,7 @@
         },
         {
           "type": "open",
-          "section": "(20 marks)",
+          "section": "",
           "q": "10. Layout managers in Swing are used to automatically control the positioning and resizing of components\ninside a container.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 3",
@@ -1099,7 +1099,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "ane bt sl\nseit A\n1|Page\n\nnee\nee eg\neee.\n2|Page",
+          "q": "ane bt sl\nseit A\n1 Page\n\nnee\nee eg\neee.\n2 Page",
           "code": "",
           "filename": "OOP theory.pdf",
           "lang": "Java",
@@ -1210,7 +1210,7 @@
         },
         {
           "type": "open",
-          "section": "1. InJava GUI, a i",
+          "section": "",
           "q": "‘ Pie paces 0 1S responsible f i\nOr arranging com i\nponents inside j\n4 Container,",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Second Quiz .jpg",
@@ -1237,7 +1237,7 @@
         },
         {
           "type": "open",
-          "section": "4. The CO 1",
+          "section": "",
           "q": "Component is used to accept single-line text input from the use\nSA i =\n_________________ iS used to create a menu at the top of a window\n\nQ/ Fill in THE Dias LG <croiutethee EN i ean a enema\n\n. The default layout manager for a JFrame’s content pane is\n\n>. To handle button click events, we commonly usethe =——————SCSC_iiterrfcee.\n\ntyped by the user (like passwords), we use\nis a lightweight container used to group components together.\n\noe\n\na ea Ga ae\n\na 2 c\n‘s 5. Toattach a menu bar to a JFrame, we use the method",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Second Quiz .jpg",
@@ -1415,7 +1415,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "1S] ry x eae y. -é\n“Scientenet Education @\nCientific Researc| bject: AOO!\nRe cn EPL\n» » Olytechnic Univers pp Code; AOOP 402\nfechnical Collece .¢ pets ey S120 miinsted\n‘cal College of Com An damic vear: 2025-2026 ime )\nDépt. of ISk Spring-Final 1* attempt bot a acs\nCe — GroupA_\nQuestion Bank Account System g\nBuild a Java program that models a bank with two account types a.\n‘urrentAccount, where both inherit from a base class iy\nape.\nEvery account has an'account number, owner name, and balance. A CurrentAccount also has a\nach type calculates its monthly service fee differently by overriding this method (you decide the\nnain, create several accounts and print each one’s informatic\nJuestion 2 ogin Fc Java Swing G\nCreate a Java Swing GUI design for a Login Rorm as shoy :\nmo the picture below,\nPezha a,\nhme",
+          "q": "1S] ry x eae y. -é\n“Scientenet Education @\nCientific Researc bject: AOO!\nRe cn EPL\n» » Olytechnic Univers pp Code; AOOP 402\nfechnical Collece .¢ pets ey S120 miinsted\n‘cal College of Com An damic vear: 2025-2026 ime )\nDépt. of ISk Spring-Final 1* attempt bot a acs\nCe — GroupA_\nQuestion Bank Account System g\nBuild a Java program that models a bank with two account types a.\n‘urrentAccount, where both inherit from a base class iy\nape.\nEvery account has an'account number, owner name, and balance. A CurrentAccount also has a\nach type calculates its monthly service fee differently by overriding this method (you decide the\nnain, create several accounts and print each one’s informatic\nJuestion 2 ogin Fc Java Swing G\nCreate a Java Swing GUI design for a Login Rorm as shoy :\nmo the picture below,\nPezha a,\nhme",
           "code": "",
           "filename": "Group A",
           "lang": "Java",
@@ -1449,7 +1449,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "a pare Pes Nae",
+          "section": "",
           "q": "Erbil p, _\n\n‘Chnical C; i zs utes\nAnd Informer &* of Computer 4 2026 iinae 5120 Ts\n\nDebt oftse ME tical pate: 09/05 /\nSpring-Final 1* attempt — P¥#*\nGroup B\nQuesti\n‘on. 1— Gym Membership System\nBuild : pasicMembership and\nProm aN Program that models a gym with two membership types: Basic!\n“mbership, where both inherit from a base class Membership\nEver 5 :\nPeers embership has a member ID, member name, and monthly price. A\numMembership also has a personal trainer option.\n& cprnree ide the\nEach type calculates its monthly payment differently by overriding this method (you deci\nformulas):\ndouble calculateMonthlyPayment ();\nMh ma in, create several memberships and print each one’s information.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Group B ",
@@ -1486,7 +1486,7 @@
         {
           "type": "open",
           "section": "Question 2 — Registration Form (Java Swing GUD)",
-          "q": "3. Use JLabel, (Se ‘on,\n4, Use suitable layouts such 2° BS ve Layout, and Plow,",
+          "q": "3. Use JLabel, (Se ‘on,\n4. Use suitable layouts such 2° BS ve Layout, and Plow,",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Group B ",
           "imageUrl": "https://drive.google.com/thumbnail?id=1G1GZ_cCes2r0hVWVY0WXV43LL5O814mA&sz=w1200",
@@ -1538,7 +1538,7 @@
         },
         {
           "type": "open",
-          "section": "Q/ Write a program for below problem statement:",
+          "section": "",
           "q": "Vehicle Rental System\nCreate a Vehicle Rental System that applies inheritance, polymorphism, interfaces, and exception\nhandling.\nThe system should have a base class Vehicle with attributes like brand, model, and rentalPricePerDay,\nand two subclasses: Car and Motorcycle, each overriding a displayinfo() method to show specific details.\nDefine an interface Rentable with methods rentVehicle(int days) and returnVehicle(), which should be\nimplemented by both subclasses. If a user tries to rent a vehicle for zero or negative days, the program\nshould throw a custom exception InvalidRentalPeriodException and handle it properly. In the main\nmethod, demonstrate the created system.\nCamScanner",
           "code": "",
           "filename": "Midterm-2025.pdf",
@@ -1583,7 +1583,7 @@
         {
           "type": "open",
           "section": "Question 2",
-          "q": "1. Create the classes needed for the system above, including the ticket price calculation based =\non ticket type 4\n™ f 2 In main, create an ArrayList containing objects from different ti¢ket types (no user input\nrequired), Print each ticket in the following format:\nTicketType, id, destination, ticketPrice\n3, From the ticket list, print only the tickets that are available.\n4, The company wants to know how many tickets it has from each type. Print the totals in the\nfollowing format:\nFor each Ticket type : TOTAL NUMBER OF tickets",
+          "q": "1. Create the classes needed for the system above, including the ticket price calculation based =\non ticket type 4\n™ f 2 In main, create an ArrayList containing objects from different ti¢ket types (no user input\nrequired), Print each ticket in the following format:\nTicketType, id, destination, ticketPrice\n3. From the ticket list, print only the tickets that are available.\n4. The company wants to know how many tickets it has from each type. Print the totals in the\nfollowing format:\nFor each Ticket type : TOTAL NUMBER OF tickets",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From midterm 2026.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1xf2M0v5_ExJU1Ket-tJpmcELGEklIl7z&sz=w1200",
@@ -1623,7 +1623,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "¢ 1- When an object has many forms, it has\n4 O",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2021-2022.pdf",
@@ -1638,7 +1638,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "2- Which of the following statements is true about Java's finally block?\n\nA. The finally block is executed regardless of whether an exception is thrown in the try or catch block\nB. The finally block is only executed if an exception is thrown in the try block\nC. The finally block is only executed if an exception is thrown in the catch block Wes:\nD. The finally block is only executed if an exception is not thrown in'the try or catch block er",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2021-2022.pdf",
@@ -1653,7 +1653,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "4- An interface extends another interface but a class an interface.\n==",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2021-2022.pdf",
@@ -1669,7 +1669,7 @@
         {
           "type": "open",
           "section": "Q2/",
-          "q": "1. A technique known as that enables a program to invoke subclass methods that are not in the\nsuperclass. 7A | g",
+          "q": "1. A technique known as that enables a program to invoke subclass methods that are not in the\nsuperclass. 7A g",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2021-2022.pdf",
           "imageUrl": null,
@@ -1798,7 +1798,7 @@
         {
           "type": "open",
           "section": "Q18 (15 Marks)",
-          "q": "Write the program that perform the operations on two numbers. e (15 Marks)\nNote: - write only action method program.\n\nOO... 5 Calula ae\nee i :\n=a A aes ve ain we ME =eteets et ON) Ee cor\nde Add | Multiply\nSubtract. divide\n\noutput =\n\nDana Farhad Doghramachi\n\nScanned with\n\n@camScanner’",
+          "q": "Write the program that perform the operations on two numbers. e (15 Marks)\nNote: - write only action method program.\n\nOO... 5 Calula ae\nee i :\n=a A aes ve ain we ME =eteets et ON) Ee cor\nde Add Multiply\nSubtract. divide\n\noutput =\n\nDana Farhad Doghramachi\n\nScanned with\n\n@camScanner’",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2021-2022.pdf",
           "imageUrl": null,
@@ -1864,7 +1864,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Greve &",
+          "section": "",
           "q": "en: TT. _ _ __ _ EPU-ISE OOP Quiz / Group B",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz 1 ",
@@ -1960,7 +1960,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the following sent",
+          "section": "",
           "q": "1. What is the primary function of the Arithmetic Logic Unit (ALU) in a microprocessor?\nA. To store data temporarily Toperform arithmetic and logical operations\n€ To fetch instructions from memory D. Tocontrol the timing of operations",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Com.Arch.pdf",
@@ -1969,7 +1969,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the following sent",
+          "section": "",
           "q": "2. Which of the following is NOT a part of the microprocessor's control unit?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Com.Arch.pdf",
@@ -1984,7 +1984,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the following sent",
+          "section": "",
           "q": "3. Why does DRAM require periodic refreshing?\n\nA. Because it uses flip-flops to store data\nC. Because it is affected by magnetic fields\nD. Because it operates at high ter",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Com.Arch.pdf",
@@ -1998,7 +1998,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the following sent",
+          "section": "",
           "q": "4. What does the \"Clock Speed\" of a microprocessor determine?\n\nA. The amount of RAM it can use (“B.yThe number of cycles per second the CPU executes\nC The voltage required to run it D. The size of the cache memory",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Com.Arch.pdf",
@@ -2007,7 +2007,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the following sent",
+          "section": "",
           "q": "5. Which of the following is a CISC processor?\n\nB. MIPS C.ARM D. SPARC\n\n‘A) Intel Core i7\nad\n\n. Which of the following is an example of a non-maskable interrupt (NMI)?\n\nA Keyboard input B. Mouse movement EPower failure D. Timer interrupt\n\nWhat is the purpose of the Stack Pointer (SP) register?\n\nUs\n\nA To point to the currentin xecuted B. To store the result of ALU operations\n(Co) fo hold address of the top of the stack D. To keep track of the number of interrupts",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Com.Arch.pdf",
@@ -2016,7 +2016,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the following sent",
+          "section": "",
           "q": "8. If DS = 1500H and the offset (Effective Address) is 0020H, what is the physical address?\nCAP 8. 17000H . 15000H D. 16020H",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Com.Arch.pdf",
@@ -2025,7 +2025,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the following sent",
+          "section": "",
           "q": "9. What is the function of the BHE/S7 pin?\n\n€Cised to (D8-D15) of data bus onto bus",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Com.Arch.pdf",
@@ -2034,7 +2034,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the following sent",
+          "section": "",
           "q": "10. Which pin is used by an external device (like a DMA controller) to request control of system buses?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Com.Arch.pdf",
@@ -2043,7 +2043,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the following sent",
+          "section": "",
           "q": "8. It indicates the status of the interrupt flag\nD. It generates the system clock",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Com.Arch.pdf",
@@ -2058,7 +2058,7 @@
         {
           "type": "open",
           "section": "Q3/",
-          "q": ".. Define cache memory, describing its hierarchical levels (11, L2, L3) with a suitable\n\ndiagram, types, and mapping functions. Provide a comparative analysis of cache\nmemory versus main memory (RAM)?\n\n. Draw the Block Diagram of 8086 Microprocessor?\n\n. Explain addressing modes, including how many types exist, with a definition and\n\nan example for each?\n\n30 Marks\n\n. What is memory segmentation? Compare segmentation and paging; what is the\n\nadvantages and disadvantages of memory segmentation; | Illustrate your answer\nwith a diagram?\n\n. Compare the SRAM And DRAM According to the (Cell structure; speed; Power\n\nconsumption; Refresh and Cost)?\n\nExplain the memory hierarchy, including how many levels exist, with a definition\nand an example for each?\n\n30 Marks\n\npage 2 0f3\n\nOx",
+          "q": ".. Define cache memory, describing its hierarchical levels (11, L2, L3) with a suitable\n\ndiagram, types, and mapping functions. Provide a comparative analysis of cache\nmemory versus main memory (RAM)?\n\n. Draw the Block Diagram of 8086 Microprocessor?\n\n. Explain addressing modes, including how many types exist, with a definition and\n\nan example for each?\n\n30 Marks\n\n. What is memory segmentation? Compare segmentation and paging; what is the\n\nadvantages and disadvantages of memory segmentation; Illustrate your answer\nwith a diagram?\n\n. Compare the SRAM And DRAM According to the (Cell structure; speed; Power\n\nconsumption; Refresh and Cost)?\n\nExplain the memory hierarchy, including how many levels exist, with a definition\nand an example for each?\n\n30 Marks\n\npage 2 0f3\n\nOx",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final Com.Arch.pdf",
           "imageUrl": null,
@@ -2197,7 +2197,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the aca sentence:",
+          "section": "",
           "q": "1. SRAM is generally used for?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1",
@@ -2212,7 +2212,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the aca sentence:",
+          "section": "",
           "q": "2. What is a \"Cache Hit?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1",
@@ -2226,7 +2226,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the aca sentence:",
+          "section": "",
           "q": "3. Pagingisa menor management scheme that?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1",
@@ -2241,7 +2241,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the aca sentence:",
+          "section": "",
           "q": "4. How many pins does the Intel 8086 microprocessor have??\nA. 20-Pins . 40-Pins C. 32-Pins D. 64-Pins\neager)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1",
@@ -2250,7 +2250,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the aca sentence:",
+          "section": "",
           "q": "5. Which pins on the 8086 are multiplexed to serve as both the address bus and data bus?\n\nA. AO—A15 _B.DO-D15 C.A16—A19 D. Abo apis",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1",
@@ -2259,7 +2259,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the aca sentence:",
+          "section": "",
           "q": "6. In the instruction MOV AX, BX’, which addressing mode is used?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1",
@@ -2274,7 +2274,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the aca sentence:",
+          "section": "",
           "q": "7. Which of the following is NOT a segment register in the 8086?\n\nA. Instruction Pointer) _B. Data segment C. Code segment D. Extra segment",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1",
@@ -2283,7 +2283,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the aca sentence:",
+          "section": "",
           "q": "8. The physical address of a memory location is calculated by?\n\ney,\n\nB. Segment address x 10H + Offset address\n\nA. Segment address + Offset address\n\nC. Segment address x 16D + Offset address D. Both B and C ocak OWO",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1",
@@ -2292,7 +2292,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the aca sentence:",
+          "section": "",
           "q": "9. Which flag is set when the result of an arithmetic operation is zero?\n\nwo",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1",
@@ -2307,7 +2307,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Chose the correct answer of the aca sentence:",
+          "section": "",
           "q": "10. The TEST instruction performs which operation?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1",
@@ -2346,7 +2346,7 @@
         {
           "type": "open",
           "section": "Q2/",
-          "q": "A. Explain the architecture of the 8086 Instruction Queue. How does it improve\nsystem performance compared to a non-pipelined architecture (like the 8085)?\n\nB. Fill in the blanks in the following table summarizing the characteristics of 8086\n\nJump Instructions. ?\n\nMode Intrasegment Direct _|Intrasegment Indirect | Intersegment Direct| Intersegment Indirect\nSegment Change\nAddressing\nExample instruction\nCS Registor\n\nC. Classify the flags in the 8086 microprocessors into their two main categories and\nlist the flags belonging to each. Furthermore, explain the specific function of the\nall Flags?\n\n30 Marks",
+          "q": "A. Explain the architecture of the 8086 Instruction Queue. How does it improve\nsystem performance compared to a non-pipelined architecture (like the 8085)?\n\nB. Fill in the blanks in the following table summarizing the characteristics of 8086\n\nJump Instructions. ?\n\nMode Intrasegment Direct _ Intrasegment Indirect Intersegment Direct Intersegment Indirect\nSegment Change\nAddressing\nExample instruction\nCS Registor\n\nC. Classify the flags in the 8086 microprocessors into their two main categories and\nlist the flags belonging to each. Furthermore, explain the specific function of the\nall Flags?\n\n30 Marks",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 2",
           "imageUrl": "https://drive.google.com/thumbnail?id=1WgxKkIxgDbInpjN7qPRvxLp53a-3lUiO&sz=w1200",
@@ -2422,8 +2422,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "Date [2025",
-          "q": "Midterm Examination |S At\\<-24\"\n\nClass : Second\n\nQustion-1\\ P\nMultiple choice questions: choose the correct answer for the following sentences:",
+          "section": "",
+          "q": "Midterm Examination S At\\<-24\"\n\nClass : Second\n\nQustion-1\\ P\nMultiple choice questions: choose the correct answer for the following sentences:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025.pdf",
           "imageUrl": null,
@@ -2600,7 +2600,7 @@
         {
           "type": "open",
           "section": "Q19",
-          "q": "Give the example of the below addressing mode in 8086microprocessor:\nA, Inter-segment Indirect Mode\nB. Base relative plus index addressing mode\nC. Intra-segment Indirect Mode\nD. Register relative addressing mode\nE. Inter-segment Direct Mode\n\n30 Marks)\n\nCamScanner\n\nAppendix:\n\n100010 Is the OPCODE of Move instruction\n\nMOD=11 EFFECTIVE ADDRESS CALCULATION\n\nEN\n\n(sh {S1)+ 08 (SI) +016\n(Ol) (01) + 08 (Ol) +016\nDIRECT ADDRESS | (BP)+08 (BP) +D16\n(BX) {8X)+ 08 (BX) + 016\n\nEXPLANATION\n\nMemery Mode, no displacement\nlotiows*\n\nMemory Mode, &-it\ndisplacement lotlows\n\nMemory Mode. 16-bit\ndisplacement follows\n\nRegister Made (no\nBispluacemenn\n\nHead of department: Dr.Media A.Ibrahim Lecturer Name: Mr. Mohammad Nabi\n\nCamScanner",
+          "q": "Give the example of the below addressing mode in 8086microprocessor:\nA, Inter-segment Indirect Mode\nB. Base relative plus index addressing mode\nC. Intra-segment Indirect Mode\nD. Register relative addressing mode\nE. Inter-segment Direct Mode\n\n30 Marks)\n\nCamScanner\n\nAppendix:\n\n100010 Is the OPCODE of Move instruction\n\nMOD=11 EFFECTIVE ADDRESS CALCULATION\n\nEN\n\n(sh {S1)+ 08 (SI) +016\n(Ol) (01) + 08 (Ol) +016\nDIRECT ADDRESS (BP)+08 (BP) +D16\n(BX) {8X)+ 08 (BX) + 016\n\nEXPLANATION\n\nMemery Mode, no displacement\nlotiows*\n\nMemory Mode, &-it\ndisplacement lotlows\n\nMemory Mode. 16-bit\ndisplacement follows\n\nRegister Made (no\nBispluacemenn\n\nHead of department: Dr.Media A.Ibrahim Lecturer Name: Mr. Mohammad Nabi\n\nCamScanner",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025.pdf",
           "imageUrl": null,
@@ -2632,7 +2632,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "= _ iene ae\nMinistry of Figher a ea\ncletie Rese ectare einer\neroit Payee Ca\narma ee\nin ee eee\ner a Z\nwe } Ri\nEnt)\n1|Page\n\nill kk\nLhe\n\n2| Page",
+          "q": "= _ iene ae\nMinistry of Figher a ea\ncletie Rese ectare einer\neroit Payee Ca\narma ee\nin ee eee\ner a Z\nwe } Ri\nEnt)\n1 Page\n\nill kk\nLhe\n\n2 Page",
           "code": "",
           "filename": "Midterm 2026",
           "lang": "Assembly",
@@ -2691,7 +2691,7 @@
         {
           "type": "open",
           "section": "ees ne Education & Class: Second",
-          "q": "12. What Is the function of the BX register In 8086?\nA Base register for memory addressing B) Stack pointer\nC) Instruction pointer D) Data register\n\nPage | of 2\n\nCe) CamScanner",
+          "q": "12. What Is the function of the BX register In 8086?\nA Base register for memory addressing B) Stack pointer\nC) Instruction pointer D) Data register\n\nPage of 2\n\nCe) CamScanner",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm-2025.pdf",
           "imageUrl": null,
@@ -2731,7 +2731,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1/ Write an assembly language program to get the result of the",
+          "section": "",
           "q": "following equation. After calculating the result, show the effect of\nflags such as (CF, SF, ZF) these are set or not. Why?\n(11 - 9)5\n8-4xA4",
           "code": "",
           "filename": "FINAL 2026 1ST ATTEMPT.jpg",
@@ -2778,8 +2778,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "ientil h }EPU",
-          "q": "‘ode:\n\nkat i Date / 6/ 2026\n\nQI/ Write an assembly language program to get the result of the following\nequation. After calculating the result, show the effect of flags such as (CF, SF, ZF) ©\n\nthese are set or not. Why?\n(; ea |r",
+          "section": "",
+          "q": "‘ode:\n\nkat i Date / 6/ 2026\n\nQI/ Write an assembly language program to get the result of the following\nequation. After calculating the result, show the effect of flags such as (CF, SF, ZF) ©\n\nthese are set or not. Why?\n(; ea r",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2026 2nd Attempt .jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=18AL44w89aqazOPl8jvdFqGSofkp9Kv8t&sz=w1200",
@@ -2928,7 +2928,7 @@
         {
           "type": "open",
           "section": "Q5",
-          "q": "Pe ie sin | | SY SY) 1 | taapbe\nmmesNewRomar=|'6_ =| KAS “is = = «8 1 | |rapbccoal aasbecod ABD! AaBbCc AaB AaBbCcl|s | | 2b. replace\nv\\te- |a- He || tNormal | 1No Spac... Heading 1 Heading 2 Title Subtitle | | ; i Create Sign | Addl\nL L> Select ~ PDF\nSs Editing WPS PDF Add-ins",
+          "q": "Pe ie sin  SY SY) 1 taapbe\nmmesNewRomar= '6_ = KAS “is = = «8 1  rapbccoal aasbecod ABD! AaBbCc AaB AaBbCcl s  2b. replace\nv\\te- a- He  tNormal 1No Spac... Heading 1 Heading 2 Title Subtitle  ; i Create Sign Addl\nL L> Select ~ PDF\nSs Editing WPS PDF Add-ins",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: second quiz .jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1Op4IpPlwGYNrSWJvuNk5ojNPO0LWwuSJ&sz=w1200",
@@ -2995,7 +2995,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "ae",
+          "section": "",
           "q": "Beonscaner\nneta natn ot nr Can second\nTeehnical Engineering College ers\nTnormation Sytem Engineering Depart. Roepe\nEe nt ease Yea 2024-2025 Time: 910 ninstes\nLegare fia m= 1 attempt Fourth Semester\nGroup (A) a",
           "code": "",
           "filename": "Final-1st-G(A)-2025.jpg",
@@ -3232,7 +3232,7 @@
         },
         {
           "type": "open",
-          "section": "1. The logical address,",
+          "section": "",
           "q": "2.The offset address, 3. The physical address, 4. The lower range of\nthe segment, 5. The upper range of the segment.\n\nB) Draw the structure (two) of the following: (20 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Com Arch.pdf",
@@ -3629,7 +3629,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "ja ww",
+          "section": "",
           "q": "Department/ Information System Eng.\n\nClass : Second\n\nif Mid Term Examination ‘\n\nQI/ Choose the correct or the best alternative in the following:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: computer archeticture (2).pdf",
@@ -3638,7 +3638,7 @@
         },
         {
           "type": "open",
-          "section": "ja ww",
+          "section": "",
           "q": "1. The instruction, MOV AX, [BX] is an example of\na) direct addressing mode b) register addressing mode\n¢) register relative addressing mode d) register indirect addressing mode",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: computer archeticture (2).pdf",
@@ -3647,7 +3647,7 @@
         },
         {
           "type": "open",
-          "section": "ja ww",
+          "section": "",
           "q": "2. Amachine language instruction format consists of :",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: computer archeticture (2).pdf",
@@ -3662,7 +3662,7 @@
         },
         {
           "type": "open",
-          "section": "ja ww",
+          "section": "",
           "q": "3. Which of the following instruction is not valid? i",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: computer archeticture (2).pdf",
@@ -3677,7 +3677,7 @@
         },
         {
           "type": "open",
-          "section": "ja ww",
+          "section": "",
           "q": "4. In PUSH instruction, after each execution of the instruction, the stack pointer is\na) incremented by 1b) decremented by 1c) incremented by 2d) decremented by",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: computer archeticture (2).pdf",
@@ -3686,7 +3686,7 @@
         },
         {
           "type": "open",
-          "section": "ja ww",
+          "section": "",
           "q": "5. In general, the source operand of an instruction can be",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: computer archeticture (2).pdf",
@@ -3701,7 +3701,7 @@
         },
         {
           "type": "open",
-          "section": "ja ww",
+          "section": "",
           "q": "6. Match the following: !\n\nA. DBL. 1) used to direct the assembler to reserve only 10-bytes\nB. DT 2) used to direct the assembler to reserve only 4 words\nC. DW\" 3) used to direct the assembler to reserve byte or bytes\nD. DQ 4) used to direct the assembler ta reserve words",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: computer archeticture (2).pdf",
@@ -3782,7 +3782,7 @@
         {
           "type": "open",
           "section": "—s hachiie lustuctiou ov computer justructions",
-          "q": "2 collection of ali Pecan in stvachjous Ture Pow.\n\nop-we(op ne — of evan) COLD al\n\nIME tra ch.ne ins fructious mast he ol: Pt\ntype whicll ave: - :\n\nbs Datexpuocessuays~Avith metic and logic_Au Suche ws.\n\nv4 Pata Stomore’ Move) o} data who ov ont\n\no 4 wee i Sten anchk ow memory locak\\onu .\n\n3 Pratesmovemenl £ T/o intvikeklons. f\n\nvan Coutwol great and (iar era (Finials ,\npeo\n\nPe OC RSS SH —ory amiZation 2 QUNY ANS OL DA\n\naa. ote ud\n\n( - Fate Le-telinshenctions the Processor reach\n\nAU instennction $row Mmebnory Gegistors caches\n\nbrancinemmony ).\n\ni a 0c 2 gaa ne te requitved\nma 2 Tue Ein sticmcbben Se inglpuction olecedadacte Let wire wlraf adfon)\nFlesh Rate chat, Fel, (EET WV aN y ows ection\n\ncWnay require redincy chata Rear Wao y ov qi\n\n= RO\nSie Rese eccohih ce. Ave exertion ae an (Wy nctior\n\na ‘ i\nsit fenory CeQayee Per Sow Un ites Some av ihhuekh< ony\n“Legleal: ‘oe Pewahlon OW adda.\n\nsole.\n\nae St oa,\n\n= 5 Wwite cafes He wre sul es ato, exe@ution bray Neate\noie data to br choy On Qn To moAyle.\n\n* ees ual oan Mas\n\n* Reg ite organiZation®: ;\n\n@ Register Vso Ay Pe ale Were ey q\nRegister ty the Pash oth , simalbe ch ond sipems ite,\n2 RreeyisRew Sete Qencasseue ex es Pia Ol\nF5-S ee NS Mele. registers ol eh bla wali\naac - Shea Peg Sp Vers s sets allel, Je 3\n\nDb\n\nRegisters] crane Achar. Kenpo catny\n\neee NO bee es\n\nALU Computation ov pxiebiaian dak\nent ‘nit cowtwols Ake ev use ool duke ~T\n\nPa AN\n\nSe\n\nCrem ple\nG& enerral QBN Po So\nRata\n\nProgra Eee CEES\nns Tructiow Veaister\n\nyrdrewdl oi \\Wito auc ot ofd\\e Puoce ssop:omdk caves\n\no\\es+\n\nAddice£$ Memory Address we gis ten\nCain dh teri ea sCXaas Memory bulfer lease\n\nCohen Regisfe Paiuters andi\n\nchex S Carew eu Psyop ee\nAx Accumulator £P ska AW Ce Cocke. Shaheg\nRe Base Re Kase ete Ds pata\n\nCa Je ou ST Source \\udex | Ss stack\n\nlage\nx Data ot pest sden [Es Extroat f veg pt\n\n2 Aw ith mehic andl Logic uul(A Lu) %\nime actually Pe play ott wretic aixal Log veal\n—oPettion on date.\n\nGhring Abe inte the ALU Pie 4A proc nty und thes\n\nite halle th resulte back omen oth,\n\n@) | store bivawy oligits anch Carew Simple Boolean\n\nLog a operations -\n\nCo akwa\n\nSignals gteds\n&Pevauck : > Reswhlb\nFeatsters ; Yeats Vers\n\nAtu Laput amch_och el\n\n* Control une Came Cw Goce Corel.\n\nVY coordinates ahaa SLAW eiunce Qd Aaka \\, eu cen\nPole Sor’s ea civag Sul ant . os A\\ tog)!\n@) controls Aota Drea, in Siche Ahe- Processe\n\nGF) comments he Sequence of cartiro| Sto ate\n\nG) coutrals Woo EXCL o mw Uses Cie. AeA, HR Hata\n\nep buff Oe and Veatstecs),\n\nEG) rst ple tess, (Betchine Accod imu execution\n\nan Bites sy resalks) *\n\ntastwact LOW\nRegisten\n\ncontve \\ Ag hal Gia ew\n\nae SYoRo\\ Geo Coutteo\\, bus\n\ncoutvol| Signal Fe < entre ‘wu\n\nCo} wel\n\nGas",
+          "q": "2 collection of ali Pecan in stvachjous Ture Pow.\n\nop-we(op ne — of evan) COLD al\n\nIME tra ch.ne ins fructious mast he ol: Pt\ntype whicll ave: - :\n\nbs Datexpuocessuays~Avith metic and logic_Au Suche ws.\n\nv4 Pata Stomore’ Move) o} data who ov ont\n\no 4 wee i Sten anchk ow memory locak\\onu .\n\n3 Pratesmovemenl £ T/o intvikeklons. f\n\nvan Coutwol great and (iar era (Finials ,\npeo\n\nPe OC RSS SH —ory amiZation 2 QUNY ANS OL DA\n\naa. ote ud\n\n( - Fate Le-telinshenctions the Processor reach\n\nAU instennction $row Mmebnory Gegistors caches\n\nbrancinemmony ).\n\ni a 0c 2 gaa ne te requitved\nma 2 Tue Ein sticmcbben Se inglpuction olecedadacte Let wire wlraf adfon)\nFlesh Rate chat, Fel, (EET WV aN y ows ection\n\ncWnay require redincy chata Rear Wao y ov qi\n\n= RO\nSie Rese eccohih ce. Ave exertion ae an (Wy nctior\n\na ‘ i\nsit fenory CeQayee Per Sow Un ites Some av ihhuekh< ony\n“Legleal: ‘oe Pewahlon OW adda.\n\nsole.\n\nae St oa,\n\n= 5 Wwite cafes He wre sul es ato, exe@ution bray Neate\noie data to br choy On Qn To moAyle.\n\n* ees ual oan Mas\n\n* Reg ite organiZation®: ;\n\n@ Register Vso Ay Pe ale Were ey q\nRegister ty the Pash oth , simalbe ch ond sipems ite,\n2 RreeyisRew Sete Qencasseue ex es Pia Ol\nF5-S ee NS Mele. registers ol eh bla wali\naac - Shea Peg Sp Vers s sets allel, Je 3\n\nDb\n\nRegisters] crane Achar. Kenpo catny\n\neee NO bee es\n\nALU Computation ov pxiebiaian dak\nent ‘nit cowtwols Ake ev use ool duke ~T\n\nPa AN\n\nSe\n\nCrem ple\nG& enerral QBN Po So\nRata\n\nProgra Eee CEES\nns Tructiow Veaister\n\nyrdrewdl oi \\Wito auc ot ofd\\e Puoce ssop:omdk caves\n\no\\es+\n\nAddice£$ Memory Address we gis ten\nCain dh teri ea sCXaas Memory bulfer lease\n\nCohen Regisfe Paiuters andi\n\nchex S Carew eu Psyop ee\nAx Accumulator £P ska AW Ce Cocke. Shaheg\nRe Base Re Kase ete Ds pata\n\nCa Je ou ST Source \\udex Ss stack\n\nlage\nx Data ot pest sden [Es Extroat f veg pt\n\n2 Aw ith mehic andl Logic uul(A Lu) %\nime actually Pe play ott wretic aixal Log veal\n—oPettion on date.\n\nGhring Abe inte the ALU Pie 4A proc nty und thes\n\nite halle th resulte back omen oth,\n\n@) store bivawy oligits anch Carew Simple Boolean\n\nLog a operations -\n\nCo akwa\n\nSignals gteds\n&Pevauck : > Reswhlb\nFeatsters ; Yeats Vers\n\nAtu Laput amch_och el\n\n* Control une Came Cw Goce Corel.\n\nVY coordinates ahaa SLAW eiunce Qd Aaka \\, eu cen\nPole Sor’s ea civag Sul ant . os A\\ tog)!\n@) controls Aota Drea, in Siche Ahe- Processe\n\nGF) comments he Sequence of cartiro Sto ate\n\nG) coutrals Woo EXCL o mw Uses Cie. AeA, HR Hata\n\nep buff Oe and Veatstecs),\n\nEG) rst ple tess, (Betchine Accod imu execution\n\nan Bites sy resalks) *\n\ntastwact LOW\nRegisten\n\ncontve \\ Ag hal Gia ew\n\nae SYoRo\\ Geo Coutteo\\, bus\n\ncoutvol Signal Fe < entre ‘wu\n\nCo} wel\n\nGas",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: computer archeticture 2.pdf",
           "imageUrl": null,
@@ -3949,7 +3949,7 @@
         {
           "type": "open",
           "section": "Q16",
-          "q": "B/ Compare the time for executing \\4_ ii ctions| with and without pipeline. Consider each\ninstruction passes though six stages FI, DI, CO, FO, EL, WO and the time for each of the stages is T.\n\n20 Marks] ;\nLeb sposrney Name:\nDr. Salar Kheder Shaikhah\n\nWw\n\nidtvucs yon JULEAC | a4 Oi. eS\nton] greed EP\n\nIU: fetches bo Rep aed ion Vytes 3\n\nCw Oe\n\nNote : Answer only four Questions\n\nQl) Define the following in details;\nInterrupts , Normalization , segment reg)\n\nisters Instruction Queue , Flag register.”\n: aa\nC7! Wee\n\n(25 marks)\n\n'Q2) Design and explain the block diagram of the instruction cycle.\nThere are two numbers to be added and the result should be stored in AC.\n\nNumber 003 in MA 940. and number OC MA 941.\nThe PC is 300 and the instruction 19: used to copy the number 003 into the AC.\n\nDesign and draw the program. execution and show the fetch and execute operation. L\nNote: suggest any instruction code for the addition and any required operation. Ut,\nPKo\nBY f | (25 marks)\nFe Mage ee",
+          "q": "B/ Compare the time for executing \\4_ ii ctions with and without pipeline. Consider each\ninstruction passes though six stages FI, DI, CO, FO, EL, WO and the time for each of the stages is T.\n\n20 Marks] ;\nLeb sposrney Name:\nDr. Salar Kheder Shaikhah\n\nWw\n\nidtvucs yon JULEAC a4 Oi. eS\nton] greed EP\n\nIU: fetches bo Rep aed ion Vytes 3\n\nCw Oe\n\nNote : Answer only four Questions\n\nQl) Define the following in details;\nInterrupts , Normalization , segment reg)\n\nisters Instruction Queue , Flag register.”\n: aa\nC7! Wee\n\n(25 marks)\n\n'Q2) Design and explain the block diagram of the instruction cycle.\nThere are two numbers to be added and the result should be stored in AC.\n\nNumber 003 in MA 940. and number OC MA 941.\nThe PC is 300 and the instruction 19: used to copy the number 003 into the AC.\n\nDesign and draw the program. execution and show the fetch and execute operation. L\nNote: suggest any instruction code for the addition and any required operation. Ut,\nPKo\nBY f (25 marks)\nFe Mage ee",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: computer archeticture4.pdf",
           "imageUrl": null,
@@ -3967,7 +3967,7 @@
         {
           "type": "open",
           "section": "Q3)",
-          "q": "1. G1o110n2=( 10\n2, (1101000101101)2= (16\n\n3, (03125) 10=( 2\nB, Find the 2° complement of the following numbers ;\n\n. it OU\n\nystems;\n\n4, -55, 2. Adding -55+58\nC. 1.Convert 15.375 to floating point and show the Mantissa and exponent.",
+          "q": "1. G1o110n2=( 10\n2. (1101000101101)2= (16\n\n3. (03125) 10=( 2\nB, Find the 2° complement of the following numbers ;\n\n. it OU\n\nystems;\n\n4. -55, 2. Adding -55+58\nC. 1.Convert 15.375 to floating point and show the Mantissa and exponent.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: computer archeticture4.pdf",
           "imageUrl": null,
@@ -3976,7 +3976,16 @@
         {
           "type": "open",
           "section": "Q3)",
-          "q": "2. Convert the following floating number to decimal ;\n\n41000001101001000000000000000000\nDS\n(25 marks) (23)\n\nnin details the functions of\n\nF nd draw the 8086 internal block diagram also explai\nEU and BIU units.\nB. Explain in details the\n1, Given CS = 2500 H and IP = 95F3 H, find the physical address.",
+          "q": "2. Convert the following floating number to decimal ;\n\n41000001101001000000000000000000\nDS\n(25 marks) (23)\n\nnin details the functions of\n\nF nd draw the 8086 internal block diagram also explai\nEU and BIU units.\nB. Explain in details the",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: computer archeticture4.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Xm0nZu5qCOpnDez4JWx822F-UmUQPg67/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q3)",
+          "q": "1. Given CS = 2500 H and IP = 95F3 H, find the physical address.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: computer archeticture4.pdf",
           "imageUrl": null,
@@ -3985,7 +3994,7 @@
         {
           "type": "open",
           "section": "Q4) A, Explain al",
-          "q": "generation of 20-bit Address.\n\n2, If CS = 24F6 H and IP = 634A H find the;\n\n, Page (1-2)\n\nVorma\\i2dtso ;\n: Son) 15\n. 15 Mon - Zev? Floating pe nde amb ¢\n\n- The logical address, The offset address, The physical address, The lower r:\n\nange of the segment.\n\nC.What are the types of addressing modes sexplain one of them in details with examples,\nSee\n\nDa fe i\n(25 marks) J\n\nfee Define the transfer rate and explain the difference between transfer rate and Capacity.\n\ny For non- random — access memory state and explain the relation Between the verage ti\n\nread or write N bits and the transfer rate.\n\nIn certain application of Cash memory, the transfer rate is 4kbps, the number of bits is 16 A\n\nthe average time to read or write N bits is 50 millisecond - Calculate the average access time,",
+          "q": "generation of 20-bit Address.\n\n2. If CS = 24F6 H and IP = 634A H find the;\n\n, Page (1-2)\n\nVorma\\i2dtso ;\n: Son) 15\n. 15 Mon - Zev? Floating pe nde amb ¢\n\n- The logical address, The offset address, The physical address, The lower r:\n\nange of the segment.\n\nC.What are the types of addressing modes sexplain one of them in details with examples,\nSee\n\nDa fe i\n(25 marks) J\n\nfee Define the transfer rate and explain the difference between transfer rate and Capacity.\n\ny For non- random — access memory state and explain the relation Between the verage ti\n\nread or write N bits and the transfer rate.\n\nIn certain application of Cash memory, the transfer rate is 4kbps, the number of bits is 16 A\n\nthe average time to read or write N bits is 50 millisecond - Calculate the average access time,",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: computer archeticture4.pdf",
           "imageUrl": null,
@@ -4044,7 +4053,7 @@
         {
           "type": "open",
           "section": "Q3",
-          "q": "Write an assembly language program to get the result of the following equation:\n4 \\o0Nn\n\nOx)\nwoV kol\\oh\nSub ax 2 Sh\nya ul ay\n\nywroVv bx, 5 nN\n\n° V ox\n\n(et\n\nLec: Assist.Prof.Dr. Bzhar Khidir\nMSc. Kurdistan Jaf\nBSc. Eman Samer\n\nmares\n\nMidterm\n\nGroup (A)\n\nClass: Second\n\nCode:\n\nTime: | hour\n\nFourth Semester",
+          "q": "Write an assembly language program to get the result of the following equation:\n4 \\o0Nn\n\nOx)\nwoV kol\\oh\nSub ax 2 Sh\nya ul ay\n\nywroVv bx, 5 nN\n\n° V ox\n\n(et\n\nLec: Assist.Prof.Dr. Bzhar Khidir\nMSc. Kurdistan Jaf\nBSc. Eman Samer\n\nmares\n\nMidterm\n\nGroup (A)\n\nClass: Second\n\nCode:\n\nTime: hour\n\nFourth Semester",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Computer Arch-Asila-Practic.pdf",
           "imageUrl": null,
@@ -4062,7 +4071,7 @@
         {
           "type": "open",
           "section": "Q5",
-          "q": "Write an assembly language program to get the result of the following equation:\nLec: Assist.Prof.Dr. Bzhar Khidir\nMSc. Kurdistan Jaf\nBSc. Eman Samer\n\npra\n\nMidterm\n\nGroup (B)\n\nClass: Second\n\nCode:\n\nTime: | hour\n\nFourth Semester",
+          "q": "Write an assembly language program to get the result of the following equation:\nLec: Assist.Prof.Dr. Bzhar Khidir\nMSc. Kurdistan Jaf\nBSc. Eman Samer\n\npra\n\nMidterm\n\nGroup (B)\n\nClass: Second\n\nCode:\n\nTime: hour\n\nFourth Semester",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Computer Arch-Asila-Practic.pdf",
           "imageUrl": null,
@@ -4123,7 +4132,7 @@
         },
         {
           "type": "open",
-          "section": "Q/ find the physical address of CS, DS, and SS",
+          "section": "",
           "q": "SOL/\n\nPhysical Address = Base Address * 10H + Offset Address\n\n(CS, DS, SS) are base address\n\n(IP, SP, DI) are offset address\n\n1-physical address of CS = ? and IP offset of CS so\n\nCS = 1111H IP = 1232H\n\nPA= 1111H * 10H + 1232H = 11110H + 1232H = 12342H\n\n2- physical address of DS = ? and DI offset of DS so\n\nDS= 3333H DI = 0020H\n\nPA = 3333H * 10H + 0020H = 33330H + 0020H = 33350H\n\n3-physical address of SS = ? and SP offset of SS so\n\nSS=2526H SP = 1100H\n\nPA = 2526H * 10H + 1100H = 25260H + 1100H = 26360H",
           "code": "",
           "filename": "The contents of the following register are.pdf",
@@ -4268,7 +4277,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "BLE “aE",
+          "section": "",
           "q": "E 1\nBeanscsmer\nI i be that includes information about employees ina pany",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-2nd-2025.jpg",
@@ -4300,7 +4309,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "ie",
+          "section": "",
           "q": "1) Choose the correct answer for the following: (20 mark )",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
@@ -4309,7 +4318,7 @@
         },
         {
           "type": "open",
-          "section": "ie",
+          "section": "",
           "q": "1- When data are collected based on the eye color of students in a classroom (Brown, Blue, Green, Hazel), the\nmost appropriate measure of central tendency is the:\n\nA. Mean B. Mode 203 Midrange Db Median",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
@@ -4318,7 +4327,7 @@
         },
         {
           "type": "open",
-          "section": "ie",
+          "section": "",
           "q": "2- Which graph should be used to represent the \"blood types of donors” (A, B, AB, O) at a local hospital?\nA. Ogive B. Histogram C&. Pareto chart oD. Time series graph",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
@@ -4327,7 +4336,7 @@
         },
         {
           "type": "open",
-          "section": "ie",
+          "section": "",
           "q": "3- In ------------- sampling technique, every item in the population has an equal and likely chance of being\nselected in the sample.\nA. Stratified Random B. Cluster €. Simple Random D. Systematic",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
@@ -4336,7 +4345,7 @@
         },
         {
           "type": "open",
-          "section": "ie",
+          "section": "",
           "q": "4- All of the following are measures of variation except :\nA, Range B. Standard Deviation C. Mean Deviation D. Geometric Mean",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
@@ -4346,7 +4355,7 @@
         {
           "type": "open",
           "section": "Q2)",
-          "q": "different possibilities are there? (10 mark) :\nB) Ifa family has three children, find the probability that (one ) of the three children is boy. (10 mark)\n@3) Answer the following : (20 mark)\nA) Find the first quartile (Qi) and the second quartile (Q2) of the following data ( 20, 30, 25, 23, 22, 32, 36)\n\nB) What is the difference of Quantitative variable and Qualitative variable . CHD\n@4) Given the frequency table below, answer the following questions : Va =F, s\ne lad {J ge Meaty’ Seeley (+=) :\nAge group | 10-20 | 20-30 130-40 | 40-50 Pee f\nFrequency 3 | 5 4 | 8\n\nA) Find the mean deviation from the mean and the mean deviation from the median . (16 mark )\nB) Construct a Histogram to represent the data. (4 mark)",
+          "q": "different possibilities are there? (10 mark) :\nB) Ifa family has three children, find the probability that (one ) of the three children is boy. (10 mark)\n@3) Answer the following : (20 mark)\nA) Find the first quartile (Qi) and the second quartile (Q2) of the following data ( 20, 30, 25, 23, 22, 32, 36)\n\nB) What is the difference of Quantitative variable and Qualitative variable . CHD\n@4) Given the frequency table below, answer the following questions : Va =F, s\ne lad {J ge Meaty’ Seeley (+=) :\nAge group 10-20 20-30 130-40 40-50 Pee f\nFrequency 3 5 4 8\n\nA) Find the mean deviation from the mean and the mean deviation from the median . (16 mark )\nB) Construct a Histogram to represent the data. (4 mark)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1BvYfsUgitzO0E53y8AJzC8npdJ9Xmt3s&sz=w1200",
@@ -4395,7 +4404,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Qn",
+          "section": "",
           "q": "‘The raw data is as follows: (5, 8, 2, 8, 10, 12, 5 8 10, 2, 15, 8 5, 12, 10, 5, 12, 2,8, 10)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Statistics theory 2026.pdf",
@@ -4404,7 +4413,7 @@
         },
         {
           "type": "open",
-          "section": "Qn",
+          "section": "",
           "q": "1- Construct an Ungrouped Frequency Distribution table including Relative Frequency and Percentage.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Statistics theory 2026.pdf",
@@ -4413,7 +4422,7 @@
         },
         {
           "type": "open",
-          "section": "Qn",
+          "section": "",
           "q": "2- Calculate the Cumulative Frequency for each class.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Statistics theory 2026.pdf",
@@ -4459,7 +4468,7 @@
         {
           "type": "open",
           "section": "Q2)",
-          "q": "4- If he instead divided | the phones into \"Model A\" and \"Model B\" and took 50 from each, what would that technique\nbe called? aN os",
+          "q": "4- If he instead divided the phones into \"Model A\" and \"Model B\" and took 50 from each, what would that technique\nbe called? aN os",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Statistics theory 2026.pdf",
           "imageUrl": null,
@@ -4499,7 +4508,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "12:10 a. LTE GY",
+          "section": "",
           "q": "= ChatGPT (Ce",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Group A, question 1",
@@ -4555,7 +4564,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "12:10 aus LTE",
+          "section": "",
           "q": "= ChatGPT GAw\n> Ordinal\n\nsya Qhsidrjay (S,M, L, XL) Sog ylSeybad",
           "code": "",
           "filename": "Group A, question 2",
@@ -4603,7 +4612,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "lowing =\nSrouPed Frequency distribution, whe i the generally recommende\nA) 5-10 8) 5-15 ()5-25 D\nWhats the symbol typically used to repre sent the population mean\ni Ayn B)y Ox D)f\nfe) The frequency distribution given below refers tps heights in centimeters f 100 people, Find the mata\nPY ['No. of Bolts _ 1504 eg ic3 a] aeaiza 7 8184 | aaa\ni Ereauency, | (oii ial ia saa 20 Saas Ae 22 ae\nH , il",
+          "q": "lowing =\nSrouPed Frequency distribution, whe i the generally recommende\nA) 5-10 8) 5-15 ()5-25 D\nWhats the symbol typically used to repre sent the population mean\ni Ayn B)y Ox D)f\nfe) The frequency distribution given below refers tps heights in centimeters f 100 people, Find the mata\nPY ['No. of Bolts _ 1504 eg ic3 a] aeaiza 7 8184 aaa\ni Ereauency, (oii ial ia saa 20 Saas Ae 22 ae\nH , il",
           "code": "",
           "filename": "Group B ",
           "lang": "Statistics",
@@ -4637,8 +4646,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "is",
-          "q": "2 mn\nel\na N\nea oe A\nf= a\n8 Ge\nS(S\\5 6 a\n1 \\ \\ 4\n2\\( 4 )2/8\\s vs ie\ns p= ||3) Vous\nass eos\ni] Sia Woe !\nSits\nS f/5 $7\nSR) ye f\n= te Oca [k= my =\ni o 2a E/n i B «\n—— = 3] oes TH\n4 3\ni o g aes cet\n4 22 2 \\gueee\nA a RO ae Oa io)\nj ace 4 cS\nq O22 a 2 oN\ni 30 See §\n: ee Se\ni es 2 Oe 8",
+          "section": "",
+          "q": "2 mn\nel\na N\nea oe A\nf= a\n8 Ge\nS(S\\5 6 a\n1 \\ \\ 4\n2\\( 4 )2/8\\s vs ie\ns p=  3) Vous\nass eos\ni] Sia Woe !\nSits\nS f/5 $7\nSR) ye f\n= te Oca [k= my =\ni o 2a E/n i B «\n—— = 3] oes TH\n4 3\ni o g aes cet\n4 22 2 \\gueee\nA a RO ae Oa io)\nj ace 4 cS\nq O22 a 2 oN\ni 30 See §\n: ee Se\ni es 2 Oe 8",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: quiz 3 .jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1qNndyEtcAdySWZ5zdDbGgFACUlWpVrvk&sz=w1200",
@@ -4646,7 +4655,7 @@
         },
         {
           "type": "open",
-          "section": "23) cas eo x \\5",
+          "section": "",
           "q": "- Pecese cass\noe o <\nSoe Vv sO .\nRes OS oe — SN\nesa ea ey\n$ ES 2 Geo o W\nio} oo a) v J\nSue eon eS x\n@) (eo oto Se A\nSewn Or oie &\nf5 £5 2 = 2 a\n5 2 tf ts © s\n98 FS Feu gs\nSs ae Sa & =\n5S 2 ey 3",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: quiz 3 .jpg",
@@ -4679,7 +4688,7 @@
         {
           "type": "open",
           "section": "Sormntntormatics mage” —",
-          "q": "— ‘Dept. or 1ge rR ewan year 2008-2086) Mi\na ‘Pal Semesters Mudtorm Exam) ST LAisee a, E\nBe. Ge A a\na QV A/ YoU have student dataset ‘ ae Hie ater Fa\n‘202 Sarat | EGUC LEER an eae =\nee cee tase ep\n28 Ra a =F — [8 —__[ Mianseroot (flow) _\n6 (Ene | oases [as [5 ———_[ Hischoot Fa a\naa oes fw tee efoto [High\nae a a ae eee sl Oe ora Cons | eon\npet ci [irate [5018 Later ta\niy ple tae for esey ts Lz etes 1h —\nes : zi :\nfemale students with English score > 90. How many students qualify? List\na random sample ‘of approximately 30% of cases. How many cases were\nents f Fre om Low Income families. How many are there and what's their\nho\nghted | nean of Stud} Hours.\nPatient_D ata.txt) with this content: Import Text file\nf is q\npage 1 0f2 :\noe\n‘gta *\ni 2 oe Ne .\nbaa ie it a 14 ’\npass 7",
+          "q": "— ‘Dept. or 1ge rR ewan year 2008-2086) Mi\na ‘Pal Semesters Mudtorm Exam) ST LAisee a, E\nBe. Ge A a\na QV A/ YoU have student dataset ‘ ae Hie ater Fa\n‘202 Sarat EGUC LEER an eae =\nee cee tase ep\n28 Ra a =F — [8 —__[ Mianseroot (flow) _\n6 (Ene oases [as [5 ———_[ Hischoot Fa a\naa oes fw tee efoto [High\nae a a ae eee sl Oe ora Cons eon\npet ci [irate [5018 Later ta\niy ple tae for esey ts Lz etes 1h —\nes : zi :\nfemale students with English score > 90. How many students qualify? List\na random sample ‘of approximately 30% of cases. How many cases were\nents f Fre om Low Income families. How many are there and what's their\nho\nghted nean of Stud} Hours.\nPatient_D ata.txt) with this content: Import Text file\nf is q\npage 1 0f2 :\noe\n‘gta *\ni 2 oe Ne .\nbaa ie it a 14 ’\npass 7",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm 2026.pdf",
           "imageUrl": null,
@@ -4710,8 +4719,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "Header",
-          "q": "jee\nJ Footer\nfits Comment\nff Page Number”\n\nguiiless\nB | 1 [oa Py smartArt\nbo pif Chart\nTe pictures. Online See?\ney 4 Screenshot a\nAdd-ins\n‘scgmmerenee aa ean mae!\n\nied Tal\nPictul\nMustrations\neee ME\n) within each gender\n\n@ Store\nWikipedia Online\nVideo\nComments\n\na My Add-ins he\nMedia\nen ae\n\niP)\n\npe\n\nTables\nqBb/Sort the data by (Gender) first, then by (Age\nAge | Score\nt 85\n\nLee Footer\n\nGender\n20\no2\n\n/ Student ID\n101\n22\n19 78\n95\n\nBox”\n\nmM\n102 F\n/ 103 M\n7 21\n23 | 67\n\n104\n\n105\n\nAnswer B:\nStep: Data >\nSort Cas 4\nes > Move \"Gender\" then \"Age\" >\nBoth Asc\nending > O",
+          "section": "",
+          "q": "jee\nJ Footer\nfits Comment\nff Page Number”\n\nguiiless\nB 1 [oa Py smartArt\nbo pif Chart\nTe pictures. Online See?\ney 4 Screenshot a\nAdd-ins\n‘scgmmerenee aa ean mae!\n\nied Tal\nPictul\nMustrations\neee ME\n) within each gender\n\n@ Store\nWikipedia Online\nVideo\nComments\n\na My Add-ins he\nMedia\nen ae\n\niP)\n\npe\n\nTables\nqBb/Sort the data by (Gender) first, then by (Age\nAge Score\nt 85\n\nLee Footer\n\nGender\n20\no2\n\n/ Student ID\n101\n22\n19 78\n95\n\nBox”\n\nmM\n102 F\n/ 103 M\n7 21\n23 67\n\n104\n\n105\n\nAnswer B:\nStep: Data >\nSort Cas 4\nes > Move \"Gender\" then \"Age\" >\nBoth Asc\nending > O",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: FirstQuiz.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1lEShUHbOKI-G7KATBc7zsBTTER8U2n-h&sz=w1200",
@@ -4752,7 +4761,7 @@
         {
           "type": "open",
           "section": "Q1)",
-          "q": "Age group | 11-20 | 21-30 | 31-40 | 41-50 | 51-60\nFrome [SS",
+          "q": "Age group 11-20 21-30 31-40 41-50 51-60\nFrome [SS",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm-2025.pdf",
           "imageUrl": null,
@@ -4806,7 +4815,25 @@
         {
           "type": "open",
           "section": "Q2) What is the difference between : (30 Mark)",
-          "q": "1. Descriptive statistics and Inferential statistics\n2. Nominal and Ordinal variable\n3. Simple Random Sampling and Systematic Sampling",
+          "q": "1. Descriptive statistics and Inferential statistics",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Midterm-2025.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1n6vEpzpxMZgQqNraS9hn1zXieEZPPzDm/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) What is the difference between : (30 Mark)",
+          "q": "2. Nominal and Ordinal variable",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Midterm-2025.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1n6vEpzpxMZgQqNraS9hn1zXieEZPPzDm/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) What is the difference between : (30 Mark)",
+          "q": "3. Simple Random Sampling and Systematic Sampling",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm-2025.pdf",
           "imageUrl": null,
@@ -4866,7 +4893,7 @@
         {
           "type": "open",
           "section": "Q4)",
-          "q": "3. Find the relative frequency (5 mark)\nPage | of",
+          "q": "3. Find the relative frequency (5 mark)\nPage of",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm-2025.pdf",
           "imageUrl": null,
@@ -5017,7 +5044,7 @@
         {
           "type": "open",
           "section": "",
-          "q": "zu | 300 || 8010\n2006 [80 [sa\nzor | 60s\n2008 [00 | 0050 J\nzaT0\nLecturer <a\nPage | of 1\ny } | al\nbaal\n\nScientific Resnick en Class: Fouth Semester\nrbil Polytechnic Universi ubject: Engineering Statistic\ninformatii b 2 10/3/2025\nation System Engineering Dep. Code + ENS402\nMidterm Examination (Practical)\nG(B)\nQI/The following table information about employers from the private company find",
+          "q": "zu 300  8010\n2006 [80 [sa\nzor 60s\n2008 [00 0050 J\nzaT0\nLecturer <a\nPage of 1\ny } al\nbaal\n\nScientific Resnick en Class: Fouth Semester\nrbil Polytechnic Universi ubject: Engineering Statistic\ninformatii b 2 10/3/2025\nation System Engineering Dep. Code + ENS402\nMidterm Examination (Practical)\nG(B)\nQI/The following table information about employers from the private company find",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm-2025.pdf",
           "imageUrl": null,
@@ -5044,7 +5071,7 @@
         {
           "type": "open",
           "section": "Q6",
-          "q": "The Standard Deviation of employer's salaries according to gender.\nce 789000 1D | 28.07.1986 | Male\n7 15.08.1979\nLeste Names fe\npage ! oft",
+          "q": "The Standard Deviation of employer's salaries according to gender.\nce 789000 1D 28.07.1986 Male\n7 15.08.1979\nLeste Names fe\npage ! oft",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm-2025.pdf",
           "imageUrl": null,
@@ -5171,7 +5198,7 @@
         {
           "type": "open",
           "section": "Q4) Answer the following:",
-          "q": "A) Fill the following distributed frequency table (15 marks)\n\nClass | midpoint Class Frequency | Cumulative Relative Frequency\nBoundaries Frequency\n\nLimits\n\n14\n\n19\n\n24\n\nB) Find the coefficient of mean deviation about the mean for the frequency distribution table made in (A)\n(15 marks)\n\n‘Erbil Poiysechnic University Dae\ntnformustion Systems Engineering Dep.\n\n> AEB LE 2023 - 2024\nMidterm Examinabon",
+          "q": "A) Fill the following distributed frequency table (15 marks)\n\nClass midpoint Class Frequency Cumulative Relative Frequency\nBoundaries Frequency\n\nLimits\n\n14\n\n19\n\n24\n\nB) Find the coefficient of mean deviation about the mean for the frequency distribution table made in (A)\n(15 marks)\n\n‘Erbil Poiysechnic University Dae\ntnformustion Systems Engineering Dep.\n\n> AEB LE 2023 - 2024\nMidterm Examinabon",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All-Asila.pdf",
           "imageUrl": null,
@@ -5263,7 +5290,7 @@
         {
           "type": "open",
           "section": "Q2) For the following frequency table (40 marks)",
-          "q": "Class interval 1-5 | 6-10 | 11-15 | 16-20\nFrequency 4 1 2 3\nr Cumulative Frequency | & 4 : a\nFrequency density | L L | 4, [",
+          "q": "Class interval 1-5 6-10 11-15 16-20\nFrequency 4 1 2 3\nr Cumulative Frequency & 4 : a\nFrequency density L L 4, [",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All-Asila.pdf",
           "imageUrl": null,
@@ -5402,7 +5429,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "e fen32 ag 53\n2 i one\ndees. pa ges\nHe — 54. si Malis 3 ,\n55 _ 3 gals Ble AG\n64 Ft : S22\nC Mf 62 | si) laug\na fee TY N24\n$245 Ng tec | co) cor : ’\nEfzbe LAN a 3319\n(CES SES ara\nZe Be i\n@ Mede a 7 :\nce SE aS 4\nBeshe\nLS a ERE eee i\nSe ee ee ee i\nF 1 Bsc Nene\na , one WS\nMahe o FS _+ ae = Fax Zoe BN Se Ye\nee en =\n2 oe\nWw a\nSs Sega\nMedian = Loy ————— ps\nVAL /ge Bae = 2 wag :\nj ee Fah\n: Eto\nF rche 2 642 f go ne ah\nie i = bgn02",
+          "q": "e fen32 ag 53\n2 i one\ndees. pa ges\nHe — 54. si Malis 3 ,\n55 _ 3 gals Ble AG\n64 Ft : S22\nC Mf 62 si) laug\na fee TY N24\n$245 Ng tec co) cor : ’\nEfzbe LAN a 3319\n(CES SES ara\nZe Be i\n@ Mede a 7 :\nce SE aS 4\nBeshe\nLS a ERE eee i\nSe ee ee ee i\nF 1 Bsc Nene\na , one WS\nMahe o FS _+ ae = Fax Zoe BN Se Ye\nee en =\n2 oe\nWw a\nSs Sega\nMedian = Loy ————— ps\nVAL /ge Bae = 2 wag :\nj ee Fah\n: Eto\nF rche 2 642 f go ne ah\nie i = bgn02",
           "code": "",
           "filename": "photo_1_2025-06-16_19-34-52.jpg",
           "lang": "Statistics",
@@ -5481,7 +5508,7 @@
         {
           "type": "open",
           "section": "Q2",
-          "q": "in the below dataset count all values from (V1, V2) variable that equal to (2) and (7) and\ngreater than (20), write the output,\n\n‘Tara Salih\n\nThe following table information about emp!\n\nandard Deviation of company employ\n\nthe St\n\nName Degree\n\nHan | a i\n\nSea | 3\n\nen 1 17850001D\n\nSoma | T | 16500001D\n\nZana | 1 _| 1800000 ID Male\n\na Twa | 2 1 1300000 ID Sie. Male _\nLana 3 | 390000 ID Female\n\nDara 5 7800001D | 05/30/1991 ait Male\n\nYad y4200001D. | 11/11/1982 | Male\nShad | 3 s900001D | 07/7194 Male\n\nned the following results in the Statistics\nortant weight, a certain percentage, which",
+          "q": "in the below dataset count all values from (V1, V2) variable that equal to (2) and (7) and\ngreater than (20), write the output,\n\n‘Tara Salih\n\nThe following table information about emp!\n\nandard Deviation of company employ\n\nthe St\n\nName Degree\n\nHan a i\n\nSea 3\n\nen 1 17850001D\n\nSoma T 16500001D\n\nZana 1 _ 1800000 ID Male\n\na Twa 2 1 1300000 ID Sie. Male _\nLana 3 390000 ID Female\n\nDara 5 7800001D 05/30/1991 ait Male\n\nYad y4200001D. 11/11/1982 Male\nShad 3 s900001D 07/7194 Male\n\nned the following results in the Statistics\nortant weight, a certain percentage, which",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Statistics.pdf",
           "imageUrl": null,
@@ -5490,7 +5517,7 @@
         {
           "type": "open",
           "section": "Q2/ Suppose that one of the st",
-          "q": "noting that each test has an\n\nexamination, ; 3\nis required to find the arithmetic mean and the Wel ted arithmetic mean of grades.\nNo.| Exam TDegree | Weight | : Site\nq - = an peel +\n1 First | 70 10 | 4 tod AA\n2 | Second | 60 20 an\n3 | Third | —30 Cee\n\niE Fourth\n\na = pv Se\nyp\n\nLecturer Name: Tara S. Qadir",
+          "q": "noting that each test has an\n\nexamination, ; 3\nis required to find the arithmetic mean and the Wel ted arithmetic mean of grades.\nNo. Exam TDegree Weight : Site\nq - = an peel +\n1 First 70 10 4 tod AA\n2 Second 60 20 an\n3 Third —30 Cee\n\niE Fourth\n\na = pv Se\nyp\n\nLecturer Name: Tara S. Qadir",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Statistics.pdf",
           "imageUrl": null,
@@ -5499,7 +5526,7 @@
         {
           "type": "open",
           "section": "Q4",
-          "q": "\\ If you have this dataset , tax (%3) to the salary for the person that his\\her age is more than\n(37) years and his\\her salary less than (580000), write the output\n\n1D Name Salary Age Baate |!\nAli 578000 01-Jan-1988\nAhmed 782000 12Jan-1984\nAvin 450000 13-May-1963\nVari 362000 19-Mar-1970\nShaima 410000 20-Dec-1977",
+          "q": "\\ If you have this dataset , tax (%3) to the salary for the person that his\\her age is more than\n(37) years and his\\her salary less than (580000), write the output\n\n1D Name Salary Age Baate !\nAli 578000 01-Jan-1988\nAhmed 782000 12Jan-1984\nAvin 450000 13-May-1963\nVari 362000 19-Mar-1970\nShaima 410000 20-Dec-1977",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Statistics.pdf",
           "imageUrl": null,
@@ -5539,8 +5566,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "T aze5",
-          "q": "Stak\\c Lak\n\ness\nUntitled4\nL —Type__|__Width | Decimals] Label ee Values\nString 6 0 None\nDate : 10 ; 0 None\nDollar BSCS ine None\nNumeric jg. go\n\nZ 5\n\n10/14/19 5:45 AM\n\n12\n\nUntitled1\n\n—_Boday i Salary gender\n\no101/978 $2,000\n\ni: 11/01/1978 $3,000\nwear $4,000 :\n\nose, \"$5,000\n04/08/1986 $6,000\n\n__ hayni\n\n10/14/19 5:48 AM VA\n\nSET TLook=None TABLERENDER=light SUMMARY=None ROWSBREAK=100 TOLERANCE=1 TFit\n\n=Both CELLSBREAK=10000.\nFREQUENCIES VARIABLES=name B_day salary gender\n/ORDER=ANALYSIS.\n\nFrequencies\n\nDataSet0\n\nStatistics\n\nMissing\n\nFrequency Table\n\nname\nCumulative\nFrequency Percent | Valid Percent Percent\nValid amer 1 20.0\n\nhayni\n\nrazwan\ntebaz\n\nsalm\nTotal\n\nB_day\n\nCumulative\nPercent\n\nFrequency Percent | Valid Percent\n\nValid 01/01/1978\nMissing System\nTotal\n\nsalary\nCumulative\nFrequency | _ Percent | Valid Percent Percent\n\nValid — $2,000 1 20.0 20.0 20.0\n\n$3,000 1 20.0 20.0 40.0\n\n$4,000 1 20.0 20.0 60.0\n\n$5,000 il 20.0 20.0 80.0\n\n$6,000 1 20.0 20.0 100.0\n\nTotal 5 100.0 100.0\n\nPage 1",
+          "section": "",
+          "q": "Stak\\c Lak\n\ness\nUntitled4\nL —Type__ __Width Decimals] Label ee Values\nString 6 0 None\nDate : 10 ; 0 None\nDollar BSCS ine None\nNumeric jg. go\n\nZ 5\n\n10/14/19 5:45 AM\n\n12\n\nUntitled1\n\n—_Boday i Salary gender\n\no101/978 $2,000\n\ni: 11/01/1978 $3,000\nwear $4,000 :\n\nose, \"$5,000\n04/08/1986 $6,000\n\n__ hayni\n\n10/14/19 5:48 AM VA\n\nSET TLook=None TABLERENDER=light SUMMARY=None ROWSBREAK=100 TOLERANCE=1 TFit\n\n=Both CELLSBREAK=10000.\nFREQUENCIES VARIABLES=name B_day salary gender\n/ORDER=ANALYSIS.\n\nFrequencies\n\nDataSet0\n\nStatistics\n\nMissing\n\nFrequency Table\n\nname\nCumulative\nFrequency Percent Valid Percent Percent\nValid amer 1 20.0\n\nhayni\n\nrazwan\ntebaz\n\nsalm\nTotal\n\nB_day\n\nCumulative\nPercent\n\nFrequency Percent Valid Percent\n\nValid 01/01/1978\nMissing System\nTotal\n\nsalary\nCumulative\nFrequency _ Percent Valid Percent Percent\n\nValid — $2,000 1 20.0 20.0 20.0\n\n$3,000 1 20.0 20.0 40.0\n\n$4,000 1 20.0 20.0 60.0\n\n$5,000 il 20.0 20.0 80.0\n\n$6,000 1 20.0 20.0 100.0\n\nTotal 5 100.0 100.0\n\nPage 1",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Statistics1.pdf",
           "imageUrl": null,
@@ -5574,7 +5601,7 @@
         {
           "type": "open",
           "section": "Min\\try of Higher Education Semester: 4th",
-          "q": "Department\n\nFinal Exam. - 1! Attempt.\n\nAnswer all the questions\nQI/ Choose the correct or best alternative in the following: (45 marks)\n\n1, Which of the following image enhancement operations modifies each pixel\nindependently of its neighbors?\nA) Point operation ask operation C) Global operation D) Spatial filtering\nC2_ In the RGB color model, what is the hue value corresponding to pure green in the\n\nHSV space?\n‘A) 0° sy C) 120° B)-246°",
+          "q": "Department\n\nFinal Exam. - 1! Attempt.\n\nAnswer all the questions\nQI/ Choose the correct or best alternative in the following: (45 marks)\n\n1. Which of the following image enhancement operations modifies each pixel\nindependently of its neighbors?\nA) Point operation ask operation C) Global operation D) Spatial filtering\nC2_ In the RGB color model, what is the hue value corresponding to pure green in the\n\nHSV space?\n‘A) 0° sy C) 120° B)-246°",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025.pdf",
           "imageUrl": null,
@@ -6130,7 +6157,7 @@
         {
           "type": "open",
           "section": "Q4) Match the following: (10 marks)",
-          "q": "7- Augmented Interaction | G, Sophisticated type of application software that assists a\napplications professional user to create engineering, architectural and\n\nscientific designs.",
+          "q": "7- Augmented Interaction G, Sophisticated type of application software that assists a\napplications professional user to create engineering, architectural and\n\nscientific designs.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm-2025.pdf",
           "imageUrl": null,
@@ -6179,8 +6206,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "poten",
-          "q": "4 Sere ee\nA el ee\na4 | BtbitPtytechnie University\n. / | Techni Cotege\ney | and Informaties Engineerin _ i\nVis a ———\nf ee\nf | ae oer\ny i 7 ee! Choo he BI ns -\n1|Page\n\nBras) Se\nieeectee Pts\nPe fee Sole\n- yi i ?\net ee DSO\nSa el 8. A blue underlined click i n\n= Pata Ae, r\ni Meee a) Multimedia\n-———_b) Hypermedia\nee akan: @) Aypertext\nWwW\nGPU is aly used for graphic 0\neaming technology require:\nHTML is used to structure web onte\nFill in the Blanks 25 Marks\nWientaiailtimediateenie\nne is considered",
+          "section": "",
+          "q": "4 Sere ee\nA el ee\na4 BtbitPtytechnie University\n. / Techni Cotege\ney and Informaties Engineerin _ i\nVis a ———\nf ee\nf ae oer\ny i 7 ee! Choo he BI ns -\n1 Page\n\nBras) Se\nieeectee Pts\nPe fee Sole\n- yi i ?\net ee DSO\nSa el 8. A blue underlined click i n\n= Pata Ae, r\ni Meee a) Multimedia\n-———_b) Hypermedia\nee akan: @) Aypertext\nWwW\nGPU is aly used for graphic 0\neaming technology require:\nHTML is used to structure web onte\nFill in the Blanks 25 Marks\nWientaiailtimediateenie\nne is considered",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: multimedia.pdf",
           "imageUrl": null,
@@ -6189,7 +6216,7 @@
         {
           "type": "open",
           "section": "",
-          "q": "‘ore, and present content ¢\nWhen your web br\nCP n i a 50 e\n2|Page",
+          "q": "‘ore, and present content ¢\nWhen your web br\nCP n i a 50 e\n2 Page",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: multimedia.pdf",
           "imageUrl": null,
@@ -6292,7 +6319,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "a Sc fc hee ent ean\nRen ea tanrenase ee eee fi\n_1.The___ portion of a URL specifies the method that will be used to retrieve the resource.\nPe rere ee eee ee i 2 3 :\nPees aa | ae Tne are : pies\nieee eat CE Gay eset eo eee Gee aes\nfi i i Mf PT ONE nia aah eer eean me ar t gist a ae\neee iba a RN pth Ee iy aah eee\nEi H 2 ee le re sg « ee\nk i i Cec resins Meh psi I erie uiiitae trees ere eS I) te iia 2 Mite St\no ! fi TEs ie ee ee ee A as Uae area\n' erates on a clien erm =r lt ld het alta and we J\ni i : one Giga\n@camScanner™",
+          "q": "a Sc fc hee ent ean\nRen ea tanrenase ee eee fi\n_1.The___ portion of a URL specifies the method that will be used to retrieve the resource.\nPe rere ee eee ee i 2 3 :\nPees aa ae Tne are : pies\nieee eat CE Gay eset eo eee Gee aes\nfi i i Mf PT ONE nia aah eer eean me ar t gist a ae\neee iba a RN pth Ee iy aah eee\nEi H 2 ee le re sg « ee\nk i i Cec resins Meh psi I erie uiiitae trees ere eS I) te iia 2 Mite St\no ! fi TEs ie ee ee ee A as Uae area\n' erates on a clien erm =r lt ld het alta and we J\ni i : one Giga\n@camScanner™",
           "code": "",
           "filename": "Quiz-2-2025.pdf",
           "lang": "Media",
@@ -6370,8 +6397,8 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Create a Design Using Adobe XD (15 Marks)",
-          "q": "Instructions:\n1, Create a folder on your D drive or E drive to save your work.",
+          "section": "",
+          "q": "Instructions:\n1. Create a folder on your D drive or E drive to save your work.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: midterm multimedia 2026.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X&sz=w1200",
@@ -6379,7 +6406,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Create a Design Using Adobe XD (15 Marks)",
+          "section": "",
           "q": "2. In Adobe XD, create a new document with the following settings: File Size: 430 x 932 pixels",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: midterm multimedia 2026.jpg",
@@ -6388,7 +6415,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Create a Design Using Adobe XD (15 Marks)",
+          "section": "",
           "q": "3. Use Prototype mode to create links between pages (artboards).",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: midterm multimedia 2026.jpg",
@@ -6397,7 +6424,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Create a Design Using Adobe XD (15 Marks)",
+          "section": "",
           "q": "4. Apply the following interactions:\n« Adda Hover State action to the Get Started button.\n« Adda Toggle State action to the Developer component.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: midterm multimedia 2026.jpg",
@@ -6406,8 +6433,8 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Create a Design Using Adobe XD (15 Marks)",
-          "q": "5. When you finish your design, export your file in PDF formats (for example, single PDF).\n‘Main Page Log in Page ‘Sign Up Page Online Courses\nle Gen A\nWate P7 | 7 L G\nmata\nLecturer Name:\nDr.Ashna Kareem & Mr, Milad & Eng. Ranjdar Abdullah\nPati\nScanned with\nCamScanner’",
+          "section": "",
+          "q": "5. When you finish your design, export your file in PDF formats (for example, single PDF).\n‘Main Page Log in Page ‘Sign Up Page Online Courses\nle Gen A\nWate P7 7 L G\nmata\nLecturer Name:\nDr.Ashna Kareem & Mr, Milad & Eng. Ranjdar Abdullah\nPati\nScanned with\nCamScanner’",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: midterm multimedia 2026.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X&sz=w1200",
@@ -6471,7 +6498,7 @@
         {
           "type": "open",
           "section": "Q1",
-          "q": "Ease senetanterenas os ihenaneus -eaeesenes STrterr THe; +43\naes. ssasnasssssnstssoasassnens eusessseasee nt iiss z.5 i iessasasissassssstazssszseisassteeess\npce ae 2 == Soe eee eee\neos Sgessscsscssesizssisssesaasnasst oH = = at issecasnssnassassos;ciiecteetisssasereas\ncssssesassespessteasses=ssssseiissssasess’ j;, | 7a ##SusnSESESESTSnewaSeaesoesess S——— EEE ssazezssssassaaszese=sseoeeaa\na Se ee 2a\na ag Se oe\nsEraraness fieaessessssse Se EO Ee “3+. _gassassos: — ___, sSaagguauaaeeeeeeaness =e\nSapsdearsssresesissssnesssccasssssssassates © scii2z= a — ras: -aS]SSSSRE\"TERISS | eegUpagge so ciclalSe's pgitbasgaass -Seeeapeeeeeeeeeeeeee _—ooeeens\nee a eee eee ee ee iaaee Sitsiessssssessssss 2\nSg —— SE agg SARE te\na: | es Se ee a SL eee\n= see ee ee ee SSE\nSSS = = 8a IE. spontecs 0 aeeagiti SSS twetteart ma\nGessessesseestesesesasssessessiessessrast mmo = SS Sa a\nESSE EE F od eae 7. sasuss_\"\"“QidSSSSeeeeeseesesss=: es\nguysebevesrastrsesseeeesssisssernasiezes a ce\nSeaeerssssnssssessssesseesanscsssseseresee = = : Ga esi\nSatine fii eann er (Be sggisssnsist eee\nSES = sg 553555022 25725-- saeeseees:\nSsspnstsgasesesssoesagats=22i22o02!25!0sseeeseaseasee-\" ssessesen== — |#ybbgesssescsscsesssoeeteessaes\npessesasesseeysasesoaesevozcoz:2ictsiisasasssenensest=”_:s:ateseaenease amet ‘oesnais aoe\na 2282 22222\nmonsaabn noes sanseeseaeeese ess 0ere 2 see es d= sasaaeSSaE SSS SaagSoeTESE ee Suiiazszocsrsessss7sseeeseesens\nmeanest Sassasewsessayessozeiapeysosessassessorsasseseeretsnseesasiae - ESEEIEeicissises iopereeesese\n=f. scpnateensespesenesssszees:sosss1- eesssesszsesessseasaseneee SESeleissssrszz usssssevesse\nTisposspgegeeeesseseeso20cterovsnssssogeeeeensass\"seeroeeeeees Seareriseee eceesee ns\nSogn eee See : See\n,. i sbsyeueescasenagssoceaaeaszcsss22\"e5 PoE ites = ite ‘SER EISE testes\ngon eseaeepeeees teeter = See — | eisai Speer\nfest cposzscszssstaissaseeresseees— : cS sejeszagtecgaiissaseneeaee\nTH se ee 7 = re pee\npesepuseseste= =-2o0sSSsEBSE\"\" H eyescausaessseases inn 3\nraressteissti:’: “secssseeeneeeoct Sdesespessrasssstes\npaeeseatesssee 7215 ‘Hygesstnsteserssseeee\nirapsesesee staas : r B jonssangessesees St\nSpescestitispresstc 3 aS ssgnaseseseesesatits\n; paberessessts: = : Bette\nssbereseapeataehts: Set ‘Besssresaeiage\neeressieresiere ona : SRBBaiees\ngure : S20 ee\ncinitsareresttrterstestel aaPeeait afore Tisded : a ieiesisstagtsse\nsree $ ei tinmerd iettebertiits thi sett patoieeesetieltsiiisritiits - reubees ies. at\nsisistuccierecaritaretyessspesrtsesiaterrepegtirrenegssetaeeetestireogrsranetesstessteaesy i! — — - rea itadaeesseataas.\ndeca satassatsepevecveseartta asi teeeeeeatcctadtessgeteeretecepecenassoseciuanaosteacare pg enaneenttaa Sispepasedtisasbesicsttscscdicsiaajespsistises-cttlesesee spree tees\nsiedoetsuasiests tees beapetesteseasstazcrosspats fost resateranetstexea sccsertepai ey teessteaed tteetectearres setae ae algestastanengteseaitesiftantesssestncitesstezted\neee er ee Isr ieytesesscteee inal rsegdasristarepesst reste sbsdorsssseretvatersegecsstateasyitdrtagaitstreaegsctistese starts: csrayiet=\npists siesttasetetetinsedbdedatettttsistietserttiti pice stisstrltbeteeeeteteenrtiial fad beneseset tote teteet : z { eter izeduettesceiagescessighi=seiseessceris\nserasreasesceeh bipertsrasspebercotstectigesseatecetss tress tecdasceeetiircpeaastecpebsandtitcrses tc oteerstaes7asbiEeey phases sataasserataetessbargrestedsesseaisttitictiss sess ciiees",
+          "q": "Ease senetanterenas os ihenaneus -eaeesenes STrterr THe; +43\naes. ssasnasssssnstssoasassnens eusessseasee nt iiss z.5 i iessasasissassssstazssszseisassteeess\npce ae 2 == Soe eee eee\neos Sgessscsscssesizssisssesaasnasst oH = = at issecasnssnassassos;ciiecteetisssasereas\ncssssesassespessteasses=ssssseiissssasess’ j;, 7a ##SusnSESESESTSnewaSeaesoesess S——— EEE ssazezssssassaaszese=sseoeeaa\na Se ee 2a\na ag Se oe\nsEraraness fieaessessssse Se EO Ee “3+. _gassassos: — ___, sSaagguauaaeeeeeeaness =e\nSapsdearsssresesissssnesssccasssssssassates © scii2z= a — ras: -aS]SSSSRE\"TERISS eegUpagge so ciclalSe's pgitbasgaass -Seeeapeeeeeeeeeeeeee _—ooeeens\nee a eee eee ee ee iaaee Sitsiessssssessssss 2\nSg —— SE agg SARE te\na: es Se ee a SL eee\n= see ee ee ee SSE\nSSS = = 8a IE. spontecs 0 aeeagiti SSS twetteart ma\nGessessesseestesesesasssessessiessessrast mmo = SS Sa a\nESSE EE F od eae 7. sasuss_\"\"“QidSSSSeeeeeseesesss=: es\nguysebevesrastrsesseeeesssisssernasiezes a ce\nSeaeerssssnssssessssesseesanscsssseseresee = = : Ga esi\nSatine fii eann er (Be sggisssnsist eee\nSES = sg 553555022 25725-- saeeseees:\nSsspnstsgasesesssoesagats=22i22o02!25!0sseeeseaseasee-\" ssessesen== — #ybbgesssescsscsesssoeeteessaes\npessesasesseeysasesoaesevozcoz:2ictsiisasasssenensest=”_:s:ateseaenease amet ‘oesnais aoe\na 2282 22222\nmonsaabn noes sanseeseaeeese ess 0ere 2 see es d= sasaaeSSaE SSS SaagSoeTESE ee Suiiazszocsrsessss7sseeeseesens\nmeanest Sassasewsessayessozeiapeysosessassessorsasseseeretsnseesasiae - ESEEIEeicissises iopereeesese\n=f. scpnateensespesenesssszees:sosss1- eesssesszsesessseasaseneee SESeleissssrszz usssssevesse\nTisposspgegeeeesseseeso20cterovsnssssogeeeeensass\"seeroeeeeees Seareriseee eceesee ns\nSogn eee See : See\n,. i sbsyeueescasenagssoceaaeaszcsss22\"e5 PoE ites = ite ‘SER EISE testes\ngon eseaeepeeees teeter = See — eisai Speer\nfest cposzscszssstaissaseeresseees— : cS sejeszagtecgaiissaseneeaee\nTH se ee 7 = re pee\npesepuseseste= =-2o0sSSsEBSE\"\" H eyescausaessseases inn 3\nraressteissti:’: “secssseeeneeeoct Sdesespessrasssstes\npaeeseatesssee 7215 ‘Hygesstnsteserssseeee\nirapsesesee staas : r B jonssangessesees St\nSpescestitispresstc 3 aS ssgnaseseseesesatits\n; paberessessts: = : Bette\nssbereseapeataehts: Set ‘Besssresaeiage\neeressieresiere ona : SRBBaiees\ngure : S20 ee\ncinitsareresttrterstestel aaPeeait afore Tisded : a ieiesisstagtsse\nsree $ ei tinmerd iettebertiits thi sett patoieeesetieltsiiisritiits - reubees ies. at\nsisistuccierecaritaretyessspesrtsesiaterrepegtirrenegssetaeeetestireogrsranetesstessteaesy i! — — - rea itadaeesseataas.\ndeca satassatsepevecveseartta asi teeeeeeatcctadtessgeteeretecepecenassoseciuanaosteacare pg enaneenttaa Sispepasedtisasbesicsttscscdicsiaajespsistises-cttlesesee spree tees\nsiedoetsuasiests tees beapetesteseasstazcrosspats fost resateranetstexea sccsertepai ey teessteaed tteetectearres setae ae algestastanengteseaitesiftantesssestncitesstezted\neee er ee Isr ieytesesscteee inal rsegdasristarepesst reste sbsdorsssseretvatersegecsstateasyitdrtagaitstreaegsctistese starts: csrayiet=\npists siesttasetetetinsedbdedatettttsistietserttiti pice stisstrltbeteeeeteteenrtiial fad beneseset tote teteet : z { eter izeduettesceiagescessighi=seiseessceris\nserasreasesceeh bipertsrasspebercotstectigesseatecetss tress tecdasceeetiircpeaastecpebsandtitcrses tc oteerstaes7asbiEeey phases sataasserataetessbargrestedsesseaisttitictiss sess ciiees",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 20260208_094556.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1tdLcYD-yG0u2KImpObQlq0vAYTIOTFY9&sz=w1200",
@@ -6879,7 +6906,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1/choose the correct answer: (48 marks)",
+          "section": "",
           "q": "1- Bootstrap is mainly used for:\nA, Server-side scripting B. Designing user interfaces\nC. Database management D. API development\n2-What does .col-6 mean?\nA, Full width B. One-third width C. Half width D. Auto width\n3-Which component is used to display a popup window?\nA, Alert B. Navbar C. Modal D. Card\n4-What does data-bs-toggle=\"modal\" do?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Web midterm 25-26.pdf",
@@ -6894,7 +6921,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/choose the correct answer: (48 marks)",
+          "section": "",
           "q": "8- What is the purpose of the .d-flex class in Bootstrap?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Web midterm 25-26.pdf",
@@ -6909,7 +6936,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/choose the correct answer: (48 marks)",
+          "section": "",
           "q": "13- Which of the following bootstrap styles can be used to create a default progress bar?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Web midterm 25-26.pdf",
@@ -6924,7 +6951,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/choose the correct answer: (48 marks)",
+          "section": "",
           "q": "20- btn-group class will make button group as",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Web midterm 25-26.pdf",
@@ -6939,7 +6966,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/choose the correct answer: (48 marks)",
+          "section": "",
           "q": "21- Which of the following bootstrap style of button creates a default/ standard button?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Web midterm 25-26.pdf",
@@ -6954,7 +6981,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/choose the correct answer: (48 marks)",
+          "section": "",
           "q": "23- which class is used to style color picker with an input with type=\"color”\na) orm-control-color b).form-color —_c) control-form-color",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Web midterm 25-26.pdf",
@@ -6963,7 +6990,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/choose the correct answer: (48 marks)",
+          "section": "",
           "q": "24- Which of the following class in Bootstrap is used to add a zebra-stripe to a table?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Web midterm 25-26.pdf",
@@ -7011,7 +7038,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "f ee a (BE? aie (2° 2\" | a a\n; a aad j cach — ae\nTene a Ene\nane fr nen nse\n\"there ar three types of web co : s such as\nif isa protocol for fetching resource: ne\nDenninninsnrninrnsnnnei 5 ange on\nyt HTML documents. Itis the foundation of any data exchang\nla Web.\n>THE sesnnnninen Class adds a blue color to any link, and a hover effect\ni inthe card.\n; 4. nininsuninsanClass adds a scrollbar to the table when needed (when it\nis too big horizontally)\n5-Bootstrap's grid system is built with flex box and allows up to\ni smosewnen COlUMMS across the page,\n6-use the\nne ermine Class aNd BOO i :\nfac handle the appropriate text color f eo TNO el\n: for each background color",
+          "q": "f ee a (BE? aie (2° 2\" a a\n; a aad j cach — ae\nTene a Ene\nane fr nen nse\n\"there ar three types of web co : s such as\nif isa protocol for fetching resource: ne\nDenninninsnrninrnsnnnei 5 ange on\nyt HTML documents. Itis the foundation of any data exchang\nla Web.\n>THE sesnnnninen Class adds a blue color to any link, and a hover effect\ni inthe card.\n; 4. nininsuninsanClass adds a scrollbar to the table when needed (when it\nis too big horizontally)\n5-Bootstrap's grid system is built with flex box and allows up to\ni smosewnen COlUMMS across the page,\n6-use the\nne ermine Class aNd BOO i :\nfac handle the appropriate text color f eo TNO el\n: for each background color",
           "code": "",
           "filename": "First Quiz Group A",
           "lang": "HTML / PHP / JS",
@@ -7054,7 +7081,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Fill the following blanks:",
+          "section": "",
           "q": "ils xk — lov) - color\nyou can use the kext — boy - color classes and Bootstrap will\n\npeta. handle the appropriate text color for each background\ncolor.\n\n— . Sea Ffe\\c)\n2 eae OOS pootstrap Package provides a basic\nstructure with Grid System, link styles, background\n\n3-The Got = header class adds a heading to the card .\n\n4-The — sOAWNE class is used to \"highlight\" the current page In\n\nPagination.\nble -vesPon sive iti\nna Bec. ae _...class adds a scrollbar to the table when needed (when it is\ntoo big horizontally) j\navi Pye\n6-Combine fee class and _ table -tritY 4, to create a dark,\n\nstriped table.\n\nPopeinet— $44 class provides a full width container,",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: First Quiz Group B ",
@@ -7098,8 +7125,8 @@
         },
         {
           "type": "open",
-          "section": "Q (20Marks)",
-          "q": "Design and program the below image using Bootstrap, PHP, and MySQL (20Marks)\nNotes:\n* Create database in phpMyAdmin with (Zour name) and create a table student including (ID, Full name,\nStage, Age) and make sure that the (ID) will be primary key and store an auto incremented value.\n* Use (PDO) to connect and execute data from database,\n* Show information in the form elements by Name when click show button.\n¢ Save information from database when click save button.\n¢ Update information by ID when click update button.\nDelete information by ID when click delete button.\nStudent Details\nLed\n7 a ana ct 2\n6 Aram Ahmed Cae sere ai) [ oatee'|\n_-_ Se spe tis\nAhmed Sal { 22 peal\n> ved Sle 2 Fey ee)\nSaat s Sees aA oA LAWN sited Nn CAO ere seer en eel ee\nls =e poor\n=¢ Lecturer\n‘i tabi, inner b\nLect. Dina Michiel Assis. Lect. Niyaz Muhamad Eman Scie",
+          "section": "",
+          "q": "Design and program the below image using Bootstrap, PHP, and MySQL (20Marks)\nNotes:\n* Create database in phpMyAdmin with (Zour name) and create a table student including (ID, Full name,\nStage, Age) and make sure that the (ID) will be primary key and store an auto incremented value.\n* Use (PDO) to connect and execute data from database,\n* Show information in the form elements by Name when click show button.\n¢ Save information from database when click save button.\n¢ Update information by ID when click update button.\nDelete information by ID when click delete button.\nStudent Details\nLed\n7 a ana ct 2\n6 Aram Ahmed Cae sere ai) [ oatee' _-_ Se spe tis\nAhmed Sal { 22 peal\n> ved Sle 2 Fey ee)\nSaat s Sees aA oA LAWN sited Nn CAO ere seer en eel ee\nls =e poor\n=¢ Lecturer\n‘i tabi, inner b\nLect. Dina Michiel Assis. Lect. Niyaz Muhamad Eman Scie",
           "code": "",
           "filename": "2026 خولی دووەم ",
           "lang": "HTML / PHP / JS",
@@ -7134,7 +7161,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "(Of) Web Development 1 quizpdf x + 4\n3 © File D:/Aweb%20Development/2024/Web%20Development%20 1%20%20%20%20%20%20%20% 20% 20% 20% 20% 20% 20% 20%20%20%20%20%20%2.. bed 8\n\"SY orw ~ OQ | | AY | a& | AskCopilor - + 8B 2)/0a/9 ow ale S 27 S\nL-AvncsssscesssseessesseesseeesseeeneedS an Organized collection of structured information,\nor data, typically stored electronically in a computer system\nDe eeseseseseeesteeseseeeeseseeseeeseeeeeseeees BOOTStrap Package provides a basic structure with Grid\nSystem, link styles, background\nB-The ....esesessessessesessesseeseesseseeseeseClass adds a heading to the card .\n4-ThE on... eesseeeseseseseeeee Class is used to “highlight\" the current page in Pagination.\n5-..sseseseeeeeeeClass adds a scrollbar to the table when needed (when it is too big\nhorizontally)\n6-............attribute tells Bootstrap to begin animating the carousel immediately\nwhen the page loads.\nT-COMBINE ..........s.ssceeeeeesee CLASS AN .......s+sssseeeeeClass to create a dark, striped\ntable.\nwwenere to search 2X CL) ESS ee ee ery\nCB camscanner",
+          "q": "(Of) Web Development 1 quizpdf x + 4\n3 © File D:/Aweb%20Development/2024/Web%20Development%20 1%20%20%20%20%20%20%20% 20% 20% 20% 20% 20% 20% 20%20%20%20%20%20%2.. bed 8\n\"SY orw ~ OQ  AY a& AskCopilor - + 8B 2)/0a/9 ow ale S 27 S\nL-AvncsssscesssseessesseesseeesseeeneedS an Organized collection of structured information,\nor data, typically stored electronically in a computer system\nDe eeseseseseeesteeseseeeeseseeseeeseeeeeseeees BOOTStrap Package provides a basic structure with Grid\nSystem, link styles, background\nB-The ....esesessessessesessesseeseesseseeseeseClass adds a heading to the card .\n4-ThE on... eesseeeseseseseeeee Class is used to “highlight\" the current page in Pagination.\n5-..sseseseeeeeeeClass adds a scrollbar to the table when needed (when it is too big\nhorizontally)\n6-............attribute tells Bootstrap to begin animating the carousel immediately\nwhen the page loads.\nT-COMBINE ..........s.ssceeeeeesee CLASS AN .......s+sssseeeeeClass to create a dark, striped\ntable.\nwwenere to search 2X CL) ESS ee ee ery\nCB camscanner",
           "code": "",
           "filename": "Quiz.1 A (2024-2025).pdf",
           "lang": "HTML / PHP / JS",
@@ -8050,7 +8077,7 @@
         {
           "type": "open",
           "section": "Q1",
-          "q": "What does ($_Post) look like when the following form is submitted?\n(28 Marks)\n_. Make your caker —\ni Size Of the Cake i\n© Reund cake 6” - serves 8 peccie\nRound cake 8° - serves 12 pecpie\nQReund cake 10° - serves 16 pecole\ni © Round cake 12° - serves 20 pecoie\n(secs)\nFitings:\n1 Lemon\nOcustara\n1 OC Fuage\nOmecha\nRaspberry i\nCO Pineappie i\nj | agree to the sSerms and conditions\n_._ Contact Details\nName __\nEnss\nAddress —s\n[erpb-aAnkawa as\nenone ssumner\nEee)",
+          "q": "What does ($_Post) look like when the following form is submitted?\n(28 Marks)\n_. Make your caker —\ni Size Of the Cake i\n© Reund cake 6” - serves 8 peccie\nRound cake 8° - serves 12 pecpie\nQReund cake 10° - serves 16 pecole\ni © Round cake 12° - serves 20 pecoie\n(secs)\nFitings:\n1 Lemon\nOcustara\n1 OC Fuage\nOmecha\nRaspberry i\nCO Pineappie i\nj agree to the sSerms and conditions\n_._ Contact Details\nName __\nEnss\nAddress —s\n[erpb-aAnkawa as\nenone ssumner\nEee)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: All-Asila.pdf.pdf",
           "imageUrl": null,
@@ -8136,7 +8163,7 @@
         {
           "type": "open",
           "section": "Q1 (60 marks)",
-          "q": "Ql/choose the correct answer: (60 marks)",
+          "q": "Q1) choose the correct answer: (60 marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025.pdf",
           "imageUrl": null,
@@ -8260,7 +8287,7 @@
         },
         {
           "type": "open",
-          "section": "Q (20Marks)",
+          "section": "",
           "q": "Design and program the below image using Bootstrap, PHP, and MySQL (20Marks)\nNotes:\nUse (PDO) to connect and execute data from database.\n¢ Show information in the form elements by ID when click show button.\n¢ Save information from database when click save button.\n¢ Update information by ID when click update button.\n¢ Delete information by ID when click delete button.\nStudent Details\nwo Full Name ‘Stage Age\n1 Ahmed Saman ‘Second 20\n2 Zanyar Fourth 24\n3 ‘Amanj Jamal ‘second 2\nLecturer Letturer\nLect. Dina Michiel Assist. Lect. Niyaz Muhamad\n\nQuiz Group A",
           "code": "",
           "filename": "All-Practical-Exam.pdf",

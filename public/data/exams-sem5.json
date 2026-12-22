@@ -19,7 +19,7 @@
         {
           "type": "open",
           "section": "Dep. all Semester: Final sam Ate)",
-          "q": "QUChoose the Best Alternative. 25 Marks)\n1, Which statement most accurately describts the main purpusof Theory of Computation? U\n‘ATo develop physial machines thatreplace human Wes\n£B. To investigate the capabilites and fmiatons of aba nathematial models of computation\n. To design programming languages without mathemati onda\nD. To inorase the procssing sped of al computer syns",
+          "q": "QUChoose the Best Alternative. 25 Marks)\n1. Which statement most accurately describts the main purpusof Theory of Computation? U\n‘ATo develop physial machines thatreplace human Wes\n£B. To investigate the capabilites and fmiatons of aba nathematial models of computation\n. To design programming languages without mathemati onda\nD. To inorase the procssing sped of al computer syns",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From Final 2026 Computational",
           "imageUrl": "https://drive.google.com/thumbnail?id=1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK&sz=w1200",
@@ -104,7 +104,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1/Choose the Best Alternative. (25 Marks)",
+          "section": "",
           "q": "1. Consider the finite automaton in the following figure.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm2026.pdf",
@@ -113,7 +113,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Choose the Best Alternative. (25 Marks)",
+          "section": "",
           "q": "2. When converting an NFA to a DFA using the subset construction method,\nwhich DFA states are designated as final (accepting) states?\nA- Any DFA state (subset) that contains at least one final state from the original NFA.\nB- Only DFA states that contain exclusively NFA final states.\nC- Only the initial state of the constructed DFA.\nD- Every state created during the subset construction process.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm2026.pdf",
@@ -122,7 +122,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Choose the Best Alternative. (25 Marks)",
+          "section": "",
           "q": "3. According to De Morgan’s laws in set theory, which expression is mathematically equivalent to the complement of the union\nof two sets, (A ∪ B)’?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm2026.pdf",
@@ -131,7 +131,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Choose the Best Alternative. (25 Marks)",
+          "section": "",
           "q": "4. When converting an NFA to a DFA using the subset construction algorithm, how is the transition of a composite state [q0q1\non input symbol ‘a’ computed?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm2026.pdf",
@@ -140,7 +140,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Choose the Best Alternative. (25 Marks)",
+          "section": "",
           "q": "5. Which set law is represented by the equivalence equation (A ∪ B) ∩ A = A?\nA- Distributive Law B- Commutative Law C- Absorption Law D- Associative Law",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm2026.pdf",
@@ -266,7 +266,7 @@
         {
           "type": "open",
           "section": "Q2",
-          "q": "Write a Java program using Regular Expressions to validate URLs according to the following\nconditions: (10 Marks)\n° Must start with http: // or https: //.\n> Must contain a valid domain name.\n‘ least one extension (e.g., .com, .org, .edu).\n> Domain must have at BeCOnUy.OLg,\n-¢ May contain a port number between 1 and 65535. ¢ ¢\ni ath with multiple directories.\nMay contain a Pp\n& jn query parameters.\no May contal lowed.\n«Spaces ee\nEman ¢\nrad an Sami :\nctw 4 Ir M. Assit.\nLe | aMood WStant Je",
+          "q": "Write a Java program using Regular Expressions to validate URLs according to the following\nconditions: (10 Marks)\n° Must start with http: // or https: //.\n> Must contain a valid domain name.\n‘ least one extension (e.g., .com, .org, .edu).\n> Domain must have at BeCOnUy.OLg,\n-¢ May contain a port number between 1 and 65535. ¢ ¢\ni ath with multiple directories.\nMay contain a Pp\n& jn query parameters.\no May contal lowed.\n«Spaces ee\nEman ¢\nrad an Sami :\nctw 4 Ir M. Assit.\nLe aMood WStant Je",
           "code": "",
           "filename": "Final 2026 - Group B  ",
           "lang": "Java",
@@ -300,7 +300,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Qy C",
+          "section": "",
           "q": "* ~Nstruct »\n“ a Mealy Machine that q CONES)\nSquires. Stects two ier. ‘\nements: ifferent Sequences in an input binary string.\nPrince\na «Whenever co,\no TG Sequence\n: rine 2 Whenever sone 1012 is detected,\nBent 0 otherwise NCE 1101 ig detected,\n2 N€ Machine musi i\nst ci o chen\nNe Continue Checking for both sequences,\n“Xample put:\n1011110) :",
           "code": "",
           "filename": "Final 2026- Group A",
@@ -347,7 +347,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1/ Choose the best alternative. (25Marks)",
+          "section": "",
           "q": "1- Which regular expression represents the language: “All binary strings that contain at least one 0”?\nA101 BA(101)* = CO+1)00+1) D1",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -356,7 +356,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Choose the best alternative. (25Marks)",
+          "section": "",
           "q": "2- An NFA detects strings ending with OL After subset construction, the DFA must have at least:\nAvonestate B.twostates C. three states D. four states\n3 Two DFA states p and q can be merged during minimization if:\nA. Both have outgoing transitions C. They lead to the same next state\nB, They produce the same outputs D. They cannot be distinguished by any input string",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -365,7 +365,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Choose the best alternative. (25Marks)",
+          "section": "",
           "q": "4- A Moore machine produces an output string:\n‘A. Same length as input C. One longer than input\nB, One shorter than input D. Twice the length of input",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -374,7 +374,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Choose the best alternative. (25Marks)",
+          "section": "",
           "q": "5- When converting a Moore machine into a Mealy machine:\nA. Number of states always increases C. Number of states always decreases\nB, Number of states remains the same D. Output length doubles\nQz/Complete the sentences (25Marks)\n1+ A language is considered regular if and only if'it can be recognized by a .",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -383,7 +383,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Choose the best alternative. (25Marks)",
+          "section": "",
           "q": "2- The primary difference between a DFA and an NFA is that an NFA may have multiple transitions for the same\nsymbol or even transitions.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -392,7 +392,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Choose the best alternative. (25Marks)",
+          "section": "",
           "q": "3- In DFA minimization, two states are equivalent if for every possible input string they lead to either both\nacceptance or both\n4 In regular expressions, the operator “?” denotes that the preceding symbol or group occurs :",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -401,7 +401,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Choose the best alternative. (25Marks)",
+          "section": "",
           "q": "5- During DFA minimization, states in the same group are split if their transitions on an input symbol lead to\n———__sr0ups. .",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -506,7 +506,7 @@
         {
           "type": "open",
           "section": "Q3/",
-          "q": "5. In the tree structure the node with children called leaf.\n(5 marks)\n\nAcademie year: 2024 — 2025\n\nQI/ In Java Programming Language, construct a MOORE MACHINE that prints ‘a!\nwhenever the sequence 110’ or ‘001\" is encountered in any input string over {0,1}. The\noutput must be like as the below figure,\n\nStep-by-step transitiona?\n\nIstep 1: (176) Previous State, Current Statesdi\n\nIstep 2: (1/6) Previous StatesQl, Current Stote-Q2\n\nIsten 2: (0/6) Previous State-02, Current State-04\n\nStep 4: (0/2) Previous State-08, Current Stete=03\n\nIstep 5: (4/6) Previous stateng3, Current statead5\n\nIstep 6: (4/a) Previous State-05, Current Stete-d¢\n\nFinal output: Bbbabs a\n\nLecturer ——~ Assistant Tecturer\n\nDr. Sara Raouf Muhamad Amin ‘Niyaz Muhamad\n\naS .\nExbil Polytechnic University | Theory\nQU/ Design a NFA that accept any strings that contain “abb” as a substring.\n(15 marks)",
+          "q": "5. In the tree structure the node with children called leaf.\n(5 marks)\n\nAcademie year: 2024 — 2025\n\nQI/ In Java Programming Language, construct a MOORE MACHINE that prints ‘a!\nwhenever the sequence 110’ or ‘001\" is encountered in any input string over {0,1}. The\noutput must be like as the below figure,\n\nStep-by-step transitiona?\n\nIstep 1: (176) Previous State, Current Statesdi\n\nIstep 2: (1/6) Previous StatesQl, Current Stote-Q2\n\nIsten 2: (0/6) Previous State-02, Current State-04\n\nStep 4: (0/2) Previous State-08, Current Stete=03\n\nIstep 5: (4/6) Previous stateng3, Current statead5\n\nIstep 6: (4/a) Previous State-05, Current Stete-d¢\n\nFinal output: Bbbabs a\n\nLecturer ——~ Assistant Tecturer\n\nDr. Sara Raouf Muhamad Amin ‘Niyaz Muhamad\n\naS .\nExbil Polytechnic University Theory\nQU/ Design a NFA that accept any strings that contain “abb” as a substring.\n(15 marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
           "imageUrl": null,
@@ -597,7 +597,7 @@
         {
           "type": "open",
           "section": "Q4/",
-          "q": "4. InPDA for the language L= { ww®| w= (atb)\" } is accept which string?\na) abaaba c) ababab\nb) aabbab d) bababa\nPage | of 2",
+          "q": "4. InPDA for the language L= { ww® w= (atb)\" } is accept which string?\na) abaaba c) ababab\nb) aabbab d) bababa\nPage of 2",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
           "imageUrl": null,
@@ -674,7 +674,7 @@
         {
           "type": "open",
           "section": "Q3/",
-          "q": "5. In computational theory the L (language) means computer language or programming\nlanguage ex. C++, Java. . f | ct\nJas Conte.ce QReovlatr onyu <\n= a : 2 (10 Marks) 2",
+          "q": "5. In computational theory the L (language) means computer language or programming\nlanguage ex. C++, Java. . f ct\nJas Conte.ce QReovlatr onyu <\n= a : 2 (10 Marks) 2",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: COM Theory.PDF",
           "imageUrl": null,
@@ -935,7 +935,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "olo...",
+          "section": "",
           "q": "D/0\n\nor (!)LA,9Pt.A-1 -\\70\n) w~ vJ t- C,o \\J-e,i t e..J\n\nMu .\n\n'lt-~ -Moot\nC\\/ ➔ C\n\nB C D\nC C E\"\n\nf>o-<e\n\nfl -[ '\n.A1i? ,<\n3 <K\n\nre,\n~ o \\o\n\nMid-term Examination\n\nQI/ Minimize this DFA.\n\n(30 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Computational Theory.pdf",
@@ -1106,7 +1106,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ Design DFA with I = { 0, 1} accepts all",
+          "section": "",
           "q": "strings ending with 0. (20 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Computational Theory.pdf",
@@ -1125,7 +1125,16 @@
         {
           "type": "open",
           "section": "Q3/ write the difference between",
-          "q": "(20 marks)\n1. DFAandNFA\n2. Moore machine and Mealy machine",
+          "q": "1. DFAandNFA",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Computational Theory.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q3/ write the difference between",
+          "q": "2. Moore machine and Mealy machine",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Computational Theory.pdf",
           "imageUrl": null,
@@ -1433,7 +1442,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "ae oa ; eS ne =~ a 3 « fl é Rebtel Repeal mapas a aoe Aab ele ems mre = 2 te\nont Aad sm@re- He Ors : ¢ Reed | U dee Se tomy ma Z a\nGroupA\nGroup B I\nGroup C\nGroup D\n. Dw ad a fm —\na we Oat",
+          "q": "ae oa ; eS ne =~ a 3 « fl é Rebtel Repeal mapas a aoe Aab ele ems mre = 2 te\nont Aad sm@re- He Ors : ¢ Reed U dee Se tomy ma Z a\nGroupA\nGroup B I\nGroup C\nGroup D\n. Dw ad a fm —\na we Oat",
           "code": "",
           "filename": "Quiz-1",
           "lang": "Java",
@@ -1594,7 +1603,7 @@
         {
           "type": "open",
           "section": "",
-          "q": "Ministry of High\n\nBee | @ Time : 60 ee\nE 2023 — 2024\n\n= idterm Examination\n“Wee",
+          "q": "Ministry of High\n\nBee @ Time : 60 ee\nE 2023 — 2024\n\n= idterm Examination\n“Wee",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc&sz=w1200",
@@ -1657,7 +1666,7 @@
         {
           "type": "open",
           "section": "Q8",
-          "q": "Consider the alphabet > = {a, b}, describe (write) the regular expression aa for all\nstrings having bbbb as substring. RE. (a+b)* Chibé ) (a+4)”\nae Gur Uhh ae om\n\nLecturer Name:\nDr. Sara Raouf Muhamad Amin\n\nPage | of\n\nee coe",
+          "q": "Consider the alphabet > = {a, b}, describe (write) the regular expression aa for all\nstrings having bbbb as substring. RE. (a+b)* Chibé ) (a+4)”\nae Gur Uhh ae om\n\nLecturer Name:\nDr. Sara Raouf Muhamad Amin\n\nPage of\n\nee coe",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc&sz=w1200",
@@ -1741,7 +1750,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/B/ Given the figure 1, find: [15 Marks",
+          "section": "",
           "q": "1- Ther.m.s. value.\n2- Frequency of the signal\n3- Sketch frequency domain of the signal",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2026 Data communication .jpg",
@@ -1760,7 +1769,7 @@
         {
           "type": "open",
           "section": "Q4",
-          "q": "B/ In the communication system shown in Figure 2, the signal power at Point | is 10 mw. Using the\ntransmission loss and amplifier gain indicated in the figure, calculate the signal power at point2 and\npoint3. [15 Marks",
+          "q": "B/ In the communication system shown in Figure 2, the signal power at Point is 10 mw. Using the\ntransmission loss and amplifier gain indicated in the figure, calculate the signal power at point2 and\npoint3. [15 Marks",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2026 Data communication .jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1UD-zztciXfHpZXfCr6d_3_qNK33If_12&sz=w1200",
@@ -1787,7 +1796,7 @@
         {
           "type": "open",
           "section": "Q7",
-          "q": "Given the following digital datat0 1 1 0 0 1), change the data to following digital signals:\n20 Marks\n1- Unipolar\n\n2- Polar NRZ-I where (No Inversion: Next bit is 0, Inversion: Next bit is 1)\n\n-udB\n-4d8 =\ngg rent mente\nPeet “Point 2 | a | Pores\nL 2 4+3d8 3\noe sme CS)\nFigure 1 (Q1/B) Figure 2 (Q2/2)\nMay the odds be ever in your favor 2 Ba co\n\nDr. Salar Kheder Shaikhah",
+          "q": "Given the following digital datat0 1 1 0 0 1), change the data to following digital signals:\n20 Marks\n1- Unipolar\n\n2- Polar NRZ-I where (No Inversion: Next bit is 0, Inversion: Next bit is 1)\n\n-udB\n-4d8 =\ngg rent mente\nPeet “Point 2 a Pores\nL 2 4+3d8 3\noe sme CS)\nFigure 1 (Q1/B) Figure 2 (Q2/2)\nMay the odds be ever in your favor 2 Ba co\n\nDr. Salar Kheder Shaikhah",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final 2026 Data communication .jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1UD-zztciXfHpZXfCr6d_3_qNK33If_12&sz=w1200",
@@ -1855,7 +1864,7 @@
         {
           "type": "open",
           "section": "Q5",
-          "q": "The loss fora cable is (-0.15 aB/- 100m), ifthe Power is 50muw at the transmitter, :\nWhat is received Power if the length of the cable is 1km.\nRe VR Cattnmmtion ast a-onlie. i XOUFELE/100m). If the transmitted Power is\nSOmuw, ealculate the Teceived power after transmission through I km of the cable.\nTees\nis\nFATE\ng | a Figure! | lie\nie = eciieeg ae\ni aie. ee | ame\nTeg g ht! -—f- ae ae\naia\n(Sim Tine\nSi ® =\n: i is pe\n‘usual Lor Dr. Salar Kheder Shaikha\n‘ “fe ee 0\n; IDENT, AND DO YOUR BEST\n: _ es :\nBSR co ae\nRD eae",
+          "q": "The loss fora cable is (-0.15 aB/- 100m), ifthe Power is 50muw at the transmitter, :\nWhat is received Power if the length of the cable is 1km.\nRe VR Cattnmmtion ast a-onlie. i XOUFELE/100m). If the transmitted Power is\nSOmuw, ealculate the Teceived power after transmission through I km of the cable.\nTees\nis\nFATE\ng a Figure! lie\nie = eciieeg ae\ni aie. ee ame\nTeg g ht! -—f- ae ae\naia\n(Sim Tine\nSi ® =\n: i is pe\n‘usual Lor Dr. Salar Kheder Shaikha\n‘ “fe ee 0\n; IDENT, AND DO YOUR BEST\n: _ es :\nBSR co ae\nRD eae",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm 2026-2027.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1ctHezpGmmTYXe954Z2N_Hvu-iR0dx1zE&sz=w1200",
@@ -1986,7 +1995,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Erbil Po",
+          "section": "",
           "q": "ya Olytechni , pare\nInforma at Engineeri Time :\nTMation System Beste oege =\na Code ;DAC504\neae year: 2025 us\ninal Examinati i ek\nQU Select the correct answer froi . :\n+ The block that convene pubes ‘om the following miultiple choices [30 Marks\nA- Transmitter to signal in the communication block diagram is:\n2+ The signal's format or ‘hao ppcalied Cane a\n; Ac Attecrtalton bi ahr in.a channel due to variations in amplitude, phase, or frequency, this is:\n- + Distorti ‘ P :\nee wore itielidmic *\n4+ A signal ua cahtcead Gabe! Sones\n“ - vels through a channel, its power is reduced from 20 walt to $ walt, the channel attenuation is:\nNee yulsemy dl enldicmetcas ae ages iwi\npia eager ak transmits signal with 4, and r=3, respectively. In terms of data rate;\nzs ter than 8- A is same as B C- Bis better than A D-r has no relation\nOffset of a sine wave is 0.75 cycle, its value in degree is:\nF ss 360° B- 270° C- 180° D-90\"\na A noise produces between two cables carry signal and near lo cach other;\n- Thermal noise B- Impulse noise C» Crosstalk noise D- Induced noi:\n8+ In terms of performance, which of the following modulations is the best onc; . me\nA- 4-ASK B-4-PSK C-4.FSK D-4-QAM",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -1995,7 +2004,7 @@
         },
         {
           "type": "open",
-          "section": "Erbil Po",
+          "section": "",
           "q": "9- Voltage control oscillator is used in the transmitter of the modulation type;\nB- QAM C-ASK D-PSK\n\nA- FSK",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -2004,7 +2013,7 @@
         },
         {
           "type": "open",
-          "section": "Erbil Po",
+          "section": "",
           "q": "10- The line coding type that has no DC component is:\n\nB-Polar—RZ C-Polar-NRZ-4 DPE\n\nA> Unipolar\n50 Marks",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -2014,7 +2023,7 @@
         {
           "type": "open",
           "section": "Q2/ Answer following questions:",
-          "q": "umber of levels on performance and data rate,\n\nQu\n\nA- Explain effect of increasing ni\nB- A sine wave, its peak-to-peak amplitude is 20v, and 10 cycles per second. 1- Sketch the signal in the time\n\nand frequency domains, 2- find its period, 3- find wavelength in a free-space chanacl.\n1}, modulate the data using, |- Unipolar, 2- Polar-Biphase\n\nC Giventhedata(O 1 TF ool\ndifferential Manchester [ No inversion: next bit is 1, Inversion: next dit is 0 J.\nD- Given the data[ 1 0 | 0 J, modulate the data \" os . is\nusing ASK, FSK and PSK. se ro\nE- Given the figurel, find the amplification value of the igurel ties\namplifier by dB if power at Point! is 1ow and power at wena hee | Car se\nPoint3 is 40w. neta\nFill in the following blanks with the correct answers {20 Marks",
+          "q": "umber of levels on performance and data rate,\n\nQu\n\nA- Explain effect of increasing ni\nB- A sine wave, its peak-to-peak amplitude is 20v, and 10 cycles per second. 1- Sketch the signal in the time\n\nand frequency domains, 2- find its period, 3- find wavelength in a free-space chanacl.\n1}, modulate the data using, - Unipolar, 2- Polar-Biphase\n\nC Giventhedata(O 1 TF ool\ndifferential Manchester [ No inversion: next bit is 1, Inversion: next dit is 0 J.\nD- Given the data[ 1 0 0 J, modulate the data \" os . is\nusing ASK, FSK and PSK. se ro\nE- Given the figurel, find the amplification value of the igurel ties\namplifier by dB if power at Point! is 1ow and power at wena hee Car se\nPoint3 is 40w. neta\nFill in the following blanks with the correct answers {20 Marks",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
           "imageUrl": null,
@@ -2118,7 +2127,7 @@
         {
           "type": "open",
           "section": "Q5",
-          "q": "Following is a buggy MATLAB program that solves a finance problem. The code contains several\nbugs (errors). Identify and fix the bugs so that the program runs correctly and produces the intended\nresults. i [6 Marks\nAnalyze a store's monihly sales of two products. Compute total revenue, statistics on monthly revenue, apply a\ndiscount, and plot monthly revenue highlighting the highest month. Use foops and if-conditions; no functions.\npricet=15 price2=25; q1=120; q2= 80;\nrevenuet = price? * q1; revenue? = price? * q2;\nfotal_revenue = revenue1* revenue2; ‘ 4 : i\n%Monthly revenue analysis\nmonthly_revenue = randi({1000 000}, 1 12); *\navg_rev = mean(monthly_revenue), x\nmax_sev = max(monthly_revenue);\nmin_rev = minimum(monthly_revenue); sf\nCalculate Revenue.\nfori=1to 12 ,\nif monthly_revenuoe(i) => avg_rev 4\niprintf(Morth %d revenue is above average\\, ));\nvend NG\nend cae a\npricet = pricet * 0.9; price2 = price? * 0.9; new_rev1 = pricet * q1; new_rev2 = price2* q2;\nploi(monthly_revenue, 'g-\\ ‘LineWiath’, 2);grid\nxiabi(‘Monih); yiabl( Revenue); tite ‘Monthly Sales Revenue);\nfs, idx] = max(monthly_revenue);\nhold on; . : noe | \\ y\nplottidx, monthly_revenue(Idx), ro’, \"MarkerSize, 10);\nif max_rev> 4500 \\ Lecturers:\ndisp(‘Highest revenue exceeded 4500’); Ms, Nven M. Amman\nend Mr. Barzan R. Khaled\nPage 1 of\nics} CamScanner",
+          "q": "Following is a buggy MATLAB program that solves a finance problem. The code contains several\nbugs (errors). Identify and fix the bugs so that the program runs correctly and produces the intended\nresults. i [6 Marks\nAnalyze a store's monihly sales of two products. Compute total revenue, statistics on monthly revenue, apply a\ndiscount, and plot monthly revenue highlighting the highest month. Use foops and if-conditions; no functions.\npricet=15 price2=25; q1=120; q2= 80;\nrevenuet = price? * q1; revenue? = price? * q2;\nfotal_revenue = revenue1* revenue2; ‘ 4 : i\n%Monthly revenue analysis\nmonthly_revenue = randi({1000 000}, 1 12); *\navg_rev = mean(monthly_revenue), x\nmax_sev = max(monthly_revenue);\nmin_rev = minimum(monthly_revenue); sf\nCalculate Revenue.\nfori=1to 12 ,\nif monthly_revenuoe(i) => avg_rev 4\niprintf(Morth %d revenue is above average\\, ));\nvend NG\nend cae a\npricet = pricet * 0.9; price2 = price? * 0.9; new_rev1 = pricet * q1; new_rev2 = price2* q2;\nploi(monthly_revenue, 'g-\\ ‘LineWiath’, 2);grid\nxiabi(‘Monih); yiabl( Revenue); tite ‘Monthly Sales Revenue);\nfs, idx] = max(monthly_revenue);\nhold on; . : noe \\ y\nplottidx, monthly_revenue(Idx), ro’, \"MarkerSize, 10);\nif max_rev> 4500 \\ Lecturers:\ndisp(‘Highest revenue exceeded 4500’); Ms, Nven M. Amman\nend Mr. Barzan R. Khaled\nPage 1 of\nics} CamScanner",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Practical.pdf",
           "imageUrl": null,
@@ -2185,7 +2194,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "1- The reliability of a network is measured Via .scsny scseesny eeeneee\n2+ The three main characteristics of a signal that have role in jitter a1€ ..s.secsuy sseeesny ceeeeeee\n3+ The rate of change of amplitude with respect to time is definition Of .......+-",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
@@ -2194,7 +2203,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "4- Latency is collection of several times, that those time factors affect latency [Write 2 out of 4] -..eesuyeeeesn\n5+ The part that converts digital data to analog signal in the block diagram of a communication system is ......\n02/ Answer Following [30 Marks\n1+ The period of a signal is 10us, what i its frequency in KHz.\n2+ Consider the 10° channel of FM radio broadcasting, find Fy, F, F, and B.W.\n3+ A digital signal can’t be sent over a wireless channel directly especially when the channel is bandpass, why?\n‘What processes needs to be done before sending it over a wireless channel.\n03/A sine wave with Vp.» = 32 v, three bits are transmitted at a time, Let the signal frequency is 10Hz and\nsampling frequency (Fs) is 60 samples/s. Sample the signal for one cycle only to find PAM, then\n‘quantize the samples and find quantization error, finally encode the quantized data. Note that, let the\nfirst sample starts after Ts seconds. (30 marks\n(04/ Giving following data: (20 marks\n1 0.1 “10° Opssiay",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
@@ -2203,7 +2212,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "1- Apply line code to change the data to digital signal using line coding formats:\na. Polar-NRZ-Level (NRZ-L)\nbb. Polar biphase-differential Manchester (No Inversion: Next bit is 1, Inversion: Next bit is 0",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
@@ -2212,7 +2221,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "2- Modulate the data using ASK and PSK modulations.\nMay the odds be ever in your favor\n; Dr. Salar Kheder Shaikhah\nPage 1 of",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
@@ -2419,8 +2428,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "ue tte",
-          "q": "inistry * C f Class : Fifth Semester Ez\nPe Mee ar paduiWaroee sos. B Communication-Practical a\n& es 7 . Ss\ni é4 rasoplast | 2023-2024 Code : s\nf Sia | Midterm Examination s\na . j ET ; m Ta shi E\n: QI) write a MATLAB program to find M~1ifM=A + BCB’, where T is the transpose\n1 0XORO 0\na oe3 O 0 0 0 3 : A ‘ek 1 1\nA=j00400 ea, se an\nSes Od ; mel | me 2 ae\nh “i aah \\ eR Oe aes\n\"TRE 0, Ti fei 1 0 aa a\ni os i",
+          "section": "",
+          "q": "inistry * C f Class : Fifth Semester Ez\nPe Mee ar paduiWaroee sos. B Communication-Practical a\n& es 7 . Ss\ni é4 rasoplast 2023-2024 Code : s\nf Sia Midterm Examination s\na . j ET ; m Ta shi E\n: QI) write a MATLAB program to find M~1ifM=A + BCB’, where T is the transpose\n1 0XORO 0\na oe3 O 0 0 0 3 : A ‘ek 1 1\nA=j00400 ea, se an\nSes Od ; mel me 2 ae\nh “i aah \\ eR Oe aes\n\"TRE 0, Ti fei 1 0 aa a\ni os i",
           "code": "",
           "filename": "1.jpg",
           "lang": "MATLAB",
@@ -2432,7 +2441,7 @@
         {
           "type": "open",
           "section": "Q2) Create the he pene",
-          "q": "File. O25\" % 0. 7emmee. 0 A. 25,92 52.25 u\nae 2 f 8 ro i 12 14\n“ls ie 25 . 30 a\nAR ay You Miu \\ nS : :\n\n— 2 Yreate.a 3 x 6 matrix Ga such that its first row includes the elements of the second column of K \"\nfollowelay the elements of the fifth column of K, the second row of Ga include the first six\nelements Pine second row of K, and the third row of Ga includes the last six elements of the third\n\n_ row of K. y :\nB) Create a2 x 4 matrix Gb that contains the first two rows and columns 3 through 6 of K\n\neh a ee) > i at\n\nKary (as ss Bee 2 sh Sen te &. = os 7\n\n> Q3)manpeSfigdefined MATLAB as follows: Wwe gh\n\nSO Sot Memes ei ae — 3\nsae N Fn abi ie ee\n: ‘ me Gere A\n3 : Bee he is n <eRr=\n\n19 os, a ee 11 15 19 2\n\n¥ gs: rite a MATLAB commandsto findB,D,andC: ==. 9) ie eee at\n\nfia . | nt Lectu ir er: Diana Hayder Hussein",
+          "q": "File. O25\" % 0. 7emmee. 0 A. 25,92 52.25 u\nae 2 f 8 ro i 12 14\n“ls ie 25 . 30 a\nAR ay You Miu \\ nS : :\n\n— 2 Yreate.a 3 x 6 matrix Ga such that its first row includes the elements of the second column of K \"\nfollowelay the elements of the fifth column of K, the second row of Ga include the first six\nelements Pine second row of K, and the third row of Ga includes the last six elements of the third\n\n_ row of K. y :\nB) Create a2 x 4 matrix Gb that contains the first two rows and columns 3 through 6 of K\n\neh a ee) > i at\n\nKary (as ss Bee 2 sh Sen te &. = os 7\n\n> Q3)manpeSfigdefined MATLAB as follows: Wwe gh\n\nSO Sot Memes ei ae — 3\nsae N Fn abi ie ee\n: ‘ me Gere A\n3 : Bee he is n <eRr=\n\n19 os, a ee 11 15 19 2\n\n¥ gs: rite a MATLAB commandsto findB,D,andC: ==. 9) ie eee at\n\nfia . nt Lectu ir er: Diana Hayder Hussein",
           "code": "",
           "filename": "1.jpg",
           "lang": "MATLAB",
@@ -2467,7 +2476,7 @@
         {
           "type": "open",
           "section": "inis i Ed cation & abi tsi 8. BA A Ratie rage aie",
-          "q": "goa . Code :\n: rasoplast\n2023 — 2024\n4 , — Midterm Examination\na following: [20 marks",
+          "q": "goa . Code :\n: rasoplast\n2023 — 2024\n4. — Midterm Examination\na following: [20 marks",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 2.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=12CeTDD6IojKFLeMdut7QFj_gHdrai0K3&sz=w1200",
@@ -2597,7 +2606,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "6m",
+          "section": "",
           "q": "Wc Biwaton—S*«wmemeser se\nfof“ Manust 5\n2021 -2022 HisstACtecary\nFinal Examination",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Communication.pdf",
@@ -2606,7 +2615,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "1- The module that converts data into transmittable signals is:\nA- Source B- Transmitter C- Channel D- Receiver",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Communication.pdf",
@@ -2615,7 +2624,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "2- You and your brother are using WIFI at home, the communication from access point to you[both) is:\nA-Point-to-point —_B- Point-to-multipoint —C- Simplex D- Full-duplex",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Communication.pdf",
@@ -2624,7 +2633,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "3- Your internet disconnects repeatedly, means one of the following Is not satisfied:\nA- Performance _B- Reliability C- Security D- Distortion",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Communication.pdf",
@@ -2633,7 +2642,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "4- The offset between sine and cosine waves is:\nA 9 - B- 180° C60 D-45°",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Communication.pdf",
@@ -2642,7 +2651,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "5- Which of the following signals is common (mostly used) in data communication:\nA- non-Periodic composite B- non-Periodic. ‘simple C- Periodic composite D- Periodic simple",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Communication.pdf",
@@ -2651,7 +2660,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "6- Bandwidth of an FM channel is:\nA-200 KHz ~B- 0.2 KHz C- 10 KHz D- 10 MHz",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Communication.pdf",
@@ -2660,7 +2669,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "7- A signal travels through a channel, its power is reduced from 1pw to 625*10\"w, the attenuation is:\nA- -308 & -60B Cc -9dB “ D- -12dB",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Communication.pdf",
@@ -2669,7 +2678,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "8- The noise produces between two Pair of twisted pair cables that pass through same medium is:\nA- Thermal B- Induced - - ©: Crosstalk D. Impulse",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Communication.pdf",
@@ -2678,8 +2687,8 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
-          "q": "9- For a given system if a message size is increased, the latency will be:\n4: Decreased B- Increased C- Remain same D- Non-of these",
+          "section": "",
+          "q": "9- For a given system if a message size is increased, the latency will be:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Communication.pdf",
           "imageUrl": null,
@@ -2687,7 +2696,16 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
+          "q": "4: Decreased B- Increased C- Remain same D- Non-of these",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Data Communication.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1hZHOxoyzfXB7GSDzJut2DCc-DoSAdtNt/preview"
+        },
+        {
+          "type": "open",
+          "section": "",
           "q": "10- One of the following is not a good characteristic in all conditions to be available in line coding:\nSs Complexity 8- Immunity to noise —_C- Self-synchronization D- DC. component",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Communication.pdf",
@@ -2751,7 +2769,7 @@
         {
           "type": "open",
           "section": "Q2/ Answer the following: : [40 Marks",
-          "q": "5. Average value of baud rate if one data element Is encoded as two signal elements\nPage | of 2 z",
+          "q": "5. Average value of baud rate if one data element Is encoded as two signal elements\nPage of 2 z",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Communication.pdf",
           "imageUrl": null,
@@ -3166,7 +3184,7 @@
         },
         {
           "type": "open",
-          "section": "2. clear;",
+          "section": "",
           "q": "3. % m3ash",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Practical Project 9-10 (code).pdf",
@@ -3443,13 +3461,13 @@
       "id": "das505-2918aa00",
       "driveId": "1LmxtzrAu45r40fAywOLp78A2wAw_LIpS",
       "year": "2026–2027",
-      "title": "Final Data Structure 2026-2027",
+      "title": "2026–2027 Final Exam — 1st Attempt",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "pdf",
       "pages": 2,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Final Data Structure 2026-2027.pdf",
       "sourcePath": "Asila / 2026-2027  Folders / Final / Theory / Final Data Structure 2026-2027.pdf",
@@ -3457,121 +3475,217 @@
       "questions": [
         {
           "type": "open",
-          "section": "Tnformation",
-          "q": "ai/Fill in the blanks with the correct term or notation. (20 Marks)\n1, a(n) is a well-defined computational procedure that takes some value(s) as\ninput and produces some value(s) as output in a finite amount of time.\n2, To prove an algorithm's correctness using 2 loop invariant, we must show three\nproperties: cass elise aienametne/ ati meester",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final Data Structure 2026-2027.pdf",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "1. A(n) ________ is a well-defined computational procedure that takes some value(s) as input and produces some value(s) as output in a finite amount of time.",
+          "answer": "algorithm",
+          "exp": "Standard CLRS definition of an algorithm.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
         },
         {
           "type": "open",
-          "section": "Tnformation",
-          "q": "3. Inthe best case, when the input array is already sorted, Insertion Sort runs in\ntime.\n‘ Rec ’ 4",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final Data Structure 2026-2027.pdf",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "2. To prove an algorithm's correctness using a loop invariant, we must show three properties: ________, ________, and ________.",
+          "answer": "Initialization, Maintenance, and Termination",
+          "exp": "Initialization: true before first iteration; Maintenance: remains true before next iteration; Termination: useful property when the loop ends.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
         },
         {
           "type": "open",
-          "section": "Tnformation",
-          "q": "4. Merge Sort achieves a worst-case running time of __-",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final Data Structure 2026-2027.pdf",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "3. In the best case, when the input array is already sorted, Insertion Sort runs in ________ time.",
+          "answer": "Θ(n) (or O(n) / linear time)",
+          "exp": "Each element is compared once with its predecessor and no shifts are needed.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
         },
         {
           "type": "open",
-          "section": "Tnformation",
-          "q": "5. An) Sov is an equation that defines a function in terms of its value on smaller\ninputs, used to analyze recursive algorithms.\n6. @-notation characterizes a(n) bound on the asymptotic behavior of a\nfunction.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final Data Structure 2026-2027.pdf",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "4. Merge Sort achieves a worst-case running time of ________.",
+          "answer": "Θ(n log n) (or O(n log n))",
+          "exp": "Recurrence T(n) = 2T(n/2) + Θ(n) solves to Θ(n log n) in best, average, and worst cases.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
         },
         {
           "type": "open",
-          "section": "Tnformation",
-          "q": "7. While O-notation is like <, Little-o notation (0) is equivalent to and Little-\n‘omega notation (w) is equivalent to :",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final Data Structure 2026-2027.pdf",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "5. A(n) ________ is an equation that defines a function in terms of its value on smaller inputs, used to analyze recursive algorithms.",
+          "answer": "recurrence (recurrence relation)",
+          "exp": "Example: T(n) = 2T(n/2) + cn.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
         },
         {
           "type": "open",
-          "section": "Tnformation",
-          "q": "8. Stacks use a policy, whereas Queues use a policy.\n9, The INSERT operation on a stack is called and the DELETE operation is\ncalled :",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final Data Structure 2026-2027.pdf",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "6. Θ-notation characterizes a(n) ________ bound on the asymptotic behavior of a function.",
+          "answer": "tight (asymptotically tight)",
+          "exp": "Θ(g(n)) bounds f(n) from both above and below within constant factors.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
         },
         {
           "type": "open",
-          "section": "Tnformation",
-          "q": "10. In an artay-implemented queue, when Q.head == Q.tail, the queue is :",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final Data Structure 2026-2027.pdf",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "7. While O-notation is like ≤, Little-o notation (o) is equivalent to ________, and Little-omega notation (ω) is equivalent to ________.",
+          "answer": "< (strictly less than) and > (strictly greater than)",
+          "exp": "o(g(n)) is a non-tight upper bound (<) and ω(g(n)) is a non-tight lower bound (>).",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
         },
         {
           "type": "open",
-          "section": "Tnformation",
-          "q": "11. A(n) {sa dummy object in a circular doubly linked list that simplifies\nboundary conditions by replacing NIL,\n(/12.\\nthe____ representation for rooted trees with unbounded branching, each\nnode has pointers to its leftmost child and the sibling immediately to its right.\n___| 13. Under reasonable assumptions, the expected search time in ahash tableis i\ne Dut Che worst-case searchalmeis oscil Aye) Be laa\neG en nee eae Ry Wee se",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final Data Structure 2026-2027.pdf",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "8. Stacks use a ________ policy, whereas Queues use a ________ policy.",
+          "answer": "LIFO (Last-In, First-Out) and FIFO (First-In, First-Out)",
+          "exp": "Stacks remove the most recently inserted element; Queues remove the oldest element.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
         },
         {
           "type": "open",
-          "section": "Tnformation",
-          "q": "14. For any node xin a Binary Search Tree, ify isa node in the left subtree of x, then y.key ©\na alee aa\naut es\nsha eli ga\nPERG igh ilipcns rang\nOar aa\ni Pier",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final Data Structure 2026-2027.pdf",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "9. The INSERT operation on a stack is called ________, and the DELETE operation is called ________.",
+          "answer": "PUSH and POP",
+          "exp": "PUSH inserts onto S.top; POP removes and returns the element at S.top.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
         },
         {
           "type": "open",
-          "section": "Q2/ Answer the following questions: (40 Marks)",
-          "q": "‘A. Explain the Divide, Conquer, and Combine steps specifically for the Merge Sort\nalgorithm.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final Data Structure 2026-2027.pdf",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "10. In an array-implemented queue, when Q.head == Q.tail, the queue is ________.",
+          "answer": "empty",
+          "exp": "When Q.head == Q.tail, there are no elements waiting in the queue (underflow if DEQUEUE is attempted).",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
         },
         {
           "type": "open",
-          "section": "Q2/ Answer the following questions: (40 Marks)",
-          "q": "8. Express the function f(n) 5 7n? + 100n?- 20n + 6 in terms of ©-notation, ang explain\nwhy itis also O(n*) and Q(n?).\nC. Compare the performance of a doubly linked list and an array for (a)\ninsertion/deletion and (b) accessing the k\" element\nD. Demonstrate what happens when we insert the keys 5, 28, 19, 15, 20, 33, 12, 17, 10\ninto @ hash table of size m = 9 with collisions resolved by chaining, using the hash\nfunction h({k) = k mod 9.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final Data Structure 2026-2027.pdf",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "11. A(n) ________ is a dummy object in a circular doubly linked list that simplifies boundary conditions by replacing NIL.",
+          "answer": "sentinel",
+          "exp": "The sentinel node L.nil points to head (L.nil.next) and tail (L.nil.prev).",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
         },
         {
           "type": "open",
-          "section": "Q12 (40 Marks)",
-          "q": "Write pseudocode for the following algorithms: (40 Marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final Data Structure 2026-2027.pdf",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "12. In the ________ representation for rooted trees with unbounded branching, each node has pointers to its leftmost child and the sibling immediately to its right.",
+          "answer": "left-child, right-sibling",
+          "exp": "Each node stores x.p, x.left-child, and x.right-sibling, using only O(n) space.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview",
-          "choicesPreview": [
-            "A. Write the PUSH and POP algorithms for a stack, considering overflow and underflow. :",
-            "B. Write the LIST-DELETE algorithm for a doubly linked list (without a sentinel).",
-            "C. Write the HASH-SEARCH algorithm for a hash table using open addressing.",
-            "D. Write the INORDER-TREE-WALK algorithm for displaying a sorted Binary Search Tree. i a lh ee Be Sem ee Bee a i a x ee eee MP re ae aa , KostabDishad anaedee ‘i , As"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "13. Under reasonable assumptions, the expected search time in a hash table is ________, but the worst-case search time is ________.",
+          "answer": "O(1) (Θ(1)) and O(n) (Θ(n))",
+          "exp": "Worst case occurs when all n keys hash to the same slot.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks (20 Marks)",
+          "q": "14. For any node x in a Binary Search Tree, if y is a node in the left subtree of x, then y.key ≤ ________.",
+          "answer": "x.key",
+          "exp": "By the BST property: left subtree keys ≤ x.key ≤ right subtree keys.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Short Answer & Analysis (40 Marks)",
+          "q": "A. Explain the Divide, Conquer, and Combine steps specifically for the Merge Sort algorithm.",
+          "answer": "Divide: Split the n-element array A[p..r] into two subarrays A[p..q] and A[q+1..r] of about n/2 elements each, where q = ⌊(p + r) / 2⌋.\n\nConquer: Recursively sort the two subarrays A[p..q] and A[q+1..r] using Merge Sort (base case: a 1-element subarray is already sorted).\n\nCombine: Merge the two sorted subarrays into a single sorted array A[p..r] in Θ(n) time.",
+          "exp": "Total running time: T(n) = 2T(n/2) + Θ(n) = Θ(n log n).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Short Answer & Analysis (40 Marks)",
+          "q": "B. Express the function f(n) = 7n³ + 100n² - 20n + 6 in terms of Θ-notation, and explain why it is also O(n⁵) and Ω(n²).",
+          "answer": "f(n) = Θ(n³) because the dominant (highest-degree) term is 7n³; lower-order terms and the constant 7 are dropped.\n\nWhy O(n⁵)? Big-O is an upper bound (≤). Since n³ grows slower than n⁵, there exist positive constants c and n₀ such that 7n³ + 100n² - 20n + 6 ≤ c·n⁵ for all n ≥ n₀.\n\nWhy Ω(n²)? Big-Ω is a lower bound (≥). Since n³ grows faster than n², there exist positive constants c and n₀ such that 7n³ + 100n² - 20n + 6 ≥ c·n² for all n ≥ n₀.",
+          "exp": "Tight bound = Θ(n³). Any higher degree gives a valid O-bound, any lower degree gives a valid Ω-bound.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Short Answer & Analysis (40 Marks)",
+          "q": "C. Compare the performance of a doubly linked list and an array for (a) insertion/deletion and (b) accessing the k-th element.",
+          "answer": "(a) Insertion / Deletion:\n- Doubly Linked List: O(1) when given a pointer to the node (just update prev/next pointers; no shifting).\n- Array: O(n) in the worst/average case because inserting or deleting at the start or middle requires shifting elements.\n\n(b) Accessing the k-th element:\n- Doubly Linked List: O(n) because you must traverse sequentially from the head (or tail).\n- Array: O(1) constant time via direct index calculation (A[k]).",
+          "exp": "Linked lists excel at dynamic insert/delete with a pointer; arrays excel at random access.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Short Answer & Analysis (40 Marks)",
+          "q": "D. Demonstrate what happens when we insert the keys 5, 28, 19, 15, 20, 33, 12, 17, 10 into a hash table of size m = 9 with collisions resolved by chaining, using h(k) = k mod 9.",
+          "answer": "Slot 0: NIL\nSlot 1: 10 → 19 → 28 (head insertion; or 28 → 19 → 10 if appended)\nSlot 2: 20\nSlot 3: 12\nSlot 4: NIL\nSlot 5: 5\nSlot 6: 33 → 15 (or 15 → 33)\nSlot 7: NIL\nSlot 8: 17\n\nCheck: 5%9=5, 28%9=1, 19%9=1, 15%9=6, 20%9=2, 33%9=6, 12%9=3, 17%9=8, 10%9=1.",
+          "exp": "Collisions occur at slot 1 (28, 19, 10) and slot 6 (15, 33). Each slot stores a linked list of colliding keys.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q3) Algorithms & Pseudocode (40 Marks)",
+          "q": "A. Write the PUSH and POP algorithms for a stack, considering overflow and underflow.",
+          "lang": "Pseudocode",
+          "filename": "Stack.txt",
+          "answer": "PUSH checks if S.top == S.size (overflow) before incrementing S.top and storing x. POP checks if S.top == 0 (underflow) before decrementing S.top and returning S[S.top + 1].",
+          "code": "PUSH(S, x)\n  if S.top == S.size\n      error \"overflow\"\n  else\n      S.top = S.top + 1\n      S[S.top] = x\n\nPOP(S)\n  if S.top == 0\n      error \"underflow\"\n  else\n      S.top = S.top - 1\n      return S[S.top + 1]",
+          "exp": "Both operations run in O(1) time (1-based array indexing, CLRS convention).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q3) Algorithms & Pseudocode (40 Marks)",
+          "q": "B. Write the LIST-DELETE algorithm for a doubly linked list (without a sentinel).",
+          "lang": "Pseudocode",
+          "filename": "ListDelete.txt",
+          "answer": "Update x.prev.next to x.next (or update L.head if x is the head), and if x.next != NIL update x.next.prev to x.prev.",
+          "code": "LIST-DELETE(L, x)\n  if x.prev != NIL\n      x.prev.next = x.next\n  else\n      L.head = x.next\n  if x.next != NIL\n      x.next.prev = x.prev",
+          "exp": "Runs in O(1) time given a pointer to node x (CLRS Chapter 10).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q3) Algorithms & Pseudocode (40 Marks)",
+          "q": "C. Write the HASH-SEARCH algorithm for a hash table using open addressing.",
+          "lang": "Pseudocode",
+          "filename": "HashSearch.txt",
+          "answer": "Probe sequence j = h(k, i) for i = 0, 1, ..., m-1 until T[j] == k (found), T[j] == NIL (not found), or all m slots are checked.",
+          "code": "HASH-SEARCH(T, k)\n  i = 0\n  repeat\n      j = h(k, i)\n      if T[j] == k\n          return j\n      i = i + 1\n  until T[j] == NIL or i == m\n  return NIL",
+          "exp": "Stops early on NIL because open addressing places keys along the probe sequence without gaps (unless deleted — use DELETED tombstone if deletions are supported).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q3) Algorithms & Pseudocode (40 Marks)",
+          "q": "D. Write the INORDER-TREE-WALK algorithm for displaying a sorted Binary Search Tree.",
+          "lang": "Pseudocode",
+          "filename": "InorderWalk.txt",
+          "answer": "Recursively traverse the left subtree, print x.key, then recursively traverse the right subtree.",
+          "code": "INORDER-TREE-WALK(x)\n  if x != NIL\n      INORDER-TREE-WALK(x.left)\n      print x.key\n      INORDER-TREE-WALK(x.right)",
+          "exp": "Prints all n keys of a BST in nondecreasing sorted order in Θ(n) time.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2026–2027",
+      "date": "14/12/2026",
       "imageUrl": "https://drive.google.com/thumbnail?id=1LmxtzrAu45r40fAywOLp78A2wAw_LIpS&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/1LmxtzrAu45r40fAywOLp78A2wAw_LIpS/preview",
       "isVisual": false
@@ -3671,7 +3785,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "rw",
+          "section": "",
           "q": "Name: EPU —ISE- DAS 505 Quiz / Group A\n\nQ/ Write pseudocode for HASH-SEARCH for Hash Tables with Open Addressing",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz 3.jpg",
@@ -3781,7 +3895,7 @@
         {
           "type": "open",
           "section": "Question 2",
-          "q": "2. In the best-cage SC@Nario for Insertion Sort, the inner While loop Must stil] compare the ke y with\nevery element In the Sorted 6uUbarray,\na A recurrence relation is an Squation that defines a function in terms of its value On Smaller\nInputs,\n4, The \"Combine' 8l0p of the Divide and Conquer Paradigm iNVolves Merging the Solutions of the\nsuUbproblems te Create a 80lution to the Original Problem,",
+          "q": "2. In the best-cage SC@Nario for Insertion Sort, the inner While loop Must stil] compare the ke y with\nevery element In the Sorted 6uUbarray,\na A recurrence relation is an Squation that defines a function in terms of its value On Smaller\nInputs,\n4. The \"Combine' 8l0p of the Divide and Conquer Paradigm iNVolves Merging the Solutions of the\nsuUbproblems te Create a 80lution to the Original Problem,",
           "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
           "exp": "From 2.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1mAiudMj5UUNsM_gx_sHGVNw5M2Tgil79&sz=w1200",
@@ -3821,7 +3935,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "el .",
+          "section": "",
           "q": "Write a Java program that processes the registration data of four\nemployees applying for a job.\n\nEach employee provides the following information:\n+ Name: must not exceed 10 characters. :\ne Salary: must be 500 or higher.\ne Age: must be greater than 20.\n\nUse a Stack to store only the employees who pass all validation rules.\nYour program should: ;",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data structure P (26-27) first Attempt.pdf",
@@ -3857,8 +3971,8 @@
         },
         {
           "type": "open",
-          "section": "4. At the end, print:",
-          "q": "o The names of accepted employees.\no The names of rejected employees.\n\nMr.Melad yousif\n\nMr.Kosrat Dilshad\nMr.Rasty Bagal\n\nPage | of\n\n! Scanned with\n4 © camScanner\n\nWrite a Java program that processes the registration data of four, students applying\nfor a university scholarship.\n\nEach student provides the following information:\nName: must not exceed 10 characters.\nStudent ID: must contain digits only.\nGPA: must be 2.5 or higher.\nAge: must be greater than 18. i\nUse a Queue to store only the students who pass all validation rules.\nYour program should:",
+          "section": "",
+          "q": "o The names of accepted employees.\no The names of rejected employees.\n\nMr.Melad yousif\n\nMr.Kosrat Dilshad\nMr.Rasty Bagal\n\nPage of\n\n! Scanned with\n4 © camScanner\n\nWrite a Java program that processes the registration data of four, students applying\nfor a university scholarship.\n\nEach student provides the following information:\nName: must not exceed 10 characters.\nStudent ID: must contain digits only.\nGPA: must be 2.5 or higher.\nAge: must be greater than 18. i\nUse a Queue to store only the students who pass all validation rules.\nYour program should:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data structure P (26-27) first Attempt.pdf",
           "imageUrl": null,
@@ -3916,7 +4030,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "1. A matrix is typically stored in memory ineither___—=—=—orderor__ sore.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -3925,7 +4039,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "2. The Divide and Conquer paradigm consists of three steps:______ the problem into\nsubproblems,_____s them recursively, and___—_——_the results.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -3934,7 +4048,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "3. To resolve hash map collisions, we can use two methods:__—— and",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -3943,7 +4057,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "4. The worst-case running time for Insertion Sort occurs when the array is sorted in\n\norder, resulting in a quadratic function of n or ©(n2).",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -3952,7 +4066,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "5. In the Random-Access Machine (RAM) model, are executed one after\nanother with no concurrency.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -3961,7 +4075,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "6. When analyzing the rate of growth for large inputs, we ignore constant and\nlower-order terms (e.g., considering only the n2 term in a quadratic function).",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -3970,7 +4084,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "7. Omega(Q)-notation characterizes a on the asymptotic behavior of a\nfunction.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -3979,7 +4093,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "8. A function f(n) belongs to ©(g(n)) if there exist positive constants cz, Cz, and no such that\n\nfor all n= no.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -3988,7 +4102,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "9. Insertion and deletion take time in a doubly linked list (given the element\npointer), whereas they take time in an array because elements must be\nshifted.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -3997,8 +4111,8 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
-          "q": "10. Ina binary tree, if a node x has no parent (x.p = NIL), then xis the 7\n\n11, When finding the successor of a node x that has a non-empty right subtree, the\nsuccessor is identified as the node within that right subtree.",
+          "section": "",
+          "q": "10. Ina binary tree, if a node x has no parent (x.p = NIL), then xis the 7",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
           "imageUrl": null,
@@ -4006,7 +4120,16 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
+          "q": "11. When finding the successor of a node x that has a non-empty right subtree, the\nsuccessor is identified as the node within that right subtree.",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Final-1st-2025-Theory.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17D4WFHCY90bVcU4Kg-ie1QHHNbEcb49W/preview"
+        },
+        {
+          "type": "open",
+          "section": "",
           "q": "12. The minimum key in a binary search tree can always be found at the node\nof the tree.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -4015,7 +4138,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "13. In a Red-Black tree, the root must always be 7",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Final-1st-2025-Theory.pdf",
@@ -4365,7 +4488,7 @@
         {
           "type": "open",
           "section": "Q2: A) Draw a binary tree for expression: (10Marks",
-          "q": "3. intj=l;\nwhileG <= n)f\njail\nO70)\nQa Muttipte choices (22 Marks)\n1, Which i the following is/are the levels of implementation of the data structure\nA) Abstract level\nB) Application level\n) Implementation level\nD)All ofthe above",
+          "q": "3. intj=l;\nwhileG <= n)f\njail\nO70)\nQa Muttipte choices (22 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
           "imageUrl": null,
@@ -4374,7 +4497,25 @@
         {
           "type": "open",
           "section": "Q2: A) Draw a binary tree for expression: (10Marks",
-          "q": "2. In.aqueue, the inital values of front pointer amd Rear pointer R should be «oN sve\nrespectively.\n‘A)Oand 1\nB)Oand-1\n©)-1ando\nD)1 and\n3, What is the need fora circular queue?",
+          "q": "1. Which i the following is/are the levels of implementation of the data structure\nA) Abstract level\nB) Application level\n) Implementation level\nD)All ofthe above",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tFzHKb07sOJPFG2-Va8JMva4Ugq-8uiP/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2: A) Draw a binary tree for expression: (10Marks",
+          "q": "2. In.aqueue, the inital values of front pointer amd Rear pointer R should be «oN sve\nrespectively.\n‘A)Oand 1\nB)Oand-1\n©)-1ando\nD)1 and",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tFzHKb07sOJPFG2-Va8JMva4Ugq-8uiP/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2: A) Draw a binary tree for expression: (10Marks",
+          "q": "3. What is the need fora circular queue?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
           "imageUrl": null,
@@ -4392,7 +4533,16 @@
         {
           "type": "open",
           "section": "Q2: A) Draw a binary tree for expression: (10Marks",
-          "q": "4) to delete elements based on priority\n4, What is the output of the following Java code?\npublic cass aeeay\npublic static votd msin(string ares)\n(Ant (Darr = (1,253,859\nsysten.out.orinintare( 21:\nsysten.out.pritio(arr})s\nFi a)4and2\n‘b)2 and 4\n) Sand 3\n4 @)3and5\n: (Q4zA) Write code program forthe Linear search algorithm. (Marks)\n= B) Write the bubble sort algorithm for the following elements:\nae 6,2,12,5,7,10 (Marks)\nca (© Write a code program for the following LinkedList (Marks)\n- I. elass Link\n= 2: publie inserts.\ncl (QS: Answer the following questions about Binary Tree below: (16 Marks)\na 1) What isthe height and depth for node 35?\nol 2) Write postorder algorithm ?\no 5) Steps for adding a rode with keys ((31 ).\nes 4) Find Inorder traversal. Ye\njogo\nAss.Prof. Dr. Brar kh.Hussan\nPageDor?\n\nQVA/ Write a Java program that does the following:",
+          "q": "4) to delete elements based on priority",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tFzHKb07sOJPFG2-Va8JMva4Ugq-8uiP/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2: A) Draw a binary tree for expression: (10Marks",
+          "q": "4. What is the output of the following Java code?\npublic cass aeeay\npublic static votd msin(string ares)\n(Ant (Darr = (1,253,859\nsysten.out.orinintare( 21:\nsysten.out.pritio(arr})s\nFi a)4and2\n‘b)2 and 4\n) Sand 3\n4 @)3and5\n: (Q4zA) Write code program forthe Linear search algorithm. (Marks)\n= B) Write the bubble sort algorithm for the following elements:\nae 6,2,12,5,7,10 (Marks)\nca (© Write a code program for the following LinkedList (Marks)\n- I. elass Link\n= 2: publie inserts.\ncl (QS: Answer the following questions about Binary Tree below: (16 Marks)\na 1) What isthe height and depth for node 35?\nol 2) Write postorder algorithm ?\no 5) Steps for adding a rode with keys ((31 ).\nes 4) Find Inorder traversal. Ye\njogo\nAss.Prof. Dr. Brar kh.Hussan\nPageDor?\n\nQVA/ Write a Java program that does the following:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
           "imageUrl": null,
@@ -4459,7 +4609,7 @@
         },
         {
           "type": "open",
-          "section": "2. L",
+          "section": "",
           "q": "vile <<a) 7433/3 C1)/ & 2 fy\nBea 1% c/s) x6\n3. \\ ad\nf0 53) oc)\nae Multiple choices ; (15 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Structure.pdf",
@@ -4484,7 +4634,7 @@
         {
           "type": "open",
           "section": "",
-          "q": "Dire idars ; [xa] K/3| 2 MeN Jey\nb. Large number Arithmetic :\n& Evaluation of arithmetic expressions A rt\n‘4, Allofthe above [aAIp IW 3)e (A #0 ant",
+          "q": "Dire idars ; [xa] K/3 2 MeN Jey\nb. Large number Arithmetic :\n& Evaluation of arithmetic expressions A rt\n‘4, Allofthe above [aAIp IW 3)e (A #0 ant",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Structure.pdf",
           "imageUrl": null,
@@ -4524,8 +4674,8 @@
         },
         {
           "type": "open",
-          "section": "20) OM",
-          "q": "Pe <7 \\ aN UN\nGQ \\@ GO dea,\ndine os STS\nJ RI OY qi\nBK Draw the Adjacency List graph table, for the graph below : (10 Marks)\nET a foe! Bat\n(Ae sinew 7 Bo\\ J\nX43 x /\nAss.Prof. Dr. Bzar kh.Hussan i\nSe esis Ey\nhe See\n\n2022 — 2023\nMidterm , _\nG:A) Define each of the following : (8 Marks)\n1, Graph 2: Queue.\nB) What are the Characteristics of a Data Structure? (8 Marks)\nB:A) What is the Postfix form for the following infix: . (8 Marks)\nB*8+(A*5-N+9)/Z mv\nB) Find the element location (4,3) of an array [5][4] when the base address is 542 (with row\nmethods) —— ——_ (8 Marks)\nC) If the elements “1”, “2”, “3”, “4” are placed in a queue and are deleted one at a time, in what\norder will they be removed (output will be: » » » ), and the Value for each Front and Rear?\n(8 Marks)\nBY Write code program for the followings:",
+          "section": "",
+          "q": "Pe <7 \\ aN UN\nGQ \\@ GO dea,\ndine os STS\nJ RI OY qi\nBK Draw the Adjacency List graph table, for the graph below : (10 Marks)\nET a foe! Bat\n(Ae sinew 7 Bo\\ J\nX43 x /\nAss.Prof. Dr. Bzar kh.Hussan i\nSe esis Ey\nhe See\n\n2022 — 2023\nMidterm , _\nG:A) Define each of the following : (8 Marks)\n1. Graph 2: Queue.\nB) What are the Characteristics of a Data Structure? (8 Marks)\nB:A) What is the Postfix form for the following infix: . (8 Marks)\nB*8+(A*5-N+9)/Z mv\nB) Find the element location (4,3) of an array [5][4] when the base address is 542 (with row\nmethods) —— ——_ (8 Marks)\nC) If the elements “1”, “2”, “3”, “4” are placed in a queue and are deleted one at a time, in what\norder will they be removed (output will be: » » » ), and the Value for each Front and Rear?\n(8 Marks)\nBY Write code program for the followings:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Data Structure.pdf",
           "imageUrl": null,
@@ -4568,7 +4718,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Bee epee Fie 2 he",
+          "section": "",
           "q": ". z College 5\ninformation Systems Engineering Dep. Date : 5 fia /2004\nFinal Examination\nQl:A) Define each of the following with an example: (8 Marks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Mid - Final Exam.pdf",
@@ -4577,7 +4727,7 @@
         },
         {
           "type": "open",
-          "section": "Bee epee Fie 2 he",
+          "section": "",
           "q": "1. Recursion. 2. Big (0)\nB) : Choice of these words do fill in the blanks below: (42 Marks)\nA: 1. Stack. 2. Queue. 3. Non-linear. 4. Linear",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Mid - Final Exam.pdf",
@@ -4586,7 +4736,7 @@
         },
         {
           "type": "open",
-          "section": "Bee epee Fie 2 he",
+          "section": "",
           "q": "1. Lineaf.... data structures, such as arrays and linked lists, store data sequentially.\n2.ylanclimesy data structures, such as trees and graphs, store data hierarchically or in connected\nformats",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Mid - Final Exam.pdf",
@@ -4595,8 +4745,8 @@
         },
         {
           "type": "open",
-          "section": "Bee epee Fie 2 he",
-          "q": "3. A ghxthis a collection of data organized based on the LIEO (Last In, First Out) principle,\n4, A @umeutis a linear data structure that follows the FIFO (First In, First Out) principle.\nB: I. postorder. 2. Inorder. 3. preorder",
+          "section": "",
+          "q": "3. A ghxthis a collection of data organized based on the LIEO (Last In, First Out) principle,",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Mid - Final Exam.pdf",
           "imageUrl": null,
@@ -4604,7 +4754,16 @@
         },
         {
           "type": "open",
-          "section": "Bee epee Fie 2 he",
+          "section": "",
+          "q": "4. A @umeutis a linear data structure that follows the FIFO (First In, First Out) principle.\nB: I. postorder. 2. Inorder. 3. preorder",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Mid - Final Exam.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ZcZUFSoae18vVBtnrP2qYIPZ7lV5aN1L/preview"
+        },
+        {
+          "type": "open",
+          "section": "",
           "q": "1. In......... traversal, the nodes are visited in the order: root, left subtree, right subtree.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Mid - Final Exam.pdf",
@@ -4613,7 +4772,7 @@
         },
         {
           "type": "open",
-          "section": "Bee epee Fie 2 he",
+          "section": "",
           "q": "2. Im .++++s0 traversal, the nodes are visited in the order: left subtree, rootj right subtree.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Mid - Final Exam.pdf",
@@ -4622,7 +4781,7 @@
         },
         {
           "type": "open",
-          "section": "Bee epee Fie 2 he",
+          "section": "",
           "q": "3. In... traversal, the nodes are visited in the order: left subtree, right subtree, root.\nC: 1, Linear, 2. Binary, 3. O(n). 4. O(log n)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Mid - Final Exam.pdf",
@@ -4631,7 +4790,7 @@
         },
         {
           "type": "open",
-          "section": "Bee epee Fie 2 he",
+          "section": "",
           "q": "1. Afitetsearch is used on sorted data and divides the search space in half with each step.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Mid - Final Exam.pdf",
@@ -4640,7 +4799,7 @@
         },
         {
           "type": "open",
-          "section": "Bee epee Fie 2 he",
+          "section": "",
           "q": "2. A.liveed search is used on unsorted data and checks each element sequentially.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Mid - Final Exam.pdf",
@@ -4649,7 +4808,7 @@
         },
         {
           "type": "open",
-          "section": "Bee epee Fie 2 he",
+          "section": "",
           "q": "3. The time complexity of binary search is <>.<.199.0)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Mid - Final Exam.pdf",
@@ -4658,7 +4817,7 @@
         },
         {
           "type": "open",
-          "section": "Bee epee Fie 2 he",
+          "section": "",
           "q": "4. The time complexity of linear search is .y.cur-\n’ Qz2: A) Draw a binary tree for expression: (8Marks)\nB) Determine the time complexity (Big O notation ) of the following: (G6Marks)\nF(n)=0(ns*n+n2-100)\neS\nint sum= 10;\nfor (int i=o;i<n;+#i) 2\nsum=sum+i om\nforint j=0; j<=i;+4j) 77\n3.intj=1; :\nwhileG <= n)\njase 5 eo lleyn)\nHe si ; 5 olf\nfor G= 13) <=n*n;j++)\n£0 53",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Mid - Final Exam.pdf",
@@ -4712,7 +4871,7 @@
         {
           "type": "open",
           "section": "Q4:A)",
-          "q": "B) Write the Insertion sort algorithm for the following elements below (by Descending).\n\n31, 25 , 36, 10 , 26, 15 (9Marks)\nC) Write a code program for the following LinkedList method. (GoMarks)",
+          "q": "B) Write the Insertion sort algorithm for the following elements below (by Descending).\n\n31. 25 , 36, 10 , 26, 15 (9Marks)\nC) Write a code program for the following LinkedList method. (GoMarks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Mid - Final Exam.pdf",
           "imageUrl": null,
@@ -4721,7 +4880,16 @@
         {
           "type": "open",
           "section": "Q4:A)",
-          "q": "1. publie Link find(int key)\n2, class DoublyLink\nQs As Fill in the following table ‘Time Complexities of Search & Sorting Algorithm\nAlgorithm [Best Case ___| Average Case\nLinear Search | © €1) | ety er\nBinary Search | _ © ( & Cpa\" i\nSelection Sort |e. Gn\") 7 | ocr? \\ Sey?) ee\nx Site §\n\nB: Answer the following questions about Binary Tree belaw: (oMarks)",
+          "q": "1. publie Link find(int key)",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: Mid - Final Exam.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ZcZUFSoae18vVBtnrP2qYIPZ7lV5aN1L/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q4:A)",
+          "q": "2. class DoublyLink\nQs As Fill in the following table ‘Time Complexities of Search & Sorting Algorithm\nAlgorithm [Best Case ___ Average Case\nLinear Search © €1) ety er\nBinary Search _ © ( & Cpa\" i\nSelection Sort e. Gn\") 7 ocr? \\ Sey?) ee\nx Site §\n\nB: Answer the following questions about Binary Tree belaw: (oMarks)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Mid - Final Exam.pdf",
           "imageUrl": null,
@@ -4782,7 +4950,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "sf J\neo YALL ZZ oa ee a\n$ Bi 4\nFs z= oD\n8 ° ae\nZ Px 9°\nPe es\nae Ye O° wr ~ Z “TF\nen 8 u Z i Z\ng oS o ne Zz\nSee ee an e ja) an\nSs b> F Ctere cant Ss ,\nI —_ iy) oO\neee ee e\nen Ee te Oc. ee = ft is (<2? ‘] Ss\n3} on Oo Vj\nYB ee s fe) 8 e ® = ee.\nGs 2 & & : o = fo) Z ON a eee Z\nQO BO ER US > im =\nwn a ™~ a p) cD) v A) = fe S\nRy Raa 2 Se B40 ee on S pee\n=a oO ee BLS ° pe = re\nMocks (4 os Sig ” ic) Q\na =~ faa) = & ponte Alot CD) GH\n=e = N |S = me me fal [ors is\nAQ S “a Q + & pay >\nae = a 5 7 ae 5/O}S 2 x\nee a v is ae | Oo a a a > oS\n. oa 2g ‘eo oS st) Su: 28 = >Use LBS Z\n7 Sie — Oy Ex\nmy rece a ie Ba be Ge ee el\nz Soe Mee Sle o = = = eee O =\nSs = 3 S ae CS SD of) rs\n2 3 og 8 2 eee a ee eee, oa ‘\n& a Sete eye 2 ee 5, ao oD fe = 2 ee)\nP2fleeish|se3 eee = ee :\n— PR o— oO\nve as © z i SON ges 2s = E\\O 5\n< ey es Dy 5 CD) < o © pao <a ro Op OS a PB dc \\O ee) is\neen = oe ea SS S a = c\ns alierom ros ro ro) Oo pe Oo .= & aS ee ZO oO Oo\nic © Gav eee Ss A 2: = so 8 BS i em S\n3) ) es we ©) a SS ov Da eo) oO a i eh ae oD Se O\n4 Oo fete ANDY Se ee SSSHERPZORSE\n= So 5 S = 6 ees Se BUG, aes\n5 Ge o m= = s 5 2D ee Sa 5 4 eee a\n3 Ae on a 0 2 3 Ge pS Cfb.E-= 8 2 og 2S\n8 my So 5 om Seon CY Ge ea ats oo Se oo Bet a ee\n: SS S Se, SE a 7 fw E 5 22 2og5 € eS\n4 G 22 = ‘) Go et my ae 3 @ 8 & Se Oe oS\n< oo), Ses & oe 86 G&S ee See Ey hs Sent ee = a2\n) 2 =v oe! oD fv} aE ras) (old) (ed) nl Qe n Se Siena a °\n£2: 5 2 2 am Ve eee ees SERRE Rea\n$6 5 02 a = & pede gs beiraas zee\n—_ re, om oe) Y — ra oO ao} w O oO oO Ha Fe\nsi 442 || = Elie\nga & 2% + so, Pea ha eliiiiaa’s\nwane G = ee ay a Oo o> £3 2 De\ns = FE O fay Jax a iS ele re gS S Oo ad 8 fee ee\neS 23 S SS eS Sh ona mec S OS OE 9 o =\n4 fez Loa < By ee jas SG me Me ES eS re S\nSE O & ie A fo) Se a SS Ss =) ise\nZ Ze i 1 ; oO Ss = ‘e) moe Hoe ee et\n5 eg iS pe See as.= 5 See ON eS\n4 oO Be cece 8s\nof CO ES ORANG faery m <\nOo sa >",
+          "q": "sf J\neo YALL ZZ oa ee a\n$ Bi 4\nFs z= oD\n8 ° ae\nZ Px 9°\nPe es\nae Ye O° wr ~ Z “TF\nen 8 u Z i Z\ng oS o ne Zz\nSee ee an e ja) an\nSs b> F Ctere cant Ss ,\nI —_ iy) oO\neee ee e\nen Ee te Oc. ee = ft is (<2? ‘] Ss\n3} on Oo Vj\nYB ee s fe) 8 e ® = ee.\nGs 2 & & : o = fo) Z ON a eee Z\nQO BO ER US > im =\nwn a ™~ a p) cD) v A) = fe S\nRy Raa 2 Se B40 ee on S pee\n=a oO ee BLS ° pe = re\nMocks (4 os Sig ” ic) Q\na =~ faa) = & ponte Alot CD) GH\n=e = N S = me me fal [ors is\nAQ S “a Q + & pay >\nae = a 5 7 ae 5/O}S 2 x\nee a v is ae Oo a a a > oS\n. oa 2g ‘eo oS st) Su: 28 = >Use LBS Z\n7 Sie — Oy Ex\nmy rece a ie Ba be Ge ee el\nz Soe Mee Sle o = = = eee O =\nSs = 3 S ae CS SD of) rs\n2 3 og 8 2 eee a ee eee, oa ‘\n& a Sete eye 2 ee 5, ao oD fe = 2 ee)\nP2fleeish se3 eee = ee :\n— PR o— oO\nve as © z i SON ges 2s = E\\O 5\n< ey es Dy 5 CD) < o © pao <a ro Op OS a PB dc \\O ee) is\neen = oe ea SS S a = c\ns alierom ros ro ro) Oo pe Oo .= & aS ee ZO oO Oo\nic © Gav eee Ss A 2: = so 8 BS i em S\n3) ) es we ©) a SS ov Da eo) oO a i eh ae oD Se O\n4 Oo fete ANDY Se ee SSSHERPZORSE\n= So 5 S = 6 ees Se BUG, aes\n5 Ge o m= = s 5 2D ee Sa 5 4 eee a\n3 Ae on a 0 2 3 Ge pS Cfb.E-= 8 2 og 2S\n8 my So 5 om Seon CY Ge ea ats oo Se oo Bet a ee\n: SS S Se, SE a 7 fw E 5 22 2og5 € eS\n4 G 22 = ‘) Go et my ae 3 @ 8 & Se Oe oS\n< oo), Ses & oe 86 G&S ee See Ey hs Sent ee = a2\n) 2 =v oe! oD fv} aE ras) (old) (ed) nl Qe n Se Siena a °\n£2: 5 2 2 am Ve eee ees SERRE Rea\n$6 5 02 a = & pede gs beiraas zee\n—_ re, om oe) Y — ra oO ao} w O oO oO Ha Fe\nsi 442  = Elie\nga & 2% + so, Pea ha eliiiiaa’s\nwane G = ee ay a Oo o> £3 2 De\ns = FE O fay Jax a iS ele re gS S Oo ad 8 fee ee\neS 23 S SS eS Sh ona mec S OS OE 9 o =\n4 fez Loa < By ee jas SG me Me ES eS re S\nSE O & ie A fo) Se a SS Ss =) ise\nZ Ze i 1 ; oO Ss = ‘e) moe Hoe ee et\n5 eg iS pe See as.= 5 See ON eS\n4 oO Be cece 8s\nof CO ES ORANG faery m <\nOo sa >",
           "code": "",
           "filename": "Final 2026-2027 Digital Image.jpg",
           "lang": "MATLAB",
@@ -4817,7 +4985,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": ": g me\nPe = ~f i\nhow\ng q 3S g ;\nLoS : Nn\ngE 3 fy om A. & yee 2 ls\nsc = OS = ke og & a Sh 5 3\n& aa) ~ H Dia = & oy Vay ro) U 8\nRee: eS Ss 0 yee a. A a aa 3 & S\nBESO Si Sas SSS oy. = fa fa a la) fa Ss\nA OF A v lds g 20 ¥\n>) = Io EO mee ) 2 a» S KS)\nen) 3 may a co) 3) Ss\no~ Oo ° ) B oD os} =) G3) oO n ‘S\ns sf i| s Meee 6 eC Se & & & 8 %\nSues Eos Pe Ee 2 8 3 BS a 5 2 ee 8 a\na iz o oS &— & BS Ee & 3 Bo ze et C ~ = ~ 3\na = N eat Q. <= be a gar {Ss oS ll iM) D I\nzs a 3 9 N = © gi © fet & # See ae (OS 2, SI Qa 9 Be .\n3 SB I qa8 PS cee s fo ee 2\nPes Pe < Qa 101 CO ee ee et AS) ate cE &R 2) S . =\nont >) ee ie) = (oo) 3 om Ss N Ss Dn — Cc fats geen:\nE £ ey aot {2 RnR Oo Cee oe 3 se (0) =< a\n3 3 x ) ae Be Oo € © a tn - 5S a\nS RN 3 oe) kX 01 Oo (oo DN ~~ = op =) Ss nD 6 2 ae\nye ms 2s22 sSyltuee £5 oe. =\nmca = se ee 24 Fo Ba ee -\nS co) a 3 Qs so >= &€ € 6 a) Se WD aN SS Bee\nst) Q, > an & §€ Mie © { = a Pf a a Tee ee re aes a\n3S TS tf N s oO Ko 5 = (oe) ean) =< fo) oe eee () NH (os n wv ait Q. Nn me eae\nEe 2 eee e 22 S$ SSC e kek RS ee =\nvio j © no} OS sy 2 et id wien! a Bas\nw a tS) ES Gey Es Em > mem sm = oo Be\n<> Q. m Ss > sSEeEeE CO = a 2 n\nbs ae Y S2nHse5 SEE E yy B § se Ee) ..\n5 F 5% aii Sep kBe SEER GG eG Ee 4\n; D ; op <i qw 8 coc N 8 =\nca 8 LE = Sj 2 2.0 o 8 § y 8 SS 8 6 2 =o\nsf 2 ES é SeaGetes PERSE SES Se\nag > oF = go Moe 2 oe = & 8 fb 2 8 Se on 2 =\neo ee S) Oe SS. SS S01 tO oe See eae Ee te\nta £ S§ SoS me ee 5 Ss = 8 8 S ae Oe\nree & Ss & eS a OO So t SB S$ Soo Se Oo ee\n= g$ 2m ~ O. Qo Ses oO es Fe § 2 Ws =\nsi = 36 5 S38 ees ee ee FBS eo 5 ee\nDaigo Oe a2) co 5 8 8 8s 8 § £ 538 FS Se eS\nPA = ad 2 5. fs Be SS a 8 Ogee ee\nee le 5 : OOS oe & 7 aoe toy ea a + A\n= 3S = See = SS ot\nome :\neg oy < o o”°",
+          "q": ": g me\nPe = ~f i\nhow\ng q 3S g ;\nLoS : Nn\ngE 3 fy om A. & yee 2 ls\nsc = OS = ke og & a Sh 5 3\n& aa) ~ H Dia = & oy Vay ro) U 8\nRee: eS Ss 0 yee a. A a aa 3 & S\nBESO Si Sas SSS oy. = fa fa a la) fa Ss\nA OF A v lds g 20 ¥\n>) = Io EO mee ) 2 a» S KS)\nen) 3 may a co) 3) Ss\no~ Oo ° ) B oD os} =) G3) oO n ‘S\ns sf i s Meee 6 eC Se & & & 8 %\nSues Eos Pe Ee 2 8 3 BS a 5 2 ee 8 a\na iz o oS &— & BS Ee & 3 Bo ze et C ~ = ~ 3\na = N eat Q. <= be a gar {Ss oS ll iM) D I\nzs a 3 9 N = © gi © fet & # See ae (OS 2, SI Qa 9 Be .\n3 SB I qa8 PS cee s fo ee 2\nPes Pe < Qa 101 CO ee ee et AS) ate cE &R 2) S . =\nont >) ee ie) = (oo) 3 om Ss N Ss Dn — Cc fats geen:\nE £ ey aot {2 RnR Oo Cee oe 3 se (0) =< a\n3 3 x ) ae Be Oo € © a tn - 5S a\nS RN 3 oe) kX 01 Oo (oo DN ~~ = op =) Ss nD 6 2 ae\nye ms 2s22 sSyltuee £5 oe. =\nmca = se ee 24 Fo Ba ee -\nS co) a 3 Qs so >= &€ € 6 a) Se WD aN SS Bee\nst) Q, > an & §€ Mie © { = a Pf a a Tee ee re aes a\n3S TS tf N s oO Ko 5 = (oe) ean) =< fo) oe eee () NH (os n wv ait Q. Nn me eae\nEe 2 eee e 22 S$ SSC e kek RS ee =\nvio j © no} OS sy 2 et id wien! a Bas\nw a tS) ES Gey Es Em > mem sm = oo Be\n<> Q. m Ss > sSEeEeE CO = a 2 n\nbs ae Y S2nHse5 SEE E yy B § se Ee) ..\n5 F 5% aii Sep kBe SEER GG eG Ee 4\n; D ; op <i qw 8 coc N 8 =\nca 8 LE = Sj 2 2.0 o 8 § y 8 SS 8 6 2 =o\nsf 2 ES é SeaGetes PERSE SES Se\nag > oF = go Moe 2 oe = & 8 fb 2 8 Se on 2 =\neo ee S) Oe SS. SS S01 tO oe See eae Ee te\nta £ S§ SoS me ee 5 Ss = 8 8 S ae Oe\nree & Ss & eS a OO So t SB S$ Soo Se Oo ee\n= g$ 2m ~ O. Qo Ses oO es Fe § 2 Ws =\nsi = 36 5 S38 ees ee ee FBS eo 5 ee\nDaigo Oe a2) co 5 8 8 8s 8 § £ 538 FS Se eS\nPA = ad 2 5. fs Be SS a 8 Ogee ee\nee le 5 : OOS oe & 7 aoe toy ea a + A\n= 3S = See = SS ot\nome :\neg oy < o o”°",
           "code": "",
           "filename": "Midterm 2026-2027.jpg",
           "lang": "MATLAB",
@@ -4851,7 +5019,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1/Answer the following :",
+          "section": "",
           "q": "1) Which retinal receptors mainly support vision under low-light conditions?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz lecture 1,2 .jpg",
@@ -4865,7 +5033,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Answer the following :",
+          "section": "",
           "q": "2) A typical 8-bit grayscale image has how many intensity levels?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz lecture 1,2 .jpg",
@@ -4889,7 +5057,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Answer the following:",
+          "section": "",
           "q": "1) Recognition assigns:\na) Meaning to labeled objects —_b) Removing labels _c) Labels to objects d) File names",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz lecture 1,2 .jpg",
@@ -4898,7 +5066,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Answer the following:",
+          "section": "",
           "q": "2) To convert a continuous sensed data into Digital form, which of the following is required:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz lecture 1,2 .jpg",
@@ -4946,7 +5114,7 @@
         {
           "type": "open",
           "section": ". el may) | Wie | it a 1s Hh it a ae #",
-          "q": "AN oh ely Sa ' } ah \\ \\ Al\n4\\\" r RA Ye | YY iy te ‘ae\nere ae ; y Yh sik ee Ga",
+          "q": "AN oh ely Sa ' } ah \\ \\ Al\n4\\\" r RA Ye YY iy te ‘ae\nere ae ; y Yh sik ee Ga",
           "code": "",
           "filename": "Quiz lecture 6 .png",
           "lang": "MATLAB",
@@ -4999,7 +5167,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "9 ‘ Size 300,500\n* After the draw image just rechange the (Dimond shape to square shape) use\ntransformation method and the final Result like the below image.\noe acy\na, es\nCo) ae ser aaae BB ae\n’ Yeap 8 Rees\nfia — eo 86\nSega ie\n- ’ iRRES\ng Roojwan Sc. Hawezi 4\n. Page | ot",
+          "q": "9 ‘ Size 300,500\n* After the draw image just rechange the (Dimond shape to square shape) use\ntransformation method and the final Result like the below image.\noe acy\na, es\nCo) ae ser aaae BB ae\n’ Yeap 8 Rees\nfia — eo 86\nSega ie\n- ’ iRRES\ng Roojwan Sc. Hawezi 4\n. Page ot",
           "code": "",
           "filename": "Group A  .jpg",
           "lang": "MATLAB",
@@ -5215,7 +5383,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "Academie yar 024.2025\nFinol Exam Examination ~ (2) attempt (A)\nQI\\ Write a MATLAB programming to Draw the below Shape in Color Image Use\n(Distance Rule).\nTight : :\ncolor by IRA\n80 o e\ne a ui\n‘Space 20 kk\npixel money Bes oz\na \\ Le “= Dark\na colorby\n: 100\n2 eet\n‘Nommal Bao =\nColor a2\nSize mage\n(600,600)\nLecturer Name (Theory): Assist, Prof. Dr rojwan Se. Hawezi\nLectures Name (Practical): Assis. Lect Karwan M. Muheden :\n\n‘Mistry of Higher Education ® ean\nScent Reser praesent, ||\nEbi Polrtecnic Univers Time goatn\nrahe tia Soe oesag EN Cate Dinos\nAcademic er 21242025\nFinal Examination — (js Attempt (Group A)\nQI\\Writea MATLAB program to read any an image color (RGR) from the computer, resize it\nto (828, 828), Use (Distance Rule) to draw the (Circle, Square, Dimond) shapes and finally\nply tne redhat dla\nMiasesame, (lERE ApS\nfc mH\nBright :\nif ets\nare =~ Pixel space circle\nPixel space circle SS (ai (10)\n‘Bright degree ee ry a (50)\n(0) ae fh ss\nsade) I\nPixel space Square Dark degree\ne ‘co\nyaa te",
+          "q": "Academie yar 024.2025\nFinol Exam Examination ~ (2) attempt (A)\nQI\\ Write a MATLAB programming to Draw the below Shape in Color Image Use\n(Distance Rule).\nTight : :\ncolor by IRA\n80 o e\ne a ui\n‘Space 20 kk\npixel money Bes oz\na \\ Le “= Dark\na colorby\n: 100\n2 eet\n‘Nommal Bao =\nColor a2\nSize mage\n(600,600)\nLecturer Name (Theory): Assist, Prof. Dr rojwan Se. Hawezi\nLectures Name (Practical): Assis. Lect Karwan M. Muheden :\n\n‘Mistry of Higher Education ® ean\nScent Reser praesent,  Ebi Polrtecnic Univers Time goatn\nrahe tia Soe oesag EN Cate Dinos\nAcademic er 21242025\nFinal Examination — (js Attempt (Group A)\nQI\\Writea MATLAB program to read any an image color (RGR) from the computer, resize it\nto (828, 828), Use (Distance Rule) to draw the (Circle, Square, Dimond) shapes and finally\nply tne redhat dla\nMiasesame, (lERE ApS\nfc mH\nBright :\nif ets\nare =~ Pixel space circle\nPixel space circle SS (ai (10)\n‘Bright degree ee ry a (50)\n(0) ae fh ss\nsade) I\nPixel space Square Dark degree\ne ‘co\nyaa te",
           "code": "",
           "filename": "Asila - (2024-2025) 1 & 2 Trials.pdf",
           "lang": "MATLAB",
@@ -5268,11 +5436,17 @@
         {
           "type": "open",
           "section": "Q1) Choose the correct answer for the following (2",
-          "q": "2- The Dm distance between p and q with coordinates (x, y). (s. t) is defined as\nA)|x-s|+ly-tl B) max (|x-s|.|y-t])\nC)((x-s)+(y-tz D) none of the mentioned EA",
+          "q": "2- The Dm distance between p and q with coordinates (x, y). (s. t) is defined as",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm - Final Exams (2024-2025).pdf",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1Lbi0_BNS8nK9KRp5iXAFjjyLGJvfq82v/preview"
+          "previewUrl": "https://drive.google.com/file/d/1Lbi0_BNS8nK9KRp5iXAFjjyLGJvfq82v/preview",
+          "choicesPreview": [
+            "A. x-s +ly-tl",
+            "B. max ( x-s . y-t])",
+            "C. ((x-s)+(y-tz",
+            "D. none of the mentioned EA"
+          ]
         },
         {
           "type": "open",
@@ -5352,7 +5526,7 @@
         {
           "type": "open",
           "section": "Q2)",
-          "q": "5- For the circled pixel apply 3.x-3/median| filter with replicate pad (6)",
+          "q": "5- For the circled pixel apply 3.x-3/median filter with replicate pad (6)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm - Final Exams (2024-2025).pdf",
           "imageUrl": null,
@@ -5403,11 +5577,17 @@
         {
           "type": "open",
           "section": "Q1) Choose the correct answer for the following (2",
-          "q": "2- The Dm distance between p and q with coordinates (x, y). (s. t) is defined as ae\nA)|x-s|+ly-tl B) max (|x-s|.|y-t]) S\nC)((x-s)+(y-tz D) none of the mentioned",
+          "q": "2- The Dm distance between p and q with coordinates (x, y). (s. t) is defined as ae",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm - Final Exams (2024-2025).pdf",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1Lbi0_BNS8nK9KRp5iXAFjjyLGJvfq82v/preview"
+          "previewUrl": "https://drive.google.com/file/d/1Lbi0_BNS8nK9KRp5iXAFjjyLGJvfq82v/preview",
+          "choicesPreview": [
+            "A. x-s +ly-tl",
+            "B. max ( x-s . y-t]) S",
+            "C. ((x-s)+(y-tz",
+            "D. none of the mentioned"
+          ]
         },
         {
           "type": "open",
@@ -5442,7 +5622,7 @@
         {
           "type": "open",
           "section": "Q1) Choose the correct answer for the following (2",
-          "q": "5- Which of the following operation is done on the pixels in sharpening the image, in the patial |domain?",
+          "q": "5- Which of the following operation is done on the pixels in sharpening the image, in the patial domain?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Midterm - Final Exams (2024-2025).pdf",
           "imageUrl": null,
@@ -5505,7 +5685,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Mini",
+          "section": "",
           "q": "pee ‘4 7 Biject Digital Image and video Processiny, Fae ?\nInformation Systems Engineering Dep. Code : DIPS03 he\n2023 — 2024 vas “\nMidterm Examination (cote",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
@@ -5514,7 +5694,7 @@
         },
         {
           "type": "open",
-          "section": "Mini",
+          "section": "",
           "q": "1) Choose the correct answer for the following: (25 M) a",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
@@ -5523,7 +5703,7 @@
         },
         {
           "type": "open",
-          "section": "Mini",
+          "section": "",
           "q": "1- The area in which the receptors are absent is called -------------- sia\nA.Fovea __ B. Rods C., Hot Spot D. Blind Spot ——\n2. ----~-------- is the Ability to assign different labels to various disjoint Connected components of\nan image.\n‘A. Connected component graph B. Connected component enhancement\n(©Connected component labeling D. None of the mentioned",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
@@ -5532,7 +5712,7 @@
         },
         {
           "type": "open",
-          "section": "Mini",
+          "section": "",
           "q": "3- RGB image is represented by --------\nAjthree bytes B. Three bits C.Eightbits _D. Eight bytes",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
@@ -5541,7 +5721,7 @@
         },
         {
           "type": "open",
-          "section": "Mini",
+          "section": "",
           "q": "4- Electromagnetic visible spectrum ranges from =\nA. 400-700pm B. 600-900nm (G)00-700nm D. 600-900pm =",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
@@ -5550,7 +5730,7 @@
         },
         {
           "type": "open",
-          "section": "Mini",
+          "section": "",
           "q": "5- The process of extracting information from the image is a =\nng enhancement B. Image restoration /C. Image Anal ay D. Image compression ;\neae ee alts, ee — ae",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
@@ -5560,7 +5740,7 @@
         {
           "type": "open",
           "section": "Q7",
-          "q": "What is the concatenated transformation matrix for scaling by vector [1 1] followed by SHE z\nrotation clockwise by angle 90 degree in 2D about point (3,2). (25 M) ¥ K\\ ° 5 & 4 {i E\nf Q3) Consider the image segment shown below Let V= {1} compute the D4 and Dm between p and q ;\nkee (25M)\n: mee.\ni | 0 5\nF 7 i ms\naie\nLe a eet\n~ ia peo?",
+          "q": "What is the concatenated transformation matrix for scaling by vector [1 1] followed by SHE z\nrotation clockwise by angle 90 degree in 2D about point (3,2). (25 M) ¥ K\\ ° 5 & 4 {i E\nf Q3) Consider the image segment shown below Let V= {1} compute the D4 and Dm between p and q ;\nkee (25M)\n: mee.\ni 0 5\nF 7 i ms\naie\nLe a eet\n~ ia peo?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1CUptSxm-GwogI1b0rO-FxRhIfJkZFPa3&sz=w1200",
@@ -5569,7 +5749,7 @@
         {
           "type": "open",
           "section": "Q4) Answer The following: - ee 5 von COMER",
-          "q": "e | 1-What is the difference between recognition and Interpretation? (S M) gs 2 0S\n2: Find the number of gray level and the number of bits required to store a 200 X 200 binary image. (10M)\nie a and Cons. (5 N ak f\nis 4- What is the ence be 1 computer vision and digital image processing. (5M)\nEe: ee Seed ae :\n7 ae. Lecturer Name: Roojwan Se. Hawezi\ni Bee ae ge ee\nae Sas = a she:",
+          "q": "e 1-What is the difference between recognition and Interpretation? (S M) gs 2 0S\n2: Find the number of gray level and the number of bits required to store a 200 X 200 binary image. (10M)\nie a and Cons. (5 N ak f\nis 4- What is the ence be 1 computer vision and digital image processing. (5M)\nEe: ee Seed ae :\n7 ae. Lecturer Name: Roojwan Se. Hawezi\ni Bee ae ge ee\nae Sas = a she:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1CUptSxm-GwogI1b0rO-FxRhIfJkZFPa3&sz=w1200",
@@ -5616,7 +5796,7 @@
         {
           "type": "open",
           "section": "Q2",
-          "q": "=ebartment/ Information System. Eng. Date: : 3/1/2018\nExam: I* season\n(QnA) Perform contrast stretching so that the new image has a dynamic range of\n=< 0to7 [0.71.45 sails):\nGray Levels PIR Sac al\nNo. of Pixels | 0 [0 [50 [6050/20] 10|0\nP2) Why do we need digital image processing? (a5 marks).\n(Q3) Answer the following:\nWrite the types of redundancy in digital image. (6\n_ oe ae lancy in digital image GS a,\n$ a Define thé simultaneous contrastand thelbrightness adaptation, marks)\nte Me) What is the difference between Recognition & Interpretation? (4 marks),\niw. @ The process to correct the power law phenomena is referred to as Gamma\n4 Correction. Explain the result of modifying gamma as follows: (6 marks)\nSy",
+          "q": "=ebartment/ Information System. Eng. Date: : 3/1/2018\nExam: I* season\n(QnA) Perform contrast stretching so that the new image has a dynamic range of\n=< 0to7 [0.71.45 sails):\nGray Levels PIR Sac al\nNo. of Pixels 0 [0 [50 [6050/20] 10 0\nP2) Why do we need digital image processing? (a5 marks).\n(Q3) Answer the following:\nWrite the types of redundancy in digital image. (6\n_ oe ae lancy in digital image GS a,\n$ a Define thé simultaneous contrastand thelbrightness adaptation, marks)\nte Me) What is the difference between Recognition & Interpretation? (4 marks),\niw. @ The process to correct the power law phenomena is referred to as Gamma\n4 Correction. Explain the result of modifying gamma as follows: (6 marks)\nSy",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Asila Image Processing.pdf",
           "imageUrl": null,
@@ -5885,7 +6065,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "('cameraman.tif'), the size image (600 ,300 ) , and then divide this image into (",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: final image 2013 seceond attempt.pdf",
@@ -5894,7 +6074,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/",
+          "section": "",
           "q": "6 ) six equal parts using cropping function and last part operation translate\nprogram by pixel (right to left ) by value 50 pixel ?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: final image 2013 seceond attempt.pdf",
@@ -6589,7 +6769,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1/Answer the following: (4 marks)",
+          "section": "",
           "q": "1) In computer imaging, outputs used by computers belong to:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz1.pdf",
@@ -6604,7 +6784,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Answer the following: (4 marks)",
+          "section": "",
           "q": "2) Electromagnetic visible spectrum ranges from :",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz1.pdf",
@@ -6628,7 +6808,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Answer the following :(4 marks)",
+          "section": "",
           "q": "1) Which is the first fundamental step in digital image processing",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz1.pdf",
@@ -6643,7 +6823,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Answer the following :(4 marks)",
+          "section": "",
           "q": "2) The absence of receptors is in the retinal area called",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz1.pdf",
@@ -6667,7 +6847,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Answer the following : (4 marks)",
+          "section": "",
           "q": "1) Which is NOT a component of computer imaging systems?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz1.pdf",
@@ -6682,7 +6862,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Answer the following : (4 marks)",
+          "section": "",
           "q": "2) Grey scale image pixel intensity is represented by:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz1.pdf",
@@ -6706,7 +6886,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Answer the following: (4 marks)",
+          "section": "",
           "q": "1) Recognition assigns:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz1.pdf",
@@ -6721,7 +6901,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/Answer the following: (4 marks)",
+          "section": "",
           "q": "2) To convert a continuous sensed data into Digital form, which of the following is required:",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz1.pdf",
@@ -6941,7 +7121,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1/ answer the following :",
+          "section": "",
           "q": "1- In a Power-Law (Gamma) Transformation s=crɣ choosing a value of γ > 1 (greater than one) has\nwhat effect on the image's intensity levels?\n\nA. It performs simple thresholding, converting the image to a binary two-level image.\nB. It expands the darker input values (low r) to a wider range of output values (high s).\nC. It compresses the dark input values and expands the bright input values.\nD. It reverses the gray-level intensities, making it identical to the image negative.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz3.pdf",
@@ -6956,7 +7136,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ answer the following :",
+          "section": "",
           "q": "2- The effect of Contrast Stretching is to map a narrow range of input intensities to a wider range of\noutput intensities.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz3.pdf",
@@ -6974,7 +7154,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ answer the following :",
+          "section": "",
           "q": "1- When performing Bit-plane Slicing on an 8-bit gray-scale image, which bit plane generally\ncontributes the most to the overall image appearance (contrast and brightness)?\n\nA. Bit-plane 3 (the middle of the 8 bits)\nB. Bit-plane 0 (the Least Significant Bit, LSB)\nC. All bit planes contribute equally to the final appearance.\nD. Bit-plane 7 (the Most Significant Bit, MSB)",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz3.pdf",
@@ -6989,7 +7169,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ answer the following :",
+          "section": "",
           "q": "2- The Contrast Stretching function is an example of a simple linear transformation.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz3.pdf",
@@ -7007,7 +7187,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ answer the following :",
+          "section": "",
           "q": "1- A simple Negative function is an example of which category of intensity transformation?\n\nA. Linear Transformation\nB. Piecewise-Linear Transformation\nC. Power-Law Transformation\nD. Logarithmic Transformation",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz3.pdf",
@@ -7022,7 +7202,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ answer the following :",
+          "section": "",
           "q": "2- An 8-bit gray-scale image has 7 distinct bit planes, numbered from 0 to 6.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz3.pdf",
@@ -7040,7 +7220,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ answer the following :",
+          "section": "",
           "q": "1- If a pixel in an 8-bit gray-scale image has an input intensity r=100, what is the output intensity\ns after applying the Image Negative transformation?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz3.pdf",
@@ -7049,7 +7229,7 @@
         },
         {
           "type": "open",
-          "section": "Q1/ answer the following :",
+          "section": "",
           "q": "2- The operation known as Thresholding is a specific case of Intensity-level Slicing that results in\na two-level (binary) image.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz3.pdf",
@@ -7091,7 +7271,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "F ang =. A<\nas | a",
+          "q": "F ang =. A<\nas a",
           "code": "",
           "filename": "DavidGA.jpg",
           "lang": "MATLAB",
@@ -7252,7 +7432,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "ED Figure 1 ee a Foure? we\nFe tg Viewer eT ookepe Desktop downer >||firte cat View Inset Tool Desktop Window Help\nOG 8/k|8Qo0e8s-/8/08/a0 OG H8/k|SQode8s-/B/08/e0\n; My : My\nane\nvg fi 10 iio 4 iy i,\nig spage y\na Ad q ,\nCal Ry i ic Wy\nS yy ‘ q 4 A\nwrite a program to draw this shape inside image using (Circle , Dimon ) distance Rule\nchange size image to ( 460, 460 ) ....\nnote : using function size in formating rule (dont use number ) ....",
+          "q": "ED Figure 1 ee a Foure? we\nFe tg Viewer eT ookepe Desktop downer >  firte cat View Inset Tool Desktop Window Help\nOG 8/k 8Qo0e8s-/8/08/a0 OG H8/k SQode8s-/B/08/e0\n; My : My\nane\nvg fi 10 iio 4 iy i,\nig spage y\na Ad q ,\nCal Ry i ic Wy\nS yy ‘ q 4 A\nwrite a program to draw this shape inside image using (Circle , Dimon ) distance Rule\nchange size image to ( 460, 460 ) ....\nnote : using function size in formating rule (dont use number ) ....",
           "code": "",
           "filename": "IMGattempt2.jpg",
           "lang": "MATLAB",
@@ -7392,7 +7572,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "cle;clear; (eco em)\nslfor j=1:255 OSaSl|R|RAVOLL-|B0H\\aa\nd=abs (128-i) +abs (128-3) IMG Proce\ns=max (abs (128-i) , abs (128-4) )\nif (s>120)\nPS anil Border 8 pixel\nif (d>120)\nb(i,4)=2557 b'\nelse\nb(i, 5) =1507\napie contact circle &\nbs border demon\nb(i,j)=07\nend;end;end;\nend\nend\nb=uints (b) 7 imshow (b) ¢",
+          "q": "cle;clear; (eco em)\nslfor j=1:255 OSaSl R RAVOLL- B0H\\aa\nd=abs (128-i) +abs (128-3) IMG Proce\ns=max (abs (128-i) , abs (128-4) )\nif (s>120)\nPS anil Border 8 pixel\nif (d>120)\nb(i,4)=2557 b'\nelse\nb(i, 5) =1507\napie contact circle &\nbs border demon\nb(i,j)=07\nend;end;end;\nend\nend\nb=uints (b) 7 imshow (b) ¢",
           "code": "",
           "filename": "draw.jpg",
           "lang": "MATLAB",
@@ -7427,7 +7607,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "for i=1:400 OSs l|k|AaVdeK-\\2\\/08 o\nse (20300)",
+          "q": "for i=1:400 OSs l k AaVdeK-\\2\\/08 o\nse (20300)",
           "code": "",
           "filename": "n1.jpg",
           "lang": "MATLAB",
@@ -8161,7 +8341,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "sAN, NY *",
+          "section": "",
           "q": "KS ee \\ a i .\nT q x y im” sn! 7 th j\n4 5 a\nq y 3 El . WE 4\ny ° Ae} ail SS 7\ni » Tes a\nrad t ie ‘ of ©,\n& = Zot de X\n4 Yj Tana Wis y\n. aN .",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: finalres.jpg",
@@ -8299,7 +8479,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "for int:400 O6U8/h|<8ooe4-/a 08/90\nse (20300)",
+          "q": "for int:400 O6U8/h <8ooe4-/a 08/90\nse (20300)",
           "code": "",
           "filename": "nura 1.jpg",
           "lang": "MATLAB",
@@ -8334,7 +8514,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "ocr y= Were ie —\n——— SN Ry\nFE ime |_| fee\na (Prigtis ame i eee , z . a\ni 5) S\n—— mae A) os",
+          "q": "ocr y= Were ie —\n——— SN Ry\nFE ime _ fee\na (Prigtis ame i eee , z . a\ni 5) S\n—— mae A) os",
           "code": "",
           "filename": "puzzleA.jpg",
           "lang": "MATLAB",
@@ -8446,7 +8626,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "clear; File Edit View Insert Tools Desktop Window Help >\na=imread('circuit.tif'): He a@s|/k|88o0e8a4-|8/08/a0\na=imresize(a, [300 300]);\np=3007 IMG Processing :: kat wan jabbary\nT=50; translate translate 50 pixel to down\nfor i=l:p ee\nfor j=l:p ae pe\nx(i,j)=i-Ts : i= eer\nend; H\nsie im '\nfor m=1:p\nfor n=1:p\nif (x(m,n)<=0) x(m,n)=1yend;\nend:\nsubplot (1, 2,1) ;imshow(a) ;title (\"translate\");\nsubplot (1, 2,2) ;imshow(uint8 (b) ) 7\ntitle (‘translate 50 pixel to down');",
+          "q": "clear; File Edit View Insert Tools Desktop Window Help >\na=imread('circuit.tif'): He a@s /k 88o0e8a4- 8/08/a0\na=imresize(a, [300 300]);\np=3007 IMG Processing :: kat wan jabbary\nT=50; translate translate 50 pixel to down\nfor i=l:p ee\nfor j=l:p ae pe\nx(i,j)=i-Ts : i= eer\nend; H\nsie im '\nfor m=1:p\nfor n=1:p\nif (x(m,n)<=0) x(m,n)=1yend;\nend:\nsubplot (1, 2,1) ;imshow(a) ;title (\"translate\");\nsubplot (1, 2,2) ;imshow(uint8 (b) ) 7\ntitle (‘translate 50 pixel to down');",
           "code": "",
           "filename": "translate.jpg",
           "lang": "MATLAB",
@@ -8572,7 +8752,7 @@
         {
           "type": "open",
           "section": "Q1)",
-          "q": "6. Which statement about a physical topology diagramis correct? Soy f\nai shows IP addressing schemes and port labels C\n‘It shows the physical location of intermediary devices and cable installation ¢ = ie\n) lt shows only end devices l\nD) It shows which cloud type is used\na ee een som PC-A AiPOS ‘on a bus network, What happens at PC-B, which is also on the shared\nF Brcsrcncn the signal\n«BPC receives the broadcast but only PC-C accepts and processes it\n|S PC-B forwards it to PC-C along a shortést route\ni ans J oe, ‘Mand sends an acknowledgment instead of PC-C\ns One office department uses a ring topology and another uses a bus topology, and the two are connected\nr Whsat Is th eee topology, and which is astated DISADVANTAGE of it?\nsit-has no fault isolation\nope eaiae\n@; the hubs connecting two distinct networks are cost ign is\nThee; it can only ly and design is complex\nean only be used in WANs es comnN\na Pagel of 3 x\na. = ( j\n“FB AS eed\na eL +",
+          "q": "6. Which statement about a physical topology diagramis correct? Soy f\nai shows IP addressing schemes and port labels C\n‘It shows the physical location of intermediary devices and cable installation ¢ = ie\n) lt shows only end devices l\nD) It shows which cloud type is used\na ee een som PC-A AiPOS ‘on a bus network, What happens at PC-B, which is also on the shared\nF Brcsrcncn the signal\n«BPC receives the broadcast but only PC-C accepts and processes it S PC-B forwards it to PC-C along a shortést route\ni ans J oe, ‘Mand sends an acknowledgment instead of PC-C\ns One office department uses a ring topology and another uses a bus topology, and the two are connected\nr Whsat Is th eee topology, and which is astated DISADVANTAGE of it?\nsit-has no fault isolation\nope eaiae\n@; the hubs connecting two distinct networks are cost ign is\nThee; it can only ly and design is complex\nean only be used in WANs es comnN\na Pagel of 3 x\na. = ( j\n“FB AS eed\na eL +",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 1.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1E2oC5A3rnLRordWQvmFRGanAIl7BDuZ-&sz=w1200",
@@ -8603,7 +8783,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "nA",
+          "section": "",
           "q": "a i\nDAY\n¢ d Togs? Cg\nrid topology: CK\n*) ‘advantage of hybri y\nB Which ofthe Flaning KNOT Tere i re of the network Vis",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 2.jpg",
@@ -8622,7 +8802,7 @@
         {
           "type": "open",
           "section": "",
-          "q": "directly to the bus?\nrar-Ring hybrid *\nane (extended star) 8°\njee jetworks, while\nern e LAN, but cannot reach any device on other n\n1, A wsercam aces the file server on the same LAN, bat coe\nother LAN users have no issues. Which is the £\nA) The Ethernet protocol is not installed ,( ie ay\ncy ‘missing or wrong default gateway configured on the user's PC\n‘C) The file server is down\nD) The user is using IPv6 instead of IPv4 broadcasts. i shat PDU does the IP\n12.A host receives abit stream from the wire. In what order does it de-encepsulate and w\"\nlayer pass UP to the transport layer?\nA) Bits > packet -> frame -> segment -> data; it passes up a frame\n4B) Bits > frame -> packet -> segment -> data; it passes up a segment\nHC) Data -> segment -> packet -> frame -> bits; it passes up data\nD) Bits -> frame -> packet -> segment -> data; it passes up a packet",
+          "q": "directly to the bus?\nrar-Ring hybrid *\nane (extended star) 8°\njee jetworks, while\nern e LAN, but cannot reach any device on other n\n1. A wsercam aces the file server on the same LAN, bat coe\nother LAN users have no issues. Which is the £\nA) The Ethernet protocol is not installed ,( ie ay\ncy ‘missing or wrong default gateway configured on the user's PC\n‘C) The file server is down\nD) The user is using IPv6 instead of IPv4 broadcasts. i shat PDU does the IP\n12.A host receives abit stream from the wire. In what order does it de-encepsulate and w\"\nlayer pass UP to the transport layer?\nA) Bits > packet -> frame -> segment -> data; it passes up a frame\n4B) Bits > frame -> packet -> segment -> data; it passes up a segment\nHC) Data -> segment -> packet -> frame -> bits; it passes up data\nD) Bits -> frame -> packet -> segment -> data; it passes up a packet",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 2.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1_0iGvPin3DOnncUrwH9BPYkthRttL6Vc&sz=w1200",
@@ -8664,7 +8844,7 @@
         {
           "type": "open",
           "section": "Q7",
-          "q": "A receiver gets segments numbered 1, 3, 2, and detects that segment 3's checks match. Whic\n, 3, 2, um does .\n\"to protocol functions are involved? ~ ee ct eae Which\ni Fenn lity and routing\n‘ Sequencing and error detection\nAddressing and application interface\n2 Flow control and addressing\nede | 17, Sender X waits\niesers be u ’ oli ie Ay neine wledgment and then retransmits, Sender ¥ slows its rate because the\ni Me toi concs ride ey fe message-timing terms match X and Y?\nSpems |: Bi rir timeout, Y: flow control\noes an _ PX aecess method, ¥: flow control\nig 2 Et | 2)X: flow control, ¥: response timeout\ni ee | kee er streams alive lecture 10 200 subscribed. students out of 5, 5 A\n%ption's MOST appropriate, and whien aun of 5,000 hasts in the network. Which delivery\nees 0: mption is NOT available in IP v6?\nGp tttticast; anyeast is not available in 1Py6\nSY 0) Broaden ade 1s not available in 1Pv6\nDy unncast unicast is not available in LP v6 = a ae\nRe ast is not available in IPv6\nA Sa",
+          "q": "A receiver gets segments numbered 1, 3, 2, and detects that segment 3's checks match. Whic\n, 3, 2, um does .\n\"to protocol functions are involved? ~ ee ct eae Which\ni Fenn lity and routing\n‘ Sequencing and error detection\nAddressing and application interface\n2 Flow control and addressing\nede 17, Sender X waits\niesers be u ’ oli ie Ay neine wledgment and then retransmits, Sender ¥ slows its rate because the\ni Me toi concs ride ey fe message-timing terms match X and Y?\nSpems : Bi rir timeout, Y: flow control\noes an _ PX aecess method, ¥: flow control\nig 2 Et 2)X: flow control, ¥: response timeout\ni ee kee er streams alive lecture 10 200 subscribed. students out of 5, 5 A\n%ption's MOST appropriate, and whien aun of 5,000 hasts in the network. Which delivery\nees 0: mption is NOT available in IP v6?\nGp tttticast; anyeast is not available in 1Py6\nSY 0) Broaden ade 1s not available in 1Pv6\nDy unncast unicast is not available in LP v6 = a ae\nRe ast is not available in IPv6\nA Sa",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 2.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1_0iGvPin3DOnncUrwH9BPYkthRttL6Vc&sz=w1200",
@@ -8823,7 +9003,7 @@
         {
           "type": "open",
           "section": "Exam Questions",
-          "q": "1, SEES SIG as Wet RUS oes aS eR MRE\nON SRR ASAE TRESS OO a Sa a : Orem coy kA eae ‘\npe : a, pee\nee é vo\n+ Be Bam sm + eee\nfone Mee ' a\nDes aa S oo FH ‘ 3 , -\n¥ Re oe BS ee ‘ ae\noo ee a a\nad i Be a 8 Z : i\nSARE ORR Sa oe Beran Ak hae ay ee\nSy 3 : e ghee see eo\n(cae a} ‘ & 8 S s eG\nYt 5 2 2 i © .& a a a ee\nRe i & 3 ae BS 8Bes o@ om i...\ne r pete ec eis dee S a\na 5 4 hs 8 # 4 8 ty ‘. 3 @ & o 8 SG tc & ae\noN ‘ ls a) = r+ C Ne B w S ¥ tee | G 3 ee\nPAY 8 ae ew) UES ee a eee :\n2 ae : > Rau Seo §2,=8 2s s & & ‘\n& Oo: 8 oF rs 2 Y £ ee 8 Lo 2\n= 62 : ae o, Vier ee 2 PR a\nye Ss De oe 0)\n“I. & 2 ; : S pen eV o> Sa\noe F 2 a 5 TS : Oo 7 Ss v co vk kb ve = ® & 2\nth 2 oh Pe free FESSSS see CSS Se\n7s Ga * a ellis <2 6, HHH S o 8 *¥\na =~ wi > ZEOR oa ee Q. 2 gc & er & Bs\n1 8 Q Ss <@0OOQO E & < M7 0 O ny - ees ek oe BH\n1S oe < <9 <eas —)\nPo. oS vy a Ny 2\ni, ‘ tes 8 i",
+          "q": "1. SEES SIG as Wet RUS oes aS eR MRE\nON SRR ASAE TRESS OO a Sa a : Orem coy kA eae ‘\npe : a, pee\nee é vo\n+ Be Bam sm + eee\nfone Mee ' a\nDes aa S oo FH ‘ 3 , -\n¥ Re oe BS ee ‘ ae\noo ee a a\nad i Be a 8 Z : i\nSARE ORR Sa oe Beran Ak hae ay ee\nSy 3 : e ghee see eo\n(cae a} ‘ & 8 S s eG\nYt 5 2 2 i © .& a a a ee\nRe i & 3 ae BS 8Bes o@ om i...\ne r pete ec eis dee S a\na 5 4 hs 8 # 4 8 ty ‘. 3 @ & o 8 SG tc & ae\noN ‘ ls a) = r+ C Ne B w S ¥ tee G 3 ee\nPAY 8 ae ew) UES ee a eee :\n2 ae : > Rau Seo §2,=8 2s s & & ‘\n& Oo: 8 oF rs 2 Y £ ee 8 Lo 2\n= 62 : ae o, Vier ee 2 PR a\nye Ss De oe 0)\n“I. & 2 ; : S pen eV o> Sa\noe F 2 a 5 TS : Oo 7 Ss v co vk kb ve = ® & 2\nth 2 oh Pe free FESSSS see CSS Se\n7s Ga * a ellis <2 6, HHH S o 8 *¥\na =~ wi > ZEOR oa ee Q. 2 gc & er & Bs\n1 8 Q Ss <@0OOQO E & < M7 0 O ny - ees ek oe BH\n1S oe < <9 <eas —)\nPo. oS vy a Ny 2\ni, ‘ tes 8 i",
           "code": "",
           "filename": "Quiz 1 ",
           "lang": "Networking",
@@ -8857,8 +9037,8 @@
       "questions": [
         {
           "type": "open",
-          "section": "uy",
-          "q": "J : Oia Ses -_ 7\n; ne aR Roce: Beene yer\nRy Sora ich. Se 5 So Neg aera I es ets. <7 een ae\nBees HNO raha oss beter eS ee ae iiss Lens” fe\n+6 Ein OPES ee! Sete ee ole one Woe Sst Fs\nx . A Salas aoe es Bar Sete SES ke oe ae Tend\né aba) s Rae ares Rae iron pares Naar Peng ae\nRGR SAA oe sotee ReRY Praenbe tise or le: oe a bit se\ni | a ater Br bee BE ee GER OR Naa ale Sia\nSpun Ge eR ee - Soe aoe is Os se oe \"\noe Reame Be fen ey pgs Pa iene ; 2 :\n7 eee Oe oa eee: Rae HE as oak (ED) y\nRO as ee Berice iy oe ae :\nLPO Pig Se o Patna os ee Poe aon\n; es eee we oes (ae hea ea :\n? veainpnue tS Sea oes Peak tet ata\nA Sots Rs Be See Basco ap ene aca\n. Rites eR ae Se . ge Soe Bu ee sate\n; ASR ie TR es Ce SE ha\ni a LS ee\n’ vi Rene ees 4 Pate see eos\nt : See en ee ME ao\n: Be ee Re PS acne A\n1 Bs : Be ES aoe fee ee CAeaN Se\n. ‘ cs eros SRE oe us Sa ae Lor\nA : Sein Boece\n3 a iis eRe etiaee cae :\nBees er ae Ye\nie : ‘ aia eae Sas an\nwae eae BO RR\n, ; r ae aianagas at eo ona Siac\nere NeS ee eS. See\noat. ip Se Ee Choa Sans\nee? \\ oe ay ach ua eS Spi\n. x Pet Bel Ba ee Aa es ae\nMeee ae Sha SOR as akan 7b A ae Weir’ kos\nSie Pa AG ey aa a A Re gee\nCovey can : Sey ‘s BSS oe bee : gah £ aX\n< ines Pre yk Stuy aed ges Seat | are! :\n: ; NEM Rares Rien PEER! Bir. Ss Soom\n+ Res tsa Lae nuns tg ess Ea SCS Aare\nes Ro Shae ae Ree\nA RD ke RNIN SO A Sag R , Petes Be eae Pe\na Yer Daan: Sais Oo ho Sea ees\n+ hes“ +aey ha 4 Ae: Seka ane . eee io: See ee fonanes\npi Saas Rice, Seat e ee\ne MP aaa pone 9 ae ns ey ae ns ;\nROR use TRG BAe Ae SG ARR LS a\nM4 Pee rvs. Pee pacers ae : ET PR Gas aS ie ’\nbe aa Re eee. Faep ats <9 Serene. ae a Scenes\ner eS Rav)” 4 rs = a ear Ret A\nShe he 4e cant 2 a fore sa) Bere ee\nf ; Eras eos A Gag tS Dra Cay Seas a\n‘ : ch Aone Sula Ree Mi ‘\nShi a nye SOTE ES ot ery Wp agss Ss\nbe CRete SONR oea | 4 ARS Sg nce cea .\nay ae . Le rere ras eam CoN ae GMS Sh eens\n@ ts ne ewer. < ! Ba ere: a ms Snes ae\n; oS ee ES Se eh Fe eee Rosaria ta\nBk oe a aan Bane ee oe ee See\nBe ae UPR AK ot Se ne oa SoMa Te a\ncee eee Be cea AR ee ee Ses Bre ES\n‘ ; Se Ske ear ae PORT Ree BY RAS Meee CAEN on oe ae\nceases De eee SOO oh CERES Ba Seo ey ae BEC Rent ores\n; Rete Pu aes aa saree Ne SON aOR Hd RS 3 a\na aie eyes Se as es a ae Been\nSp a ee eroea > AIRCON A Sma a Se ye\nto ce aan: RES ees ee Paes <a eee\n‘ ae ag Bec r es ti gaa a Raver ioe mee Nee\nSp TE eae BG By Seana f5 RoR Gia Sp eas ie ees.\nBom ae Caer RN cx ere sng. seas oS: SS Ree:\neae ts eae ax De hes NR scree Pn conen eae, ay coe Saat\narty he Stegenes ¥ oa Oa Ces on PRG a, Ree “dy rs or wee Tes :\nRate cc a AGP ie aes aie cee Sree oe Bee ee se\nae oe oe \\ ae Bee Nak ie ee Roe Bee ane\nbed Re PR Sioa aS Bes ae eg Seer aa Se eck re hi Danes\neres oh Ge ee BES eee eee es eo eae ie ee eee ‘\nSay eeae @y ey Oe iS Re pertare cs Saha ae Roper eta {RS Cale ay\n. : ee SO i ah ae oT ee Paha Srey Ge os sae) Kak a a * ane MS as oe eet ‘\nCea eS Re A i 2 Goes Supe ae BON OM Sate Gee PASEO Sao BSS Nwtrhn ct)\nbaat pas a i. Rand Sa ae € ONIONS. DES aera Papaanee SN RS Bacon Sot\n; Ay Go eae hoes POR See SCR BARA Uae SO ae pc CRs\nNis aa at BS Oh Se Sse a Ae ape Da aioe Me, ben, VARS te \"Oa Bt bes ‘\n\\ NY re Re Bore ae Ro ca i ae Bess Ne: rs aS as pele\nSSRN Ba ee Pe CUES SE a ot OO Se 2 RE A aR Sse ee ee Caen\n4 a Seat Rae _ A Tear Po See a Se S 1S ee BE\n‘ : : - Se = wes Rais ae SREREN BRS : 2 RSG Oe eee\nRea ak USM NaN Bs es he Rican ao 2 eee m\nA : oe a oie oa SONY Syd s oh Se\n\\ Sense Lee a es Cage oe a ae ROR wee Oe Eis econ\n; £6 ys Pe ASRS ‘ eae : ae): ha es ee oe\nCPST Bea SOA, «> » tk f porate Seiha eats eS \"i\nSear eNe De pate. Fa ta ea NS\nSes \\ Gack LESS ae\n* ~ dot ios SAW tees Be ode as\nene] \\ ong ’ OF ace Bet\n. Rese | : SCAN RS ae ee\ny , My) \\ Site : 5c a\n2 AX . Sada 3) eae\n, PP EN Bec. apa ay Rte oe\n% $ Po ates eae\n» 8 Rene ‘\\ ae Bes ti”\ny ets Pub ects : eae es 4\nos ent keegan oa\" Baars. Nie\ne wy Nan seates ; 3 es\n‘ —_ Leas Rea 2) Ra\nay Be 1) \"ae\nYOAS EPR Srey . hag\nHee. 3 oy To aeM : Per\nee rene bo —\nen. WN hy meet: Le Ricky\neat BOR ete Oe Ray: -\neS Orhan oe -_— 5a a\n$ yay aa sae a cy Sea Bee”",
+          "section": "",
+          "q": "J : Oia Ses -_ 7\n; ne aR Roce: Beene yer\nRy Sora ich. Se 5 So Neg aera I es ets. <7 een ae\nBees HNO raha oss beter eS ee ae iiss Lens” fe\n+6 Ein OPES ee! Sete ee ole one Woe Sst Fs\nx . A Salas aoe es Bar Sete SES ke oe ae Tend\né aba) s Rae ares Rae iron pares Naar Peng ae\nRGR SAA oe sotee ReRY Praenbe tise or le: oe a bit se\ni a ater Br bee BE ee GER OR Naa ale Sia\nSpun Ge eR ee - Soe aoe is Os se oe \"\noe Reame Be fen ey pgs Pa iene ; 2 :\n7 eee Oe oa eee: Rae HE as oak (ED) y\nRO as ee Berice iy oe ae :\nLPO Pig Se o Patna os ee Poe aon\n; es eee we oes (ae hea ea :\n? veainpnue tS Sea oes Peak tet ata\nA Sots Rs Be See Basco ap ene aca\n. Rites eR ae Se . ge Soe Bu ee sate\n; ASR ie TR es Ce SE ha\ni a LS ee\n’ vi Rene ees 4 Pate see eos\nt : See en ee ME ao\n: Be ee Re PS acne A\n1 Bs : Be ES aoe fee ee CAeaN Se\n. ‘ cs eros SRE oe us Sa ae Lor\nA : Sein Boece\n3 a iis eRe etiaee cae :\nBees er ae Ye\nie : ‘ aia eae Sas an\nwae eae BO RR\n, ; r ae aianagas at eo ona Siac\nere NeS ee eS. See\noat. ip Se Ee Choa Sans\nee? \\ oe ay ach ua eS Spi\n. x Pet Bel Ba ee Aa es ae\nMeee ae Sha SOR as akan 7b A ae Weir’ kos\nSie Pa AG ey aa a A Re gee\nCovey can : Sey ‘s BSS oe bee : gah £ aX\n< ines Pre yk Stuy aed ges Seat are! :\n: ; NEM Rares Rien PEER! Bir. Ss Soom\n+ Res tsa Lae nuns tg ess Ea SCS Aare\nes Ro Shae ae Ree\nA RD ke RNIN SO A Sag R , Petes Be eae Pe\na Yer Daan: Sais Oo ho Sea ees\n+ hes“ +aey ha 4 Ae: Seka ane . eee io: See ee fonanes\npi Saas Rice, Seat e ee\ne MP aaa pone 9 ae ns ey ae ns ;\nROR use TRG BAe Ae SG ARR LS a\nM4 Pee rvs. Pee pacers ae : ET PR Gas aS ie ’\nbe aa Re eee. Faep ats <9 Serene. ae a Scenes\ner eS Rav)” 4 rs = a ear Ret A\nShe he 4e cant 2 a fore sa) Bere ee\nf ; Eras eos A Gag tS Dra Cay Seas a\n‘ : ch Aone Sula Ree Mi ‘\nShi a nye SOTE ES ot ery Wp agss Ss\nbe CRete SONR oea 4 ARS Sg nce cea .\nay ae . Le rere ras eam CoN ae GMS Sh eens\n@ ts ne ewer. < ! Ba ere: a ms Snes ae\n; oS ee ES Se eh Fe eee Rosaria ta\nBk oe a aan Bane ee oe ee See\nBe ae UPR AK ot Se ne oa SoMa Te a\ncee eee Be cea AR ee ee Ses Bre ES\n‘ ; Se Ske ear ae PORT Ree BY RAS Meee CAEN on oe ae\nceases De eee SOO oh CERES Ba Seo ey ae BEC Rent ores\n; Rete Pu aes aa saree Ne SON aOR Hd RS 3 a\na aie eyes Se as es a ae Been\nSp a ee eroea > AIRCON A Sma a Se ye\nto ce aan: RES ees ee Paes <a eee\n‘ ae ag Bec r es ti gaa a Raver ioe mee Nee\nSp TE eae BG By Seana f5 RoR Gia Sp eas ie ees.\nBom ae Caer RN cx ere sng. seas oS: SS Ree:\neae ts eae ax De hes NR scree Pn conen eae, ay coe Saat\narty he Stegenes ¥ oa Oa Ces on PRG a, Ree “dy rs or wee Tes :\nRate cc a AGP ie aes aie cee Sree oe Bee ee se\nae oe oe \\ ae Bee Nak ie ee Roe Bee ane\nbed Re PR Sioa aS Bes ae eg Seer aa Se eck re hi Danes\neres oh Ge ee BES eee eee es eo eae ie ee eee ‘\nSay eeae @y ey Oe iS Re pertare cs Saha ae Roper eta {RS Cale ay\n. : ee SO i ah ae oT ee Paha Srey Ge os sae) Kak a a * ane MS as oe eet ‘\nCea eS Re A i 2 Goes Supe ae BON OM Sate Gee PASEO Sao BSS Nwtrhn ct)\nbaat pas a i. Rand Sa ae € ONIONS. DES aera Papaanee SN RS Bacon Sot\n; Ay Go eae hoes POR See SCR BARA Uae SO ae pc CRs\nNis aa at BS Oh Se Sse a Ae ape Da aioe Me, ben, VARS te \"Oa Bt bes ‘\n\\ NY re Re Bore ae Ro ca i ae Bess Ne: rs aS as pele\nSSRN Ba ee Pe CUES SE a ot OO Se 2 RE A aR Sse ee ee Caen\n4 a Seat Rae _ A Tear Po See a Se S 1S ee BE\n‘ : : - Se = wes Rais ae SREREN BRS : 2 RSG Oe eee\nRea ak USM NaN Bs es he Rican ao 2 eee m\nA : oe a oie oa SONY Syd s oh Se\n\\ Sense Lee a es Cage oe a ae ROR wee Oe Eis econ\n; £6 ys Pe ASRS ‘ eae : ae): ha es ee oe\nCPST Bea SOA, «> » tk f porate Seiha eats eS \"i\nSear eNe De pate. Fa ta ea NS\nSes \\ Gack LESS ae\n* ~ dot ios SAW tees Be ode as\nene] \\ ong ’ OF ace Bet\n. Rese : SCAN RS ae ee\ny , My) \\ Site : 5c a\n2 AX . Sada 3) eae\n, PP EN Bec. apa ay Rte oe\n% $ Po ates eae\n» 8 Rene ‘\\ ae Bes ti”\ny ets Pub ects : eae es 4\nos ent keegan oa\" Baars. Nie\ne wy Nan seates ; 3 es\n‘ —_ Leas Rea 2) Ra\nay Be 1) \"ae\nYOAS EPR Srey . hag\nHee. 3 oy To aeM : Per\nee rene bo —\nen. WN hy meet: Le Ricky\neat BOR ete Oe Ray: -\neS Orhan oe -_— 5a a\n$ yay aa sae a cy Sea Bee”",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: Quiz 2 ",
           "imageUrl": "https://drive.google.com/thumbnail?id=172OwGp-Dq9Q0PwPC1jD1KcwD7EK2UOzH&sz=w1200",
@@ -9267,7 +9447,16 @@
         {
           "type": "open",
           "section": "BY) Dokechnic Universi de t Lew lela iy ear eprte",
-          "q": "3. Constructs and maintains networks ie i\nCEiSintemet Service Provider (SPs)\\ B. Tire 2 ISPs C. Intranet I}. Tire 1 ISP 3\n4, Comnecton establishment a\nDerick of the following fesig }s associated with the Session Layer? d\n: 5 ich of the following are functions of the MAI layer? ; 2\nC.Which of the following functions are performed at the Physical layer of the OSI model? «\nD.Which of the following protocols include extensive error checking to ensure that e :\ntransmission is sent and received without mistakes?",
+          "q": "3. Constructs and maintains networks ie i\nCEiSintemet Service Provider (SPs)\\ B. Tire 2 ISPs C. Intranet I}. Tire 1 ISP 3",
+          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
+          "exp": "Source: CamScanner-10-20-2022-21.45.pdf",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1j37hDK35fBG-FdZWCOtUMAkQ9lOHWgw3/preview"
+        },
+        {
+          "type": "open",
+          "section": "BY) Dokechnic Universi de t Lew lela iy ear eprte",
+          "q": "4. Comnecton establishment a\nDerick of the following fesig }s associated with the Session Layer? d\n: 5 ich of the following are functions of the MAI layer? ; 2\nC.Which of the following functions are performed at the Physical layer of the OSI model? «\nD.Which of the following protocols include extensive error checking to ensure that e :\ntransmission is sent and received without mistakes?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: CamScanner-10-20-2022-21.45.pdf",
           "imageUrl": null,
@@ -9331,7 +9520,7 @@
         {
           "type": "open",
           "section": "Q10 (20 marks)",
-          "q": "Fill the blank space for the following statements: (20 marks)\nPA em 31 0 5©...is a standards used by networks to permit communication between network:\naFeserdelren” connected devices |» on\nejeX” 2. The sim ofpreeris{ layer is translate application layer data into an intermediate form that\n. both client and server can process. n\no/s 3, The Identifyjng physical network devioes Jace twee Palas, wince os oe ere\nca To: What is --¥ -Address? It is the unique address given to all devices that are on the “i mee\nF internet. eA Tiatl «\nI 5. Network Fiat ata wok at Rbsien.\\. ayer. dota Vials layer”",
+          "q": "Fill the blank space for the following statements: (20 marks)\nPA em 31 0 5©...is a standards used by networks to permit communication between network:\naFeserdelren” connected devices » on\nejeX” 2. The sim ofpreeris{ layer is translate application layer data into an intermediate form that\n. both client and server can process. n\no/s 3, The Identifyjng physical network devioes Jace twee Palas, wince os oe ere\nca To: What is --¥ -Address? It is the unique address given to all devices that are on the “i mee\nF internet. eA Tiatl «\nI 5. Network Fiat ata wok at Rbsien.\\. ayer. dota Vials layer”",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: CamScanner-10-20-2022-21.45.pdf",
           "imageUrl": null,
@@ -9340,7 +9529,7 @@
         {
           "type": "open",
           "section": "Q4 Match the following: yor (30 marks)",
-          "q": "1. Each device acts as alrepeater/to send the A. The actual connections between\ndata to the next device computers; 4 H\nee nee che\n' I o ig ei a Access Sep Sonepat eget | B. Provides Fellable or unreliable delivery",
+          "q": "1. Each device acts as alrepeater/to send the A. The actual connections between\ndata to the next device computers; 4 H\nee nee che\n' I o ig ei a Access Sep Sonepat eget B. Provides Fellable or unreliable delivery",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: CamScanner-10-20-2022-21.45.pdf",
           "imageUrl": null,
@@ -9349,7 +9538,7 @@
         {
           "type": "open",
           "section": "Q4 Match the following: yor (30 marks)",
-          "q": "3. Star topology \\ 1C. Provides a physical location for data\npd : 0 ar eliver * | 4\n> [4 Physical UX D. Expansion and modification can be :\nre | A fC i dgge without disrupting other nodes\nA | 5. data link Cc ; jeer. Easiest to manage and troubleshoot :",
+          "q": "3. Star topology \\ 1C. Provides a physical location for data\npd : 0 ar eliver * 4\n> [4 Physical UX D. Expansion and modification can be :\nre A fC i dgge without disrupting other nodes\nA 5. data link Cc ; jeer. Easiest to manage and troubleshoot :",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: CamScanner-10-20-2022-21.45.pdf",
           "imageUrl": null,
@@ -9358,7 +9547,7 @@
         {
           "type": "open",
           "section": "Q4 Match the following: yor (30 marks)",
-          "q": "6. the layout and connections between A\\| F. WAN applications -\nbal network nodes ~ H",
+          "q": "6. the layout and connections between A\\ F. WAN applications -\nbal network nodes ~ H",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: CamScanner-10-20-2022-21.45.pdf",
           "imageUrl": null,
@@ -9376,7 +9565,7 @@
         {
           "type": "open",
           "section": "Q4 Match the following: yor (30 marks)",
-          "q": "8. Network Access Points > NR Topology i —— no\ndedicated circuit per call (telephone net) - :\ndone using either freq. or time division\\“J\\_ |\nmultiplexing SJ",
+          "q": "8. Network Access Points > NR Topology i —— no\ndedicated circuit per call (telephone net) - :\ndone using either freq. or time division\\“J\\_ multiplexing SJ",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: CamScanner-10-20-2022-21.45.pdf",
           "imageUrl": null,
@@ -10473,7 +10662,7 @@
         },
         {
           "type": "open",
-          "section": "4. What is an ISP?",
+          "section": "",
           "q": "It is a standards body that develops cabling and wiring\nstandards for networking.\nIt is a protocol that establishes how computers within a\nlocal network communicate.\nIt is an organization that enables individuals and\nbusinesses to connect to the Internet.\n\nhttps://itexamanswers.net/ccna-1-v7-modules-1-3-basic-network-connectivity-and-communications-exam-answers.html 3/35\n\n10/9/24, 7:37 PM CCNA 1 v7 Modules 1 - 3: Basic Network Connectivity and Communications Exam Answers\n\nIt is a networking device that combines the functionality\nof several different networking devices in one.\n\nExplanation: An ISP, or Internet Service Provider, is an\norganization that provides access to the Internet for\nbusinesses and individuals.",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: CCNA Question & Answers.pdf",
@@ -10629,7 +10818,7 @@
       "questions": [
         {
           "type": "open",
-          "section": "9.",
+          "section": "",
           "q": "complex and robust network?",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 2.jpg",
@@ -10644,8 +10833,8 @@
         },
         {
           "type": "open",
-          "section": "9.",
-          "q": "10- Which statement accurately describes Tier 2 Internet prov iders?\nThey are responsible for hosting popular websites and content. <<\nOrs purchase network access from Tier | providers.\n) They primarily serve end-users with residential connections. ie\nD) They focus on managing local networks within cities. =",
+          "section": "",
+          "q": "10- Which statement accurately describes Tier 2 Internet prov iders?\nThey are responsible for hosting popular websites and content. <<\nOrs purchase network access from Tier providers.\n) They primarily serve end-users with residential connections. ie\nD) They focus on managing local networks within cities. =",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 2.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1JIzBADiWyBDxegEbGX5OuTecutWn0A45&sz=w1200",
@@ -10672,7 +10861,7 @@
         {
           "type": "open",
           "section": "Q2)",
-          "q": "2- Store-and-forward is a type of packet-switching technology where the entire packet must arrive F\nat a node before it can be forwarded. | jywe ee j",
+          "q": "2- Store-and-forward is a type of packet-switching technology where the entire packet must arrive F\nat a node before it can be forwarded. jywe ee j",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 2.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1JIzBADiWyBDxegEbGX5OuTecutWn0A45&sz=w1200",
@@ -10789,7 +10978,7 @@
         {
           "type": "open",
           "section": "Q4) Match the following: (20 marks)",
-          "q": "1- Application Layer = A- Application running on different computers\n& to communicate using a connection that is called\n: a dialog.\n2-DatalinkTayer 7) =| B= Provides addressing across the intemet_~_\nBeNework Layer «dL Used by end-user software ——\n= - for the specific network. a",
+          "q": "1- Application Layer = A- Application running on different computers\n& to communicate using a connection that is called\n: a dialog.\n2-DatalinkTayer 7) = B= Provides addressing across the intemet_~_\nBeNework Layer «dL Used by end-user software ——\n= - for the specific network. a",
           "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
           "exp": "Source: 2.jpg",
           "imageUrl": "https://drive.google.com/thumbnail?id=1JIzBADiWyBDxegEbGX5OuTecutWn0A45&sz=w1200",
