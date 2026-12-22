@@ -756,8 +756,44 @@
         {
           "type": "open",
           "section": "Q2) Meeting Vocabulary (10 marks)",
-          "q": "Fill in the blanks:\n1. ________ are short, focused meetings where participants stand.\n2. In a ________, individuals generate ideas freely without judgment.\n3. A ________ is a private discussion between two individuals for mentorship/feedback.\n4. The debate team gathered for a quick ________ before their competition.\n5. Unplanned conversations happening naturally in workplaces are called ________.",
-          "answer": "1. Stand-up meetings (huddles)\n2. Brainstorming session\n3. One-on-one meeting\n4. Huddle (pep talk / briefing)\n5. Informal (water-cooler) conversations",
+          "q": "1. ________ are short, focused meetings where participants stand.\n(Fill in the blanks:)",
+          "answer": "Stand-up meetings (huddles)",
+          "exp": "Textbook meeting terminology.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1hHza7jAfSapcCvVkBbnEJoDSsftLdveU/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Meeting Vocabulary (10 marks)",
+          "q": "2. In a ________, individuals generate ideas freely without judgment.\n(Fill in the blanks:)",
+          "answer": "Brainstorming session",
+          "exp": "Textbook meeting terminology.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1hHza7jAfSapcCvVkBbnEJoDSsftLdveU/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Meeting Vocabulary (10 marks)",
+          "q": "3. A ________ is a private discussion between two individuals for mentorship/feedback.\n(Fill in the blanks:)",
+          "answer": "One-on-one meeting",
+          "exp": "Textbook meeting terminology.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1hHza7jAfSapcCvVkBbnEJoDSsftLdveU/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Meeting Vocabulary (10 marks)",
+          "q": "4. The debate team gathered for a quick ________ before their competition.\n(Fill in the blanks:)",
+          "answer": "Huddle (pep talk / briefing)",
+          "exp": "Textbook meeting terminology.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1hHza7jAfSapcCvVkBbnEJoDSsftLdveU/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Meeting Vocabulary (10 marks)",
+          "q": "5. Unplanned conversations happening naturally in workplaces are called ________.\n(Fill in the blanks:)",
+          "answer": "Informal (water-cooler) conversations",
           "exp": "Textbook meeting terminology.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1hHza7jAfSapcCvVkBbnEJoDSsftLdveU/preview"
@@ -910,8 +946,71 @@
         {
           "type": "open",
           "section": "Q2) Modal Verbs (8 Marks)",
-          "q": "Use (can, might, will, should, may) — negative if needed:\n1. I have booked my flight and I ____ travel next week.\n2. She is a talented student and ____ speak five languages.\n3. I haven't decided yet. I ____ postpone the trip.\n4. Leave a message to the manager, please. The problem ____ happen again.\n5. I'm afraid I ____ share the number with you.\n6. ____ I call back later?\n7. Sorry, you ____ be able to register tomorrow. The deadline is today.\n8. You ____ turn off your mobile when inside the class.",
-          "answer": "1. will\n2. can\n3. might\n4. won't / shouldn't\n5. can't\n6. May / Can\n7. won't\n8. should",
+          "q": "1. I have booked my flight and I ____ travel next week.\n(Use (can, might, will, should, may) — negative if needed:)",
+          "answer": "will",
+          "exp": "Choose modal by meaning (plan, ability, possibility, polite request, obligation).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17kc9CW-PY7yIAwGkLgw35oF6lI_g5eh7/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Modal Verbs (8 Marks)",
+          "q": "2. She is a talented student and ____ speak five languages.\n(Use (can, might, will, should, may) — negative if needed:)",
+          "answer": "can",
+          "exp": "Choose modal by meaning (plan, ability, possibility, polite request, obligation).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17kc9CW-PY7yIAwGkLgw35oF6lI_g5eh7/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Modal Verbs (8 Marks)",
+          "q": "3. I haven't decided yet. I ____ postpone the trip.\n(Use (can, might, will, should, may) — negative if needed:)",
+          "answer": "might",
+          "exp": "Choose modal by meaning (plan, ability, possibility, polite request, obligation).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17kc9CW-PY7yIAwGkLgw35oF6lI_g5eh7/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Modal Verbs (8 Marks)",
+          "q": "4. Leave a message to the manager, please. The problem ____ happen again.\n(Use (can, might, will, should, may) — negative if needed:)",
+          "answer": "won't / shouldn't",
+          "exp": "Choose modal by meaning (plan, ability, possibility, polite request, obligation).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17kc9CW-PY7yIAwGkLgw35oF6lI_g5eh7/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Modal Verbs (8 Marks)",
+          "q": "5. I'm afraid I ____ share the number with you.\n(Use (can, might, will, should, may) — negative if needed:)",
+          "answer": "can't",
+          "exp": "Choose modal by meaning (plan, ability, possibility, polite request, obligation).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17kc9CW-PY7yIAwGkLgw35oF6lI_g5eh7/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Modal Verbs (8 Marks)",
+          "q": "6. ____ I call back later?\n(Use (can, might, will, should, may) — negative if needed:)",
+          "answer": "May / Can",
+          "exp": "Choose modal by meaning (plan, ability, possibility, polite request, obligation).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17kc9CW-PY7yIAwGkLgw35oF6lI_g5eh7/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Modal Verbs (8 Marks)",
+          "q": "7. Sorry, you ____ be able to register tomorrow. The deadline is today.\n(Use (can, might, will, should, may) — negative if needed:)",
+          "answer": "won't",
+          "exp": "Choose modal by meaning (plan, ability, possibility, polite request, obligation).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17kc9CW-PY7yIAwGkLgw35oF6lI_g5eh7/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Modal Verbs (8 Marks)",
+          "q": "8. You ____ turn off your mobile when inside the class.\n(Use (can, might, will, should, may) — negative if needed:)",
+          "answer": "should",
           "exp": "Choose modal by meaning (plan, ability, possibility, polite request, obligation).",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/17kc9CW-PY7yIAwGkLgw35oF6lI_g5eh7/preview"
@@ -978,8 +1077,53 @@
         {
           "type": "open",
           "section": "Q1) Modal Verbs (6 Marks)",
-          "q": "Use (can, might, will, should) — negative if needed:\n1. I have booked my flight and I ____ travel next week.\n2. She is a talented student and ____ speak five languages.\n3. I haven't decided yet. I ____ postpone the trip.\n4. I'm afraid I ____ share the number with you.\n5. You ____ turn off your mobile when inside the class.\n6. Sorry, you ____ be able to register tomorrow. The deadline is today.",
-          "answer": "1. will\n2. can\n3. might\n4. can't\n5. should\n6. won't",
+          "q": "1. I have booked my flight and I ____ travel next week.\n(Use (can, might, will, should) — negative if needed:)",
+          "answer": "will",
+          "exp": "will/won't for certainty/plans, can/can't for ability/permission, might for uncertainty, should for advice/obligation.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1dlllrY0UJBA2hFoctWMqo2zpH1AJ_YN3/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Modal Verbs (6 Marks)",
+          "q": "2. She is a talented student and ____ speak five languages.\n(Use (can, might, will, should) — negative if needed:)",
+          "answer": "can",
+          "exp": "will/won't for certainty/plans, can/can't for ability/permission, might for uncertainty, should for advice/obligation.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1dlllrY0UJBA2hFoctWMqo2zpH1AJ_YN3/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Modal Verbs (6 Marks)",
+          "q": "3. I haven't decided yet. I ____ postpone the trip.\n(Use (can, might, will, should) — negative if needed:)",
+          "answer": "might",
+          "exp": "will/won't for certainty/plans, can/can't for ability/permission, might for uncertainty, should for advice/obligation.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1dlllrY0UJBA2hFoctWMqo2zpH1AJ_YN3/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Modal Verbs (6 Marks)",
+          "q": "4. I'm afraid I ____ share the number with you.\n(Use (can, might, will, should) — negative if needed:)",
+          "answer": "can't",
+          "exp": "will/won't for certainty/plans, can/can't for ability/permission, might for uncertainty, should for advice/obligation.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1dlllrY0UJBA2hFoctWMqo2zpH1AJ_YN3/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Modal Verbs (6 Marks)",
+          "q": "5. You ____ turn off your mobile when inside the class.\n(Use (can, might, will, should) — negative if needed:)",
+          "answer": "should",
+          "exp": "will/won't for certainty/plans, can/can't for ability/permission, might for uncertainty, should for advice/obligation.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1dlllrY0UJBA2hFoctWMqo2zpH1AJ_YN3/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Modal Verbs (6 Marks)",
+          "q": "6. Sorry, you ____ be able to register tomorrow. The deadline is today.\n(Use (can, might, will, should) — negative if needed:)",
+          "answer": "won't",
           "exp": "will/won't for certainty/plans, can/can't for ability/permission, might for uncertainty, should for advice/obligation.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1dlllrY0UJBA2hFoctWMqo2zpH1AJ_YN3/preview"
@@ -1747,13 +1891,13 @@
       "id": "cpp203-aa97a059",
       "driveId": "1P_Y6Z76MHgJ-jqbJAxjrf6Jb1vheLBgd",
       "year": "2022",
-      "title": "Midterm-Practical-A-2022",
+      "title": "2022–2023 Midterm Practical (Group A)",
       "track": "Practical",
       "category": "Midterm",
       "badge": "Midterm",
       "ext": "pdf",
       "pages": 2,
-      "method": "pdftotext",
+      "method": "curated",
       "lang": "C++",
       "sourceName": "Midterm-Practical-A-2022.pdf",
       "sourcePath": "Asila / Midterm / Midterm-Practical-A-2022.pdf",
@@ -1761,31 +1905,19 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1",
-          "q": "Mid-term Practical Examin",
-          "code": "",
-          "filename": "Midterm-Practical-A-2022.pdf",
+          "section": "Q1) Employee Tax & Salaries (Practical)",
+          "q": "Write a C++ program to enter `n` employees (Full Name, Salary). If salary > $1000, apply 5% tax and reduce the salary by 5%. Print total taxes collected and total net salaries distributed.",
           "lang": "C++",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Midterm-Practical-A-2022.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1P_Y6Z76MHgJ-jqbJAxjrf6Jb1vheLBgd/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q1",
-          "q": "Write a C++ program to enter (n) times of employee information, (Full name, Salary)\nand if their salary is greater than $1000 so they have to pay %5 tax ,and reduce the salary\nby %5.\nAnd the program should tell us the total of taxes and total of salaries that distributed.\n\nLecturer: Mr. Karwan Mohammed Assistant lecturer: Mohammed Adham",
-          "code": "",
-          "filename": "Midterm-Practical-A-2022.pdf",
-          "lang": "C++",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Midterm-Practical-A-2022.pdf",
+          "filename": "employee_tax.cpp",
+          "code": "#include <iostream>\n#include <string>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    double totalTax = 0, totalSalary = 0;\n    for (int i = 0; i < n; i++) {\n        string name; double sal;\n        cin >> ws; getline(cin, name);\n        cin >> sal;\n        if (sal > 1000) {\n            double tax = sal * 0.05;\n            totalTax += tax;\n            sal -= tax;\n        }\n        totalSalary += sal;\n    }\n    cout << \"Total taxes: $\" << totalTax << \"\\nTotal distributed salaries: $\" << totalSalary << endl;\n    return 0;\n}",
+          "answer": "Practical Advice: Use `getline(cin >> ws, name)` for full names with spaces, check `if (sal > 1000)` to compute `tax = sal * 0.05`, and accumulate `totalTax` and `totalSalary` in the loop.",
+          "exp": "Compiled & verified with g++ -std=c++17.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1P_Y6Z76MHgJ-jqbJAxjrf6Jb1vheLBgd/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2022",
+      "date": "12/04/2023",
       "imageUrl": "https://drive.google.com/thumbnail?id=1P_Y6Z76MHgJ-jqbJAxjrf6Jb1vheLBgd&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/1P_Y6Z76MHgJ-jqbJAxjrf6Jb1vheLBgd/preview",
       "isVisual": false
@@ -1794,13 +1926,13 @@
       "id": "cpp203-43d60ba7",
       "driveId": "1n2y_6CW0z163TLovyvXt_5oK7tAEuMcK",
       "year": "2022",
-      "title": "Midterm-Practical-B-2022",
+      "title": "2022–2023 Midterm Practical (Group B)",
       "track": "Practical",
       "category": "Midterm",
       "badge": "Midterm",
       "ext": "pdf",
       "pages": 1,
-      "method": "pdftotext",
+      "method": "curated",
       "lang": "C++",
       "sourceName": "Midterm-Practical-B-2022.pdf",
       "sourcePath": "Asila / Midterm / Midterm-Practical-B-2022.pdf",
@@ -1808,43 +1940,28 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1",
-          "q": "Mid-term Practical Examin",
-          "code": "",
-          "filename": "Midterm-Practical-B-2022.pdf",
+          "section": "Q1) Salary Deduction & Debt Count (With Functions)",
+          "q": "Write a C++ program using functions to input `n` employee salaries, deduct $250 from each, and count how many employees are in debt (salary < 0).",
           "lang": "C++",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Midterm-Practical-B-2022.pdf",
+          "filename": "debt_count.cpp",
+          "code": "#include <iostream>\nusing namespace std;\nint countInDebt(double sal[], int n) {\n    int c = 0;\n    for (int i = 0; i < n; i++) {\n        sal[i] -= 250;\n        if (sal[i] < 0) c++;\n    }\n    return c;\n}\nint main() {\n    int n; cin >> n;\n    double sal[100];\n    for (int i = 0; i < n; i++) cin >> sal[i];\n    cout << \"Employees in debt: \" << countInDebt(sal, n) << endl;\n    return 0;\n}",
+          "answer": "Practical Advice: Pass the array and size `n` to a helper function `countInDebt(sal, n)` that subtracts 250 from each element and increments a counter when `sal[i] < 0`.",
+          "exp": "Compiled & verified with g++ -std=c++17.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1n2y_6CW0z163TLovyvXt_5oK7tAEuMcK/preview"
         },
         {
           "type": "open",
-          "section": "Q1",
-          "q": "Write a C++ program to enter (n) times of employee’s salaries, and then to deduct $250\nfrom the salary of each employee, and then the program should tell us how many\nemployees are in debt. (Note that you should use functions).",
-          "code": "",
-          "filename": "Midterm-Practical-B-2022.pdf",
-          "lang": "C++",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Midterm-Practical-B-2022.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1n2y_6CW0z163TLovyvXt_5oK7tAEuMcK/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2",
-          "q": "Write a C++ program to enter monthly sold cars for a companies (BMW,Mercedes) for\n6 months ,and then the program gives us the average sold cars per each company and which\ncompany has most average sales, and in how many months the sold cars are greater than ($)\nper each company.\n\n(Note that do not use functions)\n\nJan Feb Mar Apr May Jun\nBMW 700 1000 1000 567 650 1000\nMercede\ns 1100 600 675 890 457 700\n\nLecturer: Mr. Karwan Mohammed Assistant lecturer: Mohammed Adham",
-          "code": "",
-          "filename": "Midterm-Practical-B-2022.pdf",
-          "lang": "C++",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Midterm-Practical-B-2022.pdf",
+          "section": "Q2) Monthly Car Sales (No Functions)",
+          "q": "Write a C++ program (without functions) to enter 6 months of car sales for BMW and Mercedes, print each company's average sales, declare which company has the highest average, and count months exceeding the threshold.",
+          "answer": "Practical Advice: Use a `2×6` array (row 0 = BMW, row 1 = Mercedes), sum each row to get `avg = sum / 6.0`, compare both averages, and count months above the given threshold inside the loop.",
+          "exp": "Practical step-by-step guide.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1n2y_6CW0z163TLovyvXt_5oK7tAEuMcK/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2022",
+      "date": "12/04/2023",
       "imageUrl": "https://drive.google.com/thumbnail?id=1n2y_6CW0z163TLovyvXt_5oK7tAEuMcK&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/1n2y_6CW0z163TLovyvXt_5oK7tAEuMcK/preview",
       "isVisual": false

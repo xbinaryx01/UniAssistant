@@ -71,6 +71,24 @@ export default function ExamPaperView({
       </div>
 
       <div className="container" style={{ paddingTop: 20, paddingBottom: 40 }}>
+        {exam.track === 'Practical' && (
+          <div
+            className="card"
+            style={{
+              marginBottom: 18,
+              borderLeft: '4px solid var(--accent)',
+              background: 'var(--accent-soft)'
+            }}
+          >
+            <div style={{ fontSize: 12, fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--accent)', marginBottom: 4 }}>
+              Practical Exam Advice
+            </div>
+            <div style={{ fontSize: 13.5, lineHeight: 1.6, color: 'var(--ink)' }}>
+              Read all requirements on the original paper carefully before starting. Break the task into small steps (setup / inputs → core logic or drawing → formatting / output), test each part as you build it, and save your work frequently.
+            </div>
+          </div>
+        )}
+
         {drivePreviewUrl ? (
           <div className="drive-iframe-box">
             <div

@@ -798,8 +798,44 @@
         {
           "type": "open",
           "section": "Q2) Prepositions (10 Marks)",
-          "q": "Fill in the blanks using (as, on, for ×2, at ×2, of, in ×2, to):\n1. This room is ___ meetings only. I suggest you find another room ___ study.\n2. I feel comfortable when working ___ a team. I will meet the team leader ___ 10:00 am.\n3. Alan works ___ the CEO of the company and he always arrives to office ___ time.\n4. I have three years ___ work experience ___ digital design.\n5. You study Information Systems Engineering ___ Erbil Polytechnic University ___ four years.",
-          "answer": "1. for / to\n2. in / at\n3. as / on\n4. of / in\n5. at / for",
+          "q": "1. This room is ___ meetings only. I suggest you find another room ___ study.\n(Fill in the blanks using (as, on, for ×2, at ×2, of, in ×2, to):)",
+          "answer": "for / to",
+          "exp": "Exact preposition set matching (as, on, for×2, at×2, of, in×2, to).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rSes3QRfvbmfUGtdg0mZyijr1zdiFeK-/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Prepositions (10 Marks)",
+          "q": "2. I feel comfortable when working ___ a team. I will meet the team leader ___ 10:00 am.\n(Fill in the blanks using (as, on, for ×2, at ×2, of, in ×2, to):)",
+          "answer": "in / at",
+          "exp": "Exact preposition set matching (as, on, for×2, at×2, of, in×2, to).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rSes3QRfvbmfUGtdg0mZyijr1zdiFeK-/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Prepositions (10 Marks)",
+          "q": "3. Alan works ___ the CEO of the company and he always arrives to office ___ time.\n(Fill in the blanks using (as, on, for ×2, at ×2, of, in ×2, to):)",
+          "answer": "as / on",
+          "exp": "Exact preposition set matching (as, on, for×2, at×2, of, in×2, to).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rSes3QRfvbmfUGtdg0mZyijr1zdiFeK-/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Prepositions (10 Marks)",
+          "q": "4. I have three years ___ work experience ___ digital design.\n(Fill in the blanks using (as, on, for ×2, at ×2, of, in ×2, to):)",
+          "answer": "of / in",
+          "exp": "Exact preposition set matching (as, on, for×2, at×2, of, in×2, to).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rSes3QRfvbmfUGtdg0mZyijr1zdiFeK-/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Prepositions (10 Marks)",
+          "q": "5. You study Information Systems Engineering ___ Erbil Polytechnic University ___ four years.\n(Fill in the blanks using (as, on, for ×2, at ×2, of, in ×2, to):)",
+          "answer": "at / for",
           "exp": "Exact preposition set matching (as, on, for×2, at×2, of, in×2, to).",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1rSes3QRfvbmfUGtdg0mZyijr1zdiFeK-/preview"
@@ -1667,8 +1703,44 @@
         {
           "type": "open",
           "section": "Q2) Fill in the Gaps (20 Marks)",
-          "q": "1. Information should be easily accessed by a) ________ users, in the right b) ________ and the right c) ________.\n2. Technology a) ________ measures how b) ________ technology is spread throughout an organization.\n3. With a DBMS, the application program is not affected by a) ________ or b) ________ of data.\n4. ________ is the process of gathering enough of the right information in a timely manner and analyzing it to positively impact business strategy.\n5. E-government improves the relationship between a) ________ and b) ________.",
-          "answer": "1. a) authorized, b) time, c) format\n2. a) diffusion, b) widely\n3. a) physical location/storage, b) format/structure (data independence)\n4. Business Intelligence (BI)\n5. a) citizens/businesses, b) government",
+          "q": "1. Information should be easily accessed by a) ________ users, in the right b) ________ and the right c) ________.",
+          "answer": "a) authorized, b) time, c) format",
+          "exp": "Standard FIS104/105 definitions.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rOtg03LReqHTLSO5golY4ru5lsbdDZOU/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Fill in the Gaps (20 Marks)",
+          "q": "2. Technology a) ________ measures how b) ________ technology is spread throughout an organization.",
+          "answer": "a) diffusion, b) widely",
+          "exp": "Standard FIS104/105 definitions.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rOtg03LReqHTLSO5golY4ru5lsbdDZOU/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Fill in the Gaps (20 Marks)",
+          "q": "3. With a DBMS, the application program is not affected by a) ________ or b) ________ of data.",
+          "answer": "a) physical location/storage, b) format/structure (data independence)",
+          "exp": "Standard FIS104/105 definitions.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rOtg03LReqHTLSO5golY4ru5lsbdDZOU/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Fill in the Gaps (20 Marks)",
+          "q": "4. ________ is the process of gathering enough of the right information in a timely manner and analyzing it to positively impact business strategy.",
+          "answer": "Business Intelligence (BI)",
+          "exp": "Standard FIS104/105 definitions.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rOtg03LReqHTLSO5golY4ru5lsbdDZOU/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Fill in the Gaps (20 Marks)",
+          "q": "5. E-government improves the relationship between a) ________ and b) ________.",
+          "answer": "a) citizens/businesses, b) government",
           "exp": "Standard FIS104/105 definitions.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1rOtg03LReqHTLSO5golY4ru5lsbdDZOU/preview"
@@ -2165,8 +2237,35 @@
         {
           "type": "open",
           "section": "پ٢) بۆشایی پڕبکەرەوە (20 نمرە)",
-          "q": "1. زمانە هیندییەکان وەک _______ و _______.\n2. زمان لای ساپیر بریتییە لە _______.\n3. فاکتەرە گرنگەکانی گرنگیدان بە کوردۆلۆژی لای ئەوروپییەکان _______ و _______ و _______.\n4. پەیڕەوی بوونی زمان لە دوو پەرەدایمدا بریتییە لە _______ و _______.",
-          "answer": "1. کوردی، فارسی (یان سانسکریتی / هیندی).\n2. سیستەمێکی هێمایی دەنگیی خۆویست بۆ گەیاندنی بیر و هەست.\n3. ئایینی، سیاسی، ئابووری (و زانستی).\n4. قسەکردن و نووسین.",
+          "q": "1. زمانە هیندییەکان وەک _______ و _______.",
+          "answer": "کوردی، فارسی (یان سانسکریتی / هیندی).",
+          "exp": "بۆشاییە سەرەکییەکانی تاقیکردنەوەی Midterm 2020-2021.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rrCy1k5i6rhWE9wvr933hbZwD4vgt5Uq/preview"
+        },
+        {
+          "type": "open",
+          "section": "پ٢) بۆشایی پڕبکەرەوە (20 نمرە)",
+          "q": "2. زمان لای ساپیر بریتییە لە _______.",
+          "answer": "سیستەمێکی هێمایی دەنگیی خۆویست بۆ گەیاندنی بیر و هەست.",
+          "exp": "بۆشاییە سەرەکییەکانی تاقیکردنەوەی Midterm 2020-2021.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rrCy1k5i6rhWE9wvr933hbZwD4vgt5Uq/preview"
+        },
+        {
+          "type": "open",
+          "section": "پ٢) بۆشایی پڕبکەرەوە (20 نمرە)",
+          "q": "3. فاکتەرە گرنگەکانی گرنگیدان بە کوردۆلۆژی لای ئەوروپییەکان _______ و _______ و _______.",
+          "answer": "ئایینی، سیاسی، ئابووری (و زانستی).",
+          "exp": "بۆشاییە سەرەکییەکانی تاقیکردنەوەی Midterm 2020-2021.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rrCy1k5i6rhWE9wvr933hbZwD4vgt5Uq/preview"
+        },
+        {
+          "type": "open",
+          "section": "پ٢) بۆشایی پڕبکەرەوە (20 نمرە)",
+          "q": "4. پەیڕەوی بوونی زمان لە دوو پەرەدایمدا بریتییە لە _______ و _______.",
+          "answer": "قسەکردن و نووسین.",
           "exp": "بۆشاییە سەرەکییەکانی تاقیکردنەوەی Midterm 2020-2021.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1rrCy1k5i6rhWE9wvr933hbZwD4vgt5Uq/preview"

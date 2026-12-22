@@ -607,8 +607,8 @@
         {
           "type": "open",
           "section": "Q2) Complete Each Statement (Page 2)",
-          "q": "1. The keyword used to prevent a class from being subclassed is ________.\n2. The protected access modifier is not accessible ________.\n3. If a subclass does not fully implement all abstract methods from its parent class, it must be declared as ________.\n4. Keyword ________ refers to the current object.\n5. The ability of an object to take many forms is called ________.\n6. Casting a subclass object to a parent type is called ________.",
-          "answer": "1. final\n2. outside the package by non-subclasses\n3. abstract\n4. this\n5. polymorphism\n6. upcasting",
+          "q": "1. The keyword used to prevent a class from being subclassed is ________.",
+          "answer": "final",
           "exp": "Note: the handwritten answers on the scanned exam sheet contained mistakes (e.g., `extends`, `downcasting`). Above are the correct Java answers.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
@@ -616,8 +616,98 @@
         {
           "type": "open",
           "section": "Q2) Complete Each Statement (Page 2)",
-          "q": "7. An interface in Java is declared using the keyword ________.\n8. The layout manager that arranges components into rows and columns of equal size is ________.\n9. The method used to make a JFrame visible is ________.\n10. In Swing, the class used to create a main application window is ________.\n11. The listener interface used to handle mouse events such as clicking and pressing is ________.\n12. The container commonly used inside JFrame to organize GUI components is ________.",
-          "answer": "7. interface\n8. GridLayout\n9. setVisible(true)\n10. JFrame\n11. MouseListener\n12. JPanel",
+          "q": "2. The protected access modifier is not accessible ________.",
+          "answer": "outside the package by non-subclasses",
+          "exp": "Note: the handwritten answers on the scanned exam sheet contained mistakes (e.g., `extends`, `downcasting`). Above are the correct Java answers.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Complete Each Statement (Page 2)",
+          "q": "3. If a subclass does not fully implement all abstract methods from its parent class, it must be declared as ________.",
+          "answer": "abstract",
+          "exp": "Note: the handwritten answers on the scanned exam sheet contained mistakes (e.g., `extends`, `downcasting`). Above are the correct Java answers.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Complete Each Statement (Page 2)",
+          "q": "4. Keyword ________ refers to the current object.",
+          "answer": "this",
+          "exp": "Note: the handwritten answers on the scanned exam sheet contained mistakes (e.g., `extends`, `downcasting`). Above are the correct Java answers.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Complete Each Statement (Page 2)",
+          "q": "5. The ability of an object to take many forms is called ________.",
+          "answer": "polymorphism",
+          "exp": "Note: the handwritten answers on the scanned exam sheet contained mistakes (e.g., `extends`, `downcasting`). Above are the correct Java answers.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Complete Each Statement (Page 2)",
+          "q": "6. Casting a subclass object to a parent type is called ________.",
+          "answer": "upcasting",
+          "exp": "Note: the handwritten answers on the scanned exam sheet contained mistakes (e.g., `extends`, `downcasting`). Above are the correct Java answers.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Complete Each Statement (Page 2)",
+          "q": "7. An interface in Java is declared using the keyword ________.",
+          "answer": "interface",
+          "exp": "All verified standard Java/Swing definitions.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Complete Each Statement (Page 2)",
+          "q": "8. The layout manager that arranges components into rows and columns of equal size is ________.",
+          "answer": "GridLayout",
+          "exp": "All verified standard Java/Swing definitions.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Complete Each Statement (Page 2)",
+          "q": "9. The method used to make a JFrame visible is ________.",
+          "answer": "setVisible(true)",
+          "exp": "All verified standard Java/Swing definitions.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Complete Each Statement (Page 2)",
+          "q": "10. In Swing, the class used to create a main application window is ________.",
+          "answer": "JFrame",
+          "exp": "All verified standard Java/Swing definitions.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Complete Each Statement (Page 2)",
+          "q": "11. The listener interface used to handle mouse events such as clicking and pressing is ________.",
+          "answer": "MouseListener",
+          "exp": "All verified standard Java/Swing definitions.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Complete Each Statement (Page 2)",
+          "q": "12. The container commonly used inside JFrame to organize GUI components is ________.",
+          "answer": "JPanel",
           "exp": "All verified standard Java/Swing definitions.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
@@ -4050,13 +4140,13 @@
       "id": "coa405-5d5bcb3d",
       "driveId": "1PYApZv1AVCiYt5U4V5eSriWQpTpXIVZ0",
       "year": "Archive",
-      "title": "The contents of the following register are",
+      "title": "8086 Physical Address — Worked Practice",
       "track": "Practical",
       "category": "Final",
       "badge": "Final",
       "ext": "pdf",
       "pages": 2,
-      "method": "pdftotext",
+      "method": "curated",
       "lang": "Assembly",
       "sourceName": "The contents of the following register are.pdf",
       "sourcePath": " Previous Years / Practical / Asila / The contents of the following register are.pdf",
@@ -4064,25 +4154,10 @@
       "questions": [
         {
           "type": "open",
-          "section": "The contents of the following register are:",
-          "q": "CS = 1111H\n\nDS = 3333H\n\nSS = 2526H\n\nIP = 1232H\n\nSP = 1100H\n\nDI = 0020H",
-          "code": "",
-          "filename": "The contents of the following register are.pdf",
-          "lang": "Assembly",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From The contents of the following register are.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1PYApZv1AVCiYt5U4V5eSriWQpTpXIVZ0/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "SOL/\n\nPhysical Address = Base Address * 10H + Offset Address\n\n(CS, DS, SS) are base address\n\n(IP, SP, DI) are offset address\n\n1-physical address of CS = ? and IP offset of CS so\n\nCS = 1111H IP = 1232H\n\nPA= 1111H * 10H + 1232H = 11110H + 1232H = 12342H\n\n2- physical address of DS = ? and DI offset of DS so\n\nDS= 3333H DI = 0020H\n\nPA = 3333H * 10H + 0020H = 33330H + 0020H = 33350H\n\n3-physical address of SS = ? and SP offset of SS so\n\nSS=2526H SP = 1100H\n\nPA = 2526H * 10H + 1100H = 25260H + 1100H = 26360H",
-          "code": "",
-          "filename": "The contents of the following register are.pdf",
-          "lang": "Assembly",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From The contents of the following register are.pdf",
+          "section": "8086 Addressing Practice",
+          "q": "Given CS = 1111H, DS = 3333H, SS = 2526H, IP = 1232H, SP = 1100H, DI = 0020H, find the physical address of CS:IP, DS:DI, and SS:SP.",
+          "answer": "Formula: Physical Address = Segment × 10H + Offset\n1. CS:IP → 11110H + 1232H = 12342H\n2. DS:DI → 33330H + 0020H = 33350H\n3. SS:SP → 25260H + 1100H = 26360H",
+          "exp": "CS pairs with IP, DS with DI/SI/BX, and SS with SP/BP.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1PYApZv1AVCiYt5U4V5eSriWQpTpXIVZ0/preview"
         }
@@ -4097,13 +4172,13 @@
       "id": "coa405-d701e25c",
       "driveId": "1Byff7A1ITxSyzocnK-4ueGAJ51iCkclr",
       "year": "Archive",
-      "title": "Quiz 1",
+      "title": "8086 Memory Addressing — Quiz 1",
       "track": "Practical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "pdf",
       "pages": 1,
-      "method": "pdftotext",
+      "method": "curated",
       "lang": "Assembly",
       "sourceName": "Quiz 1.pdf",
       "sourcePath": " Previous Years / Practical / Asila / Quiz 1.pdf",
@@ -4111,18 +4186,12 @@
       "questions": [
         {
           "type": "open",
-          "section": "Exam Questions",
-          "q": "Quiz:\n\nThe contents of the following registers are:\nCS = 21F1H DS = 3AD3H SS = 2526H IP = 42D2H BX = 31A0H DI = 0E20H\n\nDetermine:",
-          "answer": "Refer to the original exam sheet or lecture notes to verify the official option.",
-          "exp": "Source: Quiz 1.pdf",
+          "section": "Quiz 1 — 8086 Code Segment Addressing",
+          "q": "Given CS = 21F1H, DS = 3AD3H, SS = 2526H, IP = 42D2H, BX = 31A0H, DI = 0E20H, determine:\na) Logical address\nb) Offset address\nc) Physical address\nd) Lower range of the code segment\ne) Upper range of the code segment",
+          "answer": "a) Logical address: 21F1H : 42D2H\nb) Offset address: 42D2H\nc) Physical address: 21F10H + 42D2H = 261E2H\nd) Lower range: 21F10H + 0000H = 21F10H\ne) Upper range: 21F10H + FFFFH = 31F0FH",
+          "exp": "Verified in Python hex arithmetic.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1Byff7A1ITxSyzocnK-4ueGAJ51iCkclr/preview",
-          "choicesPreview": [
-            "A. The logical address",
-            "B. The offset address",
-            "C. The physical address",
-            "D. The lower range of the code segment"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/1Byff7A1ITxSyzocnK-4ueGAJ51iCkclr/preview"
         }
       ],
       "codeBlocks": [],
@@ -4135,13 +4204,13 @@
       "id": "coa405-e21285c2",
       "driveId": "1Ll-rQfRyD46YVGXKvwt1GcQWWgmqEOCQ",
       "year": "Archive",
-      "title": "Quiz 2",
+      "title": "8086 Assembly Array Sum — Quiz 2",
       "track": "Practical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "pdf",
       "pages": 1,
-      "method": "pdftotext",
+      "method": "curated",
       "lang": "Assembly",
       "sourceName": "Quiz 2.pdf",
       "sourcePath": " Previous Years / Practical / Asila / Quiz 2.pdf",
@@ -4149,13 +4218,13 @@
       "questions": [
         {
           "type": "open",
-          "section": "Exam Questions",
-          "q": "Quiz:\nWrite an assembly program to find the summation of the following array, then store\nthe result in the memory location [1500h].\n25H, ABH, 22H, EFH, 2BH",
-          "code": "",
-          "filename": "Quiz 2.pdf",
+          "section": "Quiz 2 — 8086 Assembly (Practical)",
+          "q": "Write an 8086 assembly program to find the sum of the byte array `[25H, ABH, 22H, EFH, 2BH]` and store the 16-bit result at memory location `[1500H]`.",
           "lang": "Assembly",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Quiz 2.pdf",
+          "filename": "array_sum.asm",
+          "code": "MOV SI, OFFSET ARR   ; point to array\nMOV CX, 5            ; 5 elements\nXOR AX, AX           ; clear 16-bit sum in AX\nXOR BH, BH\nNEXT:\n  MOV BL, [SI]       ; load byte\n  ADD AX, BX         ; add to 16-bit sum\n  INC SI\n  LOOP NEXT\nMOV [1500H], AX      ; store 020CH at [1500H]\nHLT",
+          "answer": "Sum = 25H + ABH + 22H + EFH + 2BH = 020CH (524 decimal), stored at [1500H].\nPractical Advice: Use a 16-bit accumulator (`AX`) because the sum (020CH) overflows an 8-bit register (`AL`).",
+          "exp": "Verified in Python: 0x25 + 0xAB + 0x22 + 0xEF + 0x2B = 0x20C.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Ll-rQfRyD46YVGXKvwt1GcQWWgmqEOCQ/preview"
         }
@@ -4854,93 +4923,93 @@
       "id": "ens402-92ab2409",
       "driveId": "1WGHR34YVdu1YKRjbfqjvgpIqb0emI3Qk",
       "year": "2024–2025",
-      "title": "Quiz-1(2024-2025)",
+      "title": "2024–2025 Quiz 1 (Forms A & B)",
       "track": "Theoretical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "pdf",
       "pages": 1,
-      "method": "pdftotext",
+      "method": "curated",
       "lang": "Statistics",
       "sourceName": "Quiz-1(2024-2025).pdf",
       "sourcePath": " Previous Years / Theory / Asila / Quiz / Quiz-1(2024-2025).pdf",
       "rawPreview": "1- A parameter is--------: A. a sample characteristic B. a population characteristic C. an unknown D. normal distributed.",
       "questions": [
         {
-          "type": "open",
-          "section": "Q1) Answer the following : (4 mark)",
-          "q": "1- A parameter is--------:",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-1(2024-2025).pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1WGHR34YVdu1YKRjbfqjvgpIqb0emI3Qk/preview",
-          "choicesPreview": [
+          "type": "mcq",
+          "section": "Quiz 1 (Form A) — Multiple Choice",
+          "q": "1. A parameter is ________:",
+          "options": [
             "A. a sample characteristic",
             "B. a population characteristic",
             "C. an unknown",
-            "D. normal distributed."
-          ]
+            "D. normally distributed"
+          ],
+          "ansIdx": 1,
+          "exp": "Parameter describes a Population; Statistic describes a Sample.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1WGHR34YVdu1YKRjbfqjvgpIqb0emI3Qk/preview"
         },
         {
-          "type": "open",
-          "section": "Q1) Answer the following : (4 mark)",
-          "q": "2- If we have measured the weights of a sample of 50 persons and computed their\nmean, this will be an example of …….. statistics.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-1(2024-2025).pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1WGHR34YVdu1YKRjbfqjvgpIqb0emI3Qk/preview",
-          "choicesPreview": [
+          "type": "mcq",
+          "section": "Quiz 1 (Form A) — Multiple Choice",
+          "q": "2. If we measure the weights of a sample of 50 persons and compute their mean, this is an example of ________ statistics.",
+          "options": [
             "A. descriptive",
             "B. inferential",
             "C. predictive",
             "D. population"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q3 (4 mark)",
-          "q": "Find the mean of children per family from data given below: (4 mark)\nQuiz 1 (B )",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-1(2024-2025).pdf",
+          ],
+          "ansIdx": 0,
+          "exp": "Summarizing observed sample data with mean/median/charts is descriptive statistics.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1WGHR34YVdu1YKRjbfqjvgpIqb0emI3Qk/preview"
         },
         {
           "type": "open",
-          "section": "Q1) Answer the following :(4 mark)",
-          "q": "1- A statistic is:",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-1(2024-2025).pdf",
+          "section": "Quiz 1 (Form A) — Grouped Mean",
+          "q": "Find the mean number of children per family from:\nChildren (x): 0, 1, 2, 3, 4, 5\nFamilies (f): 5, 11, 25, 12, 5, 2",
+          "answer": "Σf = 5 + 11 + 25 + 12 + 5 + 2 = 60\nΣ(x·f) = 0(5) + 1(11) + 2(25) + 3(12) + 4(5) + 5(2) = 127\nMean x̄ = 127 / 60 ≈ 2.12 children per family.",
+          "exp": "Verified in Python.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1WGHR34YVdu1YKRjbfqjvgpIqb0emI3Qk/preview",
-          "choicesPreview": [
+          "previewUrl": "https://drive.google.com/file/d/1WGHR34YVdu1YKRjbfqjvgpIqb0emI3Qk/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Quiz 1 (Form B) — Multiple Choice",
+          "q": "1. A statistic is:",
+          "options": [
             "A. a sample characteristic",
             "B. a population characteristic",
             "C. unknown",
             "D. normally distributed"
-          ]
+          ],
+          "ansIdx": 0,
+          "exp": "A numerical summary computed from a sample.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1WGHR34YVdu1YKRjbfqjvgpIqb0emI3Qk/preview"
         },
         {
-          "type": "open",
-          "section": "Q1) Answer the following :(4 mark)",
-          "q": "2- A research divided subjects into two groups according to gender and then selected\nmembers from each group for her sample. What sampling method was the researcher using?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-1(2024-2025).pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1WGHR34YVdu1YKRjbfqjvgpIqb0emI3Qk/preview",
-          "choicesPreview": [
+          "type": "mcq",
+          "section": "Quiz 1 (Form B) — Multiple Choice",
+          "q": "2. A researcher divided subjects into two groups according to gender and selected members from each group. Which sampling method is this?",
+          "options": [
             "A. Cluster",
             "B. Stratified",
             "C. Random",
             "D. Systematic"
-          ]
+          ],
+          "ansIdx": 1,
+          "exp": "Dividing into homogeneous strata (e.g., gender) and sampling from every stratum is Stratified sampling.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1WGHR34YVdu1YKRjbfqjvgpIqb0emI3Qk/preview"
         },
         {
           "type": "open",
-          "section": "Q6 (4 mark)",
-          "q": "What is the Relative frequency for the scores shown in the frequency distribution?(4 mark)\nRelative frequency",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-1(2024-2025).pdf",
+          "section": "Quiz 1 (Form B) — Relative Frequency",
+          "q": "Find the relative frequency for each score x:\nx: 1, 2, 3, 4, 5\nf: 1, 3, 3, 2, 1",
+          "answer": "Total N = 1 + 3 + 3 + 2 + 1 = 10\nRelative frequency (f / N):\n• x = 1: 1/10 = 0.10 (10%)\n• x = 2: 3/10 = 0.30 (30%)\n• x = 3: 3/10 = 0.30 (30%)\n• x = 4: 2/10 = 0.20 (20%)\n• x = 5: 1/10 = 0.10 (10%)\nSum = 1.00 (100%).",
+          "exp": "Relative frequency = f / Σf.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1WGHR34YVdu1YKRjbfqjvgpIqb0emI3Qk/preview"
         }
