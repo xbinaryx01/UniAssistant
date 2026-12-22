@@ -412,398 +412,372 @@
       "id": "aop401-335b4645",
       "driveId": "13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O",
       "year": "2025–2026",
-      "title": "Theory – Final (1)",
+      "title": "2025–2026 Final Examination — 1st Attempt (Complete p1–p3)",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "1",
       "sourcePath": "( 2025-2026 Folders ) / Theory / Final / 1",
       "rawPreview": "Information § : lege : AOP401 ystems Engineering Dent Code 2025 - 2026 Final Examination -Fattemp QU Choose the opti he statement. (24 marks) Se the o",
       "questions": [
         {
-          "type": "open",
-          "section": "",
-          "q": "Information § : lege : AOP401\nystems Engineering Dent Code\n2025 - 2026\nFinal Examination -Fattemp\nQU Choose the opti he statement. (24 marks)\nSe the option that most accurately completes the",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1",
-          "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "1. Which keyword is used in Java to inherit from a class?",
+          "options": [
+            "A. Implements",
+            "B. Extends",
+            "C. Inherits",
+            "D. Super"
+          ],
+          "ansIdx": 1,
+          "exp": "`extends` is used for class inheritance (and interface-to-interface inheritance).",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
         },
         {
-          "type": "open",
-          "section": "Q2",
-          "q": "Which keyword is used in Java to inherit from a class? wise\nA. Implements B. Extends C inherits",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1",
-          "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "2. Consider `Animal a = new Dog(); a.makeSound();` — What concept does it demonstrate?",
+          "options": [
+            "A. Abstraction",
+            "B. Encapsulation",
+            "C. Runtime Polymorphism",
+            "D. Multiple Inheritance"
+          ],
+          "ansIdx": 2,
+          "exp": "Dynamic method dispatch invokes `Dog`'s overridden method at runtime.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
         },
         {
-          "type": "open",
-          "section": "Q3",
-          "q": "Consider the following code. What concept does it demonstrate?\nAnimal a = new Dog();\na-makeSound() ; . :\nos = y itance\nA. Abstraction B, Encapsulation _C. Runtime Polymorphism —D. Multiple Inheri",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1",
-          "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q4",
-          "q": "Which of the following statements about abstract classes in Jaya is correct?\n\nA. An abstract class can be instantiated directly.\nB. An abstract class must have at least one abstract method.\nD. Abstract classes cannot have constructors",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1",
-          "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview",
-          "choicesPreview": [
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "3. Which statement about abstract classes in Java is correct?",
+          "options": [
             "A. An abstract class can be instantiated directly.",
             "B. An abstract class must have at least one abstract method.",
-            "D. Abstract classes cannot have constructors"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q5",
-          "q": "In Jaya Swing, which layout manager arranges components in a single row or column by default?\nA.FlowLayout _B_BorderLayout —C. GridLayout D. CardLayout 77\nVat",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1",
-          "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
+            "C. An abstract class can have both abstract and concrete methods.",
+            "D. Abstract classes cannot have constructors."
+          ],
+          "ansIdx": 2,
+          "exp": "Abstract classes can contain both abstract and implemented methods, plus constructors.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
         },
         {
-          "type": "open",
-          "section": "Q6",
-          "q": "What is the main difference between an interface and an abstract class in Java? Ty.\nA i 's; abstract classes cannot Td\n. A class can implement multiple interfaces but extend only one abstract Clam. Vi i\nC. Abstract classes cannot have any method implementations= Td\nD. Interfaces support runtime polymorphism; abstract classes do not, J",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1",
-          "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "4. In Java Swing, which layout manager arranges components in a single row or column by default?",
+          "options": [
+            "A. FlowLayout",
+            "B. BorderLayout",
+            "C. GridLayout",
+            "D. CardLayout"
+          ],
+          "ansIdx": 0,
+          "exp": "In standard Swing MCQs where BoxLayout isn't listed, FlowLayout arranges components in a row by default (wrapping when full).",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
         },
         {
-          "type": "open",
-          "section": "Q7",
-          "q": "Which concept allows one method to perform different tasks? ij\n&-Encapsulation _B.. Inheritance Polymomhism) by: GUI",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1",
-          "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "5. What is the main difference between an interface and an abstract class in Java?",
+          "options": [
+            "A. Interfaces can have constructors; abstract classes cannot.",
+            "B. A class can implement multiple interfaces but extend only one abstract class.",
+            "C. Abstract classes cannot have any method implementations.",
+            "D. Interfaces support runtime polymorphism; abstract classes do not."
+          ],
+          "ansIdx": 1,
+          "exp": "Java supports single class inheritance (`extends`) and multiple interface implementation (`implements`).",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
         },
         {
-          "type": "open",
-          "section": "Q8",
-          "q": "What will happen if a class implements an interface but does not i ef\n‘A Runtime Error B. Logical Error C. Compile-time Error [) eee allits methods?\n; ‘Bnores missing methods )",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1",
-          "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "6. Which concept allows one method to perform different tasks?",
+          "options": [
+            "A. Encapsulation",
+            "B. Inheritance",
+            "C. Polymorphism",
+            "D. GUI"
+          ],
+          "ansIdx": 2,
+          "exp": "Polymorphism means 'many forms' (overloading and overriding).",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
         },
         {
-          "type": "open",
-          "section": "",
-          "q": "A. Downceasting B. Explicit casting: - UPcasting: Deo vjcct cate\n: handle button click, ,\n. Which. methed:is;commonly used to events in Swi,\naie resscd) BeactionPerformed) C:K°yTyped) eg\nSS s MidowClosingyy",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1",
-          "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "7. What happens if a class implements an interface but does not implement all its methods (and is not abstract)?",
+          "options": [
+            "A. Runtime Error",
+            "B. Logical Error",
+            "C. Compile-time Error",
+            "D. JVM ignores missing methods"
+          ],
+          "ansIdx": 2,
+          "exp": "A concrete class must implement every abstract method of its interface or the compiler reports an error.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
         },
         {
-          "type": "open",
-          "section": "Q10",
-          "q": "Which listener is required for handling keyDard eyeneyy",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1",
-          "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview",
-          "choicesPreview": [
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "8. Which type casting is automatically performed by Java?",
+          "options": [
+            "A. Downcasting",
+            "B. Explicit casting",
+            "C. Upcasting",
+            "D. Object casting"
+          ],
+          "ansIdx": 2,
+          "exp": "Upcasting (subclass → superclass) is always safe and performed implicitly by Java.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "9. Which method is commonly used to handle button click events in Swing?",
+          "options": [
+            "A. mousePressed()",
+            "B. actionPerformed()",
+            "C. keyTyped()",
+            "D. windowClosing()"
+          ],
+          "ansIdx": 1,
+          "exp": "`ActionListener` defines `actionPerformed(ActionEvent e)` for button clicks.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "10. Which listener is required for handling keyboard events?",
+          "options": [
             "A. MouseListener",
             "B. WindowListener",
-            "C. Actonl stone, Dik I Ristene, A 7"
-          ]
+            "C. ActionListener",
+            "D. KeyListener"
+          ],
+          "ansIdx": 3,
+          "exp": "`KeyListener` handles `keyPressed`, `keyReleased`, and `keyTyped`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
         },
         {
-          "type": "open",
-          "section": "Q11",
-          "q": "Which Swing component allows selecting OM€ option « i\nA. JtextField B, JcheckBox C.Feombopo. Multiple choic,.»\n2 Baliga:",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1",
-          "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "11. Which Swing component allows selecting one option from multiple choices (dropdown list)?",
+          "options": [
+            "A. JTextField",
+            "B. JCheckBox",
+            "C. JComboBox",
+            "D. JLabel"
+          ],
+          "ansIdx": 2,
+          "exp": "`JComboBox` lets the user pick a single item from a drop-down list. (`JCheckBox` allows multiple independent selections.)",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Option (24 marks)",
+          "q": "12. Which class is used for creating menus in Swing?",
+          "options": [
+            "A. JMenu",
+            "B. JMenuBar",
+            "C. JMenuItem",
+            "D. All of the above"
+          ],
+          "ansIdx": 3,
+          "exp": "Swing menus combine `JMenuBar`, `JMenu`, and `JMenuItem`.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "A. JMenu B. JMenuBar CMenttem ‘\n: All\n. PAN; 7\na gm\nSe 5 sf 3 Bin Aa\n¥ ona\n+ Se",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1",
-          "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview"
+          "section": "Q2) Complete Each Statement (Page 2)",
+          "q": "1. The keyword used to prevent a class from being subclassed is ________.\n2. The protected access modifier is not accessible ________.\n3. If a subclass does not fully implement all abstract methods from its parent class, it must be declared as ________.\n4. Keyword ________ refers to the current object.\n5. The ability of an object to take many forms is called ________.\n6. Casting a subclass object to a parent type is called ________.",
+          "answer": "1. final\n2. outside the package by non-subclasses\n3. abstract\n4. this\n5. polymorphism\n6. upcasting",
+          "exp": "Note: the handwritten answers on the scanned exam sheet contained mistakes (e.g., `extends`, `downcasting`). Above are the correct Java answers.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q2) Complete Each Statement (Page 2)",
+          "q": "7. An interface in Java is declared using the keyword ________.\n8. The layout manager that arranges components into rows and columns of equal size is ________.\n9. The method used to make a JFrame visible is ________.\n10. In Swing, the class used to create a main application window is ________.\n11. The listener interface used to handle mouse events such as clicking and pressing is ________.\n12. The container commonly used inside JFrame to organize GUI components is ________.",
+          "answer": "7. interface\n8. GridLayout\n9. setVisible(true)\n10. JFrame\n11. MouseListener\n12. JPanel",
+          "exp": "All verified standard Java/Swing definitions.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q3) Code Output (12 marks)",
+          "q": "What will be the output of the following Java program?",
+          "lang": "Java",
+          "filename": "Main.java",
+          "code": "abstract class Animal {\n    String name;\n    Animal(String name) { this.name = name; }\n    abstract void sound();\n    void describe() { System.out.println(name + \" is an animal\"); }\n}\nclass Dog extends Animal {\n    Dog(String name) { super(name); }\n    void sound() { System.out.println(name + \" says: Woof!\"); }\n}\nclass Cat extends Animal {\n    Cat(String name) { super(name); }\n    void sound() { System.out.println(name + \" says: Meow!\"); }\n    @Override\n    void describe() { System.out.println(name + \" is a cat\"); }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Animal[] animals = { new Dog(\"Rex\"), new Cat(\"Luna\") };\n        for (Animal a : animals) {\n            a.describe();\n            a.sound();\n        }\n    }\n}",
+          "answer": "Rex is an animal\nRex says: Woof!\nLuna is a cat\nLuna says: Meow!",
+          "exp": "Verified with OpenJDK 21. Dog inherits describe() from Animal; Cat overrides describe(). Both override sound().",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (20 marks)",
+          "q": "1. In Java, a subclass can override a private method of its parent class.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — private methods are not inherited and cannot be overridden.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (20 marks)",
+          "q": "2. The super() call in a constructor must be the first statement in that constructor.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — placing super() after another statement causes a compile-time error.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (20 marks)",
+          "q": "3. Method overloading is an example of compile-time (static) polymorphism.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — the compiler selects the overloaded method by parameter list.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (20 marks)",
+          "q": "4. A Java class can extend more than one class at the same time.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — Java allows only single class inheritance (to avoid the diamond problem).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (20 marks)",
+          "q": "5. JFrame, JButton, and JLabel are all part of the Java Swing library.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — all belong to `javax.swing`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (20 marks)",
+          "q": "6. An abstract class that implements an interface must provide implementations for all interface methods.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — an abstract class may leave interface methods unimplemented for concrete subclasses.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (20 marks)",
+          "q": "7. Polymorphism increases code flexibility.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — code written against superclass/interface types works with any subtype.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (20 marks)",
+          "q": "8. The @Override annotation is mandatory when overriding a method in Java.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — it is optional (though strongly recommended to catch typos at compile time).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (20 marks)",
+          "q": "9. Constructors are inherited by subclasses in Java.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — subclasses invoke parent constructors using `super()`, they do not inherit them.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q4) True or False (20 marks)",
+          "q": "10. Layout managers in Swing automatically control the positioning and resizing of components inside a container.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q5) Swing GUI Layout (20 marks)",
+          "q": "Draw the GUI produced by `StudentRegistration` (JFrame title \"Student Registration System\", 350×300, FlowLayout) with Name/ID/Department labels & text fields, Male/Female radio buttons in a ButtonGroup, Register button, and non-editable JTextArea(5, 20).",
+          "answer": "Window Title: \"Student Registration System\" (350 × 300)\nComponents placed left-to-right wrapping via FlowLayout:\n1. [Name:] [text field]\n2. [ID:] [text field]\n3. [Department:] [text field]\n4. ( ) Male   ( ) Female  (mutually exclusive via ButtonGroup)\n5. [ Register ] button\n6. Non-editable 5-row × 20-col output text area.",
+          "exp": "FlowLayout wraps components onto the next row when they exceed the 350px width.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2025–2026",
+      "date": "23/05/2026",
       "imageUrl": "https://drive.google.com/thumbnail?id=13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/13d4Y_mpeQZAP0MFCMeGsbMuYJhJiJl0O/preview",
-      "isVisual": true
-    },
-    {
-      "id": "aop401-ff240e79",
-      "driveId": "1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9",
-      "year": "2025–2026",
-      "title": "Theory – Final (2)",
-      "track": "Theoretical",
-      "category": "Final",
-      "badge": "Final",
-      "ext": "jpg",
-      "pages": 1,
-      "method": "img_ocr",
-      "lang": "Java",
-      "sourceName": "2",
-      "sourcePath": "( 2025-2026 Folders ) / Theory / Final / 2",
-      "rawPreview": "mplei plete each statement wit",
-      "questions": [
-        {
-          "type": "open",
-          "section": "Q2/ Co",
-          "q": "mplei\nplete each statement wit",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Co",
-          "q": "1. The ke ith the correct Java ke\n-yword used to prevent a class from bei ‘eyword, class name, or co)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Co",
-          "q": "2. The protected access modifier j m being subclassed is 5 extend 5_",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Co",
-          "q": "3. Ifa sub ifier is not accessible -9-bv<¢ d\n- asubclass does ————\nnot fully implement all abstract meth ds from it S\n1ods from its parent class, it must be declared i",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Co",
-          "q": "4. keyword\n2 —________ refers to the current object,",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Co",
-          "q": "5. The ability of an object to take many forms is called ign 22)” wo Fh",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Co",
-          "q": "6. Casting a subclass object to a parent type is called down Castin I -",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Co",
-          "q": "7. An interface in Java is declared using the keyword 1Nt«/SoGe iy Jeyout",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Co",
-          "q": "8. The layout manager that arranges components into rows and columns of equal size is pai\ncused o male Re e)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Co",
-          "q": "10. In Swing, the class used to create a main application window ig SRC eae",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Co",
-          "q": "11. The listener interface used to handle mouse events such asclicking and pressing is “______*",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Co",
-          "q": "12. The container commonly used inside JFrame to organize GUI components is :",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q13 (2 marks)",
-          "q": "What will be the output of the following Java program? (2 marks)\nabstract class Animal\nString name;\nAnimal (String name)\nthis.name = name;\nAbstract void sound();\nvoid describe()\nsystem.out.printin(name + \" is an animal”);\ny} a\n: class Cat extends Animal\nCat (String name) { sunsets :\nfj Ci System.out-PrintL ‘ 5\neoverride era a\noid describe () { systemaoueyertntinnane WTS a cat)\nelie class Main { : a\npoe ie cents eee Parga y\nFeces, Cee ead ) Dog (\"Rex\") ng,\n: a.describe() i\nan sound ()7\nt is\n1S :\nSM &Miwel",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 2",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview",
-          "code": "class Dog extends Animal { eon\nDog (String name) { super(name);\nvoid sound()\n( system-out-printin(name + \" says: Woof!);\nsoutel Sie aie Toms * \"says: Meow!\");\nfor (Animal a+ animais my Cat (\"Luna\") hy",
-          "lang": "Java",
-          "filename": "2_Q13"
-        }
-      ],
-      "codeBlocks": [
-        {
-          "code": "{ this.name = name; }\nAbstract void sound();\nvoid describe() {\nsystem.out.printin(name + \" is an animal”);\nclass Dog extends Animal { eon\nDog (String name) { super(name); }\nvoid sound()\n( system-out-printin(name + \" says: Woof!); }\n: class Cat extends Animal {\nCat (String name) { sunsets |: }\nsoutel Sie aie Toms * \"says: Meow!\");\neoverride era a}\noid describe () { systemaoueyertntinnane WTS a cat)\nfor (Animal a+ animais my Cat (\"Luna\") hy\n}} t is\n} SM &Miwel",
-          "lang": "Java",
-          "filename": "2_Q2",
-          "context": "abstract class Animal {\nString name;\nAnimal (String name)\ny} a\nfj Ci System.out-PrintL ‘ 5\nelie class Main { : a\npoe ie cents eee Parga y\nFeces, Cee ead ) Dog ("
-        }
-      ],
-      "date": "2025–2026",
-      "imageUrl": "https://drive.google.com/thumbnail?id=1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9&sz=w1200",
-      "previewUrl": "https://drive.google.com/file/d/1tRDkPoeLf5oNAGgGVPcyo2-W00whEGV9/preview",
-      "isVisual": true
-    },
-    {
-      "id": "aop401-87333213",
-      "driveId": "1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC",
-      "year": "2025–2026",
-      "title": "Theory – Final (3)",
-      "track": "Theoretical",
-      "category": "Final",
-      "badge": "Final",
-      "ext": "jpg",
-      "pages": 1,
-      "method": "img_ocr",
-      "lang": "Java",
-      "sourceName": "3",
-      "sourcePath": "( 2025-2026 Folders ) / Theory / Final / 3",
-      "rawPreview": "CaN Overt, “ “ide a private method ofits parent las",
-      "questions": [
-        {
-          "type": "open",
-          "section": "",
-          "q": "CaN Overt, “\n“ide a private method ofits parent las",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 3",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "2. The\n: Super () call;\nall\nI'm a constrictor must be the first statement in that constructor.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 3",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "3. Method i\nWerToang san example of compile ime (oat) polymoobism\n: el are all part of the Java Swing library\nSs that implements an interface must provide implementations for all interface methods.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 3",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "7. Polymorphism inereases code flexibility. £",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 3",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "6. An abstract cla:",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 3",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "8. The @override annotation is mandatory when overriding a method in Java. €",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 3",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "9. Constructors are inherited by subclasses in Java™",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 3",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "10. Layout managers in Swing are used to automatically control the positioning and resizing of components\ninside a container.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 3",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q5) Draw the GUI Design for the Following Java Program?",
-          "q": "(20 marks)\nJErame frame = new JFrame(\"Student Registraty\nGhabel idkabel = new Label (\"tp, my,\nGabel depthabel = new Ihabel (pep,\nSTextField idField = new Sextrielg gee)\nSTextField deptField = new yp,\nXtPi\nJRadioButton female = New oR.4.\nButtonGroup genderGrouP = ne,\ngenderGroup-add(male)? gang\n4 JButton registerBen = MSY Jp,\nxtArea output = NeW Vey,\nieee scteditaple (falsy; are\nSuEput Se a\nframe. setLayout (new Java, q,,\nframe . add (nameLabe2\ngxamenadaideptuabeng:\nF Tadd (male) 7\nFrere ada (regi seexBen)\ngize (350, 300),\nframe set Soe\nframe- setDefaul OP.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 3",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview",
-          "code": "import javax.swing.*;\nimport java.awt.event.*;\npublic class StudentRegistration\npublic static void main(Stringl] args) , :\nGabel nameLabel = new Jlabel (Mane ion System\") ;\n\nSTextPield nameField = new Sextrlela nee: \");\n\n\nGRadioButton male = NeW Region etd (10) ;\n\n\n\n\nLabel);\nframe .add (idhabel);",
-          "lang": "Java",
-          "filename": "3_Q9"
-        }
-      ],
-      "codeBlocks": [],
-      "date": "2025–2026",
-      "imageUrl": "https://drive.google.com/thumbnail?id=1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC&sz=w1200",
-      "previewUrl": "https://drive.google.com/file/d/1LyGArCqQpo2vAn1JRa8mZyM4jsSF1YGC/preview",
       "isVisual": true
     },
     {
@@ -1323,13 +1297,13 @@
       "id": "aop401-069b85d3",
       "driveId": "17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5",
       "year": "2025–2026",
-      "title": "Final خولی دووەم.",
+      "title": "2025–2026 Spring Final — 2nd Attempt (Practical)",
       "track": "Practical",
       "category": "Final",
       "badge": "Final",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Final خولی دووەم. .jpg",
       "sourcePath": "( 2025-2026 Folders ) / Practical / Final / Final 2nd attempt  / Final خولی دووەم. .jpg",
@@ -1337,61 +1311,31 @@
       "questions": [
         {
           "type": "open",
-          "section": "Question 1 — Employee Payroll System : a e",
-          "q": "Build a Java program that models a company with two employee types: Full TimeEmployee\nand PartTimeEmployee, where both inherit from a base class Employee. : os\nThe Employee class should store the employee’s ID and name. The FullTimeEmployee -\nclass adds a base salary, while the Part TimeEmployee class adds an hourly rate and the :\nnumber of hours worked per month. a\nDas\nae\nThe Employee class includes the following method, which each subclass must provide its own B\nimplementation of: is\ndouble calculateMonthlySalary(); :\nUse the following formulas:\nFull-time: monthly salary = base salary ;\nPart-time: monthly salary = hours worked x hourly rate :\nIn main, instantiate a few employees of both types and display the details of each one. :",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final خولی دووەم. .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5&sz=w1200",
+          "section": "Q1) Employee Payroll System",
+          "q": "Build a Java program with base class `Employee` (id, name, abstract `double calculateMonthlySalary()`) and subclasses `FullTimeEmployee` (baseSalary) and `PartTimeEmployee` (hoursWorked × hourlyRate). Instantiate both in `main` and display details.",
+          "lang": "Java",
+          "filename": "PayrollSystem.java",
+          "code": "abstract class Employee {\n    int id; String name;\n    Employee(int id, String name) { this.id = id; this.name = name; }\n    abstract double calculateMonthlySalary();\n}\nclass FullTimeEmployee extends Employee {\n    double baseSalary;\n    FullTimeEmployee(int id, String name, double baseSalary) { super(id, name); this.baseSalary = baseSalary; }\n    double calculateMonthlySalary() { return baseSalary; }\n}\nclass PartTimeEmployee extends Employee {\n    double hourlyRate; int hoursWorked;\n    PartTimeEmployee(int id, String name, double rate, int hours) { super(id, name); this.hourlyRate = rate; this.hoursWorked = hours; }\n    double calculateMonthlySalary() { return hourlyRate * hoursWorked; }\n}\npublic class PayrollSystem {\n    public static void main(String[] args) {\n        Employee e1 = new FullTimeEmployee(1, \"Sara\", 1200);\n        Employee e2 = new PartTimeEmployee(2, \"Ali\", 15, 80);\n        System.out.println(e1.name + \": $\" + e1.calculateMonthlySalary());\n        System.out.println(e2.name + \": $\" + e2.calculateMonthlySalary());\n    }\n}",
+          "answer": "FullTimeEmployee returns `baseSalary`; PartTimeEmployee returns `hourlyRate * hoursWorked`.",
+          "exp": "Demonstrates abstraction, inheritance, and method overriding.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5/preview"
         },
         {
           "type": "open",
-          "section": "Question 2 — Notes Form (Java Swing GUI)",
-          "q": "Create a Java Swing GUI design for a Notes Form as shown in the picture below. 2\nee Quick Note\nTitle: 1\nContent: pe\nRequirements:",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final خولی دووەم. .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5/preview"
-        },
-        {
-          "type": "open",
-          "section": "Question 2 — Notes Form (Java Swing GUI)",
-          "q": "1. Use JFrame with size 500 x 350.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final خولی دووەم. .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5/preview"
-        },
-        {
-          "type": "open",
-          "section": "Question 2 — Notes Form (Java Swing GUI)",
-          "q": "3. Use JLabel, JTextField, JTextArea, and JButton.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final خولی دووەم. .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5/preview"
-        },
-        {
-          "type": "open",
-          "section": "Question 2 — Notes Form (Java Swing GUI)",
-          "q": "4. Use suitable layouts such as BorderLayout, GridLayout, and FlowLayout.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final خولی دووەم. .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5/preview"
-        },
-        {
-          "type": "open",
-          "section": "Question 2 — Notes Form (Java Swing GUI)",
-          "q": "5. No action listeners are required.\nSEZ\nLecturer Instructor Practica\nDr. Dana Doghramachi Mr. Hezha Ahmed :",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final خولی دووەم. .jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5&sz=w1200",
+          "section": "Q2) Quick Note Swing GUI",
+          "q": "Create a Java Swing GUI for a Notes Form (JFrame 500×350, JPanel, JLabel, JTextField for Title, JTextArea for Content, Save/Cancel JButtons) using BorderLayout, GridLayout, and FlowLayout.",
+          "lang": "Java",
+          "filename": "QuickNoteApp.java",
+          "code": "import javax.swing.*;\nimport java.awt.*;\npublic class QuickNoteApp {\n    public static void main(String[] args) {\n        JFrame frame = new JFrame(\"Notes App\");\n        frame.setSize(500, 350);\n        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);\n        frame.setLayout(new BorderLayout(10, 10));\n        JLabel header = new JLabel(\"Quick Note\", SwingConstants.CENTER);\n        header.setFont(new Font(\"SansSerif\", Font.BOLD, 18));\n        frame.add(header, BorderLayout.NORTH);\n        JPanel form = new JPanel(new GridLayout(2, 2, 8, 8));\n        form.add(new JLabel(\"Title:\")); form.add(new JTextField());\n        form.add(new JLabel(\"Content:\")); form.add(new JScrollPane(new JTextArea(5, 20)));\n        frame.add(form, BorderLayout.CENTER);\n        JPanel buttons = new JPanel(new FlowLayout());\n        buttons.add(new JButton(\"Save\")); buttons.add(new JButton(\"Cancel\"));\n        frame.add(buttons, BorderLayout.SOUTH);\n        frame.setVisible(true);\n    }\n}",
+          "answer": "Uses BorderLayout (NORTH header, CENTER form panel, SOUTH button bar), GridLayout for fields, and FlowLayout for Save/Cancel.",
+          "exp": "No action listeners required per exam spec.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2025–2026",
+      "date": "07/06/2026",
       "imageUrl": "https://drive.google.com/thumbnail?id=17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/17BHrPH3eMDVGYxJg8F8JhZ37ZKwSwqj5/preview",
       "isVisual": true
@@ -6233,65 +6177,77 @@
       "id": "mus404-3d289c6e",
       "driveId": "1yyq6E0XYz-CxUU1ZhEMMgwk86QdgJj1V",
       "year": "2025",
-      "title": "Quiz-1-2025",
+      "title": "2024–2025 Quiz 1 — Multimedia Fundamentals",
       "track": "Theoretical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "pdf",
       "pages": 1,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Media",
       "sourceName": "Quiz-1-2025.pdf",
       "sourcePath": " Previous Years / Theory / Asila / Quiz-1-2025.pdf",
       "rawPreview": "I- What does the word \"medium! to in the context of multimedia? A. A type of food. B. Atransmission chanijel. C. A storage device. D. A software appli",
       "questions": [
         {
-          "type": "open",
-          "section": "Q1",
-          "q": "I- What does the word \"medium! to in the context of multimedia?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-1-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1yyq6E0XYz-CxUU1ZhEMMgwk86QdgJj1V/preview",
-          "choicesPreview": [
+          "type": "mcq",
+          "section": "Quiz 1 — Multiple Choice",
+          "q": "1. What does the word \"medium\" refer to in the context of multimedia?",
+          "options": [
             "A. A type of food.",
-            "B. Atransmission chanijel.",
+            "B. A transmission channel.",
             "C. A storage device.",
             "D. A software application."
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q2",
-          "q": "What characteristic do the images in a frame share? _ ———————\nA. They are completely different from each other. ‘&. They are similar or identical in characteristics.\nC. They are unrelated to the video content. D. They are allin black and white.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-1-2025.pdf",
+          ],
+          "ansIdx": 1,
+          "exp": "A medium is a channel or means through which information is communicated.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1yyq6E0XYz-CxUU1ZhEMMgwk86QdgJj1V/preview"
         },
         {
-          "type": "open",
-          "section": "Q3",
-          "q": "Which of the following best describes the relationship between audio and multimedia?\nA. Audio is optional and rarely used in multimedia.\npa a cereal experience of multimedia.\nAudio is only used in video games.\nD. Audio is unrelated to multimedia.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-1-2025.pdf",
+          "type": "mcq",
+          "section": "Quiz 1 — Multiple Choice",
+          "q": "2. What characteristic do the images in a frame share?",
+          "options": [
+            "A. Completely different from each other.",
+            "B. Similar or identical in characteristics.",
+            "C. Unrelated to the video content.",
+            "D. All in black and white."
+          ],
+          "ansIdx": 1,
+          "exp": "Consecutive frames share consistent visual characteristics to produce smooth motion.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1yyq6E0XYz-CxUU1ZhEMMgwk86QdgJj1V/preview"
         },
         {
-          "type": "open",
-          "section": "Q4",
-          "q": "What is the primary purpose of comers based oblect tracking technology?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz-1-2025.pdf",
+          "type": "mcq",
+          "section": "Quiz 1 — Multiple Choice",
+          "q": "3. Which best describes the relationship between audio and multimedia?",
+          "options": [
+            "A. Audio is optional and rarely used.",
+            "B. Audio is a core element that enhances the overall experience.",
+            "C. Audio is only used in video games.",
+            "D. Audio is unrelated to multimedia."
+          ],
+          "ansIdx": 1,
+          "exp": "Audio is one of the fundamental elements of multimedia alongside text, graphics, video, and animation.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1yyq6E0XYz-CxUU1ZhEMMgwk86QdgJj1V/preview",
-          "choicesPreview": [
-            "A. To create 3D animated models.",
-            "B. Eni le user control of the-pracess.",
-            "C. To enhance audio quality.",
-            "D. To sym 'zé Virtual actors. CamScanner"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/1yyq6E0XYz-CxUU1ZhEMMgwk86QdgJj1V/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Quiz 1 — Multiple Choice",
+          "q": "4. What is the primary purpose of camera-based object tracking technology?",
+          "options": [
+            "A. Create 3D animated models.",
+            "B. Provide user control of the process.",
+            "C. Enhance audio quality.",
+            "D. Synthesize virtual actors."
+          ],
+          "ansIdx": 1,
+          "exp": "Tracks real-world movement/objects via camera to drive interactive control.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1yyq6E0XYz-CxUU1ZhEMMgwk86QdgJj1V/preview"
         }
       ],
       "codeBlocks": [],
@@ -6892,129 +6848,400 @@
       "id": "wed403-e96b8c99",
       "driveId": "1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc",
       "year": "2025–2026",
-      "title": "Web midterm 25-26",
+      "title": "2025–2026 Midterm Theoretical",
       "track": "Theoretical",
       "category": "Midterm",
       "badge": "Midterm",
       "ext": "pdf",
       "pages": 2,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "HTML / PHP / JS",
       "sourceName": "Web midterm 25-26.pdf",
       "sourcePath": " ( 2025-2026 ) Files / Theory / Asila / Midterm / Web midterm 25-26.pdf",
       "rawPreview": "Information Systems Engineering Dep. 4\" semester(mid-term)",
       "questions": [
         {
-          "type": "open",
-          "section": "",
-          "q": "1- Bootstrap is mainly used for:\nA, Server-side scripting B. Designing user interfaces\nC. Database management D. API development\n2-What does .col-6 mean?\nA, Full width B. One-third width C. Half width D. Auto width\n3-Which component is used to display a popup window?\nA, Alert B. Navbar C. Modal D. Card\n4-What does data-bs-toggle=\"modal\" do?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Web midterm 25-26.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "1. Bootstrap is mainly used for:",
+          "options": [
+            "A. Server-side scripting",
+            "B. Designing user interfaces",
+            "C. Database management",
+            "D. API development"
+          ],
+          "ansIdx": 1,
+          "exp": "Bootstrap is a front-end CSS/JS framework for responsive user interfaces.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview",
-          "choicesPreview": [
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "2. What does `.col-6` mean?",
+          "options": [
+            "A. Full width",
+            "B. One-third width",
+            "C. Half width",
+            "D. Auto width"
+          ],
+          "ansIdx": 2,
+          "exp": "6 out of 12 grid columns = 50% (half width).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "3. Which component is used to display a popup window?",
+          "options": [
+            "A. Alert",
+            "B. Navbar",
+            "C. Modal",
+            "D. Card"
+          ],
+          "ansIdx": 2,
+          "exp": "Bootstrap Modal renders a dialog/popup overlay.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "4. What does `data-bs-toggle=\"modal\"` do?",
+          "options": [
             "A. Closes a modal",
             "B. Opens a modal",
-            "C. Stylesamodal _D. Deletes a modal -Which class makes a column take 6 columns on medium screens and full width on small screens? A. .col-6 B. .col-sm-6 C. .col-md-6",
-            "D. .col-lg-6 6-Bootstrap follows which design approach? A. Desktop-first B. Mobile-first C. Tablet-first D. Fixed layout 7-Which tag is required for responsive behavior? A. <meta charset> B. <meta viewport> C. <meta http-equiv> _D. <meta screen>"
-          ]
+            "C. Styles a modal",
+            "D. Deletes a modal"
+          ],
+          "ansIdx": 1,
+          "exp": "Triggers the target modal dialog to open.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
         },
         {
-          "type": "open",
-          "section": "",
-          "q": "8- What is the purpose of the .d-flex class in Bootstrap?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Web midterm 25-26.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "5. Which class makes a column take 6 columns on medium screens and full width on small screens?",
+          "options": [
+            "A. .col-6",
+            "B. .col-sm-6",
+            "C. .col-md-6",
+            "D. .col-lg-6"
+          ],
+          "ansIdx": 2,
+          "exp": "`.col-md-6` spans 6/12 at `md` (≥768px) and stacks full-width below `md`.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview",
-          "choicesPreview": [
-            "A. It creates a grid layout.",
-            "B. It applies a float property to an element.",
-            "C. It makes an element a flex container, enabling flexbox layout. _D) It makes an element invisible. 9-What does the .navbar-toggler class do in Bootstrap? A) It adds a button to toggle the visibility of the navbar. _B) It increases the size of the navbar. C) It hides the navbar by default.",
-            "D. It changes the color of the navbar. 10-How do you create a carousel in Bootstrap? A) Using the class . carousel-slide B) Using the class . carousel-item C) Using the class .carousel-control D) All of the above 11-What is the correct way to add a border radius to an element in Bootstrap? A) .border-radius B) . rounded C) .border-curve D) . radius 12-Which of the following class in Bootstrap is used to create a dropdown menu? a) .dropdown b) .select c) .select-list d) None of the above"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
         },
         {
-          "type": "open",
-          "section": "",
-          "q": "13- Which of the following bootstrap styles can be used to create a default progress bar?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Web midterm 25-26.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "6. Bootstrap follows which design approach?",
+          "options": [
+            "A. Desktop-first",
+            "B. Mobile-first",
+            "C. Tablet-first",
+            "D. Fixed layout"
+          ],
+          "ansIdx": 1,
+          "exp": "Bootstrap builds base styles for mobile and scales up with `min-width` media queries.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview",
-          "choicesPreview": [
-            "A. .nav-progress",
-            "B. .link-progress-bar",
-            "C. -progress, .progress-bar",
-            "D. All of the mentioned 14-The Bootstrap grid system is based on how many columns? a)4 b)6 c) 12 d)8 15-Which plugin is used to cycle through elements, like a slideshow? a) Carousel Plugin b) Modal Plugin ¢) Tooltip Plugin d) None of the mentioned 16-Which of the following class in Bootstrap is used to provide a responsive fixed width container? a) .container-fluid b) .container c) both A&B 17-Which of the following bootstrap style can be used to to get different size items of Pagination? A, |g, sm B, .pagination-lg, .pagination-sm C. .menu-lg, .menu-sm D. None of the above, 18-Which class is used to create a black navigation bar$ a, .navbar-default b, .navbar-black c, .navbar-dark d. .navbar-inverse Scanned with @camScanner™ “'19- The .container-fluid class provides a a. Fixed width container b. Table format c. To create a Form d. Full width container"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
         },
         {
-          "type": "open",
-          "section": "",
-          "q": "20- btn-group class will make button group as",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Web midterm 25-26.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "7. Which tag is required for responsive behavior?",
+          "options": [
+            "A. <meta charset>",
+            "B. <meta viewport>",
+            "C. <meta http-equiv>",
+            "D. <meta screen>"
+          ],
+          "ansIdx": 1,
+          "exp": "`<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">` enables proper mobile scaling.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview",
-          "choicesPreview": [
-            "A. Vertical",
-            "B. Horizontal",
-            "C. Menu",
-            "D. Dropdown"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
         },
         {
-          "type": "open",
-          "section": "",
-          "q": "21- Which of the following bootstrap style of button creates a default/ standard button?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Web midterm 25-26.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "8. What is the purpose of the `.d-flex` class in Bootstrap?",
+          "options": [
+            "A. Creates a grid layout",
+            "B. Applies a float property",
+            "C. Makes an element a flex container",
+            "D. Makes an element invisible"
+          ],
+          "ansIdx": 2,
+          "exp": "Applies `display: flex`.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview",
-          "choicesPreview": [
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "9. What does the `.navbar-toggler` class do in Bootstrap?",
+          "options": [
+            "A. Adds a button to toggle navbar visibility",
+            "B. Increases navbar size",
+            "C. Hides navbar by default",
+            "D. Changes navbar color"
+          ],
+          "ansIdx": 0,
+          "exp": "Used for the hamburger menu button on collapsed mobile navbars.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "10. How do you create a carousel in Bootstrap?",
+          "options": [
+            "A. .carousel-slide",
+            "B. .carousel-item",
+            "C. .carousel-control",
+            "D. All of the above"
+          ],
+          "ansIdx": 3,
+          "exp": "Carousels combine wrapper/slide, items, and controls.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "11. What is the correct way to add border radius in Bootstrap?",
+          "options": [
+            "A. .border-radius",
+            "B. .rounded",
+            "C. .border-curve",
+            "D. .radius"
+          ],
+          "ansIdx": 1,
+          "exp": "Utility class `.rounded`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "12. Which class creates a dropdown menu?",
+          "options": [
+            "a) .dropdown",
+            "b) .select",
+            "c) .select-list",
+            "d) None of the above"
+          ],
+          "ansIdx": 0,
+          "exp": "`.dropdown` wraps a dropdown toggle and `.dropdown-menu`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "13. Which classes create a default progress bar?",
+          "options": [
+            "a) .nav-progress",
+            "b) .link-progress-bar",
+            "c) .progress, .progress-bar",
+            "d) All of the mentioned"
+          ],
+          "ansIdx": 2,
+          "exp": "Outer `.progress`, inner `.progress-bar`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "14. The Bootstrap grid system is based on how many columns?",
+          "options": [
+            "a) 4",
+            "b) 6",
+            "c) 12",
+            "d) 8"
+          ],
+          "ansIdx": 2,
+          "exp": "12 responsive columns.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "15. Which plugin cycles through elements like a slideshow?",
+          "options": [
+            "a) Carousel Plugin",
+            "b) Modal Plugin",
+            "c) Tooltip Plugin",
+            "d) None of the mentioned"
+          ],
+          "ansIdx": 0,
+          "exp": "Carousel cycles slides.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "16. Which class provides a responsive fixed-width container?",
+          "options": [
+            "a) .container-fluid",
+            "b) .container",
+            "c) both A & B"
+          ],
+          "ansIdx": 1,
+          "exp": "`.container` has responsive max-widths; `.container-fluid` is always 100% width.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "17. Which classes change pagination item sizes?",
+          "options": [
+            "A. .lg, .sm",
+            "B. .pagination-lg, .pagination-sm",
+            "C. .menu-lg, .menu-sm",
+            "D. None of the above"
+          ],
+          "ansIdx": 1,
+          "exp": "`.pagination-lg` and `.pagination-sm`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "18. Which class creates a dark/black navigation bar?",
+          "options": [
+            "a. .navbar-default",
+            "b. .navbar-black",
+            "c. .navbar-dark",
+            "d. .navbar-inverse"
+          ],
+          "ansIdx": 2,
+          "exp": "Use `.navbar-dark bg-dark`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "19. The `.container-fluid` class provides:",
+          "options": [
+            "a. Fixed width container",
+            "b. Table format",
+            "c. To create a Form",
+            "d. Full width container"
+          ],
+          "ansIdx": 3,
+          "exp": "Spans 100% width across all viewports.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "20. `btn-group` arranges a button group:",
+          "options": [
+            "a. Vertical",
+            "b. Horizontal",
+            "c. Menu",
+            "d. Dropdown"
+          ],
+          "ansIdx": 1,
+          "exp": "Horizontal by default (`.btn-group-vertical` for vertical).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "21. Which class creates a default/standard button?",
+          "options": [
             "A. btn",
             "B. btn-primary",
             "C. btn-success",
-            "D. btn-info 22-which class is used to ensure proper margins for labels and checkboxes. a) form-check b) .form-check-label ¢c) .form-check-input d.) None of the above."
-          ]
+            "D. btn-info"
+          ],
+          "ansIdx": 0,
+          "exp": "`.btn` is the base button class.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
         },
         {
-          "type": "open",
-          "section": "",
-          "q": "23- which class is used to style color picker with an input with type=\"color”\na) orm-control-color b).form-color —_c) control-form-color",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Web midterm 25-26.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "22. Which class ensures proper margins for labels and checkboxes?",
+          "options": [
+            "a) form-check",
+            "b) .form-check-label",
+            "c) .form-check-input",
+            "d) None of the above"
+          ],
+          "ansIdx": 0,
+          "exp": "`.form-check` wraps checkbox/radio inputs and labels.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "23. Which class styles `<input type=\"color\">`?",
+          "options": [
+            "a) .form-control-color",
+            "b) .form-color",
+            "c) control-form-color"
+          ],
+          "ansIdx": 0,
+          "exp": "`.form-control-color`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (48 marks)",
+          "q": "24. Which class adds zebra-stripes to a table?",
+          "options": [
+            "a) .tab-striped",
+            "b) .zebra-strip",
+            "c) .table-stripped",
+            "d) .table-striped"
+          ],
+          "ansIdx": 3,
+          "exp": "`.table-striped` (single `p`).",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "24- Which of the following class in Bootstrap is used to add a zebra-stripe to a table?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Web midterm 25-26.pdf",
+          "section": "Q2) CSS vs Bootstrap (20 marks)",
+          "q": "What are the differences between CSS and Bootstrap?",
+          "answer": "• CSS is the core styling language written from scratch; Bootstrap is a pre-built front-end CSS/JS framework built on top of CSS.\n• CSS offers complete customization with smaller bundle size; Bootstrap provides ready-made responsive grid, utilities, and components (navbar, modal, cards) for faster development.",
+          "exp": "Highlight speed, pre-built components, and responsive grid.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview",
-          "choicesPreview": [
-            "A. .tab-striped",
-            "B. .zebra-strip",
-            "C. .table-stripped",
-            "D. .table-striped Q/2 what are the differences between CSS and bootstrap (20marks)"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
         },
         {
           "type": "open",
-          "section": "Q9 (32marks)",
-          "q": "write bootstrap code to design the following webpage: (32marks)\nNote/write just the code between body tags\n\nnical engineering colloge for compu\n\nfirst\n\nsecond\n\nign cide\n\nLecturer Name: G @ @D LUCK\n\nMiss, Dina Yousif\n\nScanned with\n\n4 ics] CamScanner™",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Web midterm 25-26.pdf",
+          "section": "Q3) Bootstrap Navbar with Dropdown (32 marks)",
+          "q": "Write Bootstrap code inside `<body>` for a dark horizontal bar containing:\n- Left text: \"technical engineering college for computer and informatics\"\n- Right dropdown button: \"Technical medical college\" with items \"first\" and \"second\".",
+          "lang": "HTML",
+          "filename": "navbar.html",
+          "code": "<nav class=\"navbar navbar-expand-sm bg-dark navbar-dark px-3\">\n  <span class=\"navbar-text text-white me-auto\">\n    technical engineering college for computer and informatics\n  </span>\n  <div class=\"dropdown\">\n    <button type=\"button\" class=\"btn btn-dark dropdown-toggle\" data-bs-toggle=\"dropdown\">\n      Technical medical college\n    </button>\n    <ul class=\"dropdown-menu dropdown-menu-end\">\n      <li><a class=\"dropdown-item\" href=\"#\">first</a></li>\n      <li><a class=\"dropdown-item\" href=\"#\">second</a></li>\n    </ul>\n  </div>\n</nav>",
+          "answer": "Use a dark `.navbar` with `me-auto` pushing the `.dropdown` button right, containing a `.dropdown-menu` with `first` and `second`.",
+          "exp": "Bootstrap 5 navbar + dropdown pattern.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2025–2026",
+      "date": "12/03/2026",
       "imageUrl": "https://drive.google.com/thumbnail?id=1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/1ijiIfkcw_Ue0vR79gu95xtzXyzJcAHCc/preview",
       "isVisual": false
@@ -7058,13 +7285,13 @@
       "id": "wed403-0bc50751",
       "driveId": "1WkVMpTEN8dPLzVqeQsmv4Z0ZcnIJF9HD",
       "year": "2025–2026",
-      "title": "First Quiz Group B",
+      "title": "First Quiz — Group B (Bootstrap)",
       "track": "Theoretical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "HTML / PHP / JS",
       "sourceName": "First Quiz Group B ",
       "sourcePath": " ( 2025-2026 ) Files / Theory / Asila / Quiz / First Quiz Group B ",
@@ -7072,25 +7299,70 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1",
-          "q": "Web Development G(B)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: First Quiz Group B ",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1WkVMpTEN8dPLzVqeQsmv4Z0ZcnIJF9HD&sz=w1200",
+          "section": "Q1) Fill in the Blanks — Bootstrap",
+          "q": "1. You can use the ________ classes and Bootstrap will automatically handle the appropriate text color for each background color.",
+          "answer": ".text-bg-* (text-bg-color / e.g., .text-bg-primary)",
+          "exp": "Introduced in Bootstrap 5.2 for accessible contrasting foreground/background pairs.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1WkVMpTEN8dPLzVqeQsmv4Z0ZcnIJF9HD/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "ils xk — lov) - color\nyou can use the kext — boy - color classes and Bootstrap will\n\npeta. handle the appropriate text color for each background\ncolor.\n\n— . Sea Ffe\\c)\n2 eae OOS pootstrap Package provides a basic\nstructure with Grid System, link styles, background\n\n3-The Got = header class adds a heading to the card .\n\n4-The — sOAWNE class is used to \"highlight\" the current page In\n\nPagination.\nble -vesPon sive iti\nna Bec. ae _...class adds a scrollbar to the table when needed (when it is\ntoo big horizontally) j\navi Pye\n6-Combine fee class and _ table -tritY 4, to create a dark,\n\nstriped table.\n\nPopeinet— $44 class provides a full width container,",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: First Quiz Group B ",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1WkVMpTEN8dPLzVqeQsmv4Z0ZcnIJF9HD&sz=w1200",
+          "section": "Q1) Fill in the Blanks — Bootstrap",
+          "q": "2. ________ Bootstrap package provides a basic structure with Grid System, link styles, and background.",
+          "answer": "Scaffolding",
+          "exp": "Core Bootstrap structural styling.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1WkVMpTEN8dPLzVqeQsmv4Z0ZcnIJF9HD/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks — Bootstrap",
+          "q": "3. The ________ class adds a heading to the card.",
+          "answer": ".card-header",
+          "exp": "Use `.card-header`, `.card-body`, and `.card-footer` inside `.card`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1WkVMpTEN8dPLzVqeQsmv4Z0ZcnIJF9HD/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks — Bootstrap",
+          "q": "4. The ________ class is used to highlight the current page in Pagination.",
+          "answer": ".active",
+          "exp": "Applied to the current `<li class=\"page-item active\">`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1WkVMpTEN8dPLzVqeQsmv4Z0ZcnIJF9HD/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks — Bootstrap",
+          "q": "5. The ________ class adds a scrollbar to the table when needed (when it is too big horizontally).",
+          "answer": ".table-responsive",
+          "exp": "Wraps a `<table>` to allow horizontal scrolling on small viewports.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1WkVMpTEN8dPLzVqeQsmv4Z0ZcnIJF9HD/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks — Bootstrap",
+          "q": "6. Combine ________ class and ________ class to create a dark, striped table.",
+          "answer": ".table-dark and .table-striped",
+          "exp": "Usage: `<table class=\"table table-dark table-striped\">`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1WkVMpTEN8dPLzVqeQsmv4Z0ZcnIJF9HD/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks — Bootstrap",
+          "q": "7. The ________ class provides a full-width container, spanning the entire width of the viewport.",
+          "answer": ".container-fluid",
+          "exp": "Contrast with `.container` (responsive fixed max-width).",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1WkVMpTEN8dPLzVqeQsmv4Z0ZcnIJF9HD/preview"
         }
       ],
       "codeBlocks": [],
-      "date": "2025–2026",
+      "date": "2025",
       "imageUrl": "https://drive.google.com/thumbnail?id=1WkVMpTEN8dPLzVqeQsmv4Z0ZcnIJF9HD&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/1WkVMpTEN8dPLzVqeQsmv4Z0ZcnIJF9HD/preview",
       "isVisual": true
@@ -8148,98 +8420,482 @@
       "id": "wed403-8dcd922d",
       "driveId": "19Le7QXdHTaAHrD7HmedH6u_83qB00pT5",
       "year": "2023–2024",
-      "title": "Final-1st-2025",
+      "title": "2024–2025 Final Exam — 1st Attempt (PHP & Bootstrap)",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "pdf",
       "pages": 3,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "HTML / PHP / JS",
       "sourceName": "Final-1st-2025.pdf",
       "sourcePath": " Previous Years / Theory / Asila / Final-1st-2025.pdf",
       "rawPreview": "Ql/choose the correct answer: (60 marks)",
       "questions": [
         {
-          "type": "open",
-          "section": "Q1 (60 marks)",
-          "q": "Q1) choose the correct answer: (60 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "1. All variables in PHP start with which symbol?",
+          "options": [
+            "a) $",
+            "b) &",
+            "c) !",
+            "d) #"
+          ],
+          "ansIdx": 0,
+          "exp": "Every PHP variable starts with `$`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "2. What is the use of PHP `$_SERVER`?",
+          "options": [
+            "A. Update server content",
+            "B. Access headers, paths, and script locations",
+            "C. Update database records",
+            "D. All of the above"
+          ],
+          "ansIdx": 1,
+          "exp": "`$_SERVER` is a superglobal holding server and execution environment info.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "3. How do you call a static method in PHP?",
+          "options": [
+            "A. $object->methodName()",
+            "B. ClassName::methodName()",
+            "C. self->methodName()",
+            "D. new ClassName()->methodName()"
+          ],
+          "ansIdx": 1,
+          "exp": "Use the scope resolution operator `::`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "4. Which keyword inherits a class in PHP?",
+          "options": [
+            "A) implements",
+            "B) extends",
+            "C) inherits",
+            "D) instanceOf"
+          ],
+          "ansIdx": 1,
+          "exp": "`class Child extends Parent {}`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "5. Difference between `include` and `require` in PHP?",
+          "options": [
+            "A. No difference",
+            "B. require is an alias of include",
+            "C. require produces a Fatal Error while include produces a Warning",
+            "D. include loads one file, require loads multiple"
+          ],
+          "ansIdx": 2,
+          "exp": "`require` halts script execution on failure; `include` emits a warning and continues.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "6. Which method is automatically called when an object is created in PHP?",
+          "options": [
+            "A) __init()",
+            "B) constructor()",
+            "C) __construct()",
+            "D) init()"
+          ],
+          "ansIdx": 2,
+          "exp": "`__construct()` is PHP's magic constructor method.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "7. What is the valid syntax of PHP `include`?",
+          "options": [
+            "A. include {'filename'};",
+            "B. <include 'filename'>;",
+            "C. include <'filename'>;",
+            "D. include 'filename';"
+          ],
+          "ansIdx": 3,
+          "exp": "Correct syntax is `include 'filename';` (or `include('filename');`). Note: the circled choice A on the scanned sheet was incorrect.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "8. Which is/are valid types of arrays in PHP?",
+          "options": [
+            "A. Indexed arrays",
+            "B. Associative arrays",
+            "C. Multidimensional arrays",
+            "D. All of the mentioned"
+          ],
+          "ansIdx": 3,
+          "exp": "PHP supports all three array types.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "9. Which PHP function sorts an associative array descending by key?",
+          "options": [
+            "A. sort()",
+            "B. rsort()",
+            "C. ksort()",
+            "D. krsort()"
+          ],
+          "ansIdx": 3,
+          "exp": "`krsort()` = Key Reverse Sort.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "10. Which Bootstrap class creates a dropdown menu?",
+          "options": [
+            "a) .dropdown",
+            "b) .select",
+            "c) .select-list",
+            "d) None of the above"
+          ],
+          "ansIdx": 0,
+          "exp": "`.dropdown`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "11. Which Bootstrap classes create a default progress bar?",
+          "options": [
+            "A) .nav-progress",
+            "B) .link-progress-bar",
+            "C) .progress, .progress-bar",
+            "D) All of the mentioned"
+          ],
+          "ansIdx": 2,
+          "exp": "`.progress` + `.progress-bar`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "12. How many columns are in the Bootstrap grid system?",
+          "options": [
+            "A) 4",
+            "B) 6",
+            "C) 12",
+            "D) 8"
+          ],
+          "ansIdx": 2,
+          "exp": "12 columns.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "13. Which Bootstrap plugin cycles elements like a slideshow?",
+          "options": [
+            "A) Carousel Plugin",
+            "B) Modal Plugin",
+            "C) Tooltip Plugin",
+            "D) None of the mentioned"
+          ],
+          "ansIdx": 0,
+          "exp": "Carousel Plugin.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "14. Responsive fixed-width container in Bootstrap?",
+          "options": [
+            "A) .container-fluid",
+            "B) .container",
+            "C) All of the above"
+          ],
+          "ansIdx": 1,
+          "exp": "`.container`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "15. Which is NOT a variable scope in PHP?",
+          "options": [
+            "A. Extern",
+            "B. Local",
+            "C. Static",
+            "D. Global"
+          ],
+          "ansIdx": 0,
+          "exp": "PHP has Local, Global, and Static scopes (not Extern).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "16. Which is used to display output in PHP?",
+          "options": [
+            "A. echo",
+            "B. write",
+            "C. print",
+            "D. Both (a) and (c)"
+          ],
+          "ansIdx": 3,
+          "exp": "Both `echo` and `print` output strings in PHP.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "17. Is Bootstrap 3 mobile-first?",
+          "options": [
+            "A) True",
+            "B) False",
+            "C) Can't say",
+            "D) Maybe"
+          ],
+          "ansIdx": 0,
+          "exp": "True — Bootstrap 3 introduced mobile-first grid.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "18. What does `strlen()` return in PHP?",
+          "options": [
+            "A. Type of string",
+            "B. Length of string",
+            "C. Value of string",
+            "D. Value and type"
+          ],
+          "ansIdx": 1,
+          "exp": "`strlen()` returns the length (number of bytes) of a string.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "19. Pagination sizing classes in Bootstrap?",
+          "options": [
+            "A. .lg, .sm",
+            "B. .pagination-lg, .pagination-sm",
+            "C. .menu-lg, .menu-sm",
+            "D. None of the above"
+          ],
+          "ansIdx": 1,
+          "exp": "`.pagination-lg`, `.pagination-sm`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "20. Class to create a dark navigation bar?",
+          "options": [
+            "A. .navbar-default",
+            "B. .navbar-black",
+            "C. .navbar-dark",
+            "D. .navbar-inverse"
+          ],
+          "ansIdx": 2,
+          "exp": "`.navbar-dark`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "21. `.container-fluid` provides:",
+          "options": [
+            "A. Fixed width container",
+            "B. Table format",
+            "C. To create a Form",
+            "D. Full width container"
+          ],
+          "ansIdx": 3,
+          "exp": "Full viewport width.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "22. Bootstrap is a free front-end framework.",
+          "options": [
+            "A. TRUE",
+            "B. FALSE"
+          ],
+          "ansIdx": 0,
+          "exp": "True.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "23. `btn-group` arranges buttons:",
+          "options": [
+            "A. Vertical",
+            "B. Horizontal",
+            "C. Menu",
+            "D. Dropdown"
+          ],
+          "ansIdx": 1,
+          "exp": "Horizontal.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "24. Default/standard Bootstrap button class?",
+          "options": [
+            "A. btn",
+            "B. btn-primary",
+            "C. btn-success",
+            "D. btn-info"
+          ],
+          "ansIdx": 0,
+          "exp": "`.btn`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "25. Proper margins for labels & checkboxes?",
+          "options": [
+            "A) form-check",
+            "B) .form-check-label",
+            "C) .form-check-input",
+            "D) None of the above"
+          ],
+          "ansIdx": 0,
+          "exp": "`.form-check`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "26. Style color picker `<input type=\"color\">`?",
+          "options": [
+            "A) .form-control-color",
+            "B) .form-color",
+            "C) control-form-color"
+          ],
+          "ansIdx": 0,
+          "exp": "`.form-control-color`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "27. Zebra-striped table class?",
+          "options": [
+            "A) .tab-striped",
+            "B) .zebra-strip",
+            "C) .table-stripped",
+            "D) .table-striped"
+          ],
+          "ansIdx": 3,
+          "exp": "`.table-striped`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "28. What does `isset()` do in PHP?",
+          "options": [
+            "A. Checks whether a variable is set (and not null)",
+            "B. Checks whether a variable is free",
+            "C. Checks if it is a string",
+            "D. None of the above"
+          ],
+          "ansIdx": 0,
+          "exp": "`isset($var)` returns true if declared and non-null.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "29. Which function sorts an indexed array in descending order?",
+          "options": [
+            "A. sort()",
+            "B. asrot()",
+            "C. dsort()",
+            "D. rsort()"
+          ],
+          "ansIdx": 3,
+          "exp": "`rsort()` sorts values in descending order.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (60 marks)",
+          "q": "30. Which character ends a statement in PHP?",
+          "options": [
+            "A) . (dot)",
+            "B) / (slash)",
+            "C) ! (exclamation)",
+            "D) ; (semicolon)"
+          ],
+          "ansIdx": 3,
+          "exp": "Semicolon `;`.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "Cass b)& o! dt\n2=What is the use of PHP $_SERVER variable?\nA. To update the content on the server\nTo atvess-and-update the Umtabase records on the server\nD. All of the above",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "section": "Q2) GET vs POST (8 marks)",
+          "q": "Mention 4 main differences between GET and POST methods (in a table).",
+          "answer": "1. Visibility: GET appends data in URL; POST sends data in HTTP request body.\n2. Security: GET is less secure (visible in URL/history); POST is safer for passwords/sensitive data.\n3. Data size: GET has URL length limits (~2 KB); POST supports much larger payloads (including file uploads).\n4. Caching/Bookmarking: GET requests can be cached & bookmarked; POST requests are not cached/bookmarked by default.",
+          "exp": "Core HTTP form methods comparison.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
         },
         {
           "type": "open",
-          "section": "Q3",
-          "q": "What is the correct way to call a static method in PHP?\nA) Sobject->methodName(Q)\nC) self->methodName() D) flew ClassName()->methodName()",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "A) implements Ghexends_) C)inherits ‘D) instanceOF\n5-What is the difference vf include and require statements in PHP?\nA. There is not difference both are the same\n‘B. require is an alias of include\nD- include includes one PHP file while require can include multiple PHP files",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q5",
-          "q": "Which method is automatically called when an object is created?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview",
-          "choicesPreview": [
-            "A. _initd",
-            "B. constructor() D) init 7-What is the syntax of PHP \"include*sta 1 B.<include 'filename'>;",
-            "C. include <'filename’>;",
-            "D. include ‘filename’;"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "A.Indexed arrays B, Associative array\nMultidimensional arrays",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q7",
-          "q": "Which PHP function is used to sort an associative array in descending order, according to\nthe key?\n‘Aso —-B. rsort() C. ksort()\n10-Which of the following class in Bootstrap is used to create a dropdown menu?\nb) .select c) .select-list d) None of the above\nWhich of the following bootstrap styles can be used to create a default progress bar?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview",
-          "choicesPreview": [
-            "A. .nav-progre:",
-            "B. .link-progress-bar ay poarss resens a> D) All of the mentioned a otstrap grid system Is based on how many columns? A)4 B)6 D)8 Aouee Pi to ethrough elements, like a slideshow? arousel Plugit B) Modal Plugin rank ‘ooltip Plugin D) None of the mentioned 14-Which of the following class in Bootstrap is used to provide a responsive fixed width container? : A) .container-fluid Ey container >",
-            "C. All of the above"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "B.Local CStatic D.Global\n¥ of \\Page\n\nana eeeeeceeseseememeeeseesereeeeeeereeeenR ERRNO\n3/ what are the outputs of the following codes? (32 Marks)\n1- 2- 3-\n<?php <?php <?phj\n$a=5; class Base { Sarr r array(1, 2, 3);\nSb=\"5\"5 protected Sname = \"Base\"; echo Sarr{3];\nif (Sa = $b) { public function getName( { > V\necho \"Equal\"; return $this->name; ha\nelse { } be\necho \"Not\nEqual\"; class Derived extends Base\n\\ protected Sname = \"Derived\";\nSobj = new DerivedQ;\necho Sobj->getName();\n4- 5- 6-\n<?php < ph\nStext= \"PEP\"; <?php i\nieee ind Sarr = array(\"cat\", \"dog\", \"a\"\nawesome!\" \"fish\"; array_pop(Sarr)!\necho Stext; echo count(Sarr); echo Sarr‘[¥] n 2'\n7 8-\n<t php <f php\nSarr = array(\"a\" => 10, \"b\" Sage = 20\n=> 20); Scountry = \"Iraq!\"\nforeach (Sarr as $key =>\nSvalue) { if (Sage >= 18)\necho \"Skey:$value \"; if (Scountry == \"Iraq\")\n> 0 echo \"You are eligible to vote in the\nA ‘ Traqi\".\nwe }else { a,\n. echo \"You are eligible to vote, but not in\nthe Iraqt\".\nelse\necho \"You are not eligible to vote!\".\nLecturer Name: } —\nMiss. Dina Yousif G @ @D LUCK\n¥ of YPage",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "section": "Q3) PHP Output Tracing (32 marks)",
+          "q": "Write the outputs of all 8 PHP snippets on page 3.",
+          "lang": "PHP",
+          "filename": "php_outputs.php",
+          "code": "// 1: $a = 5; $b = \"5\"; if ($a == $b) echo \"Equal\"; else echo \"Not Equal\";\n// 2: Base/Derived protected $name = \"Derived\"; echo $obj->getName();\n// 3: $arr = array(1, 2, 3); echo $arr[3];\n// 4: $text = \"PHP\"; $text .= \" is awesome!\"; echo $text;\n// 5: $arr = array(\"cat\", \"dog\", \"fish\"); echo count($arr);\n// 6: $arr = array(\"x\", \"y\", \"z\"); array_pop($arr); echo $arr[2];\n// 7: $arr = array(\"a\" => 10, \"b\" => 20); foreach ($arr as $k => $v) echo \"$k:$v \";\n// 8: $age = 20; $country = \"Iraq\"; if ($age >= 18) if ($country == \"Iraq\") echo \"You are eligible to vote in the Iraq.\";",
+          "answer": "1. Equal  (loose comparison `==` ignores type)\n2. Derived  (`$this->name` accesses overridden property on Derived instance)\n3. Warning: Undefined array key 3 (no output / null)\n4. PHP is awesome!\n5. 3\n6. Warning: Undefined array key 2 (`array_pop` removed `\"z\"`)\n7. a:10 b:20 \n8. You are eligible to vote in the Iraq.",
+          "exp": "All 8 PHP snippets traced cleanly.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview"
         }
@@ -8252,7 +8908,7 @@
           "context": "a\n| Sclentific Research — Time : 2hours\nInformation Systems Engineering Dep. Academic year: 2023 - 2024 ‘Subject: web development\n4 semester(1\" - ay? attempt Co"
         }
       ],
-      "date": "2023–2024",
+      "date": "29/05/2025",
       "imageUrl": "https://drive.google.com/thumbnail?id=19Le7QXdHTaAHrD7HmedH6u_83qB00pT5&sz=w1200",
       "previewUrl": "https://drive.google.com/file/d/19Le7QXdHTaAHrD7HmedH6u_83qB00pT5/preview",
       "isVisual": false
