@@ -1,13 +1,17 @@
 import React from 'react';
 import { ExternalLink } from 'lucide-react';
 
-export default function Footer({ t }) {
+export default function Footer() {
   return (
     <footer className="site-footer no-print">
       <div className="container footer-inner">
         <div>
-          <strong style={{ color: '#f8fafc' }}>{t('footerTitle')}</strong>
-          <div style={{ marginTop: 3 }}>{t('footerSub')}</div>
+          <strong style={{ color: '#f8fafc' }}>
+            Erbil Polytechnic University &mdash; Information Systems Engineering (TCCIE)
+          </strong>
+          <div style={{ marginTop: 3 }}>
+            All 8 Semesters &middot; Interactive Quizzes, Exam Papers, Code Solutions &amp; YouTube Playlists
+          </div>
         </div>
         <a
           href="https://vers.bio/ahmedalipalany"
@@ -15,7 +19,7 @@ export default function Footer({ t }) {
           rel="noopener noreferrer"
           className="dev-credit"
         >
-          <span>{t('devBy')}</span>
+          <span>Developed by Ahmed Ali Palany</span>
           <ExternalLink size={13} />
         </a>
       </div>

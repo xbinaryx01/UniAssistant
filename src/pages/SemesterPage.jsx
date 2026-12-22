@@ -5,7 +5,7 @@ import MetricTile from '../components/MetricTile';
 import SearchInput from '../components/SearchInput';
 import SubjectCard from '../components/SubjectCard';
 
-export default function SemesterPage({ curriculum, semNum, subjectStats, onNavigate, t }) {
+export default function SemesterPage({ curriculum, semNum, subjectStats, onNavigate }) {
   const [search, setSearch] = useState('');
 
   const semester =
@@ -43,14 +43,14 @@ export default function SemesterPage({ curriculum, semNum, subjectStats, onNavig
         <div className="hero-glow-right" />
         <div className="container hero-inner">
           <Breadcrumb
-            items={[{ label: t('allSemesters'), to: '/' }, { label: semester.title }]}
+            items={[{ label: 'All Semesters', to: '/' }, { label: semester.title }]}
             onNavigate={onNavigate}
           />
           <div className="hero-layout">
             <div>
               <div className="hero-brand-row">
                 <div className="hero-logo-box">
-                  <img src="./epu-logo.png" alt="EPU Logo" />
+                  <img src="./logo.png" alt="UniAssistant Logo" />
                 </div>
                 <div>
                   <div className="hero-eyebrow">
@@ -64,8 +64,8 @@ export default function SemesterPage({ curriculum, semNum, subjectStats, onNavig
             </div>
 
             <div className="hero-metrics">
-              <MetricTile label={t('subjects')} value={semester.subjects.length} sub={`${semTotals.ects} ECTS`} />
-              <MetricTile label={t('examArchive')} value={semTotals.exams} sub={`${semTotals.videos} ${t('videoLinks')}`} />
+              <MetricTile label="Subjects" value={semester.subjects.length} sub={`${semTotals.ects} ECTS`} />
+              <MetricTile label="Exam Archive" value={semTotals.exams} sub={`${semTotals.videos} Video Links`} />
             </div>
           </div>
         </div>
@@ -84,7 +84,7 @@ export default function SemesterPage({ curriculum, semNum, subjectStats, onNavig
                   onNavigate(`/semester/${s.num}`);
                 }}
               >
-                {t('semShort')} {s.num}
+                Sem {s.num}
               </button>
             ))}
           </div>
@@ -93,15 +93,15 @@ export default function SemesterPage({ curriculum, semNum, subjectStats, onNavig
             id="semester-search-input"
             value={search}
             onChange={setSearch}
-            placeholder={`${t('search')} ${semester.title}...`}
+            placeholder={`Search ${semester.title}...`}
           />
         </div>
 
         {filteredSubjects.length === 0 ? (
           <div className="card" style={{ textAlign: 'center', padding: '44px 24px', alignItems: 'center' }}>
-            <p className="card-desc">{t('noResults')}</p>
+            <p className="card-desc">No matching results found.</p>
             <button type="button" className="btn btn-soft btn-sm" onClick={() => setSearch('')}>
-              {t('btnResetFilters')}
+              Reset Filters
             </button>
           </div>
         ) : (
@@ -112,7 +112,6 @@ export default function SemesterPage({ curriculum, semNum, subjectStats, onNavig
                 subject={sub}
                 stats={subjectStats[sub.code] || {}}
                 onNavigate={onNavigate}
-                t={t}
               />
             ))}
           </div>

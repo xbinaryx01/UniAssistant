@@ -20,8 +20,7 @@ export default function ExamPaperView({
   initialTab = 'recreated',
   onBack,
   onStartQuiz,
-  onViewAnswers,
-  t
+  onViewAnswers
 }) {
   const [paperTab, setPaperTab] = useState(initialTab);
   const [showSolutions, setShowSolutions] = useState(false);
@@ -54,7 +53,7 @@ export default function ExamPaperView({
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, minWidth: 0 }}>
             <button type="button" className="btn btn-hero-ghost btn-sm" onClick={onBack}>
               <ArrowLeft size={14} />
-              <span>{t('btnBack')}</span>
+              <span>Back</span>
             </button>
             <div style={{ minWidth: 0 }}>
               <div style={{ fontSize: 11, color: '#94a3b8', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
@@ -76,7 +75,7 @@ export default function ExamPaperView({
                   onClick={() => setPaperTab('recreated')}
                 >
                   <FileText size={12} />
-                  <span>{t('recreatedPaper')}</span>
+                  <span>Recreated Paper</span>
                 </button>
                 <button
                   type="button"
@@ -85,7 +84,7 @@ export default function ExamPaperView({
                   onClick={() => setPaperTab('original')}
                 >
                   <Eye size={12} />
-                  <span>{t('originalScan')}</span>
+                  <span>Original Scan</span>
                 </button>
               </div>
             )}
@@ -96,25 +95,25 @@ export default function ExamPaperView({
               onClick={() => setShowSolutions((s) => !s)}
             >
               {showSolutions ? <EyeOff size={13} /> : <Eye size={13} />}
-              <span>{showSolutions ? t('btnHideKey') : t('btnShowKey')}</span>
+              <span>{showSolutions ? 'Hide Key (Exam Mode)' : 'Show Answer Key'}</span>
             </button>
 
             <button type="button" className="btn btn-hero-ghost btn-sm" onClick={() => window.print()}>
               <Printer size={13} />
-              <span>{t('btnPrint')}</span>
+              <span>Print / PDF</span>
             </button>
 
             {onViewAnswers && (
               <button type="button" className="btn btn-indigo btn-sm" onClick={onViewAnswers}>
                 <BookOpen size={13} />
-                <span>{t('btnAnswers')}</span>
+                <span>Answers</span>
               </button>
             )}
 
             {onStartQuiz && (
               <button type="button" className="btn btn-emerald btn-sm" onClick={onStartQuiz}>
                 <Play size={13} />
-                <span>{t('btnQuiz')}</span>
+                <span>Quiz</span>
               </button>
             )}
 
@@ -142,14 +141,14 @@ export default function ExamPaperView({
                 fontSize: 12.5
               }}
             >
-              <strong>{t('originalScan')} ({(exam.ext || 'FILE').toUpperCase()})</strong>
+              <strong>Original Scan ({(exam.ext || 'FILE').toUpperCase()})</strong>
               <a
                 href={driveViewUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ color: 'var(--indigo)', fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: 5 }}
               >
-                <span>{t('viewOriginalScan')}</span>
+                <span>Open Fullscreen Scan</span>
                 <ExternalLink size={13} />
               </a>
             </div>
@@ -164,7 +163,7 @@ export default function ExamPaperView({
                 <div className="exam-meta-date-row">
                   <span className="card-meta-item">
                     <Calendar size={13} color="var(--accent)" />
-                    <span>{t('dateLabel')}: {dateText}</span>
+                    <span>Date: {dateText}</span>
                   </span>
                   <span>&bull;</span>
                   <span>{exam.title}</span>
@@ -172,7 +171,7 @@ export default function ExamPaperView({
               </div>
               <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
                 <span className={`badge ${isPractical ? 'badge-teal' : 'badge-indigo'}`}>
-                  {isPractical ? t('practicalLabs') : t('theoretical')}
+                  {isPractical ? 'Practical Labs' : 'Theoretical'}
                 </span>
                 <span className="badge badge-emerald">{exam.badge || exam.category || 'Exam'}</span>
               </div>
@@ -185,7 +184,7 @@ export default function ExamPaperView({
                   imageUrl={exam.imageUrl}
                   previewUrl={exam.previewUrl}
                   driveId={exam.driveId}
-                  title={`${t('diagramNotice')} — ${exam.title}`}
+                  title={`Diagram / Exam Image Preview — ${exam.title}`}
                 />
               </div>
             )}
@@ -221,7 +220,7 @@ export default function ExamPaperView({
                         imageUrl={it.imageUrl}
                         previewUrl={it.previewUrl}
                         driveId={exam.driveId}
-                        title={`${t('diagramNotice')} — Q${qIdx + 1}`}
+                        title={`Diagram / Exam Image Preview — Q${qIdx + 1}`}
                       />
                     )}
 
@@ -239,14 +238,14 @@ export default function ExamPaperView({
                         </div>
                         {showSolutions && it.exp && (
                           <div className="exam-answer-box">
-                            <strong>{t('explanation')}</strong> {it.exp}
+                            <strong>Explanation:</strong> {it.exp}
                           </div>
                         )}
                       </>
                     ) : showSolutions ? (
                       <div className="exam-answer-box">
                         <div style={{ fontSize: 11, fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--accent)', marginBottom: 6 }}>
-                          {it.code ? t('verifiedOutput') : it.codeAnswer ? t('verifiedSolution') : t('modelAnswer')}
+                          {it.code ? 'Verified Console Output:' : it.codeAnswer ? 'Verified Code Solution:' : 'Model Answer:'}
                         </div>
                         {it.codeAnswer ? (
                           <CodeBlock

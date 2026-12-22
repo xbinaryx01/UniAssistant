@@ -3,7 +3,7 @@ import { ArrowRight, Clock, Award, FileText, Trophy, Code2 } from 'lucide-react'
 import YouTubeIcon from './YouTubeIcon';
 import { summarizeProgress } from '../utils/highlight';
 
-export default function SubjectCard({ subject, stats = {}, onNavigate, t }) {
+export default function SubjectCard({ subject, stats = {}, onNavigate }) {
   const prog = summarizeProgress(subject);
   const examCount = stats.exams || 0;
   const theoCount = stats.theo || 0;
@@ -16,7 +16,7 @@ export default function SubjectCard({ subject, stats = {}, onNavigate, t }) {
       <div>
         <div className="flagship-top" style={{ marginBottom: 12 }}>
           <span className="code-chip">{subject.code}</span>
-          <span className="badge badge-emerald">{t('interactiveBadge')}</span>
+          <span className="badge badge-emerald">Quiz + Answer Key</span>
         </div>
 
         <h3 className="card-title">{subject.name}</h3>
@@ -42,19 +42,19 @@ export default function SubjectCard({ subject, stats = {}, onNavigate, t }) {
           {examCount > 0 && (
             <span className="card-meta-item" style={{ color: 'var(--ink-secondary)', fontWeight: 600 }}>
               <FileText size={13} />
-              {theoCount} {t('theoretical')}{pracCount > 0 ? ` · ${pracCount} ${t('practicalLabs')}` : ''}
+              {theoCount} Theoretical{pracCount > 0 ? ` · ${pracCount} Practical Labs` : ''}
             </span>
           )}
           {codeCount > 0 && (
             <span className="card-meta-item" style={{ color: 'var(--amber)', fontWeight: 600 }}>
               <Code2 size={13} />
-              {codeCount} {t('codeQs')}
+              {codeCount} Code Qs
             </span>
           )}
           {videoCount > 0 && (
             <span className="card-meta-item" style={{ color: 'var(--crimson)', fontWeight: 600 }}>
               <YouTubeIcon size={13} />
-              {videoCount} {t('videos')}
+              {videoCount} Videos
             </span>
           )}
         </div>
@@ -77,7 +77,7 @@ export default function SubjectCard({ subject, stats = {}, onNavigate, t }) {
           >
             <span className="card-meta-item">
               <Trophy size={13} />
-              {prog.completed} {t('studied')}
+              {prog.completed} Studied
             </span>
             <span>{prog.points} pts ({prog.avgPct}%)</span>
           </div>
@@ -90,7 +90,7 @@ export default function SubjectCard({ subject, stats = {}, onNavigate, t }) {
           className="btn btn-primary"
           onClick={() => onNavigate(`/subject/${subject.code}`)}
         >
-          <span>{t('openPortal')}</span>
+          <span>Open Portal</span>
           <ArrowRight size={14} />
         </button>
       </div>

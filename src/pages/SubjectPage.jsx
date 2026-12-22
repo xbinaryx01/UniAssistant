@@ -32,7 +32,7 @@ import {
 
 const SEM_CACHE = {};
 
-export default function SubjectPage({ semester, subject, videoData, onNavigate, t }) {
+export default function SubjectPage({ semester, subject, videoData, onNavigate }) {
   const isInteractive = subject.code === 'IOP302' || subject.code === 'WED304';
 
   const [driveExams, setDriveExams] = useState([]);
@@ -141,6 +141,27 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
       });
     } else {
       exams.forEach((exam) => {
+        if (exam.method === 'curated') {
+          (exam.questions || []).forEach((q, idx) => {
+            if (q.code && !q.codeAnswer) {
+              list.push({
+                id: `${exam.id}-q${idx}`,
+                examId: exam.id,
+                examTitle: exam.title,
+                category: exam.category,
+                badge: exam.badge || exam.category,
+                year: exam.year,
+                section: q.section,
+                q: q.q,
+                code: q.code,
+                filename: q.filename || exam.sourceName,
+                lang: q.lang || exam.lang || 'Code',
+                answer: q.answer,
+                exp: q.exp
+              });
+            }
+          });
+        }
         (exam.codeBlocks || []).forEach((cb, idx) => {
           list.push({
             id: `${exam.id}-cb-${idx}`,
@@ -165,7 +186,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
     if (!codeItems.length) return null;
     return {
       id: `${subject.code.toLowerCase()}-code-marathon`,
-      title: `All ${codeItems.length} ${t('codeBankTitle')} (${subject.shortName || subject.name})`,
+      title: `All ${codeItems.length} Code-Output Questions (${subject.shortName || subject.name})`,
       questions: codeItems.map((cq) => ({
         type: 'open',
         section: `${cq.badge || cq.category} · ${cq.section || cq.examTitle}`,
@@ -177,7 +198,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
         lang: cq.lang
       }))
     };
-  }, [codeItems, subject, t]);
+  }, [codeItems, subject]);
 
   const videoCount =
     (videoData?.youtube?.length || 0) +
@@ -248,7 +269,6 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
           onBack={() => setSubView({ type: 'home' })}
           onStartQuiz={() => setSubView({ type: 'quiz', kind: 'exam', id: activeExam.id })}
           onViewAnswers={() => setSubView({ type: 'answers', kind: 'exam', id: activeExam.id })}
-          t={t}
         />
       );
     }
@@ -270,7 +290,6 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
           onBack={() => setSubView({ type: 'home' })}
           onOpenPaper={subView.kind === 'exam' ? () => setSubView({ type: 'paper', id: item.id, tab: 'recreated' }) : null}
           onViewAnswers={subView.kind !== 'marathon' ? () => setSubView({ type: 'answers', kind: subView.kind, id: item.id }) : null}
-          t={t}
         />
       );
     }
@@ -289,7 +308,6 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
           onBack={() => setSubView({ type: 'home' })}
           onStartQuiz={() => setSubView({ type: 'quiz', kind: subView.kind, id: item.id })}
           onOpenPaper={subView.kind === 'exam' ? () => setSubView({ type: 'paper', id: item.id, tab: 'recreated' }) : null}
-          t={t}
         />
       );
     }
@@ -304,7 +322,6 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
           subjectCode={subject.code}
           onBack={() => setSubView({ type: 'home' })}
           onStartQuiz={() => setSubView({ type: 'quiz', kind: 'lecture', id: lec.id })}
-          t={t}
         />
       );
     }
@@ -313,17 +330,17 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
   const trackBase = trackFilter === 'All' ? exams : exams.filter((e) => (e.track || 'Theoretical') === trackFilter);
   const typeCategories = Array.from(new Set(exams.map((e) => e.category).filter(Boolean)));
   const typeOptions = [
-    { key: 'All', label: `${t('all')} (${trackBase.length})` },
+    { key: 'All', label: `All (${trackBase.length})` },
     ...typeCategories.map((cat) => ({
       key: cat,
-      label: `${cat === 'Final' ? t('finals') : cat === 'Midterm' ? t('midterms') : cat === 'Quiz' ? t('quizzes') : cat} (${trackBase.filter((e) => e.category === cat).length})`
+      label: `${cat === 'Final' ? 'Finals' : cat === 'Midterm' ? 'Midterms' : cat === 'Quiz' ? 'Quizzes' : cat} (${trackBase.filter((e) => e.category === cat).length})`
     }))
   ];
 
   const trackOptions = [
-    { key: 'All', label: `${t('allTracks')} (${exams.length})` },
-    { key: 'Theoretical', label: `${t('theoretical')} (${theoCount})`, icon: <BookOpen size={12} /> },
-    { key: 'Practical', label: `${t('practicalLabs')} (${pracCount})`, icon: <Laptop size={12} /> }
+    { key: 'All', label: `All Tracks (${exams.length})` },
+    { key: 'Theoretical', label: `Theoretical (${theoCount})`, icon: <BookOpen size={12} /> },
+    { key: 'Practical', label: `Practical Labs (${pracCount})`, icon: <Laptop size={12} /> }
   ];
 
   return (
@@ -335,7 +352,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
         <div className="container hero-inner">
           <Breadcrumb
             items={[
-              { label: t('allSemesters'), to: '/' },
+              { label: 'All Semesters', to: '/' },
               { label: semester.title, to: `/semester/${semester.num}` },
               { label: `${subject.name} (${subject.code})` }
             ]}
@@ -346,7 +363,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
             <div>
               <div className="hero-brand-row">
                 <div className="hero-logo-box">
-                  <img src="./epu-logo.png" alt="EPU Logo" />
+                  <img src="./logo.png" alt="UniAssistant Logo" />
                 </div>
                 <div>
                   <div className="hero-eyebrow">
@@ -370,7 +387,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                     className="btn btn-emerald btn-sm"
                   >
                     <FolderOpen size={13} />
-                    <span>{t('btnOpenDrive')}</span>
+                    <span>Open Subject Drive Folder</span>
                     <ExternalLink size={12} />
                   </a>
                 )}
@@ -391,24 +408,24 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
 
             <div className="hero-metrics">
               <MetricTile
-                label={t('examPapers')}
+                label="Exam Papers"
                 value={loading ? '…' : exams.length}
-                sub={`${theoCount} ${t('theoretical')} · ${pracCount} ${t('practicalLabs')}`}
+                sub={`${theoCount} Theoretical · ${pracCount} Practical Labs`}
               />
               <MetricTile
-                label={t('tabCode')}
+                label="Code Questions"
                 value={loading ? '…' : codeItems.length}
                 sub={isInteractive ? 'Verified traces' : 'Code listings'}
               />
               <MetricTile
-                label={t('videoLinks')}
+                label="Video Links"
                 value={videoCount}
                 sub={`${videoData?.youtube?.length || 0} YouTube ${(videoData?.youtube?.length || 0) === 1 ? 'playlist' : 'playlists'}`}
               />
               <MetricTile
-                label={t('progress')}
+                label="Progress"
                 value={`${doneCount} / ${exams.length}`}
-                sub={t('completed')}
+                sub="Completed"
               />
             </div>
           </div>
@@ -428,7 +445,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                 }}
               >
                 <FileText size={14} />
-                <span>{t('tabExams')} ({exams.length})</span>
+                <span>Exams & Quizzes ({exams.length})</span>
               </button>
 
               {codeItems.length > 0 && (
@@ -442,7 +459,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                   }}
                 >
                   <Terminal size={14} />
-                  <span>{t('tabCode')} ({codeItems.length})</span>
+                  <span>Code Questions ({codeItems.length})</span>
                 </button>
               )}
 
@@ -456,7 +473,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                   }}
                 >
                   <BookOpen size={14} />
-                  <span>{t('tabLectures')} ({lectures.length})</span>
+                  <span>Lectures & Concepts ({lectures.length})</span>
                 </button>
               )}
 
@@ -466,7 +483,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                 onClick={() => setMode('videos')}
               >
                 <YouTubeIcon size={14} />
-                <span>{t('tabVideos')} ({videoCount})</span>
+                <span>YouTube & Videos ({videoCount})</span>
               </button>
             </div>
 
@@ -478,10 +495,10 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                   onChange={setSearch}
                   placeholder={
                     mode === 'exams'
-                      ? t('placeholderSearchExams')
+                      ? 'Search exams, years, topics...'
                       : mode === 'code'
-                      ? t('placeholderSearchCode')
-                      : t('placeholderSearchLectures')
+                      ? 'Search code snippets...'
+                      : 'Search lectures...'
                   }
                 />
               )}
@@ -492,7 +509,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                   onClick={() => setConfirmReset(true)}
                 >
                   <RotateCcw size={13} />
-                  <span>{t('btnReset')}</span>
+                  <span>Reset</span>
                 </button>
               )}
             </div>
@@ -510,15 +527,15 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                 borderTop: '1px solid var(--border-hairline)'
               }}
             >
-              <FilterPills label={t('track')} options={trackOptions} value={trackFilter} onChange={setTrackFilter} tone="track" />
-              <FilterPills label={t('type')} options={typeOptions} value={typeFilter} onChange={setTypeFilter} tone="emerald" />
+              <FilterPills label="Track" options={trackOptions} value={trackFilter} onChange={setTrackFilter} tone="track" />
+              <FilterPills label="Type" options={typeOptions} value={typeFilter} onChange={setTypeFilter} tone="emerald" />
             </div>
           )}
 
           {mode === 'lectures' && lecCategories.length > 1 && (
             <div style={{ paddingTop: 12, borderTop: '1px solid var(--border-hairline)' }}>
               <FilterPills
-                label={t('topic')}
+                label="Topic"
                 options={lecCategories.map((c) => ({ key: c, label: c }))}
                 value={lecFilter}
                 onChange={setLecFilter}
@@ -538,11 +555,11 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
             }}
           >
             <span style={{ fontSize: 13, fontWeight: 700 }}>
-              {t('resetConfirmMsg')} {subject.code}?
+              Reset all saved quiz scores and reviewed marks for {subject.code}?
             </span>
             <div style={{ display: 'flex', gap: 8 }}>
               <button type="button" className="btn btn-secondary btn-sm" onClick={() => setConfirmReset(false)}>
-                {t('btnCancel')}
+                Cancel
               </button>
               <button
                 type="button"
@@ -553,7 +570,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                   setConfirmReset(false);
                 }}
               >
-                {t('btnConfirmReset')}
+                Confirm Reset
               </button>
             </div>
           </div>
@@ -561,12 +578,12 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
 
         {loading ? (
           <div className="card" style={{ textAlign: 'center', padding: '48px 24px', color: 'var(--ink-muted)' }}>
-            {t('loadingExams')}
+            Loading exam archive...
           </div>
         ) : mode === 'exams' ? (
           filteredExams.length === 0 ? (
             <div className="card" style={{ textAlign: 'center', padding: '44px 24px', alignItems: 'center' }}>
-              <p className="card-desc">{t('noResults')}</p>
+              <p className="card-desc">No matching results found.</p>
               {exams.length > 0 && (
                 <button
                   type="button"
@@ -577,7 +594,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                     setSearch('');
                   }}
                 >
-                  {t('btnResetFilters')}
+                  Reset Filters
                 </button>
               )}
             </div>
@@ -592,7 +609,6 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                   onOpenPaper={(id, tab) => setSubView({ type: 'paper', id, tab })}
                   onStartQuiz={(id) => setSubView({ type: 'quiz', kind: 'exam', id })}
                   onViewAnswers={(id) => setSubView({ type: 'answers', kind: 'exam', id })}
-                  t={t}
                 />
               ))}
             </div>
@@ -631,7 +647,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                     onClick={() => setSubView({ type: 'takeaways', id: lec.id })}
                   >
                     <Lightbulb size={13} />
-                    <span>{t('notes')}</span>
+                    <span>Notes</span>
                   </button>
                   <button
                     type="button"
@@ -639,7 +655,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                     onClick={() => setSubView({ type: 'answers', kind: 'lecture', id: lec.id })}
                   >
                     <ListChecks size={13} />
-                    <span>{t('mcqs')}</span>
+                    <span>MCQs</span>
                   </button>
                   <button
                     type="button"
@@ -647,7 +663,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate, 
                     onClick={() => setSubView({ type: 'quiz', kind: 'lecture', id: lec.id })}
                   >
                     <Play size={13} />
-                    <span>{t('btnQuiz')}</span>
+                    <span>Quiz</span>
                   </button>
                 </div>
               </article>

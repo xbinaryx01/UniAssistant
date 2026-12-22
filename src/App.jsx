@@ -1,8 +1,7 @@
-import React, { useState, useEffect, useCallback, useMemo } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { CURRICULUM, findSubjectByCode } from './data/curriculum';
 import videosByCode from './data/videos.json';
 import subjectStats from './data/stats.json';
-import { createTranslator } from './utils/i18n';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import CommandSearch from './components/CommandSearch';
@@ -32,15 +31,6 @@ export default function App() {
       return 'light';
     }
   });
-  const [lang, setLang] = useState(() => {
-    try {
-      return localStorage.getItem('epu_uniassistant_lang') || 'en';
-    } catch (e) {
-      return 'en';
-    }
-  });
-
-  const t = useMemo(() => createTranslator(lang), [lang]);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -48,14 +38,6 @@ export default function App() {
       localStorage.setItem('epu_uniassistant_theme', theme);
     } catch (e) {}
   }, [theme]);
-
-  useEffect(() => {
-    document.documentElement.setAttribute('lang', lang === 'ckb' ? 'ckb' : 'en');
-    document.documentElement.setAttribute('dir', lang === 'ckb' ? 'rtl' : 'ltr');
-    try {
-      localStorage.setItem('epu_uniassistant_lang', lang);
-    } catch (e) {}
-  }, [lang]);
 
   useEffect(() => {
     const onHash = () => {
@@ -97,9 +79,9 @@ export default function App() {
 
   useEffect(() => {
     if (route.page === 'subject' && subjectLookup) {
-      document.title = `${subjectLookup.subject.name} (${subjectLookup.subject.code}) — EPU UniAssistant`;
+      document.title = `${subjectLookup.subject.name} (${subjectLookup.subject.code}) — UniAssistant`;
     } else if (route.page === 'semester') {
-      document.title = `Semester ${route.semNum} — EPU UniAssistant`;
+      document.title = `Semester ${route.semNum} — UniAssistant`;
     } else {
       document.title = 'UniAssistant — EPU Information Systems Engineering Portal';
     }
@@ -113,9 +95,6 @@ export default function App() {
         onOpenSearch={() => setSearchOpen(true)}
         theme={theme}
         onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
-        lang={lang}
-        onToggleLang={() => setLang((prev) => (prev === 'en' ? 'ckb' : 'en'))}
-        t={t}
       />
 
       <main className="main-content">
@@ -125,7 +104,6 @@ export default function App() {
             semNum={route.semNum}
             subjectStats={subjectStats}
             onNavigate={navigate}
-            t={t}
           />
         ) : route.page === 'subject' && subjectLookup ? (
           <SubjectPage
@@ -133,19 +111,17 @@ export default function App() {
             subject={subjectLookup.subject}
             videoData={videosByCode[subjectLookup.subject.code] || null}
             onNavigate={navigate}
-            t={t}
           />
         ) : (
           <HomePage
             curriculum={CURRICULUM}
             subjectStats={subjectStats}
             onNavigate={navigate}
-            t={t}
           />
         )}
       </main>
 
-      <Footer t={t} />
+      <Footer />
 
       <CommandSearch
         isOpen={searchOpen}

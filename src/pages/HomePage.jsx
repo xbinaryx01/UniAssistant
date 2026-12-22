@@ -6,7 +6,7 @@ import FilterPills from '../components/FilterPills';
 import SearchInput from '../components/SearchInput';
 import SemesterCard from '../components/SemesterCard';
 
-export default function HomePage({ curriculum, subjectStats, onNavigate, t }) {
+export default function HomePage({ curriculum, subjectStats, onNavigate }) {
   const [stageFilter, setStageFilter] = useState('All');
   const [search, setSearch] = useState('');
 
@@ -62,11 +62,11 @@ export default function HomePage({ curriculum, subjectStats, onNavigate, t }) {
   }, [curriculum, stageFilter, search]);
 
   const stageOptions = [
-    { key: 'All', label: t('allSemestersCount') },
-    { key: 'Stage 1', label: `${t('stage')} 1` },
-    { key: 'Stage 2', label: `${t('stage')} 2` },
-    { key: 'Stage 3', label: `${t('stage')} 3` },
-    { key: 'Stage 4', label: `${t('stage')} 4` }
+    { key: 'All', label: 'All Semesters (8)' },
+    { key: 'Stage 1', label: `Stage 1` },
+    { key: 'Stage 2', label: `Stage 2` },
+    { key: 'Stage 3', label: `Stage 3` },
+    { key: 'Stage 4', label: `Stage 4` }
   ];
 
   return (
@@ -80,20 +80,20 @@ export default function HomePage({ curriculum, subjectStats, onNavigate, t }) {
             <div>
               <div className="hero-brand-row">
                 <div className="hero-logo-box">
-                  <img src="./epu-logo.png" alt="Erbil Polytechnic University Logo" />
+                  <img src="./logo.png" alt="Erbil Polytechnic University Logo" />
                 </div>
                 <div>
                   <div className="hero-eyebrow">
                     <GraduationCap size={14} />
-                    <span>{t('heroEyebrow')}</span>
+                    <span>Erbil Polytechnic University · TCCIE · Information Systems Engineering</span>
                   </div>
-                  <h1 className="hero-title">{t('heroTitle')}</h1>
+                  <h1 className="hero-title">Every Semester, Exam Paper, Quiz & Video Playlist.</h1>
                 </div>
               </div>
-              <p className="hero-lead">{t('heroLead')}</p>
+              <p className="hero-lead">Browse all 8 semesters and 42 official ISE subjects. Practice every exam as an interactive quiz, inspect complete answers with embedded diagrams & code blocks, or watch curated YouTube playlists.</p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginTop: 20 }}>
                 <button type="button" className="btn btn-emerald" onClick={() => onNavigate('/semester/3')}>
-                  <span>{t('exploreSem3')}</span>
+                  <span>Explore Semester 3</span>
                   <ArrowRight size={15} />
                 </button>
                 <a
@@ -102,17 +102,17 @@ export default function HomePage({ curriculum, subjectStats, onNavigate, t }) {
                   rel="noopener noreferrer"
                   className="btn btn-hero-ghost"
                 >
-                  <span>{t('openDriveArchive')}</span>
+                  <span>Open Drive Archive</span>
                   <ExternalLink size={14} />
                 </a>
               </div>
             </div>
 
             <div className="hero-metrics">
-              <MetricTile label={t('metricSemesters')} value={totals.semesters} sub={t('metricSemSub')} />
-              <MetricTile label={t('metricExams')} value={totals.exams} sub={t('metricExamsSub')} />
-              <MetricTile label={t('metricCode')} value={totals.code} sub={t('metricCodeSub')} />
-              <MetricTile label={t('metricVideos')} value={totals.videos} sub={t('metricVideosSub')} />
+              <MetricTile label="Semesters" value={totals.semesters} sub="42 Bologna subjects" />
+              <MetricTile label="Exam Papers" value={totals.exams} sub="Finals, midterms & quizzes" />
+              <MetricTile label="Code Questions" value={totals.code} sub="Syntax-highlighted labs" />
+              <MetricTile label="Video Links" value={totals.videos} sub="YouTube & Drive playlists" />
             </div>
           </div>
         </div>
@@ -123,8 +123,8 @@ export default function HomePage({ curriculum, subjectStats, onNavigate, t }) {
         <section className="featured-panel">
           <div className="section-head" style={{ marginBottom: 14 }}>
             <div>
-              <h2 className="section-title">{t('featuredTitle')}</h2>
-              <p className="section-desc">{t('featuredDesc')}</p>
+              <h2 className="section-title">Featured Interactive Portals</h2>
+              <p className="section-desc">Jump straight into flagship quizzes, code-output banks, and high-density programming courses.</p>
             </div>
           </div>
 
@@ -144,16 +144,16 @@ export default function HomePage({ curriculum, subjectStats, onNavigate, t }) {
                 <div>
                   <div className="card-meta-row" style={{ marginBottom: 10 }}>
                     <span className="card-meta-item" style={{ fontWeight: 600, color: 'var(--ink-secondary)' }}>
-                      <FileText size={12} /> {st.exams || 0} {t('papers')}
+                      <FileText size={12} /> {st.exams || 0} Papers
                     </span>
                     {(st.code || 0) > 0 && (
                       <span className="card-meta-item" style={{ fontWeight: 600, color: 'var(--amber)' }}>
-                        <Terminal size={12} /> {st.code} {t('codeQs')}
+                        <Terminal size={12} /> {st.code} Code Qs
                       </span>
                     )}
                     {(st.videos || 0) > 0 && (
                       <span className="card-meta-item" style={{ fontWeight: 600, color: 'var(--crimson)' }}>
-                        <YouTubeIcon size={12} /> {st.videos} {t('videos')}
+                        <YouTubeIcon size={12} /> {st.videos} Videos
                       </span>
                     )}
                   </div>
@@ -163,7 +163,7 @@ export default function HomePage({ curriculum, subjectStats, onNavigate, t }) {
                     style={{ width: '100%' }}
                     onClick={() => onNavigate(`/subject/${sub.code}`)}
                   >
-                    <span>{t('launchPortal')}</span>
+                    <span>Launch Portal</span>
                     <ArrowRight size={13} />
                   </button>
                 </div>
@@ -176,14 +176,14 @@ export default function HomePage({ curriculum, subjectStats, onNavigate, t }) {
         <section>
           <div className="section-head">
             <div>
-              <h2 className="section-title">{t('allSemSectionTitle')}</h2>
-              <p className="section-desc">{t('allSemSectionDesc')}</p>
+              <h2 className="section-title">All 8 Semesters</h2>
+              <p className="section-desc">Select a semester to view its subjects, or tap any subject chip to open its exam quiz & archive.</p>
             </div>
           </div>
 
           <div className="toolbar">
             <FilterPills
-              label={t('stage')}
+              label="Stage"
               options={stageOptions}
               value={stageFilter}
               onChange={setStageFilter}
@@ -193,13 +193,13 @@ export default function HomePage({ curriculum, subjectStats, onNavigate, t }) {
               id="home-search-input"
               value={search}
               onChange={setSearch}
-              placeholder={t('placeholderSearchSem')}
+              placeholder="Filter by semester, subject, or code..."
             />
           </div>
 
           {filteredSemesters.length === 0 ? (
             <div className="card" style={{ textAlign: 'center', padding: '44px 24px', alignItems: 'center' }}>
-              <p className="card-desc">{t('noResults')}</p>
+              <p className="card-desc">No matching results found.</p>
               <button
                 type="button"
                 className="btn btn-soft btn-sm"
@@ -208,7 +208,7 @@ export default function HomePage({ curriculum, subjectStats, onNavigate, t }) {
                   setStageFilter('All');
                 }}
               >
-                {t('btnResetFilters')}
+                Reset Filters
               </button>
             </div>
           ) : (
@@ -219,7 +219,6 @@ export default function HomePage({ curriculum, subjectStats, onNavigate, t }) {
                   semester={sem}
                   subjectStats={subjectStats}
                   onNavigate={onNavigate}
-                  t={t}
                 />
               ))}
             </div>

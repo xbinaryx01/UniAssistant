@@ -1,15 +1,12 @@
 import React from 'react';
-import { Search, Sun, Moon, Languages } from 'lucide-react';
+import { Search, Sun, Moon } from 'lucide-react';
 
 export default function Navbar({
   activeSemNum,
   onNavigate,
   onOpenSearch,
   theme,
-  onToggleTheme,
-  lang,
-  onToggleLang,
-  t
+  onToggleTheme
 }) {
   return (
     <header className="navbar no-print">
@@ -22,10 +19,17 @@ export default function Navbar({
             onNavigate('/');
           }}
         >
-          <img src="./epu-logo.png" alt="EPU Logo" className="epu-logo-img" />
+          <img
+            src="./logo.png"
+            alt="UniAssistant Logo"
+            className="brand-logo-img"
+            width={38}
+            height={38}
+            style={{ width: 38, height: 38, borderRadius: 10, objectFit: 'cover', flexShrink: 0 }}
+          />
           <span className="brand-text">
             <span className="brand-name">UniAssistant</span>
-            <span className="brand-sub">{t('brandSub')}</span>
+            <span className="brand-sub">EPU &middot; ISE Dept.</span>
           </span>
         </a>
 
@@ -37,7 +41,7 @@ export default function Navbar({
               className={`nav-sem-btn ${activeSemNum === num ? 'active' : ''}`}
               onClick={() => onNavigate(`/semester/${num}`)}
             >
-              {t('semShort')} {num}
+              Sem {num}
             </button>
           ))}
         </nav>
@@ -45,24 +49,13 @@ export default function Navbar({
         <div className="nav-actions">
           <button
             type="button"
-            id="lang-toggle-btn"
-            className="lang-btn"
-            onClick={onToggleLang}
-            title={t('langTitle')}
-            aria-label={t('langTitle')}
-          >
-            <Languages size={14} />
-            <span>{t('langSwitch')}</span>
-          </button>
-          <button
-            type="button"
             id="global-search-trigger"
             className="cmd-trigger"
             onClick={onOpenSearch}
-            aria-label={t('search')}
+            aria-label="Search semesters, subjects, and exams"
           >
             <Search size={14} />
-            <span>{t('search')}</span>
+            <span>Search</span>
             <span className="kbd-hint">&#8984;K</span>
           </button>
           <button

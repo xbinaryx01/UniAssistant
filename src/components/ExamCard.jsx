@@ -16,14 +16,14 @@ export default function ExamCard({
   isInteractive,
   onOpenPaper,
   onStartQuiz,
-  onViewAnswers,
-  t
+  onViewAnswers
 }) {
   const isPractical = exam.track === 'Practical';
   const qCount = (exam.questions || []).length;
-  const codeCount = isInteractive
-    ? (exam.questions || []).filter((q) => q.isCodeQuestion || q.code).length
-    : (exam.codeBlocks || []).length;
+  const codeCount =
+    isInteractive || exam.method === 'curated'
+      ? (exam.questions || []).filter((q) => q.isCodeQuestion || q.code || q.codeAnswer).length
+      : (exam.codeBlocks || []).length;
 
   const catBadge =
     exam.category === 'Final'
@@ -40,7 +40,7 @@ export default function ExamCard({
           <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
             <span className={`badge ${isPractical ? 'badge-teal' : 'badge-neutral'}`}>
               {isPractical ? <Laptop size={12} /> : <BookOpen size={12} />}
-              <span>{isPractical ? t('practicalLabs') : t('theoretical')}</span>
+              <span>{isPractical ? 'Practical Labs' : 'Theoretical'}</span>
             </span>
             <span className={`badge ${catBadge}`}>{exam.badge || exam.category || 'Exam'}</span>
           </div>
@@ -101,7 +101,7 @@ export default function ExamCard({
           >
             <span className="card-meta-item">
               <Trophy size={13} />
-              {t('score')}
+              Score
             </span>
             <span>
               {score.earned}/{score.max} ({score.pct}%)
@@ -118,7 +118,7 @@ export default function ExamCard({
           onClick={() => onStartQuiz(exam.id)}
         >
           <Play size={13} />
-          <span>{t('btnQuiz')}</span>
+          <span>Quiz</span>
         </button>
         <button
           type="button"
@@ -126,7 +126,7 @@ export default function ExamCard({
           onClick={() => onViewAnswers(exam.id)}
         >
           <BookOpen size={13} />
-          <span>{t('btnAnswers')}</span>
+          <span>Answers</span>
         </button>
         <button
           type="button"
@@ -134,7 +134,7 @@ export default function ExamCard({
           onClick={() => onOpenPaper(exam.id, 'recreated')}
         >
           <FileText size={13} />
-          <span>{t('btnPaper')}</span>
+          <span>Paper</span>
         </button>
       </div>
     </article>

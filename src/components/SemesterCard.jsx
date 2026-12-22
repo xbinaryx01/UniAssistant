@@ -2,7 +2,7 @@ import React from 'react';
 import { ArrowRight, FileText } from 'lucide-react';
 import YouTubeIcon from './YouTubeIcon';
 
-export default function SemesterCard({ semester, subjectStats, onNavigate, t }) {
+export default function SemesterCard({ semester, subjectStats, onNavigate }) {
   const totalExams = semester.subjects.reduce((sum, s) => sum + ((subjectStats[s.code]?.exams) || 0), 0);
   const totalVideos = semester.subjects.reduce((sum, s) => sum + ((subjectStats[s.code]?.videos) || 0), 0);
 
@@ -15,11 +15,11 @@ export default function SemesterCard({ semester, subjectStats, onNavigate, t }) 
             <div className="sem-title-block">
               <h3>{semester.title}</h3>
               <div className="sem-meta">
-                {semester.stage} &middot; {semester.term} &middot; {semester.subjects.length} {t('subjects')}
+                {semester.stage} &middot; {semester.term} &middot; {semester.subjects.length} Subjects
               </div>
             </div>
           </div>
-          <span className="badge badge-emerald">{t('active')}</span>
+          <span className="badge badge-emerald">Active</span>
         </div>
 
         <p className="sem-summary">{semester.summary}</p>
@@ -49,12 +49,12 @@ export default function SemesterCard({ semester, subjectStats, onNavigate, t }) 
         <div className="sem-counts">
           <span className="card-meta-item">
             <FileText size={13} />
-            {totalExams} {t('examPapers')}
+            {totalExams} Exam Papers
           </span>
           {totalVideos > 0 && (
             <span className="card-meta-item">
               <YouTubeIcon size={13} color="var(--crimson)" />
-              {totalVideos} {t('videoLinks')}
+              {totalVideos} Video Links
             </span>
           )}
         </div>
@@ -63,7 +63,7 @@ export default function SemesterCard({ semester, subjectStats, onNavigate, t }) 
           className="btn btn-primary btn-sm"
           onClick={() => onNavigate(`/semester/${semester.num}`)}
         >
-          <span>{t('openSemester')}</span>
+          <span>Open Semester</span>
           <ArrowRight size={14} />
         </button>
       </div>
