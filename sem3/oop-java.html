@@ -1,0 +1,2074 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EPU OOP Java (IOP302) — Exam Quiz Game &amp; Code Study Portal</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .code-block {
+      font-family: 'JetBrains Mono', monospace;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .hero-grid {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .fade-in {
+      animation: fadeIn 0.22s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .blur-answer {
+      filter: blur(6px);
+      user-select: none;
+      transition: filter 0.2s ease;
+    }
+    .blur-answer:hover {
+      filter: blur(0);
+    }
+    /* Java syntax highlighting tokens */
+    .jv-kw { color: #c084fc; font-weight: 500; }
+    .jv-type { color: #38bdf8; }
+    .jv-str { color: #34d399; }
+    .jv-num { color: #fbbf24; }
+    .jv-cmt { color: #64748b; font-style: italic; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Main Application Mount -->
+  <div id="app" class="flex-1 flex flex-col"></div>
+
+  <!-- Non-blocking Modal Mount -->
+  <div id="modal-root"></div>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 text-xs py-6 mt-14 border-t border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div class="text-center sm:text-left">
+        <p class="text-slate-300 font-semibold">Erbil Polytechnic University — Information Systems Engineering Dept. (IOP302 / IOP301)</p>
+        <p class="mt-0.5 text-slate-500">Lecturer: Dr. Dana Farhad Doghramachi &bull; Finals, Midterms, Group Quizzes &amp; 11 Verified Java Code Questions</p>
+      </div>
+      <a
+        href="https://vers.bio/ahmedalipalany"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="group inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900 border border-slate-800 hover:border-emerald-500/60 hover:bg-emerald-500/10 text-slate-200 hover:text-emerald-300 font-semibold transition-all shadow-sm"
+      >
+        <span>Developed by Ahmed Ali Palany</span>
+        <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-emerald-400 transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+          <polyline points="15 3 21 3 21 9"></polyline>
+          <line x1="10" y1="14" x2="21" y2="3"></line>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. INLINE LUCIDE-STYLE SVG ICONS (ZERO EMOJIS)
+    // =========================================================================
+    const ICONS = {
+      logo: `<svg class="w-11 h-11 shrink-0" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="javaShieldGrad" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#f59e0b"/>
+            <stop offset="1" stop-color="#6366f1"/>
+          </linearGradient>
+        </defs>
+        <path d="M24 4L8 10.5V22.5C8 33.1 14.8 41.8 24 44.5C33.2 41.8 40 33.1 40 22.5V10.5L24 4Z" fill="url(#javaShieldGrad)" fill-opacity="0.18" stroke="url(#javaShieldGrad)" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M17 20C17 17.5 19.5 16 24 16C28.5 16 31 17.5 31 20V25C31 28.5 28 31 24 31C20 31 17 28.5 17 25V20Z" stroke="#fbbf24" stroke-width="2.2"/>
+        <path d="M20 22.5H28M24 19V27" stroke="#818cf8" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>`,
+      gradCap: `<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>`,
+      fileText: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`,
+      bookOpen: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>`,
+      play: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>`,
+      lightbulb: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>`,
+      listChecks: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h11"/><path d="M10 12h11"/><path d="M10 18h11"/><path d="M3 6l1 1 2-2"/><path d="M3 12l1 1 2-2"/><path d="M3 18l1 1 2-2"/></svg>`,
+      search: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>`,
+      x: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>`,
+      rotateCcw: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>`,
+      trophy: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2z"/></svg>`,
+      flame: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>`,
+      star: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`,
+      calendar: `<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>`,
+      arrowLeft: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>`,
+      arrowRight: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>`,
+      check: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`,
+      checkCircle: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>`,
+      xCircle: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>`,
+      eye: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>`,
+      eyeOff: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>`,
+      sparkles: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"/><path d="M5 19l.75 2.25L8 22l-2.25.75L5 25l-.75-2.25L2 22l2.25-.75L5 19z"/></svg>`,
+      code: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`,
+      terminal: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>`
+    };
+
+    // =========================================================================
+    // 2. HTML ESCAPING, SAFE JAVA HIGHLIGHTER & DATA HELPERS
+    // =========================================================================
+    function escapeHtml(str) {
+      if (str === null || str === undefined) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    // Single-pass safe Java syntax highlighter (escapes every raw token)
+    const JAVA_KEYWORDS = new Set([
+      'public', 'private', 'protected', 'class', 'static', 'void', 'return',
+      'new', 'if', 'else', 'for', 'while', 'do', 'switch', 'case', 'default',
+      'break', 'continue', 'final', 'this', 'import', 'extends', 'implements',
+      'true', 'false', 'null'
+    ]);
+    const JAVA_TYPES = new Set([
+      'int', 'double', 'float', 'boolean', 'char', 'byte', 'short', 'long',
+      'String', 'System', 'Scanner', 'ArrayList', 'Student', 'Person', 'Book',
+      'Employee', 'MatrixQuiz', 'Message', 'MidTerm', 'ClassA', 'ClassB',
+      'ArrayNum', 'InputOutput'
+    ]);
+
+    function highlightJava(code) {
+      if (!code) return '';
+      const tokenRe = /(\/\/[^\n]*|"(?:\\.|[^"\\])*"|\b\d+(?:\.\d+)?\b|\b[A-Za-z_]\w*\b)/g;
+      let out = '';
+      let lastIdx = 0;
+      let match;
+      while ((match = tokenRe.exec(code)) !== null) {
+        if (match.index > lastIdx) {
+          out += escapeHtml(code.slice(lastIdx, match.index));
+        }
+        const tok = match[0];
+        if (tok.startsWith('//')) {
+          out += `<span class="jv-cmt">${escapeHtml(tok)}</span>`;
+        } else if (tok.startsWith('"')) {
+          out += `<span class="jv-str">${escapeHtml(tok)}</span>`;
+        } else if (/^\d/.test(tok)) {
+          out += `<span class="jv-num">${escapeHtml(tok)}</span>`;
+        } else if (JAVA_KEYWORDS.has(tok)) {
+          out += `<span class="jv-kw">${escapeHtml(tok)}</span>`;
+        } else if (JAVA_TYPES.has(tok)) {
+          out += `<span class="jv-type">${escapeHtml(tok)}</span>`;
+        } else {
+          out += escapeHtml(tok);
+        }
+        lastIdx = tokenRe.lastIndex;
+      }
+      if (lastIdx < code.length) {
+        out += escapeHtml(code.slice(lastIdx));
+      }
+      return out;
+    }
+
+    function renderJavaCodeBox(code, filename = 'Main.java') {
+      if (!code) return '';
+      return `
+        <div class="mt-4 rounded-xl overflow-hidden border border-slate-800 bg-slate-950 shadow-sm">
+          <div class="px-3.5 py-2 bg-slate-900 border-b border-slate-800 flex items-center justify-between text-[11px] font-mono text-slate-400">
+            <div class="flex items-center gap-2">
+              <span class="inline-flex gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
+              </span>
+              <span class="text-slate-300 font-semibold ml-1">${escapeHtml(filename)}</span>
+            </div>
+            <span class="px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-400/20 font-semibold">Java</span>
+          </div>
+          <pre class="code-block p-4 text-xs sm:text-[13px] leading-relaxed text-slate-100 overflow-x-auto">${highlightJava(code)}</pre>
+        </div>
+      `;
+    }
+
+    function mcq(section, q, options, ansIdx, exp = '', code = '', filename = '') {
+      return { type: 'mcq', section, q, options, ansIdx, exp, code, filename };
+    }
+
+    function openQ(section, q, answer, code = '', exp = '', filename = 'Main.java', isCodeQuestion = false) {
+      return { type: 'open', section, q, answer, code, exp, filename, isCodeQuestion };
+    }
+
+    // =========================================================================
+    // 3. PAST EXAMS & QUIZZES DATASET (ALL VERIFIED WITH OPENJDK 21)
+    //    Finals: 1 | Midterms: 1 | Quizzes: 2  (Easily extensible as new PDFs arrive!)
+    // =========================================================================
+    const EXAMS = [
+      // 1. 2026–2027 Midterm Examination (IOP 302) — 16 Questions
+      {
+        id: 'iop-2026-2027-midterm',
+        year: '2026–2027',
+        title: '2026–2027 Midterm Theoretical (IOP 302)',
+        category: 'Midterm',
+        badge: 'Midterm',
+        date: '03/11/2026',
+        code: 'IOP302',
+        lecturer: 'Dr. Dana Farhad Doghramachi',
+        questions: [
+          // Q1: Fill in the blanks (20 marks)
+          openQ('Q1: Fill in the Blanks (20 Marks)', '1) Keyword __________ requests memory from the system to store an object, then calls the corresponding class\'s constructor to initialize the object.', 'new', '', 'The new operator allocates heap memory for the object and invokes its constructor.'),
+          openQ('Q1: Fill in the Blanks (20 Marks)', '2) Instance variables of type boolean are given the value __________ by default.', 'false', '', 'Default values in Java: boolean -> false, numeric primitives -> 0 / 0.0, object references -> null.'),
+          openQ('Q1: Fill in the Blanks (20 Marks)', '3) The __________ statement is used to execute one action when a condition is true and another when that condition is false.', 'if...else (if-else)', '', 'An if...else double-selection statement picks between two branches based on a boolean condition.'),
+          openQ('Q1: Fill in the Blanks (20 Marks)', '4) The Java compiler translates source code into __________.', 'bytecode', '', 'javac compiles .java source files into platform-independent bytecode (.class files) executed by the JVM.'),
+          openQ('Q1: Fill in the Blanks (20 Marks)', '5) The __________ statement, when executed in a repetition statement, skips the remaining statements in the loop body and proceeds with the next iteration of the loop.', 'continue', '', 'continue skips to the next loop iteration; break exits the loop completely.'),
+
+          // Q2: True or False (20 marks)
+          mcq('Q2: True or False — If False, Explain Why (20 Marks)', '1) Variables declared in the body of a particular method are known as instance variables and can be used in all methods of the class.', ['True', 'False'], 1, 'False — Variables declared inside a method body are LOCAL variables and can only be used within that method. Instance variables are declared inside a class, outside any method.'),
+          mcq('Q2: True or False — If False, Explain Why (20 Marks)', '2) Keyword private specifies that a variable is not modifiable.', ['True', 'False'], 1, 'False — private restricts access so the variable is only accessible inside its own class (data hiding). The keyword final makes a variable non-modifiable (constant).'),
+          mcq('Q2: True or False — If False, Explain Why (20 Marks)', '3) The default case is required in the switch selection statement.', ['True', 'False'], 1, 'False — The default case is optional in a switch statement; it simply runs if no case label matches.'),
+          mcq('Q2: True or False — If False, Explain Why (20 Marks)', '4) If a class declares constructors, the compiler will not create a default constructor.', ['True', 'False'], 0, 'True — Java only auto-generates a no-argument default constructor when no constructor is explicitly declared in the class.'),
+
+          // Q3: Multiple Choice (20 marks)
+          mcq('Q3: Multiple Choice (20 Marks)', '1) Evaluate the following Java expression if x = 3, y = 5, and z = 10:', ['A) 24', 'B) 23', 'C) 25', 'D) 20'], 2, 'Step-by-step: ++z increments z to 11 -> 11 + 5 - 5 + 11 + (x++ uses 3 before incrementing to 4) = 11 + 11 + 3 = 25.', 'int x = 3, y = 5, z = 10;\nint result = ++z + y - y + z + x++;', 'Expression.java'),
+          mcq('Q3: Multiple Choice (20 Marks)', '2) What happens if a break statement is not included in a case block of a switch statement?', ['A) The program terminates.', 'B) The default case block is executed.', 'C) An error is thrown.', 'D) The next case block is executed.'], 3, 'Without break, execution "falls through" into the next case block until a break or the end of the switch is reached.'),
+          mcq('Q3: Multiple Choice (20 Marks)', '3) What is the return type of a method that does not return any value?', ['A) Private.', 'B) Void.', 'C) Static.', 'D) Final.'], 1, 'void indicates that a method performs an action without returning a value.'),
+          mcq('Q3: Multiple Choice (20 Marks)', '4) Which method can be defined only once in a program?', ['A) Static method.', 'B) Non-Static method.', 'C) Main method.', 'D) Private method.'], 2, 'A Java application has a single standard entry-point main(String[] args) method per entry class.'),
+          mcq('Q3: Multiple Choice (20 Marks)', '5) Which of the following primitive data types is an integer type?', ['A) Type Boolean.', 'B) Type float.', 'C) Type short.', 'D) Type double.'], 2, 'Java integer primitive types are byte, short, int, and long. float and double are floating-point types.'),
+
+          // Q4: Code Output (20 marks)
+          openQ(
+            'Q4: Java Code Output (20 Marks)',
+            'What will be the output of the following Java program?',
+            'I am Here\nThird Semester\nMidterm Exam',
+            `public class Message {
+    public Message()
+    {
+        System.out.println("I am Here");
+    }
+    public void myMethod()
+    {
+        System.out.println("Third Semester");
+        display();
+    }
+    public void display()
+    {
+        System.out.println("Midterm Exam");
+    }
+    public static void main(String[] args) {
+        Message ob = new Message();
+        ob.myMethod();
+    }
+}`,
+            'Trace: 1) new Message() immediately calls the constructor -> prints "I am Here". 2) ob.myMethod() prints "Third Semester", then calls display() -> prints "Midterm Exam".',
+            'Message.java',
+            true
+          ),
+
+          // Q5: Code Output (20 marks)
+          openQ(
+            'Q5: Java Code Output (20 Marks)',
+            'What will be the output of the following Java program?',
+            '25\nAli\n0\nThird Semester',
+            `public class MidTerm
+{
+    static int x;
+    static String exam = "MidTerm Exam";
+
+    static void display(int y)
+    {
+        System.out.println(view(y));
+        display("Ali");
+        System.out.println(x);
+        exam = "Third Semester";
+    }
+
+    static void display(String x)
+    {
+        System.out.println(x);
+    }
+
+    public static void main(String args[])
+    {
+        int x = 5;
+        display(x);
+        System.out.println(exam);
+    }
+
+    static int view(int z)
+    {
+        int a = 5 * z;
+        return a;
+    }
+}`,
+            'Trace: 1) Local int x = 5 in main shadows static int x (which stays at default 0). 2) display(5) calls view(5) -> 5 * 5 = 25 -> prints "25". 3) display("Ali") calls the overloaded display(String) -> prints "Ali". 4) System.out.println(x) prints static x -> "0"! 5) exam becomes "Third Semester", then main prints "Third Semester".',
+            'MidTerm.java',
+            true
+          )
+        ]
+      },
+
+      // 2. 2025–2026 Final Exam — 2nd Attempt (IOP301) — 22 Questions
+      {
+        id: 'iop-2025-2026-final-2nd',
+        year: '2025–2026',
+        title: '2025–2026 Final Exam — 2nd Attempt (IOP301)',
+        category: 'Final',
+        badge: 'Final',
+        date: 'Jan 2026',
+        code: 'IOP301',
+        lecturer: 'Dr. Dana Farhad Doghramachi',
+        questions: [
+          // Q1: Multiple Choice (12 marks)
+          mcq('Q1: Multiple Choice (12 Marks)', '1) Which component executes Java bytecode?', ['A. JRE', 'B. JVM', 'C. JDK', 'D. JIT'], 1, 'The JVM (Java Virtual Machine) loads and executes Java bytecode (.class files).'),
+          mcq('Q1: Multiple Choice (12 Marks)', '2) Which loop always runs at least once?', ['A. for', 'B. while', 'C. do-while', 'D. foreach'], 2, 'A do-while loop checks its condition at the end of the body, guaranteeing at least one execution.'),
+          mcq('Q1: Multiple Choice (12 Marks)', '3) A constructor must have:', ['A. different name than class', 'B. same name as class', 'C. return type int', 'D. keyword constructor'], 1, 'Constructors must have the exact same name as their class and no return type.'),
+          mcq('Q1: Multiple Choice (12 Marks)', '4) Index of the first element in an array:', ['A. 0', 'B. 1', 'C. -1', 'D. Depends on JVM'], 0, 'Java arrays are zero-indexed, so the first element is always at index 0.'),
+          mcq('Q1: Multiple Choice (12 Marks)', '5) Method to add an element to an ArrayList:', ['A. add()', 'B. put()', 'C. push()', 'D. insert()'], 0, 'ArrayList uses list.add(element) to append elements.'),
+          mcq('Q1: Multiple Choice (12 Marks)', '6) Which is TRUE about constructors?', ['A. They return void', 'B. They return int', 'C. They have no return type', 'D. They must be static'], 2, 'Constructors never declare a return type — not even void.'),
+
+          // Q2: Fill in the Blanks (18 marks)
+          openQ('Q2: Complete the Blanks (18 Marks)', '1) The data type used to store whole numbers in Java is __________.', 'int', '', 'int is the primary integer data type in Java (whole numbers can also use byte, short, or long).'),
+          openQ('Q2: Complete the Blanks (18 Marks)', '2) The __________ statement is used when none of the previous conditions are satisfied.', 'else', '', 'In an if / else if / else ladder, the else branch runs when all prior conditions evaluate to false.'),
+          openQ('Q2: Complete the Blanks (18 Marks)', '3) The loop that continues while a condition remains true is called __________ loop.', 'while', '', 'A while loop repeatedly executes its body as long as its boolean condition remains true.'),
+          openQ('Q2: Complete the Blanks (18 Marks)', '4) A __________ is a blueprint for creating objects.', 'class', '', 'A class defines the fields (state) and methods (behavior) from which objects (instances) are created.'),
+          openQ('Q2: Complete the Blanks (18 Marks)', '5) An array is used to store multiple values of the __________ data type.', 'same', '', 'Java arrays are homogeneous: every element in an array must share the same declared data type.'),
+          openQ('Q2: Complete the Blanks (18 Marks)', '6) To remove an element from an ArrayList, the method __________ is used.', 'remove()', '', 'list.remove(index) or list.remove(object) deletes an element from an ArrayList.'),
+
+          // Q3: True or False (24 marks)
+          mcq('Q3: True or False — If False, Explain Why (24 Marks)', '1) Keyword private specifies that a variable is not modifiable.', ['True', 'False'], 1, 'False — private controls access visibility (only accessible inside the class). The final keyword specifies that a variable is not modifiable.'),
+          mcq('Q3: True or False — If False, Explain Why (24 Marks)', '2) Scanner method next reads characters until a white-space character is encountered.', ['True', 'False'], 0, 'True — Scanner.next() reads the next token up to whitespace (space, tab, or newline), whereas nextLine() reads the entire line.'),
+          mcq('Q3: True or False — If False, Explain Why (24 Marks)', '3) Every method\'s body is delimited by left and right braces ({ and }).', ['True', 'False'], 0, 'True — A method body in Java is enclosed within opening { and closing } curly braces.'),
+          mcq('Q3: True or False — If False, Explain Why (24 Marks)', '4) The default case is required in the switch selection statement.', ['True', 'False'], 1, 'False — The default case is optional in a switch statement.'),
+          mcq('Q3: True or False — If False, Explain Why (24 Marks)', '5) Declaring instance variables private is known as data hiding or information hiding.', ['True', 'False'], 0, 'True — Making fields private hides internal representation and enforces encapsulation through public getters/setters.'),
+          mcq('Q3: True or False — If False, Explain Why (24 Marks)', '6) Java considers the variables number and NuMbEr to be identical.', ['True', 'False'], 1, 'False — Java is case-sensitive, so number and NuMbEr are treated as two distinct identifiers.'),
+
+          // Q4: Theory (10 marks)
+          openQ(
+            'Q4: Theory Comparison (10 Marks)',
+            'What is the difference between an instance variable and a local variable?',
+            'Instance Variable:\n• Declared inside a class, outside any method, constructor, or block.\n• Belongs to an object and exists as long as the object exists in memory.\n• Accessible across all methods in the class (can use access modifiers like private/public).\n• Automatically receives a default value (0, 0.0, false, or null) if not initialized.\n\nLocal Variable:\n• Declared inside a method, constructor, or block.\n• Exists only while that method or block is executing.\n• Accessible only inside the method/block where it is declared (cannot use access modifiers).\n• Has NO default value — must be explicitly initialized before being used.',
+            '',
+            'Key exam points to mention: Declaration location, Scope, Lifetime, Access modifiers, and Default values.'
+          ),
+
+          // Q5: Code Output (12 marks)
+          openQ(
+            'Q5: Java Code Output (12 Marks)',
+            'What will be the output of the following Java program?',
+            'Constructor of ClassA\nMethod A called\nConstructor of ClassB\nMethod B called',
+            `class ClassA {
+    ClassA() {
+        System.out.println("Constructor of ClassA");
+    }
+
+    void methodA() {
+        System.out.println("Method A called");
+        ClassB b = new ClassB();
+        b.methodB();
+    }
+}
+
+class ClassB {
+    ClassB() {
+        System.out.println("Constructor of ClassB");
+    }
+
+    void methodB() {
+        System.out.println("Method B called");
+    }
+
+    public static void main(String args[]) {
+        ClassA a = new ClassA();
+        a.methodA();
+    }
+}`,
+            'Trace: 1) main creates ClassA a = new ClassA() -> prints "Constructor of ClassA". 2) a.methodA() prints "Method A called", then creates new ClassB() -> prints "Constructor of ClassB", then calls b.methodB() -> prints "Method B called".',
+            'ClassB.java',
+            true
+          ),
+
+          // Q6: Code Output (12 marks)
+          openQ(
+            'Q6: Java Code Output (12 Marks)',
+            'What will be the output of the following Java program?',
+            'Result of the array number = 3',
+            `public class ArrayNum
+{
+    static void val(int arr[])
+    {
+        int num = arr[0];
+        for (int i = 1; i < arr.length; i++)
+        {
+            if (arr[i] < num && arr[i] % 2 != 0)
+            {
+                num = arr[i];
+            }
+        }
+        System.out.println("Result of the array number = " + num);
+    }
+
+    public static void main(String args[])
+    {
+        int a[] = {12, 7, 18, 3, 25, 10, 9};
+        val(a);
+    }
+}`,
+            'Trace: num starts at arr[0] = 12. The loop updates num whenever arr[i] is BOTH smaller than num AND odd (arr[i] % 2 != 0): i=1 (7 < 12 & odd -> num=7), i=2 (18 skip), i=3 (3 < 7 & odd -> num=3), i=4..6 (25, 10, 9 are not < 3). Final num = 3.',
+            'ArrayNum.java',
+            true
+          ),
+
+          // Q7: Code Output (12 marks)
+          openQ(
+            'Q7: Java Code Output (12 Marks)',
+            'What will be the output of the following Java program?',
+            'IOP EXAM\nnull\nFinal Exam\nThird Semester',
+            `class InputOutput {
+    static String name;
+    static String exam = "Final Exam";
+
+    public static void main(String args[])
+    {
+        String msg = "IOP EXAM";
+        dis(msg);
+        System.out.println(exam);
+        name = "Third Semester";
+        System.out.println(name);
+    }
+
+    static void view(String exam)
+    {
+        System.out.println(exam);
+    }
+
+    static void dis(String rec)
+    {
+        view(rec);
+        System.out.println(name);
+    }
+}`,
+            'Trace (watch the order carefully!): 1) dis("IOP EXAM") calls view("IOP EXAM") -> prints "IOP EXAM" (parameter exam shadows static exam). 2) Still inside dis(), System.out.println(name) prints "null" because static String name has not been assigned yet! 3) Back in main, System.out.println(exam) prints "Final Exam". 4) name is set to "Third Semester" and printed.',
+            'InputOutput.java',
+            true
+          )
+        ]
+      },
+
+      // 3. IOOP Class & Encapsulation Quizzes — Groups A, B, C & D (4 Code Output Qs)
+      {
+        id: 'iop-encapsulation-quizzes-abcd',
+        year: '3rd Semester',
+        title: 'IOOP Class & Encapsulation Quizzes (Groups A–D)',
+        category: 'Quiz',
+        badge: 'Quiz',
+        date: 'In-Class Quizzes',
+        code: 'IOOP',
+        lecturer: 'Dr. Dana Farhad Doghramachi',
+        questions: [
+          openQ(
+            'Group A — Student Class Quiz',
+            'What is the output of the following Java program? (EPU — 3rd Semester — IOOP — Group A)',
+            'My name is : Ahmad\nStudent Name: Lezan',
+            `class Student {
+    private String name = "Ahmad";
+
+    public void setName(String n) {
+        System.out.println("My name is : " + name);
+        name = n;
+    }
+
+    public String getName() {
+        return name;
+    }
+}
+
+public class main {
+    public static void main(String[] args) {
+        Student s = new Student();
+        s.setName("Lezan");
+        System.out.println("Student Name: " + s.getName());
+    }
+}`,
+            'Watch the statement order inside setName()! It prints the OLD value ("Ahmad") BEFORE executing name = n ("Lezan"). Then getName() returns the updated "Lezan".',
+            'StudentGroupA.java',
+            true
+          ),
+          openQ(
+            'Group B — Person Class Quiz',
+            'What is the output of the following Java program? (EPU — 3rd Semester — IOOP — Group B)',
+            'Person age: 0\nAhmad age: 30',
+            `class Person {
+    private int age;
+
+    public void setAge(int a) {
+        age = a;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public void display() {
+        System.out.println("Ahmad age: " + getAge());
+    }
+}
+
+public class main {
+    public static void main(String[] args) {
+        Person p = new Person();
+        System.out.println("Person age: " + p.getAge());
+        p.setAge(30);
+        p.display();
+    }
+}`,
+            'Instance variable private int age defaults to 0 before setAge(30) is called. So the first line prints "Person age: 0", then p.display() prints "Ahmad age: 30".',
+            'PersonGroupB.java',
+            true
+          ),
+          openQ(
+            'Group C — Book Class Quiz',
+            'What is the output of the following Java program? (EPU — 3rd Semester — IOOP — Group C)',
+            'Book Info: Java OOP by Dana Farhad',
+            `class Book {
+    private String title;
+    private String author;
+
+    public void setBook(String t, String a) {
+        title = t;
+        author = a;
+    }
+
+    public String getDetails() {
+        return title + " by " + author;
+    }
+}
+
+public class main {
+    public static void main(String[] args) {
+        Book b = new Book();
+        b.setBook("Java OOP", "Dana Farhad");
+        System.out.println("Book Info: " + b.getDetails());
+    }
+}`,
+            'b.setBook() sets title = "Java OOP" and author = "Dana Farhad". getDetails() returns "Java OOP by Dana Farhad", concatenated after "Book Info: ".',
+            'BookGroupC.java',
+            true
+          ),
+          openQ(
+            'Group D — Employee Class Quiz',
+            'What is the output of the following Java program? (EPU — 3rd Semester — IOOP — Group D)',
+            'Monthly Salary: $500.0\nAnnual Salary: $6000.0',
+            `class Employee {
+    private double salary;
+
+    public void setSalary(double s) {
+        salary = s;
+        System.out.println("Monthly Salary: $" + salary);
+    }
+
+    public double getAnnualSalary() {
+        return salary * 12;
+    }
+}
+
+public class main {
+    public static void main(String[] args) {
+        Employee e = new Employee();
+        e.setSalary(500);
+        System.out.println("Annual Salary: $" + e.getAnnualSalary());
+    }
+}`,
+            'Notice the data type is double! Passing 500 stores 500.0, so Java prints $500.0 for monthly salary and 500.0 * 12 = $6000.0 for annual salary.',
+            'EmployeeGroupD.java',
+            true
+          )
+        ]
+      },
+
+      // 4. 2D Arrays & Matrix Quizzes — Groups A & B (2 Code Output Qs)
+      {
+        id: 'iop-matrix-quizzes-ab',
+        year: '3rd Semester',
+        title: 'IOOP 2D Arrays & Matrix Quizzes (Groups A & B)',
+        category: 'Quiz',
+        badge: 'Quiz',
+        date: 'In-Class Quizzes',
+        code: 'IOOP',
+        lecturer: 'Dr. Dana Farhad Doghramachi',
+        questions: [
+          openQ(
+            'Quiz A — Element-Wise 2D Matrix Product',
+            'What is the output of the following code? (Quiz A)',
+            '6 2 3 \n4 6 2 ',
+            `class MatrixQuiz {
+    public static void main(String args[]) {
+        int x[][] = { {2, 1, 3}, {4, 2, 1} };
+        int y[][] = { {3, 2, 1}, {1, 3, 2} };
+
+        int z[][] = new int[2][3];
+        for (int i = 0; i < 2; i++) {
+            for (int j = 0; j < 3; j++) {
+                z[i][j] = x[i][j] * y[i][j];
+                System.out.print(z[i][j] + " ");
+            }
+            System.out.println();
+        }
+    }
+}`,
+            'Each cell z[i][j] multiplies corresponding elements: Row 0 -> 2*3=6, 1*2=2, 3*1=3. Row 1 -> 4*1=4, 2*3=6, 1*2=2. println() moves to a new line after each row.',
+            'MatrixQuizA.java',
+            true
+          ),
+          openQ(
+            'Quiz B — 2D Matrix Print & Largest Element',
+            'What is the output of the following code? (Quiz B)',
+            '5 2 9 \n1 7 3 \nLargest number = 9',
+            `class MatrixQuiz {
+    public static void main(String args[]) {
+        int arr[][] = { {5, 2, 9}, {1, 7, 3} };
+        int max = arr[0][0];
+
+        for (int i = 0; i < 2; i++) {
+            for (int j = 0; j < 3; j++) {
+                if (arr[i][j] > max)
+                    max = arr[i][j];
+                System.out.print(arr[i][j] + " ");
+            }
+            System.out.println();
+        }
+        System.out.println("Largest number = " + max);
+    }
+}`,
+            'The nested loops print every row of the 2x3 matrix while tracking the maximum value: max starts at 5, updates to 9 at arr[0][2], and stays 9 through row 1.',
+            'MatrixQuizB.java',
+            true
+          )
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 4. CORE CONCEPTS HUB (6 FOCUSED IOOP STUDY MODULES — READY FOR MORE PDFs)
+    // =========================================================================
+    const LECTURES = [
+      {
+        id: 'iop-concept-01',
+        badge: 'Topic 01',
+        title: 'Java Architecture, Primitives & Case Sensitivity',
+        category: 'Java Basics',
+        shortExplain: 'How javac compiles .java source code into bytecode executed by the JVM, Java primitive integer/floating/boolean types, and identifier rules.',
+        cardBullets: [
+          'javac compiles source code -> bytecode (.class); JVM executes bytecode.',
+          'Integer primitives: byte, short, int, long. Whole numbers default to int.',
+          'Java is strictly case-sensitive: number and NuMbEr are different variables.'
+        ],
+        takeaways: [
+          {
+            title: 'JDK, JRE, Compiler & JVM Pipeline',
+            desc: 'The Java compiler (javac) translates human-readable .java source code into platform-independent bytecode (.class). The JVM (Java Virtual Machine) then executes that bytecode on any OS.',
+            code: '// Compile: javac Hello.java  -> produces Hello.class (bytecode)\n// Run:     java Hello        -> JVM executes bytecode',
+            tip: 'Frequently tested in both Midterms and Finals: Compiler -> bytecode, JVM -> executes bytecode.'
+          },
+          {
+            title: 'Primitive Data Types & Default Values',
+            desc: 'Integer types: byte, short, int, long. Floating-point: float, double. Logical: boolean (default false). Character: char. Reference types (String, objects) default to null.',
+            code: 'short s = 100;       // integer type\ndouble sal = 500;    // prints as 500.0\nboolean flag;        // instance default: false\nString name;         // instance default: null',
+            tip: 'Watch out for double printing! Assigning 500 to a double prints 500.0 in System.out.println().'
+          }
+        ],
+        questions: [
+          mcq('Topic 01 Practice', 'Which component executes Java bytecode?', ['A. JDK', 'B. JVM', 'C. javac', 'D. IDE'], 1, 'JVM executes compiled bytecode.'),
+          mcq('Topic 01 Practice', 'What does the Java compiler translate source code into?', ['A. Machine code only', 'B. Bytecode', 'C. HTML', 'D. Assembly'], 1, 'javac outputs platform-independent bytecode.'),
+          mcq('Topic 01 Practice', 'Which primitive type is an integer type?', ['A. float', 'B. double', 'C. short', 'D. boolean'], 2, 'byte, short, int, and long are integer types.'),
+          mcq('Topic 01 Practice', 'Are variables named count and Count identical in Java?', ['A. Yes', 'B. No — Java is case-sensitive'], 1, 'Java identifiers are case-sensitive.')
+        ]
+      },
+      {
+        id: 'iop-concept-02',
+        badge: 'Topic 02',
+        title: 'Operators, Selection & Loops (switch, do-while, continue)',
+        category: 'Control Flow',
+        shortExplain: 'Pre/post increment evaluation (++z vs x++), if-else branching, switch fall-through without break, optional default, and while vs do-while loops.',
+        cardBullets: [
+          '++z increments BEFORE using the value; x++ uses current value BEFORE incrementing.',
+          'Omitting break in switch causes fall-through to the next case; default is optional.',
+          'do-while always runs at least once; continue skips to next iteration.'
+        ],
+        takeaways: [
+          {
+            title: 'Pre-Increment (++z) vs Post-Increment (x++)',
+            desc: 'Java evaluates expressions left-to-right. ++z increments z immediately and yields the new value; x++ yields the old value first and increments x afterward.',
+            code: 'int x = 3, y = 5, z = 10;\n// ++z -> 11 (z is now 11)\n// 11 + 5 - 5 + 11 + 3 (x becomes 4 after) = 25\nSystem.out.println(++z + y - y + z + x++); // 25',
+            tip: 'Trace left-to-right and write down each variable\'s updated value at every step!'
+          },
+          {
+            title: 'switch, do-while & continue Rules',
+            desc: 'Without break in a switch case, execution continues into the following case. default is optional. do-while executes its body once before testing the condition. continue skips the rest of the current iteration.',
+            code: 'int i = 0;\ndo {\n    i++;\n    if (i == 2) continue; // skips printing 2\n    System.out.println(i);\n} while (i < 3);',
+            tip: 'Know the difference: break exits the loop/switch; continue jumps to the next iteration.'
+          }
+        ],
+        questions: [
+          mcq('Topic 02 Practice', 'If x = 3, y = 5, z = 10, what is ++z + y - y + z + x++?', ['A. 23', 'B. 24', 'C. 25', 'D. 20'], 2, '11 + 5 - 5 + 11 + 3 = 25.'),
+          mcq('Topic 02 Practice', 'Which loop is guaranteed to execute at least once?', ['A. for', 'B. while', 'C. do-while', 'D. foreach'], 2, 'do-while evaluates its condition after the first run.'),
+          mcq('Topic 02 Practice', 'What happens when break is omitted from a switch case?', ['A. Compiler error', 'B. Next case block executes (fall-through)', 'C. Program exits', 'D. Loop restarts'], 1, 'Execution falls through to the next case block.'),
+          mcq('Topic 02 Practice', 'Which statement skips the rest of the current loop body and starts the next iteration?', ['A. break', 'B. stop', 'C. continue', 'D. return'], 2, 'continue skips directly to the next iteration.')
+        ]
+      },
+      {
+        id: 'iop-concept-03',
+        badge: 'Topic 03',
+        title: 'Classes, Objects, Constructors & Keyword new',
+        category: 'OOP Core',
+        shortExplain: 'Blueprints vs instances, how keyword new allocates memory and calls constructors, constructor rules, and default constructor suppression.',
+        cardBullets: [
+          'A class is a blueprint for creating objects; new allocates memory + calls constructor.',
+          'Constructors share the exact class name and have NO return type (not even void).',
+          'Declaring any constructor prevents the compiler from generating a default constructor.'
+        ],
+        takeaways: [
+          {
+            title: 'How Object Creation Executes Constructors',
+            desc: 'When new ClassA() executes, Java allocates heap memory and immediately runs ClassA\'s constructor before any methods are called on the object.',
+            code: 'class ClassA {\n    ClassA() { System.out.println("Constructor of ClassA"); }\n    void methodA() { System.out.println("Method A called"); }\n}\n// ClassA a = new ClassA(); -> runs constructor immediately!',
+            tip: 'Never forget constructor output lines when tracing exam code!'
+          },
+          {
+            title: 'Constructor Rules Tested on Exams',
+            desc: '1) Exact same name as the class. 2) No return type (not even void). 3) Called automatically by new. 4) If you write any constructor, Java will NOT auto-generate a default constructor.',
+            code: 'public class Message {\n    public Message() { // No void, same name as class!\n        System.out.println("I am Here");\n    }\n}',
+            tip: 'Watch out for the trap option "Constructors return void" — that is FALSE!'
+          }
+        ],
+        questions: [
+          mcq('Topic 03 Practice', 'Which keyword allocates memory for a new object and calls its constructor?', ['A. class', 'B. void', 'C. new', 'D. this'], 2, 'new allocates memory and invokes the constructor.'),
+          mcq('Topic 03 Practice', 'What is the return type of a Java constructor?', ['A. void', 'B. int', 'C. Class name', 'D. Constructors have NO return type'], 3, 'Constructors never have a return type.'),
+          mcq('Topic 03 Practice', 'If a class explicitly defines a constructor, does the compiler still create a default constructor?', ['A. Yes', 'B. No'], 1, 'Declaring any constructor suppresses the compiler-generated default constructor.')
+        ]
+      },
+      {
+        id: 'iop-concept-04',
+        badge: 'Topic 04',
+        title: 'Encapsulation, private vs final & Variable Scope',
+        category: 'OOP Core',
+        shortExplain: 'Data hiding with private fields + public getters/setters, distinguishing private from final, and comparing instance vs local variables.',
+        cardBullets: [
+          'private = data/information hiding (access control); final = unmodifiable constant.',
+          'Instance variables: class-level, all methods, have default values (0, false, null).',
+          'Local variables: inside a method/block only, NO default value.'
+        ],
+        takeaways: [
+          {
+            title: 'Encapsulation & Getter/Setter Order Traps',
+            desc: 'Declaring fields private hides internal data so external code interacts via public methods. Always trace setters line-by-line — a print statement BEFORE assignment prints the OLD value!',
+            code: 'private String name = "Ahmad";\npublic void setName(String n) {\n    System.out.println("My name is : " + name); // prints Ahmad!\n    name = n;                                   // now becomes Lezan\n}',
+            tip: 'This exact pattern appeared in EPU 3rd Semester Group A quiz!'
+          },
+          {
+            title: 'Instance Variable vs Local Variable Comparison',
+            desc: 'Instance variables live on the object (with default values 0/false/null) and are accessible to all class methods. Local variables live inside a method/block only and must be initialized manually.',
+            code: 'class Person {\n    private int age; // instance variable -> default 0\n    void test() {\n        int localAge = 20; // local variable -> must initialize\n    }\n}',
+            tip: 'Memorize 4 differences (Location, Scope, Lifetime, Default Value) for 10-mark theory questions.'
+          }
+        ],
+        questions: [
+          mcq('Topic 04 Practice', 'Which keyword prevents a variable from being modified after initialization?', ['A. private', 'B. static', 'C. final', 'D. void'], 2, 'final makes a variable constant; private controls visibility.'),
+          mcq('Topic 04 Practice', 'What is the default value of an uninitialized private int instance variable?', ['A. null', 'B. 0', 'C. -1', 'D. Compiler error'], 1, 'Numeric instance variables default to 0.'),
+          mcq('Topic 04 Practice', 'Declaring instance variables private is known as:', ['A. Inheritance', 'B. Data hiding / Information hiding', 'C. Overloading', 'D. Casting'], 1, 'private fields implement data/information hiding.')
+        ]
+      },
+      {
+        id: 'iop-concept-05',
+        badge: 'Topic 05',
+        title: 'Methods, Overloading, static Fields & Shadowing',
+        category: 'Methods & Scope',
+        shortExplain: 'Tracing static variables across method calls, method overloading by parameter type, and how local variables/parameters shadow static fields.',
+        cardBullets: [
+          'Method overloading: same method name with different parameter lists (e.g. int vs String).',
+          'A local variable or parameter with the same name SHADOWS a static/instance field.',
+          'Static fields keep default values (0 / null) until explicitly assigned.'
+        ],
+        takeaways: [
+          {
+            title: 'Variable Shadowing & Overloading Trace',
+            desc: 'When main declares int x = 5, it does NOT change static int x (which stays 0). When another method reads x without its own local x, it reads static int x = 0!',
+            code: 'static int x; // stays 0!\npublic static void main(String[] args) {\n    int x = 5;    // local variable shadows static x\n    display(x);   // passes 5 to display(int y)\n}\nstatic void display(int y) {\n    System.out.println(x); // prints static x -> 0!\n}',
+            tip: 'Appeared directly in both 2026–2027 Midterm Q5 and 2025–2026 Final Q7!'
+          }
+        ],
+        questions: [
+          mcq('Topic 05 Practice', 'If static String name; is printed before being assigned, what prints?', ['A. Empty string ""', 'B. null', 'C. 0', 'D. Error'], 1, 'Uninitialized String static/instance fields default to null.'),
+          mcq('Topic 05 Practice', 'Having display(int y) and display(String x) in the same class is called:', ['A. Overriding', 'B. Method Overloading', 'C. Encapsulation', 'D. Inheritance'], 1, 'Same method name with different parameter types is method overloading.')
+        ]
+      },
+      {
+        id: 'iop-concept-06',
+        badge: 'Topic 06',
+        title: '1D Arrays, 2D Matrices & ArrayList Methods',
+        category: 'Arrays & Collections',
+        shortExplain: 'Zero-based indexing, passing arrays to methods, nested loops over 2D matrices, finding min/max with conditions, and ArrayList add()/remove().',
+        cardBullets: [
+          'Arrays store multiple values of the SAME data type; first index is always 0.',
+          '2D arrays use nested loops: outer loop for rows (i), inner loop for columns (j).',
+          'ArrayList: add() inserts elements; remove() deletes elements.'
+        ],
+        takeaways: [
+          {
+            title: '2D Matrix Traversal & Condition Filtering',
+            desc: 'Nested for loops iterate row-by-row. Notice System.out.print() inside the inner loop keeps elements on one line, while System.out.println() in the outer loop breaks to the next row.',
+            code: 'int arr[][] = { {5, 2, 9}, {1, 7, 3} };\nint max = arr[0][0];\nfor (int i = 0; i < 2; i++) {\n    for (int j = 0; j < 3; j++) {\n        if (arr[i][j] > max) max = arr[i][j];\n    }\n}',
+            tip: 'Check both conditions in combined if checks like (arr[i] < num && arr[i] % 2 != 0)!'
+          },
+          {
+            title: 'ArrayList Key Methods',
+            desc: 'Unlike fixed-size arrays, ArrayList resizes dynamically. Use add() to append and remove() to delete by index or value.',
+            code: 'ArrayList<String> list = new ArrayList<>();\nlist.add("Java");\nlist.add("OOP");\nlist.remove(0); // removes "Java"',
+            tip: 'add() and remove() were both directly tested in the 2025–2026 Final Exam!'
+          }
+        ],
+        questions: [
+          mcq('Topic 06 Practice', 'What is the index of the first element in a Java array?', ['A. 0', 'B. 1', 'C. -1', 'D. length'], 0, 'Java arrays are 0-indexed.'),
+          mcq('Topic 06 Practice', 'Which method adds an element to an ArrayList?', ['A. push()', 'B. put()', 'C. add()', 'D. append()'], 2, 'ArrayList.add() appends an element.'),
+          mcq('Topic 06 Practice', 'Which method removes an element from an ArrayList?', ['A. delete()', 'B. pop()', 'C. remove()', 'D. drop()'], 2, 'ArrayList.remove() removes an element.'),
+          mcq('Topic 06 Practice', 'What does arr[i] % 2 != 0 test?', ['A. Even number', 'B. Odd number', 'C. Negative number', 'D. Divisible by 2'], 1, 'A non-zero remainder when dividing by 2 means the number is odd.')
+        ]
+      }
+    ];
+
+    // Build flat list of all Java Code-Output Questions from EXAMS
+    const CODE_QUESTIONS = [];
+    EXAMS.forEach(exam => {
+      exam.questions.forEach((q, idx) => {
+        if (q.isCodeQuestion && q.code) {
+          CODE_QUESTIONS.push({
+            id: `${exam.id}-q${idx}`,
+            examId: exam.id,
+            examTitle: exam.title,
+            category: exam.category,
+            badge: exam.badge,
+            year: exam.year,
+            section: q.section,
+            q: q.q,
+            code: q.code,
+            filename: q.filename || 'Main.java',
+            answer: q.answer,
+            exp: q.exp
+          });
+        }
+      });
+    });
+
+    // Synthetic pack for "Play All 11 Code Questions Quiz"
+    const CODE_MARATHON_ITEM = {
+      id: 'iop-all-code-marathon',
+      year: 'All Papers',
+      title: `All Java Code-Output Questions (${CODE_QUESTIONS.length} Programs)`,
+      category: 'Code Practice',
+      badge: 'Code Bank',
+      date: 'Verified OpenJDK',
+      code: 'IOP302',
+      questions: CODE_QUESTIONS.map(cq =>
+        openQ(`${cq.badge} · ${cq.section}`, `${cq.examTitle}\n${cq.q}`, cq.answer, cq.code, cq.exp, cq.filename, true)
+      )
+    };
+
+    // =========================================================================
+    // 5. STATE MANAGEMENT & LOCALSTORAGE
+    // =========================================================================
+    const STORAGE_KEY = 'epu_iop302_portal_v1';
+
+    function loadScores() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveBestScore(itemId, earned, max) {
+      const scores = loadScores();
+      const pct = max > 0 ? Math.round((earned / max) * 100) : 0;
+      if (!scores[itemId] || pct >= scores[itemId].pct) {
+        scores[itemId] = { earned, max, pct, date: new Date().toLocaleDateString() };
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(scores));
+        } catch (e) {}
+      }
+    }
+
+    function clearAllScores() {
+      try {
+        localStorage.removeItem(STORAGE_KEY);
+      } catch (e) {}
+    }
+
+    const state = {
+      view: 'home',         // 'home' | 'quiz' | 'summary' | 'answers' | 'takeaways'
+      mode: 'exams',        // 'exams' | 'code' | 'lectures'
+      examFilter: 'All',    // 'All' | 'Final' | 'Midterm' | 'Quiz'
+      codeFilter: 'All',    // 'All' | 'Final' | 'Midterm' | 'Quiz'
+      lecFilter: 'All',     // 'All' | 'Java Basics' | 'Control Flow' | 'OOP Core' | 'Methods & Scope' | 'Arrays & Collections'
+      search: '',
+      activeKind: null,     // 'exam' | 'lecture' | 'code-marathon'
+      activeId: null,
+      revealedCodeIds: {},  // Track per-card revealed answers in Code Bank
+      // Quiz state
+      qIndex: 0,
+      points: 0,
+      streak: 0,
+      bestStreak: 0,
+      answered: false,
+      selectedOption: null,
+      revealedOpen: false,
+      userGuess: '',
+      results: [],
+      // Study sheet state
+      hideAnswers: false
+    };
+
+    function getActiveItem() {
+      if (state.activeKind === 'code-marathon') return CODE_MARATHON_ITEM;
+      if (state.activeKind === 'lecture') return LECTURES.find(l => l.id === state.activeId);
+      return EXAMS.find(e => e.id === state.activeId);
+    }
+
+    // =========================================================================
+    // 6. ACTIONS
+    // =========================================================================
+    function goHome(targetMode) {
+      if (targetMode) state.mode = targetMode;
+      state.view = 'home';
+      state.activeId = null;
+      state.activeKind = null;
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function setMode(mode) {
+      state.mode = mode;
+      state.search = '';
+      render();
+    }
+
+    function setExamFilter(cat) {
+      state.examFilter = cat;
+      render();
+    }
+
+    function setCodeFilter(cat) {
+      state.codeFilter = cat;
+      render();
+    }
+
+    function setLecFilter(cat) {
+      state.lecFilter = cat;
+      render();
+    }
+
+    function toggleCodeCardAnswer(id) {
+      state.revealedCodeIds[id] = !state.revealedCodeIds[id];
+      renderGridOnly();
+    }
+
+    function revealAllCodeCards(show) {
+      CODE_QUESTIONS.forEach(cq => {
+        state.revealedCodeIds[cq.id] = show;
+      });
+      renderGridOnly();
+    }
+
+    function startQuiz(kind, id) {
+      state.activeKind = kind;
+      state.activeId = id;
+      state.view = 'quiz';
+      state.qIndex = 0;
+      state.points = 0;
+      state.streak = 0;
+      state.bestStreak = 0;
+      state.answered = false;
+      state.selectedOption = null;
+      state.revealedOpen = false;
+      state.userGuess = '';
+      state.results = [];
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function viewAnswers(kind, id) {
+      state.activeKind = kind;
+      state.activeId = id;
+      state.view = 'answers';
+      state.hideAnswers = false;
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function viewTakeaways(id) {
+      state.activeKind = 'lecture';
+      state.activeId = id;
+      state.view = 'takeaways';
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function selectMcqOption(idx) {
+      if (state.answered) return;
+      const item = getActiveItem();
+      const q = item.questions[state.qIndex];
+      const isCorrect = idx === q.ansIdx;
+      state.answered = true;
+      state.selectedOption = idx;
+      const earned = isCorrect ? 10 : 0;
+      state.points += earned;
+      if (isCorrect) {
+        state.streak += 1;
+        if (state.streak > state.bestStreak) state.bestStreak = state.streak;
+      } else {
+        state.streak = 0;
+      }
+      state.results.push({ qIndex: state.qIndex, correct: isCorrect, earned });
+      render();
+    }
+
+    function revealOpenAnswer() {
+      const inputEl = document.getElementById('open-guess-input');
+      if (inputEl) state.userGuess = inputEl.value;
+      state.revealedOpen = true;
+      render();
+    }
+
+    function gradeOpenAnswer(isCorrect) {
+      const earned = isCorrect ? 10 : 0;
+      state.points += earned;
+      if (isCorrect) {
+        state.streak += 1;
+        if (state.streak > state.bestStreak) state.bestStreak = state.streak;
+      } else {
+        state.streak = 0;
+      }
+      state.results.push({ qIndex: state.qIndex, correct: isCorrect, earned });
+      nextQuestion();
+    }
+
+    function nextQuestion() {
+      const item = getActiveItem();
+      if (state.qIndex + 1 < item.questions.length) {
+        state.qIndex += 1;
+        state.answered = false;
+        state.selectedOption = null;
+        state.revealedOpen = false;
+        state.userGuess = '';
+        render();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        const maxPts = item.questions.length * 10;
+        saveBestScore(item.id, state.points, maxPts);
+        state.view = 'summary';
+        render();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function toggleHideAnswers() {
+      state.hideAnswers = !state.hideAnswers;
+      render();
+    }
+
+    function openResetModal() {
+      const root = document.getElementById('modal-root');
+      root.innerHTML = `
+        <div class="fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4 fade-in" onclick="if(event.target===this) closeModal()">
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-md w-full p-6">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center shrink-0">
+                ${ICONS.rotateCcw}
+              </div>
+              <div>
+                <h3 class="text-base font-bold text-slate-900">Reset OOP Java Progress?</h3>
+                <p class="text-xs text-slate-500">This clears all saved IOP302 exam &amp; quiz scores.</p>
+              </div>
+            </div>
+            <p class="text-sm text-slate-600 mb-6">Your Web Design (WED304) scores will remain untouched. Are you sure you want to reset your OOP Java progress?</p>
+            <div class="flex justify-end gap-2.5">
+              <button onclick="closeModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 text-sm font-semibold transition">Cancel</button>
+              <button onclick="confirmReset()" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-semibold transition shadow-sm">Yes, Reset Progress</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function closeModal() {
+      document.getElementById('modal-root').innerHTML = '';
+    }
+
+    function confirmReset() {
+      clearAllScores();
+      closeModal();
+      render();
+    }
+
+    // =========================================================================
+    // 7. RENDERERS
+    // =========================================================================
+    function render() {
+      const app = document.getElementById('app');
+      if (state.view === 'home') {
+        app.innerHTML = renderHome();
+        const searchEl = document.getElementById('portal-search');
+        if (searchEl) {
+          searchEl.value = state.search;
+          searchEl.addEventListener('input', (e) => {
+            state.search = e.target.value;
+            renderGridOnly();
+            const clearBtn = document.getElementById('clear-search-btn');
+            if (clearBtn) clearBtn.classList.toggle('hidden', !state.search);
+          });
+        }
+      } else if (state.view === 'quiz') {
+        app.innerHTML = renderQuiz();
+      } else if (state.view === 'summary') {
+        app.innerHTML = renderSummary();
+      } else if (state.view === 'answers') {
+        app.innerHTML = renderAnswers();
+      } else if (state.view === 'takeaways') {
+        app.innerHTML = renderTakeaways();
+      }
+    }
+
+    function computeStats() {
+      const scores = loadScores();
+      let examsDone = 0, lecsDone = 0, totalPts = 0, pctSum = 0, pctCount = 0;
+      EXAMS.forEach(e => {
+        if (scores[e.id]) {
+          examsDone++;
+          totalPts += scores[e.id].earned;
+          pctSum += scores[e.id].pct;
+          pctCount++;
+        }
+      });
+      LECTURES.forEach(l => {
+        if (scores[l.id]) {
+          lecsDone++;
+          totalPts += scores[l.id].earned;
+          pctSum += scores[l.id].pct;
+          pctCount++;
+        }
+      });
+      if (scores[CODE_MARATHON_ITEM.id]) {
+        totalPts += scores[CODE_MARATHON_ITEM.id].earned;
+        pctSum += scores[CODE_MARATHON_ITEM.id].pct;
+        pctCount++;
+      }
+      return {
+        examsDone,
+        lecsDone,
+        totalPts,
+        avgPct: pctCount > 0 ? Math.round(pctSum / pctCount) : 0
+      };
+    }
+
+    function renderCardsHtml() {
+      const scores = loadScores();
+      const q = state.search.trim().toLowerCase();
+
+      if (state.mode === 'exams') {
+        const filtered = EXAMS.filter(e => {
+          const matchCat = state.examFilter === 'All' || e.category === state.examFilter;
+          const matchQ = !q ||
+            e.title.toLowerCase().includes(q) ||
+            e.year.toLowerCase().includes(q) ||
+            e.badge.toLowerCase().includes(q) ||
+            e.date.toLowerCase().includes(q) ||
+            e.code.toLowerCase().includes(q);
+          return matchCat && matchQ;
+        });
+
+        if (!filtered.length) {
+          return `
+            <div class="col-span-full text-center py-16 bg-white rounded-2xl border border-slate-200">
+              <p class="text-slate-500 text-base font-semibold">No exams or quizzes match your filter or search.</p>
+              <button onclick="state.search=''; state.examFilter='All'; render();" class="mt-3 px-4 py-2 text-xs font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 rounded-xl transition">Reset Filters</button>
+            </div>
+          `;
+        }
+
+        return filtered.map(exam => {
+          const sc = scores[exam.id];
+          const codeCount = exam.questions.filter(item => item.isCodeQuestion).length;
+          const badgeCls = exam.badge === 'Final'
+            ? 'bg-indigo-50 text-indigo-700 border-indigo-200'
+            : exam.badge === 'Midterm'
+              ? 'bg-amber-50 text-amber-700 border-amber-200'
+              : 'bg-emerald-50 text-emerald-700 border-emerald-200';
+
+          return `
+            <article class="bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition-all p-5 flex flex-col justify-between fade-in">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-900 text-white">${escapeHtml(exam.year)}</span>
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold border ${badgeCls}">${escapeHtml(exam.badge)}</span>
+                </div>
+                <h3 class="text-base font-bold text-slate-900 leading-snug mb-2">${escapeHtml(exam.title)}</h3>
+                <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-500 mb-3">
+                  <span class="inline-flex items-center gap-1">${ICONS.calendar} ${escapeHtml(exam.date)}</span>
+                  <span class="inline-flex items-center gap-1">${ICONS.fileText} ${exam.questions.length} Qs</span>
+                  <span class="inline-flex items-center gap-1 font-mono">${ICONS.code} ${escapeHtml(exam.code)}</span>
+                </div>
+                ${codeCount > 0 ? `
+                  <div class="mb-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-900 text-amber-300 text-[11px] font-semibold font-mono">
+                    ${ICONS.terminal}
+                    <span>Includes ${codeCount} Java Code-Output ${codeCount === 1 ? 'Program' : 'Programs'}</span>
+                  </div>
+                ` : ''}
+                ${sc ? `
+                  <div class="mb-4 px-3 py-2 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-between text-xs">
+                    <span class="inline-flex items-center gap-1.5 font-semibold text-emerald-800">${ICONS.trophy} Best Score</span>
+                    <span class="font-bold text-emerald-700">${sc.earned}/${sc.max} pts (${sc.pct}%)</span>
+                  </div>
+                ` : `
+                  <div class="mb-4 px-3 py-2 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-400 font-medium">
+                    Not attempted yet
+                  </div>
+                `}
+              </div>
+              <div class="grid grid-cols-2 gap-2.5 pt-3 border-t border-slate-100">
+                <button onclick="startQuiz('exam','${exam.id}')" class="w-full py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 shadow-sm">
+                  ${ICONS.play}<span>Play Quiz</span>
+                </button>
+                <button onclick="viewAnswers('exam','${exam.id}')" class="w-full py-2.5 px-3 rounded-xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5">
+                  ${ICONS.bookOpen}<span>View Answers</span>
+                </button>
+              </div>
+            </article>
+          `;
+        }).join('');
+      } else if (state.mode === 'code') {
+        // CODE OUTPUT QUESTIONS BANK
+        const filtered = CODE_QUESTIONS.filter(cq => {
+          const matchCat = state.codeFilter === 'All' || cq.category === state.codeFilter;
+          const matchQ = !q ||
+            cq.examTitle.toLowerCase().includes(q) ||
+            cq.section.toLowerCase().includes(q) ||
+            cq.filename.toLowerCase().includes(q) ||
+            cq.code.toLowerCase().includes(q) ||
+            cq.answer.toLowerCase().includes(q);
+          return matchCat && matchQ;
+        });
+
+        if (!filtered.length) {
+          return `
+            <div class="col-span-full text-center py-16 bg-white rounded-2xl border border-slate-200">
+              <p class="text-slate-500 text-base font-semibold">No Java code questions match your filter or search.</p>
+              <button onclick="state.search=''; state.codeFilter='All'; render();" class="mt-3 px-4 py-2 text-xs font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 rounded-xl transition">Reset Filters</button>
+            </div>
+          `;
+        }
+
+        const banner = `
+          <div class="col-span-full bg-gradient-to-r from-slate-900 via-slate-900 to-indigo-950 text-white rounded-2xl p-5 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <div class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-300 mb-1">
+                ${ICONS.terminal}
+                <span>Verified with OpenJDK 21</span>
+              </div>
+              <h2 class="text-base sm:text-lg font-extrabold">All ${CODE_QUESTIONS.length} Java Code-Output Questions (Finals, Midterms &amp; Quizzes)</h2>
+              <p class="text-xs text-slate-300 mt-0.5">Trace each Java program mentally first, then click Reveal Output to check your console output and step-by-step trace.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              <button onclick="revealAllCodeCards(true)" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-semibold text-slate-100 transition inline-flex items-center gap-1.5">
+                ${ICONS.eye}<span>Reveal All</span>
+              </button>
+              <button onclick="revealAllCodeCards(false)" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-semibold text-slate-100 transition inline-flex items-center gap-1.5">
+                ${ICONS.eyeOff}<span>Hide All</span>
+              </button>
+              <button onclick="startQuiz('code-marathon','${CODE_MARATHON_ITEM.id}')" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs sm:text-sm font-bold transition inline-flex items-center gap-1.5 shadow-sm">
+                ${ICONS.play}<span>Play All ${CODE_QUESTIONS.length} as Quiz</span>
+              </button>
+            </div>
+          </div>
+        `;
+
+        const cards = filtered.map((cq, idx) => {
+          const isShown = !!state.revealedCodeIds[cq.id];
+          const badgeCls = cq.badge === 'Final'
+            ? 'bg-indigo-50 text-indigo-700 border-indigo-200'
+            : cq.badge === 'Midterm'
+              ? 'bg-amber-50 text-amber-700 border-amber-200'
+              : 'bg-emerald-50 text-emerald-700 border-emerald-200';
+
+          return `
+            <article class="col-span-full lg:col-span-1 bg-white rounded-2xl border border-slate-200 shadow-sm p-5 flex flex-col justify-between fade-in">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold border ${badgeCls}">${escapeHtml(cq.badge)} &bull; ${escapeHtml(cq.year)}</span>
+                  <span class="text-xs font-semibold text-slate-400">Code #${idx + 1}</span>
+                </div>
+                <h3 class="text-sm sm:text-base font-bold text-slate-900 leading-snug">${escapeHtml(cq.section)}</h3>
+                <p class="text-xs text-slate-500 mt-0.5">${escapeHtml(cq.examTitle)}</p>
+                ${renderJavaCodeBox(cq.code, cq.filename)}
+              </div>
+
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                ${!isShown ? `
+                  <button onclick="toggleCodeCardAnswer('${cq.id}')" class="w-full py-2.5 px-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 shadow-sm">
+                    ${ICONS.eye}<span>Reveal Console Output &amp; Trace</span>
+                  </button>
+                ` : `
+                  <div class="space-y-2.5 fade-in">
+                    <div class="rounded-xl bg-slate-900 border border-emerald-500/40 p-3.5">
+                      <div class="flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-emerald-400 mb-1.5">
+                        <span class="inline-flex items-center gap-1.5">${ICONS.terminal} Expected Console Output</span>
+                        <button onclick="toggleCodeCardAnswer('${cq.id}')" class="text-slate-400 hover:text-white normal-case font-semibold">Hide</button>
+                      </div>
+                      <pre class="code-block text-xs sm:text-sm text-emerald-200 font-semibold">${escapeHtml(cq.answer)}</pre>
+                    </div>
+                    ${cq.exp ? `
+                      <div class="px-3.5 py-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-950 leading-relaxed">
+                        <strong class="font-bold text-emerald-800">Execution Trace:</strong> ${escapeHtml(cq.exp.replace(/^Trace:\s*/i, ''))}
+                      </div>
+                    ` : ''}
+                  </div>
+                `}
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        return banner + cards;
+      } else {
+        // CORE CONCEPTS HUB CARDS
+        const filtered = LECTURES.filter(l => {
+          const matchCat = state.lecFilter === 'All' || l.category === state.lecFilter;
+          const matchQ = !q ||
+            l.title.toLowerCase().includes(q) ||
+            l.badge.toLowerCase().includes(q) ||
+            l.category.toLowerCase().includes(q) ||
+            l.shortExplain.toLowerCase().includes(q);
+          return matchCat && matchQ;
+        });
+
+        if (!filtered.length) {
+          return `
+            <div class="col-span-full text-center py-16 bg-white rounded-2xl border border-slate-200">
+              <p class="text-slate-500 text-base font-semibold">No topics match your filter or search.</p>
+              <button onclick="state.search=''; state.lecFilter='All'; render();" class="mt-3 px-4 py-2 text-xs font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 rounded-xl transition">Reset Filters</button>
+            </div>
+          `;
+        }
+
+        return filtered.map(lec => {
+          const sc = scores[lec.id];
+          const catCls = lec.category === 'Java Basics'
+            ? 'bg-sky-50 text-sky-700 border-sky-200'
+            : lec.category === 'Control Flow'
+              ? 'bg-amber-50 text-amber-700 border-amber-200'
+              : lec.category === 'OOP Core'
+                ? 'bg-indigo-50 text-indigo-700 border-indigo-200'
+                : lec.category === 'Methods & Scope'
+                  ? 'bg-violet-50 text-violet-700 border-violet-200'
+                  : 'bg-emerald-50 text-emerald-700 border-emerald-200';
+
+          return `
+            <article class="bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition-all p-5 flex flex-col justify-between fade-in">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <div class="flex items-center gap-1.5">
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-900 text-white">${escapeHtml(lec.badge)}</span>
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold border ${catCls}">${escapeHtml(lec.category)}</span>
+                  </div>
+                  ${sc ? `
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                      ${ICONS.trophy} ${sc.pct}%
+                    </span>
+                  ` : ''}
+                </div>
+
+                <h3 class="text-base font-bold text-slate-900 leading-snug mb-2.5">${escapeHtml(lec.title)}</h3>
+
+                <div class="mb-4 p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                  <div class="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-indigo-700 mb-1.5">
+                    ${ICONS.lightbulb}
+                    <span>Exam Key Takeaways</span>
+                  </div>
+                  <p class="text-xs text-slate-700 leading-relaxed mb-2">${escapeHtml(lec.shortExplain)}</p>
+                  <ul class="space-y-1 text-[11.5px] text-slate-600 list-disc pl-4">
+                    ${lec.cardBullets.map(b => `<li>${escapeHtml(b)}</li>`).join('')}
+                  </ul>
+                </div>
+
+                <div class="flex items-center justify-between text-xs text-slate-500 mb-3">
+                  <span>${lec.takeaways.length} Key Concepts</span>
+                  <span>${lec.questions.length} Practice MCQs</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2 pt-3 border-t border-slate-100">
+                <button onclick="viewTakeaways('${lec.id}')" class="py-2 px-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-200 text-xs font-semibold transition flex items-center justify-center gap-1">
+                  ${ICONS.lightbulb}<span>Takeaways</span>
+                </button>
+                <button onclick="viewAnswers('lecture','${lec.id}')" class="py-2 px-2 rounded-xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold transition flex items-center justify-center gap-1">
+                  ${ICONS.listChecks}<span>Questions</span>
+                </button>
+                <button onclick="startQuiz('lecture','${lec.id}')" class="py-2 px-2 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white text-xs font-semibold transition flex items-center justify-center gap-1 shadow-sm">
+                  ${ICONS.play}<span>Play Quiz</span>
+                </button>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+    }
+
+    function renderGridOnly() {
+      const grid = document.getElementById('portal-grid');
+      if (grid) {
+        grid.className = state.mode === 'code'
+          ? 'grid grid-cols-1 lg:grid-cols-2 gap-5'
+          : 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5';
+        grid.innerHTML = renderCardsHtml();
+      }
+    }
+
+    function renderHome() {
+      const stats = computeStats();
+
+      const examFilters = [
+        { key: 'All', label: `All (${EXAMS.length})` },
+        { key: 'Final', label: `Finals (${EXAMS.filter(e => e.category === 'Final').length})` },
+        { key: 'Midterm', label: `Midterms (${EXAMS.filter(e => e.category === 'Midterm').length})` },
+        { key: 'Quiz', label: `Quizzes (${EXAMS.filter(e => e.category === 'Quiz').length})` }
+      ];
+
+      const codeFilters = [
+        { key: 'All', label: `All Code (${CODE_QUESTIONS.length})` },
+        { key: 'Final', label: `Finals (${CODE_QUESTIONS.filter(c => c.category === 'Final').length})` },
+        { key: 'Midterm', label: `Midterms (${CODE_QUESTIONS.filter(c => c.category === 'Midterm').length})` },
+        { key: 'Quiz', label: `Quizzes (${CODE_QUESTIONS.filter(c => c.category === 'Quiz').length})` }
+      ];
+
+      const lecFilters = [
+        { key: 'All', label: `All (${LECTURES.length})` },
+        { key: 'Java Basics', label: `Java Basics (${LECTURES.filter(l => l.category === 'Java Basics').length})` },
+        { key: 'Control Flow', label: `Control Flow (${LECTURES.filter(l => l.category === 'Control Flow').length})` },
+        { key: 'OOP Core', label: `OOP Core (${LECTURES.filter(l => l.category === 'OOP Core').length})` },
+        { key: 'Methods & Scope', label: `Methods & Scope (${LECTURES.filter(l => l.category === 'Methods & Scope').length})` },
+        { key: 'Arrays & Collections', label: `Arrays (${LECTURES.filter(l => l.category === 'Arrays & Collections').length})` }
+      ];
+
+      const activeFilters = state.mode === 'exams' ? examFilters : state.mode === 'code' ? codeFilters : lecFilters;
+      const activeKey = state.mode === 'exams' ? state.examFilter : state.mode === 'code' ? state.codeFilter : state.lecFilter;
+      const gridCols = state.mode === 'code' ? 'grid-cols-1 lg:grid-cols-2' : 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-3';
+
+      return `
+        <!-- Top Portal Breadcrumb Bar -->
+        <nav class="bg-slate-950/95 border-b border-slate-800/90 text-slate-300 text-xs">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2 flex-wrap">
+              <a href="../index.html" class="inline-flex items-center gap-1.5 text-slate-300 hover:text-emerald-300 font-semibold transition">
+                ${ICONS.arrowLeft}
+                <span>UniAssistant Home</span>
+              </a>
+              <span class="text-slate-600">/</span>
+              <a href="../semester.html?sem=3" class="text-slate-300 hover:text-emerald-300 font-semibold transition">Semester 3</a>
+              <span class="text-slate-600">/</span>
+              <span class="text-amber-300 font-bold">OOP Java (IOP302)</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <a href="web-design.html" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/30 text-emerald-200 font-semibold transition">
+                ${ICONS.code}
+                <span>Switch to Web Design (WED304)</span>
+              </a>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Dark Slate-to-Indigo Hero Header -->
+        <header class="relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white pb-16 pt-8 sm:pt-10 border-b border-slate-800">
+          <div class="absolute inset-0 hero-grid pointer-events-none"></div>
+          <div class="absolute -top-24 -left-24 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+          <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-indigo-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+              <!-- Brand & Title -->
+              <div class="flex items-start gap-4">
+                <div class="p-2 rounded-2xl bg-slate-900/80 border border-slate-700/80 shadow-lg">
+                  ${ICONS.logo}
+                </div>
+                <div>
+                  <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs font-semibold mb-2.5">
+                    ${ICONS.gradCap}
+                    <span>Semester 3</span>
+                    <span class="opacity-50">&bull;</span>
+                    <span>Erbil Polytechnic University</span>
+                    <span class="opacity-50">&bull;</span>
+                    <span class="font-mono">IOP302 / IOP301</span>
+                  </div>
+                  <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight">
+                    EPU OOP Java (IOOP) Exam &amp; Code Portal
+                  </h1>
+                  <p class="mt-2 text-slate-300 text-sm sm:text-base max-w-2xl leading-relaxed">
+                    Information Systems Engineering Dept. &mdash; Lecturer: <span class="text-amber-300 font-semibold">Dr. Dana Farhad Doghramachi</span>. Practice past finals, midterms, group quizzes (A&ndash;D), and ${CODE_QUESTIONS.length} verified Java code-output questions with line-by-line execution traces.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Glassmorphic 4-Card Live Dashboard -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-3 shrink-0 lg:w-80">
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-3.5">
+                  <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Papers Done</div>
+                  <div class="text-2xl font-extrabold text-white mt-0.5">${stats.examsDone} <span class="text-sm font-semibold text-slate-400">/ ${EXAMS.length}</span></div>
+                </div>
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-3.5">
+                  <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Code Programs</div>
+                  <div class="text-2xl font-extrabold text-amber-300 mt-0.5">${CODE_QUESTIONS.length}</div>
+                </div>
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-3.5">
+                  <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Total Points</div>
+                  <div class="text-2xl font-extrabold text-emerald-400 mt-0.5">${stats.totalPts}</div>
+                </div>
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-3.5">
+                  <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Best Avg</div>
+                  <div class="text-2xl font-extrabold text-indigo-300 mt-0.5">${stats.avgPct}%</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Floating Control Bar -->
+        <main class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 -mt-8 relative z-20">
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-lg p-4 sm:p-5 mb-7 space-y-4">
+            <!-- Row 1: Segmented Mode Switcher + Search + Reset -->
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+              <!-- Segmented Mode Switcher -->
+              <div class="inline-flex flex-wrap p-1 rounded-xl bg-slate-100 border border-slate-200 self-start gap-1">
+                <button
+                  onclick="setMode('exams')"
+                  class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${
+                    state.mode === 'exams'
+                      ? 'bg-slate-900 text-white shadow-sm'
+                      : 'text-slate-600 hover:text-slate-900'
+                  }"
+                >
+                  ${ICONS.fileText}
+                  <span>Exams &amp; Quizzes (${EXAMS.length})</span>
+                </button>
+                <button
+                  onclick="setMode('code')"
+                  class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${
+                    state.mode === 'code'
+                      ? 'bg-slate-900 text-white shadow-sm'
+                      : 'text-slate-600 hover:text-slate-900'
+                  }"
+                >
+                  ${ICONS.terminal}
+                  <span>Code Questions (${CODE_QUESTIONS.length})</span>
+                </button>
+                <button
+                  onclick="setMode('lectures')"
+                  class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${
+                    state.mode === 'lectures'
+                      ? 'bg-slate-900 text-white shadow-sm'
+                      : 'text-slate-600 hover:text-slate-900'
+                  }"
+                >
+                  ${ICONS.bookOpen}
+                  <span>Core Concepts (${LECTURES.length})</span>
+                </button>
+              </div>
+
+              <!-- Search & Reset -->
+              <div class="flex items-center gap-2.5 w-full lg:w-auto">
+                <div class="relative flex-1 lg:w-72">
+                  <span class="absolute left-3 top-2.5 text-slate-400 pointer-events-none">${ICONS.search}</span>
+                  <input
+                    id="portal-search"
+                    type="text"
+                    placeholder="${state.mode === 'exams' ? 'Search final, midterm, quiz...' : state.mode === 'code' ? 'Search class, method, or code...' : 'Search Java OOP concept...'}"
+                    class="w-full pl-9 pr-9 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition"
+                  />
+                  <button
+                    id="clear-search-btn"
+                    onclick="state.search=''; render();"
+                    class="${state.search ? '' : 'hidden'} absolute right-2.5 top-2.5 text-slate-400 hover:text-slate-700"
+                    title="Clear search"
+                  >${ICONS.x}</button>
+                </div>
+                <button
+                  onclick="openResetModal()"
+                  class="px-3.5 py-2 rounded-xl border border-slate-200 hover:border-rose-300 hover:bg-rose-50 text-slate-600 hover:text-rose-700 text-xs font-semibold transition flex items-center gap-1.5 shrink-0"
+                  title="Reset Progress"
+                >
+                  ${ICONS.rotateCcw}
+                  <span class="hidden sm:inline">Reset</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Row 2: Pill-Style Category Filter Buttons -->
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-100">
+              <div class="flex flex-wrap items-center gap-2">
+                ${activeFilters.map(f => {
+                  const isAct = activeKey === f.key;
+                  const fn = state.mode === 'exams' ? `setExamFilter('${f.key}')` : state.mode === 'code' ? `setCodeFilter('${f.key}')` : `setLecFilter('${f.key}')`;
+                  return `
+                    <button
+                      onclick="${fn}"
+                      class="px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all ${
+                        isAct
+                          ? 'bg-emerald-600 text-white shadow-sm ring-2 ring-emerald-500/30'
+                          : 'bg-slate-100 text-slate-600 hover:bg-slate-200/80'
+                      }"
+                    >
+                      ${escapeHtml(f.label)}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+              <span class="text-[11px] text-slate-400 font-medium">More past exams &amp; PDFs can be added anytime</span>
+            </div>
+          </div>
+
+          <!-- Cards Grid -->
+          <div id="portal-grid" class="grid ${gridCols} gap-5">
+            ${renderCardsHtml()}
+          </div>
+        </main>
+      `;
+    }
+
+    // -------------------------------------------------------------------------
+    // DEDICATED CONCEPT TAKEAWAYS VIEW
+    // -------------------------------------------------------------------------
+    function renderTakeaways() {
+      const lec = getActiveItem();
+      return `
+        <div class="bg-slate-950 text-white sticky top-0 z-30 border-b border-slate-800">
+          <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <button onclick="goHome('lectures')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 transition inline-flex items-center gap-1.5">
+                ${ICONS.arrowLeft}<span>Back to Concepts</span>
+              </button>
+              <div>
+                <div class="text-xs text-amber-300 font-semibold">${escapeHtml(lec.badge)} &bull; ${escapeHtml(lec.category)}</div>
+                <div class="text-sm sm:text-base font-bold leading-tight">${escapeHtml(lec.title)}</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="viewAnswers('lecture','${lec.id}')" class="px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition inline-flex items-center gap-1.5">
+                ${ICONS.listChecks}<span>Questions (${lec.questions.length})</span>
+              </button>
+              <button onclick="startQuiz('lecture','${lec.id}')" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition inline-flex items-center gap-1.5">
+                ${ICONS.play}<span>Play Quiz</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <main class="max-w-5xl mx-auto w-full px-4 sm:px-6 py-8 fade-in">
+          <div class="bg-gradient-to-r from-slate-900 to-indigo-950 text-white rounded-2xl p-6 mb-7 border border-slate-800 shadow-sm">
+            <div class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-300 mb-2">
+              ${ICONS.sparkles}
+              <span>OOP Java Exam Focus</span>
+            </div>
+            <h1 class="text-xl sm:text-2xl font-extrabold mb-2">${escapeHtml(lec.badge)} &mdash; ${escapeHtml(lec.title)}</h1>
+            <p class="text-sm text-slate-300 leading-relaxed">${escapeHtml(lec.shortExplain)}</p>
+          </div>
+
+          <div class="space-y-5">
+            ${lec.takeaways.map((t, idx) => `
+              <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
+                <div class="flex items-start gap-3 mb-3">
+                  <span class="w-7 h-7 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200 text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">
+                    ${idx + 1}
+                  </span>
+                  <div>
+                    <h2 class="text-base sm:text-lg font-bold text-slate-900">${escapeHtml(t.title)}</h2>
+                    <p class="text-sm text-slate-600 leading-relaxed mt-1">${escapeHtml(t.desc)}</p>
+                  </div>
+                </div>
+                ${t.code ? renderJavaCodeBox(t.code, 'Example.java') : ''}
+                ${t.tip ? `
+                  <div class="mt-3.5 px-3.5 py-2.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs flex items-start gap-2">
+                    <span class="text-amber-600 shrink-0 mt-0.5">${ICONS.lightbulb}</span>
+                    <span><strong class="font-bold">Exam Tip:</strong> ${escapeHtml(t.tip)}</span>
+                  </div>
+                ` : ''}
+              </section>
+            `).join('')}
+          </div>
+        </main>
+      `;
+    }
+
+    // -------------------------------------------------------------------------
+    // QUIZ GAME RENDERER (EXAMS, CODE MARATHON & CONCEPTS)
+    // -------------------------------------------------------------------------
+    function renderQuiz() {
+      const item = getActiveItem();
+      const q = item.questions[state.qIndex];
+      const total = item.questions.length;
+      const progressPct = Math.round(((state.qIndex + (state.answered ? 1 : 0)) / total) * 100);
+      const backMode = state.activeKind === 'lecture' ? 'lectures' : state.activeKind === 'code-marathon' ? 'code' : 'exams';
+
+      let bodyHtml = '';
+
+      if (q.type === 'mcq') {
+        const optionsHtml = q.options.map((opt, idx) => {
+          let cls = 'bg-white border-slate-200 hover:border-slate-400 hover:bg-slate-50 text-slate-800 cursor-pointer';
+          let badge = '';
+          if (state.answered) {
+            if (idx === q.ansIdx) {
+              cls = 'bg-emerald-50 border-emerald-500 text-emerald-900 ring-2 ring-emerald-500/20';
+              badge = `<span class="inline-flex items-center gap-1 text-emerald-700 font-bold text-xs shrink-0">${ICONS.checkCircle} Correct</span>`;
+            } else if (idx === state.selectedOption) {
+              cls = 'bg-rose-50 border-rose-500 text-rose-900 ring-2 ring-rose-500/20';
+              badge = `<span class="inline-flex items-center gap-1 text-rose-700 font-bold text-xs shrink-0">${ICONS.xCircle} Wrong</span>`;
+            } else {
+              cls = 'bg-slate-50 border-slate-200 text-slate-400 opacity-75';
+            }
+          }
+          return `
+            <button
+              onclick="selectMcqOption(${idx})"
+              ${state.answered ? 'disabled' : ''}
+              class="w-full text-left p-4 rounded-xl border-2 transition-all flex items-center justify-between gap-3 ${cls}"
+            >
+              <span class="text-sm sm:text-base font-medium leading-snug">${escapeHtml(opt)}</span>
+              ${badge}
+            </button>
+          `;
+        }).join('');
+
+        bodyHtml = `
+          ${q.code ? renderJavaCodeBox(q.code, q.filename || 'Snippet.java') : ''}
+          <div class="space-y-3 mt-6">${optionsHtml}</div>
+          ${state.answered ? `
+            <div class="mt-6 p-4 rounded-xl ${state.selectedOption === q.ansIdx ? 'bg-emerald-50 border border-emerald-200 text-emerald-900' : 'bg-rose-50 border border-rose-200 text-rose-900'} fade-in">
+              <div class="font-bold text-sm mb-1 flex items-center gap-1.5">
+                ${state.selectedOption === q.ansIdx ? ICONS.checkCircle : ICONS.xCircle}
+                <span>${state.selectedOption === q.ansIdx ? 'Correct! +10 Points' : 'Incorrect (0 Points)'}</span>
+              </div>
+              <div class="text-sm"><span class="font-semibold">Correct Answer:</span> ${escapeHtml(q.options[q.ansIdx])}</div>
+              ${q.exp ? `<div class="text-xs mt-1.5 opacity-90 leading-relaxed">${escapeHtml(q.exp)}</div>` : ''}
+            </div>
+            <div class="mt-5 flex justify-end">
+              <button onclick="nextQuestion()" class="px-6 py-3 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white font-semibold text-sm transition shadow-sm inline-flex items-center gap-2">
+                <span>${state.qIndex + 1 < total ? 'Next Question' : 'Finish & See Final Score'}</span>
+                ${state.qIndex + 1 < total ? ICONS.arrowRight : ICONS.trophy}
+              </button>
+            </div>
+          ` : ''}
+        `;
+      } else {
+        bodyHtml = `
+          ${q.code ? renderJavaCodeBox(q.code, q.filename || 'Main.java') : ''}
+          <div class="mt-5">
+            <label for="open-guess-input" class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1.5">
+              ${q.code ? 'Write Your Expected Console Output (Optional Scratchpad)' : 'Your Answer / Scratchpad (Optional)'}
+            </label>
+            <textarea
+              id="open-guess-input"
+              rows="${q.code ? 4 : 3}"
+              ${state.revealedOpen ? 'disabled' : ''}
+              placeholder="${q.code ? 'Line 1...\nLine 2...' : 'Type your answer before revealing...'}"
+              class="w-full p-3.5 rounded-xl border border-slate-300 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white disabled:bg-slate-50"
+            >${escapeHtml(state.userGuess)}</textarea>
+          </div>
+          ${!state.revealedOpen ? `
+            <div class="mt-4 flex justify-end">
+              <button onclick="revealOpenAnswer()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-semibold text-sm transition shadow-sm inline-flex items-center gap-1.5">
+                ${ICONS.eye}<span>${q.code ? 'Reveal Expected Output' : 'Reveal Model Answer'}</span>
+              </button>
+            </div>
+          ` : `
+            <div class="mt-5 p-4 rounded-xl bg-emerald-50 border border-emerald-200 fade-in">
+              <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-2 inline-flex items-center gap-1.5">
+                ${q.code ? ICONS.terminal : ICONS.checkCircle}<span>${q.code ? 'Verified Console Output' : 'Verified Model Answer'}</span>
+              </div>
+              <pre class="code-block text-xs sm:text-sm ${q.code ? 'bg-slate-900 text-emerald-300 border-slate-800' : 'text-slate-900 bg-white border-emerald-200/80'} p-3.5 rounded-lg border">${escapeHtml(q.answer)}</pre>
+              ${q.exp ? `<p class="text-xs text-emerald-900 mt-2.5 leading-relaxed"><strong>Explanation:</strong> ${escapeHtml(q.exp)}</p>` : ''}
+            </div>
+            <div class="mt-5 flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t border-slate-200">
+              <span class="text-xs font-semibold text-slate-500">Self-grade your answer to continue:</span>
+              <div class="flex gap-2.5 w-full sm:w-auto">
+                <button onclick="gradeOpenAnswer(true)" class="flex-1 sm:flex-none px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition shadow-sm inline-flex items-center justify-center gap-1.5">
+                  ${ICONS.check}<span>Got It Right (+10)</span>
+                </button>
+                <button onclick="gradeOpenAnswer(false)" class="flex-1 sm:flex-none px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-semibold text-sm transition shadow-sm inline-flex items-center justify-center gap-1.5">
+                  ${ICONS.x}<span>Missed It (0)</span>
+                </button>
+              </div>
+            </div>
+          `}
+        `;
+      }
+
+      return `
+        <div class="bg-slate-950 text-white sticky top-0 z-30 border-b border-slate-800">
+          <div class="max-w-4xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <button onclick="goHome('${backMode}')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 transition inline-flex items-center gap-1.5">
+                ${ICONS.arrowLeft}<span>Back</span>
+              </button>
+              <div>
+                <div class="text-xs text-slate-400 font-medium">${escapeHtml(item.year || item.category)} &bull; ${escapeHtml(item.badge)}</div>
+                <div class="text-sm font-bold leading-tight">${escapeHtml(item.title)}</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <div class="px-3 py-1.5 rounded-xl bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs sm:text-sm font-bold inline-flex items-center gap-1.5">
+                ${ICONS.star}<span>${state.points} pts</span>
+              </div>
+              <div class="px-3 py-1.5 rounded-xl bg-amber-500/20 border border-amber-400/30 text-amber-300 text-xs sm:text-sm font-bold inline-flex items-center gap-1.5">
+                ${ICONS.flame}<span>${state.streak}</span>
+              </div>
+            </div>
+          </div>
+          <div class="w-full bg-slate-800 h-1.5">
+            <div class="bg-emerald-500 h-1.5 transition-all duration-300" style="width: ${progressPct}%"></div>
+          </div>
+        </div>
+
+        <main class="max-w-3xl mx-auto w-full px-4 sm:px-6 py-8">
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 fade-in">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">${escapeHtml(q.section)}</span>
+              <span class="text-xs font-semibold text-slate-400">Question ${state.qIndex + 1} of ${total}</span>
+            </div>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900 leading-relaxed whitespace-pre-line">${escapeHtml(q.q)}</h2>
+            ${bodyHtml}
+          </div>
+        </main>
+      `;
+    }
+
+    // -------------------------------------------------------------------------
+    // FINAL SCORE SUMMARY RENDERER
+    // -------------------------------------------------------------------------
+    function renderSummary() {
+      const item = getActiveItem();
+      const maxPts = item.questions.length * 10;
+      const pct = maxPts > 0 ? Math.round((state.points / maxPts) * 100) : 0;
+      const correctCount = state.results.filter(r => r.correct).length;
+      const missedCount = state.results.length - correctCount;
+      const backMode = state.activeKind === 'lecture' ? 'lectures' : state.activeKind === 'code-marathon' ? 'code' : 'exams';
+
+      let rank = 'Needs Review';
+      let rankColor = 'text-rose-700 bg-rose-50 border-rose-200';
+      if (pct >= 90) {
+        rank = 'Distinction';
+        rankColor = 'text-emerald-700 bg-emerald-50 border-emerald-200';
+      } else if (pct >= 75) {
+        rank = 'Very Good';
+        rankColor = 'text-indigo-700 bg-indigo-50 border-indigo-200';
+      } else if (pct >= 50) {
+        rank = 'Pass';
+        rankColor = 'text-amber-700 bg-amber-50 border-amber-200';
+      }
+
+      const reviewHtml = state.results.map((r, i) => {
+        const q = item.questions[r.qIndex];
+        const modelAns = q.type === 'mcq' ? q.options[q.ansIdx] : q.answer;
+        return `
+          <div class="p-4 rounded-xl border ${r.correct ? 'border-emerald-200 bg-emerald-50/40' : 'border-rose-200 bg-rose-50/40'}">
+            <div class="flex items-start justify-between gap-3">
+              <div class="text-sm font-bold text-slate-900 whitespace-pre-line">${i + 1}. ${escapeHtml(q.q)}</div>
+              <span class="shrink-0 text-xs font-bold px-2.5 py-0.5 rounded-full ${r.correct ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'}">
+                ${r.correct ? '+10 pts' : '0 pts'}
+              </span>
+            </div>
+            <div class="mt-2 text-xs text-slate-700">
+              <span class="font-semibold text-emerald-700">Verified Answer:</span>
+              <pre class="code-block mt-1 w-full bg-white p-2.5 rounded-lg border border-slate-200 text-slate-800">${escapeHtml(modelAns)}</pre>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <main class="max-w-4xl mx-auto w-full px-4 sm:px-6 py-10 fade-in">
+          <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white p-8 text-center">
+              <div class="text-xs font-semibold uppercase tracking-widest text-amber-300 mb-2">Quiz Completed</div>
+              <h1 class="text-2xl sm:text-3xl font-extrabold">${escapeHtml(item.title)}</h1>
+              <div class="mt-6 flex flex-wrap justify-center items-center gap-4">
+                <div class="px-6 py-4 rounded-2xl bg-white/5 border border-white/10">
+                  <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400">${state.points} <span class="text-lg text-slate-400">/ ${maxPts}</span></div>
+                  <div class="text-xs text-slate-400 mt-1">Total Points</div>
+                </div>
+                <div class="px-6 py-4 rounded-2xl bg-white/5 border border-white/10">
+                  <div class="text-3xl sm:text-4xl font-extrabold text-amber-300">${pct}%</div>
+                  <div class="text-xs text-slate-400 mt-1">Final Score</div>
+                </div>
+                <div class="px-6 py-4 rounded-2xl bg-white/5 border border-white/10">
+                  <div class="text-3xl sm:text-4xl font-extrabold text-white">${correctCount} / ${state.results.length}</div>
+                  <div class="text-xs text-slate-400 mt-1">Correct Answers</div>
+                </div>
+              </div>
+              <div class="mt-5 flex justify-center">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold border ${rankColor}">
+                  ${ICONS.trophy}<span>${rank}</span>
+                  <span>&bull;</span>
+                  ${ICONS.flame}<span>Best Streak: ${state.bestStreak}</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-8">
+              <div class="flex flex-wrap justify-center gap-3 mb-8">
+                <button onclick="startQuiz('${state.activeKind}','${item.id}')" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white font-semibold text-sm transition inline-flex items-center gap-1.5">
+                  ${ICONS.rotateCcw}<span>Retry Quiz</span>
+                </button>
+                ${state.activeKind !== 'code-marathon' ? `
+                  <button onclick="viewAnswers('${state.activeKind}','${item.id}')" class="px-5 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-semibold text-sm transition inline-flex items-center gap-1.5">
+                    ${ICONS.bookOpen}<span>View Full Answer Sheet</span>
+                  </button>
+                ` : ''}
+                <button onclick="goHome('${backMode}')" class="px-5 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-semibold text-sm transition inline-flex items-center gap-1.5">
+                  ${ICONS.arrowLeft}<span>Back to OOP Portal</span>
+                </button>
+              </div>
+
+              <h2 class="text-base font-bold text-slate-900 mb-4">Question-by-Question Review (${correctCount} Correct, ${missedCount} Missed)</h2>
+              <div class="space-y-3">${reviewHtml}</div>
+            </div>
+          </div>
+        </main>
+      `;
+    }
+
+    // -------------------------------------------------------------------------
+    // VIEW ANSWERS / QUESTIONS LIST RENDERER
+    // -------------------------------------------------------------------------
+    function renderAnswers() {
+      const item = getActiveItem();
+      const backMode = state.activeKind === 'lecture' ? 'lectures' : 'exams';
+      const sections = [];
+      const map = new Map();
+      item.questions.forEach((q, idx) => {
+        if (!map.has(q.section)) {
+          map.set(q.section, []);
+          sections.push(q.section);
+        }
+        map.get(q.section).push({ ...q, num: idx + 1 });
+      });
+
+      const sectionsHtml = sections.map(sec => {
+        const items = map.get(sec);
+        return `
+          <section class="mb-8">
+            <h2 class="text-base sm:text-lg font-extrabold text-slate-900 pb-2 mb-4 border-b-2 border-slate-200 flex items-center justify-between">
+              <span>${escapeHtml(sec)}</span>
+              <span class="text-xs font-semibold text-slate-400">${items.length} ${items.length === 1 ? 'item' : 'items'}</span>
+            </h2>
+            <div class="space-y-4">
+              ${items.map(it => {
+                if (it.type === 'mcq') {
+                  return `
+                    <div class="bg-white rounded-xl border border-slate-200 p-4 sm:p-5">
+                      <div class="text-sm sm:text-base font-bold text-slate-900 mb-2.5">${it.num}. ${escapeHtml(it.q)}</div>
+                      ${it.code ? renderJavaCodeBox(it.code, it.filename || 'Snippet.java') : ''}
+                      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 ${it.code ? 'mt-3' : ''} mb-3 text-xs sm:text-sm">
+                        ${it.options.map((o, i) => `
+                          <div class="px-3 py-2 rounded-lg border ${
+                            !state.hideAnswers && i === it.ansIdx
+                              ? 'bg-emerald-50 border-emerald-400 text-emerald-900 font-semibold'
+                              : 'bg-slate-50 border-slate-200 text-slate-600'
+                          }">${escapeHtml(o)}</div>
+                        `).join('')}
+                      </div>
+                      <div class="flex flex-wrap items-center gap-2 text-xs">
+                        <span class="font-semibold text-slate-500">Answer:</span>
+                        <span class="px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 font-bold ${state.hideAnswers ? 'blur-answer' : ''}">
+                          ${escapeHtml(it.options[it.ansIdx])}
+                        </span>
+                        ${it.exp ? `<span class="text-slate-600 leading-relaxed ${state.hideAnswers ? 'blur-answer' : ''}">&mdash; ${escapeHtml(it.exp)}</span>` : ''}
+                      </div>
+                    </div>
+                  `;
+                } else {
+                  return `
+                    <div class="bg-white rounded-xl border border-slate-200 p-4 sm:p-5">
+                      <div class="text-sm sm:text-base font-bold text-slate-900 whitespace-pre-line mb-2">${it.num}. ${escapeHtml(it.q)}</div>
+                      ${it.code ? renderJavaCodeBox(it.code, it.filename || 'Main.java') : ''}
+                      <div class="mt-3">
+                        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1.5">
+                          ${it.code ? 'Verified Console Output:' : 'Verified Answer:'}
+                        </span>
+                        <pre class="code-block p-3.5 rounded-lg ${it.code ? 'bg-slate-900 text-emerald-300 border-slate-800' : 'bg-emerald-50 border-emerald-200 text-slate-900'} border text-xs sm:text-sm ${state.hideAnswers ? 'blur-answer' : ''}">${escapeHtml(it.answer)}</pre>
+                        ${it.exp ? `<p class="text-xs text-slate-600 mt-2 leading-relaxed ${state.hideAnswers ? 'blur-answer' : ''}"><strong>Trace / Note:</strong> ${escapeHtml(it.exp)}</p>` : ''}
+                      </div>
+                    </div>
+                  `;
+                }
+              }).join('')}
+            </div>
+          </section>
+        `;
+      }).join('');
+
+      return `
+        <div class="bg-slate-950 text-white sticky top-0 z-30 border-b border-slate-800">
+          <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <button onclick="goHome('${backMode}')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 transition inline-flex items-center gap-1.5">
+                ${ICONS.arrowLeft}<span>Back</span>
+              </button>
+              <div>
+                <div class="text-xs text-slate-400">${escapeHtml(item.year || item.category)} &bull; ${escapeHtml(item.badge)}</div>
+                <div class="text-sm sm:text-base font-bold">${escapeHtml(item.title)} &mdash; ${state.activeKind === 'lecture' ? 'Questions List' : 'Answer Sheet'}</div>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              ${state.activeKind === 'lecture' ? `
+                <button onclick="viewTakeaways('${item.id}')" class="px-3 py-1.5 rounded-lg bg-indigo-600/30 hover:bg-indigo-600/50 border border-indigo-400/30 text-xs font-semibold text-indigo-200 transition inline-flex items-center gap-1.5">
+                  ${ICONS.lightbulb}<span>Takeaways</span>
+                </button>
+              ` : ''}
+              <button onclick="toggleHideAnswers()" class="px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-amber-300 transition inline-flex items-center gap-1.5">
+                ${state.hideAnswers ? ICONS.eye : ICONS.eyeOff}
+                <span>${state.hideAnswers ? 'Show Answers' : 'Hide Answers'}</span>
+              </button>
+              <button onclick="startQuiz('${state.activeKind}','${item.id}')" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition inline-flex items-center gap-1.5">
+                ${ICONS.play}<span>Play Quiz</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <main class="max-w-5xl mx-auto w-full px-4 sm:px-6 py-8 fade-in">
+          ${sectionsHtml}
+        </main>
+      `;
+    }
+
+    // Initial Render
+    render();
+  </script>
+</body>
+</html>
