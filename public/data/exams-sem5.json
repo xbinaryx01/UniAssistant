@@ -4,78 +4,153 @@
       "id": "cot502-2a66f042",
       "driveId": "1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK",
       "year": "2026–2027",
-      "title": "Final 2026 Computational",
+      "title": "2026–2027 Final Exam — 1st Attempt (Theory)",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Final 2026 Computational",
       "sourcePath": "Asila / 2026-2027 exam  / Theory / Final 2026 Computational",
       "rawPreview": "Dep. all Semester: Final sam Ate) QUChoose the Best Alternative. 25 Marks) 1, Which statement most accurately describts the main purpusof Theory of Co",
       "questions": [
         {
-          "type": "open",
-          "section": "Dep. all Semester: Final sam Ate)",
-          "q": "QUChoose the Best Alternative. 25 Marks)\n1. Which statement most accurately describts the main purpusof Theory of Computation? U\n‘ATo develop physial machines thatreplace human Wes\n£B. To investigate the capabilites and fmiatons of aba nathematial models of computation\n. To design programming languages without mathemati onda\nD. To inorase the procssing sped of al computer syns",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Final 2026 Computational",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK&sz=w1200",
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "1. Which statement most accurately describes the main purpose of Theory of Computation?",
+          "options": [
+            "To develop physical machines that replace human workers",
+            "To investigate the capabilities and limitations of abstract mathematical models of computation",
+            "To design programming languages without mathematical foundations",
+            "To increase the processing speed of all computer systems"
+          ],
+          "ansIdx": 1,
+          "exp": "Theory of Computation studies abstract models (DFA, NFA, PDA, TM) to determine what problems can be solved and how efficiently.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "2. Which branch of Theory of Computation investigates the time and memory resources required to solve computational problems?",
+          "options": [
+            "Automata Theory",
+            "Computability Theory",
+            "Computational Complexity Theory",
+            "Formal Language Theory"
+          ],
+          "ansIdx": 2,
+          "exp": "Computational Complexity Theory classifies problems by the time and space (memory) resources needed to solve them.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "3. Which statement correctly describes the relationship between an alphabet, a string, and a formal language?",
+          "options": [
+            "An alphabet is an infinite collection of languages",
+            "A string is a finite sequence of symbols from an alphabet, and a language is a set of strings",
+            "A language must contain every possible string",
+            "A string must contain at least two symbols"
+          ],
+          "ansIdx": 1,
+          "exp": "An alphabet Σ is a finite set of symbols; a string is a finite sequence of symbols from Σ; a language is a subset of Σ*.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "4. Which statement correctly distinguishes a DFA from an NFA?",
+          "options": [
+            "A DFA accepts through multiple possible paths, while an NFA accepts through one path",
+            "An NFA cannot contain accepting states",
+            "A DFA must contain epsilon transitions",
+            "A DFA has exactly one transition for each state and input symbol, while an NFA may have multiple possible transitions"
+          ],
+          "ansIdx": 3,
+          "exp": "In a DFA, δ(q, a) yields a single unique next state; in an NFA, δ(q, a) can yield zero, one, or multiple states (and may include ε-transitions).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "5. Which statement correctly describes the formal transition function of a DFA?",
+          "options": [
+            "δ: Q × Σ → Q",
+            "δ: Q × Σ → P(Q)",
+            "δ: P(Q) × Σ → Q",
+            "δ: Q → Σ × Q"
+          ],
+          "ansIdx": 0,
+          "exp": "A DFA transition function maps a current state and a single input symbol to exactly one next state: δ: Q × Σ → Q.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK/preview"
         },
         {
           "type": "open",
-          "section": "Question 2",
-          "q": "2. Which branch of Theory of Computation investigates the and memory resources required to solve computational\nproblems?\nA.Automala They __.C. Computational Comply Theory\nB.Compuubility Theory, Formal Language The",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Final 2026 Computational",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK&sz=w1200",
+          "section": "Q2) Complete the Following Sentences (25 Marks)",
+          "q": "1. The branch of computation theory that determines which problems can or cannot be solved by a computational model is called ________ theory.",
+          "answer": "Computability",
+          "exp": "Computability theory studies decidability—whether an algorithm/Turing machine exists to solve a problem.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK/preview"
         },
         {
           "type": "open",
-          "section": "Question 3",
-          "q": "3. Which statement correctly descibes the relationship betwen a alphabet, string, and «formal langues?\n‘A An alphabet san ifn olecton of languages ‘\nB.A string is a fnite sequence of symbols from an alphabet and a language isa set of strings\n% A language must contain every possible sting ‘",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Final 2026 Computational",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK&sz=w1200",
+          "section": "Q2) Complete the Following Sentences (25 Marks)",
+          "q": "2. The mathematical representation of a collection of objects is called a ________.",
+          "answer": "set",
+          "exp": "A set is an unordered collection of distinct objects (elements).",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK/preview"
         },
         {
           "type": "open",
-          "section": "Question 4",
-          "q": "1. A sting mos onan at es ovo symbols",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Final 2026 Computational",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK&sz=w1200",
+          "section": "Q2) Complete the Following Sentences (25 Marks)",
+          "q": "3. The number of symbols contained in a string is known as its ________.",
+          "answer": "length",
+          "exp": "The length of a string w, denoted |w|, is the count of symbols in w.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK/preview"
         },
         {
           "type": "open",
-          "section": "Question 5",
-          "q": "4. Which statement correcty distinguishes DFA from an NEA?\n'A-ADFA seceps though multiple pone pth, wea FA seeps irovgh oe path\n1 An NFA canot contin aetna sates\nADEA mun conainepdionmnsions\n'D.A.DFA has exactly one transition for each state and input symbol, while an NFA may have multiple",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Final 2026 Computational",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK&sz=w1200",
+          "section": "Q2) Complete the Following Sentences (25 Marks)",
+          "q": "4. The mathematical symbol used to represent the empty string is ________.",
+          "answer": "ε (epsilon) or λ (lambda)",
+          "exp": "The empty string of length 0 is denoted ε (or λ).",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK/preview"
         },
         {
           "type": "open",
-          "section": "Question 6",
-          "q": "5. Which statement correcty describes he formal transi nein af» DEA\n50750 Cero: <0\nBsQrEsM —-QHEWO\n2 Complete he Following Sentnces. 25 Mark)\n: = a5 The branch ‘of computation theory that determines which ;oblems can or cannot be solved by @ computational:\ntrode ivcaled tery\nLT tattemuiealrepeeion of kcolidonofebjnpincaleda\nFie sunteroraymtecconahctinssithgtskaomis\ni Teematanatel symbol used 0 represen the eng se 8\nfrom ratios sates that carol be single 0) Tyo STA are consdered",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Final 2026 Computational",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK&sz=w1200",
+          "section": "Q2) Complete the Following Sentences (25 Marks)",
+          "q": "5. In DFA minimization, states that cannot be distinguished by any input string are considered ________.",
+          "answer": "equivalent (or indistinguishable)",
+          "exp": "Two states p and q are equivalent if for every string w ∈ Σ*, δ*(p, w) ∈ F iff δ*(q, w) ∈ F.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK/preview"
         },
         {
           "type": "open",
-          "section": "Question 7",
-          "q": "08) Desgn an NFA hat acepts all binary strings containing te sutring OF01 over the alphabet ~ (0.1). Convert his\nNA int ts equivalent DEA (Wee only train ales wn ste agrams) 25 Marks)\n(G4 Minimizing the DFA wsng Myhll- Nera Theorem Wc ony ranston tables and tte dagrems (2 Mark\n,* Lecturer Name” Niyaz Mulamnad\nv WW\n1 Pagel «\nay 7 ib\nwile Jp",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Final 2026 Computational",
+          "section": "Q3) NFA Design & Subset Construction (25 Marks)",
+          "q": "Design an NFA that accepts all binary strings containing the substring 0101 over Σ = {0, 1}. Convert this NFA into its equivalent DFA (transition tables and state diagrams).",
+          "answer": "NFA (5 states: q0 start, q4 final):\n- q0: 0 -> {q0, q1}, 1 -> {q0}\n- q1: 1 -> {q2}\n- q2: 0 -> {q3}\n- q3: 1 -> {q4}\n- q4: 0 -> {q4}, 1 -> {q4}\n\nEquivalent DFA (5 states via subset construction):\n- A={q0} (start): 0->B, 1->A\n- B={q0,q1}: 0->B, 1->C\n- C={q0,q2}: 0->D, 1->A\n- D={q0,q1,q3}: 0->B, 1->E\n- E={q0,q2,q4} (final): 0->E, 1->E",
+          "exp": "Using subset construction, track the longest matched prefix of '0101'; once q4 is reached, all subsequent inputs remain accepting.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q4) DFA Minimization (25 Marks)",
+          "q": "Minimize the given 6-state DFA (q0..q5) using the Myhill-Nerode Theorem (transition tables and state diagrams).",
+          "answer": "Step 1: Remove unreachable state q5 (no incoming transitions from q0..q4).\nStep 2: Remaining states: q0 (start), q1, q2 (non-final); q3, q4 (final).\nTransitions: q0(0->q1, 1->q2), q1(0->q2, 1->q3), q2(0->q2, 1->q4), q3(0,1->q3), q4(0,1->q4).\nStep 3: Equivalence classes (Myhill-Nerode):\n- {q3, q4}: both final and loop to final on 0, 1.\n- {q1, q2}: on 0 both go to q2; on 1 both go to {q3, q4}.\n- {q0}: on 1 goes to q2 (non-final), distinguished from {q1, q2}.\nMinimized DFA (3 states): A={q0} (start): 0->B, 1->B; B={q1,q2}: 0->B, 1->C; C={q3,q4} (final): 0->C, 1->C.",
+          "exp": "Always eliminate unreachable states (q5) first, then merge indistinguishable pairs ({q1, q2} and {q3, q4}).",
           "imageUrl": "https://drive.google.com/thumbnail?id=1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1YCMB6uANmbCxM2JGFeR07DPv-_RTwKJK/preview"
         }
@@ -90,141 +165,173 @@
       "id": "cot502-f58a23d3",
       "driveId": "110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd",
       "year": "2026–2027",
-      "title": "Midterm2026",
+      "title": "2026–2027 Midterm Exam (Theory)",
       "track": "Theoretical",
       "category": "Midterm",
       "badge": "Midterm",
       "ext": "pdf",
       "pages": 3,
-      "method": "pdftotext",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Midterm2026.pdf",
       "sourcePath": "Asila / 2026-2027 exam  / Theory / Midterm2026.pdf",
       "rawPreview": "1. Consider the finite automaton in the following figure.",
       "questions": [
         {
-          "type": "open",
-          "section": "",
-          "q": "1. Consider the finite automaton in the following figure.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "1. Consider the finite automaton in the figure (states q0, q1, q2, q3 with q3 double-circled). Identify the set of final (accepting) states F.",
+          "options": [
+            "{q0, q1, q2}",
+            "{q0, q1}",
+            "{q0, q1, q2, q3}",
+            "{q3}"
+          ],
+          "ansIdx": 3,
+          "exp": "Only state q3 is double-circled, so the set of accepting states is F = {q3}.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd&sz=w1200",
+          "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "2. When converting an NFA to a DFA using the subset construction method, which DFA states are designated as final (accepting) states?",
+          "options": [
+            "Any DFA state (subset) that contains at least one final state from the original NFA",
+            "Only DFA states that contain exclusively NFA final states",
+            "Only the initial state of the constructed DFA",
+            "Every state created during the subset construction process"
+          ],
+          "ansIdx": 0,
+          "exp": "In subset construction, a DFA state S ⊆ Q_NFA is accepting iff S ∩ F_NFA ≠ ∅.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
         },
         {
-          "type": "open",
-          "section": "",
-          "q": "2. When converting an NFA to a DFA using the subset construction method,\nwhich DFA states are designated as final (accepting) states?\nA- Any DFA state (subset) that contains at least one final state from the original NFA.\nB- Only DFA states that contain exclusively NFA final states.\nC- Only the initial state of the constructed DFA.\nD- Every state created during the subset construction process.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "3. According to De Morgan's laws in set theory, which expression is mathematically equivalent to the complement of the union of two sets, (A ∪ B)'?",
+          "options": [
+            "A' ∪ B'",
+            "A' ∩ B'",
+            "(A ∩ B)'",
+            "A - B"
+          ],
+          "ansIdx": 1,
+          "exp": "De Morgan's Law states (A ∪ B)' = A' ∩ B'.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
         },
         {
-          "type": "open",
-          "section": "",
-          "q": "3. According to De Morgan’s laws in set theory, which expression is mathematically equivalent to the complement of the union\nof two sets, (A ∪ B)’?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "4. When converting an NFA to a DFA using the subset construction algorithm, how is the transition of a composite state [q0q1] on input symbol 'a' computed?",
+          "options": [
+            "δ([q0q1], a) = δ(q0, a) ∪ δ(q1, a)",
+            "δ([q0q1], a) = δ(q0, a) - δ(q1, a)",
+            "δ([q0q1], a) = δ(q0, a) ∩ δ(q1, a)",
+            "δ([q0q1], a) = δ(q0, a) × δ(q1, a)"
+          ],
+          "ansIdx": 0,
+          "exp": "The transition of a subset state is the union of the NFA transitions of all its member states.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
         },
         {
-          "type": "open",
-          "section": "",
-          "q": "4. When converting an NFA to a DFA using the subset construction algorithm, how is the transition of a composite state [q0q1\non input symbol ‘a’ computed?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "5. Which set law is represented by the equivalence equation (A ∪ B) ∩ A = A?",
+          "options": [
+            "Distributive Law",
+            "Commutative Law",
+            "Absorption Law",
+            "Associative Law"
+          ],
+          "ansIdx": 2,
+          "exp": "The Absorption Law states (A ∪ B) ∩ A = A and (A ∩ B) ∪ A = A.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
         },
         {
-          "type": "open",
-          "section": "",
-          "q": "5. Which set law is represented by the equivalence equation (A ∪ B) ∩ A = A?\nA- Distributive Law B- Commutative Law C- Absorption Law D- Associative Law",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
+          "type": "mcq",
+          "section": "Q2) True or False (25 Marks)",
+          "q": "1. In a Deterministic Finite Automaton (DFA), a state may have zero exiting transition arrows for a given symbol in the input alphabet Σ, in which case the DFA implicitly transitions directly into an accepting final state upon reading that symbol.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. A DFA must have exactly one outgoing transition for every symbol in Σ from every state.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
         },
         {
-          "type": "open",
-          "section": "Q2/ True or False. (25 Marks)",
-          "q": "1. In a Deterministic Finite Automaton (DFA), a state may have zero exiting transition arrows for a given symbol in the input\nalphabet Σ, in which case the DFA implicitly transitions directly into an accepting final state upon reading that symbol.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
+          "type": "mcq",
+          "section": "Q2) True or False (25 Marks)",
+          "q": "2. In graph theoretical representations of finite automata, vertices represent state transitions while edges represent computational states.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. Vertices (nodes) represent states, and directed edges (arrows) represent transitions.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
         },
         {
-          "type": "open",
-          "section": "Q2/ True or False. (25 Marks)",
-          "q": "2. In graph theoretical representations of finite automata, vertices represent state transitions while edges represent computational\nstates.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ True or False. (25 Marks)",
+          "type": "mcq",
+          "section": "Q2) True or False (25 Marks)",
           "q": "3. The class of regular languages is closed under both the Union and Concatenation operations.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True. Regular languages are closed under union, concatenation, Kleene star, intersection, and complement.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
         },
         {
-          "type": "open",
-          "section": "Q2/ True or False. (25 Marks)",
-          "q": "4. In a Deterministic Finite Automaton (DFA), exactly one transition arrow must exit every state for each possible input symbol\nin the alphabet.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
+          "type": "mcq",
+          "section": "Q2) True or False (25 Marks)",
+          "q": "4. In a Deterministic Finite Automaton (DFA), exactly one transition arrow must exit every state for each possible input symbol in the alphabet.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True. This is the defining determinism condition δ: Q × Σ → Q.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
         },
         {
-          "type": "open",
-          "section": "Q2/ True or False. (25 Marks)",
+          "type": "mcq",
+          "section": "Q2) True or False (25 Marks)",
           "q": "5. In set operation theory, the set difference A - B consists of all elements that belong to set B but do not belong to set A.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. A - B consists of all elements that belong to A and do NOT belong to B.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
         },
         {
           "type": "open",
-          "section": "Q11",
-          "q": "Design an NFA that accepts all strings in which the second symbol from the left is ‘1’ and convert this NFA to its\ncorresponding DFA. (25 Marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
+          "section": "Q3) NFA to DFA Conversion (25 Marks)",
+          "q": "Design an NFA that accepts all binary strings in which the second symbol from the left is '1', and convert this NFA to its corresponding DFA.",
+          "answer": "NFA (3 states: q0 start, q2 final):\n- q0 --0,1--> q1\n- q1 --1--> q2\n- q2 --0,1--> q2\n\nEquivalent DFA (4 states: A={q0}, B={q1}, C={q2} final, D=∅ dead):\n- A: 0->B, 1->B\n- B: 0->D, 1->C\n- C (final): 0->C, 1->C\n- D (dead): 0->D, 1->D",
+          "exp": "After reading any first symbol (q0->q1), the second symbol must be '1' to reach accepting state q2; otherwise it enters dead state ∅.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
         },
         {
           "type": "open",
-          "section": "Q12",
-          "q": "Construct a DFA that accepts only the strings where every “00” is Immediately Followed by 1 over the input alphabet\nLecturer Name: Niyaz Muhamad\n\nAnswers",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ True or False.",
-          "q": "1. False\n2. False\n3. True\n4. True\n5. False",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "Convert the NFA to a DFA using subset construction",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm2026.pdf",
+          "section": "Q4) DFA Construction (25 Marks)",
+          "q": "Construct a DFA that accepts only the strings where every \"00\" is immediately followed by 1 over the input alphabet Σ = {0, 1}.",
+          "answer": "DFA (4 states: q0 start & final, q1 final, q2 non-final, q3 dead):\n- q0 (start, final, no trailing 0): 0->q1, 1->q0\n- q1 (final, one trailing 0): 0->q2, 1->q0\n- q2 (non-final, saw '00', must see '1' next): 0->q3, 1->q0\n- q3 (dead, saw '000'): 0->q3, 1->q3\nAccepting states: F = {q0, q1}.",
+          "exp": "Strings ending in '00' are rejected (q2 is non-final) because '00' is not followed by '1'; seeing a third '0' ('000') sends the machine to dead state q3.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/110iz0oxNLtodCrmAfMC8pv1NFDcGa9bd/preview"
         }
@@ -239,13 +346,13 @@
       "id": "cot502-091a9a01",
       "driveId": "1hOV0cHI-NuyAHpQx2Jp3tIj-K7BHoH_p",
       "year": "2026–2027",
-      "title": "Final 2026 - Group B",
+      "title": "2026–2027 Final Practical Exam — 1st Attempt (Group B)",
       "track": "Practical",
       "category": "Final",
       "badge": "Final",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Final 2026 - Group B  ",
       "sourcePath": "Asila / 2026-2027 exam  / Practical / Final 2026 - Group B  ",
@@ -253,25 +360,19 @@
       "questions": [
         {
           "type": "open",
-          "section": "Infor, €chnical E Tiversity 7",
-          "q": "i Ngineer} ate:\nMation System Bnei’ College e\n'Sneering Dep.\nic year: 2026 - 2027\nFinal Practical Examination — First\n(10 Marks)\nQI co, ine,\nnstruct .. . inary input string-\nct a Moore machine that detects two different sequences In a binary np\nRequirements: ;\nInput alphabet: D=\npated alphabet: A =\n5 ae A whenever the sequence 101 is detected.\nso B whenever the sequence 110 is detected.\nTint C otherwise.\n; aS machine must continue checking for both sequences. ‘\n@ sequence is detected, the corresponding output must be generated.",
-          "code": "",
-          "filename": "Final 2026 - Group B  ",
-          "lang": "Java",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Final 2026 - Group B  ",
+          "section": "Q1) Moore Machine Sequence Detector (10 Marks)",
+          "q": "Construct a Moore machine that detects two sequences in a binary input string (Σ = {0, 1}, Δ = {A, B, C}): print A whenever '101' is detected, print B whenever '110' is detected, and print C otherwise. The machine must continue checking for both sequences (overlapping allowed).",
+          "answer": "Practical Advice: Implement a Moore machine where each state tracks the longest suffix matching a prefix of '101' or '110', and associate output directly with each state:\n- S0 (start, out=C): 0->S0, 1->S1\n- S1 (saw '1', out=C): 0->S10, 1->S11\n- S10 (saw '10', out=C): 0->S0, 1->S101\n- S11 (saw '11', out=C): 0->S110, 1->S11\n- S101 (saw '101', out=A): 0->S10, 1->S11\n- S110 (saw '110', out=B): 0->S0, 1->S101\nIn Java, use a `switch(state)` loop over `input.toCharArray()` and print the output of the current state (including initial C if required).",
+          "exp": "Using suffix-matching states ensures overlapping occurrences (like '1101' -> B then A, or '10110' -> A then B) are detected continuously.",
           "imageUrl": "https://drive.google.com/thumbnail?id=1hOV0cHI-NuyAHpQx2Jp3tIj-K7BHoH_p&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1hOV0cHI-NuyAHpQx2Jp3tIj-K7BHoH_p/preview"
         },
         {
           "type": "open",
-          "section": "Q2",
-          "q": "Write a Java program using Regular Expressions to validate URLs according to the following\nconditions: (10 Marks)\n° Must start with http: // or https: //.\n> Must contain a valid domain name.\n‘ least one extension (e.g., .com, .org, .edu).\n> Domain must have at BeCOnUy.OLg,\n-¢ May contain a port number between 1 and 65535. ¢ ¢\ni ath with multiple directories.\nMay contain a Pp\n& jn query parameters.\no May contal lowed.\n«Spaces ee\nEman ¢\nrad an Sami :\nctw 4 Ir M. Assit.\nLe aMood WStant Je",
-          "code": "",
-          "filename": "Final 2026 - Group B  ",
-          "lang": "Java",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Final 2026 - Group B  ",
+          "section": "Q2) Java Regular Expressions — URL Validation (10 Marks)",
+          "q": "Write a Java program using Regular Expressions to validate URLs: must start with http:// or https://, valid domain name with at least one extension (.com, .org, .edu, etc.), optional port number between 1 and 65535, optional multi-directory path, optional query parameters, and no spaces allowed.",
+          "answer": "Practical Advice: Use `java.util.regex.Pattern` and `Matcher` with an anchored regex:\n```java\nimport java.util.regex.*;\npublic class UrlValidator {\n  static final String PORT = \"(?::(?:[1-9][0-9]{0,3}|[1-5][0-9]{4}|6[0-4][0-9]{3}|65[0-4][0-9]{2}|655[0-2][0-9]|6553[0-5]))?\";\n  static final String URL_REGEX = \"^https?://[a-zA-Z0-9-]+(?:\\\\.[a-zA-Z0-9-]+)*\\\\.[a-zA-Z]{2,}\" + PORT + \"(?:/[^\\\\s?#]*)*(?:\\\\?[^\\\\s#]*)?$\";\n  public static boolean isValid(String url) {\n    return Pattern.matches(URL_REGEX, url);\n  }\n}\n```\nNotice you cannot write `[0-9]{1,65535}` for port range—split numeric ranges by digit length (1–9999, 10000–59999, ..., 65535).",
+          "exp": "Anchors ^ and $ prevent partial matches, [^\\s] forbids spaces, and numeric alternation enforces port 1–65535 accurately.",
           "imageUrl": "https://drive.google.com/thumbnail?id=1hOV0cHI-NuyAHpQx2Jp3tIj-K7BHoH_p&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1hOV0cHI-NuyAHpQx2Jp3tIj-K7BHoH_p/preview"
         }
@@ -286,13 +387,13 @@
       "id": "cot502-cae02b9c",
       "driveId": "1gaUJ2WECak168cuGbVcCxXaaU6cXZgC3",
       "year": "2026–2027",
-      "title": "Final 2026- Group A",
+      "title": "2026–2027 Final Practical Exam — 1st Attempt (Group A)",
       "track": "Practical",
       "category": "Final",
       "badge": "Final",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Final 2026- Group A",
       "sourcePath": "Asila / 2026-2027 exam  / Practical / Final 2026- Group A",
@@ -300,25 +401,19 @@
       "questions": [
         {
           "type": "open",
-          "section": "",
-          "q": "* ~Nstruct »\n“ a Mealy Machine that q CONES)\nSquires. Stects two ier. ‘\nements: ifferent Sequences in an input binary string.\nPrince\na «Whenever co,\no TG Sequence\n: rine 2 Whenever sone 1012 is detected,\nBent 0 otherwise NCE 1101 ig detected,\n2 N€ Machine musi i\nst ci o chen\nNe Continue Checking for both sequences,\n“Xample put:\n1011110) :",
-          "code": "",
-          "filename": "Final 2026- Group A",
-          "lang": "Java",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Final 2026- Group A",
+          "section": "Q1) Mealy Machine Sequence Detector (10 Marks)",
+          "q": "Construct a Mealy machine that detects two sequences in a binary input string: print 1 whenever '1011' is detected, print 2 whenever '1101' is detected, and print 0 otherwise. Continue checking for both sequences (e.g., input 10111101).",
+          "answer": "Practical Advice: Track the longest suffix matching a prefix of '1011' or '1101' and emit output on transitions:\n- S0 (start): 0/0->S0, 1/0->S1\n- S1 ('1'): 0/0->S10, 1/0->S11\n- S10 ('10'): 0/0->S0, 1/0->S101\n- S11 ('11'): 0/0->S110, 1/0->S11\n- S101 ('101'): 0/0->S10, 1/1->S11 (detects 1011, suffix '11'!)\n- S110 ('110'): 0/0->S0, 1/2->S101 (detects 1101, suffix '101'!)\nTrace on `10111101`: S0-(1/0)->S1-(0/0)->S10-(1/0)->S101-(1/1)->S11-(1/0)->S11-(1/0)->S11-(0/0)->S110-(1/2)->S101 => Output: `00010002`.",
+          "exp": "In a Mealy machine, outputs are produced on transitions, so the output length equals the input length.",
           "imageUrl": "https://drive.google.com/thumbnail?id=1gaUJ2WECak168cuGbVcCxXaaU6cXZgC3&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1gaUJ2WECak168cuGbVcCxXaaU6cXZgC3/preview"
         },
         {
           "type": "open",
-          "section": "Q2",
-          "q": "Write a Java Program using Regular Expressions to validate an IPv4 address ron)\nfollowing conditions: ‘\n° The address must Contain exactly four octets.\n° Each octet must be between 0 and 255,\n° Each octet must contain only numeric digits,\n+ = Leading zeros are not allowed, except for the number 0.\n* Octets must be separated by dots,\ns hz\nAssist. Lecturer Assistant lecturer\nZhwan Mohammed Eman Samir Mahmood i\nNiyaz Muhamad",
-          "code": "",
-          "filename": "Final 2026- Group A",
-          "lang": "Java",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Final 2026- Group A",
+          "section": "Q2) Java Regular Expressions — IPv4 Validation (10 Marks)",
+          "q": "Write a Java program using Regular Expressions to validate an IPv4 address: exactly 4 numeric octets separated by dots, each between 0 and 255, with no leading zeros allowed except for the single digit 0.",
+          "answer": "Practical Advice: Build a single-octet regex and repeat it 4 times separated by escaped dots `\\\\.`:\n```java\nimport java.util.regex.*;\npublic class IPv4Validator {\n  static final String OCTET = \"(?:0|[1-9][0-9]?|1[0-9]{2}|2[0-4][0-9]|25[0-5])\";\n  static final String IPV4_REGEX = \"^\" + OCTET + \"(\\\\.\" + OCTET + \"){3}$\";\n  public static boolean isValidIPv4(String ip) {\n    return Pattern.matches(IPV4_REGEX, ip);\n  }\n}\n```\nTest edge cases: `0.0.0.0` (valid), `255.255.255.255` (valid), `01.2.3.4` (invalid: leading zero), `256.1.1.1` (invalid: >255).",
+          "exp": "Using `0|[1-9][0-9]?` explicitly allows '0' while rejecting '00', '01', '09', etc.",
           "imageUrl": "https://drive.google.com/thumbnail?id=1gaUJ2WECak168cuGbVcCxXaaU6cXZgC3&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1gaUJ2WECak168cuGbVcCxXaaU6cXZgC3/preview"
         }
@@ -333,97 +428,154 @@
       "id": "cot502-d3c2f174",
       "driveId": "17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz",
       "year": "2025–2026",
-      "title": "Final-1st-2025-Theory",
+      "title": "2025–2026 Final Exam — 1st Attempt (Theory)",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "pdf",
       "pages": 1,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Final-1st-2025-Theory.pdf",
       "sourcePath": "Asila / Final-1st-2025-Theory.pdf",
       "rawPreview": "1- Which regular expression represents the language: “All binary strings that contain at least one 0”? A101 BA(101)* = CO+1)00+1) D1",
       "questions": [
         {
-          "type": "open",
-          "section": "",
-          "q": "1- Which regular expression represents the language: “All binary strings that contain at least one 0”?\nA101 BA(101)* = CO+1)00+1) D1",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025-Theory.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "1. Which regular expression represents the language: \"All binary strings that contain at least one 0\"?",
+          "options": [
+            "101",
+            "(101)*",
+            "(0 + 1)*0(0 + 1)*",
+            "01"
+          ],
+          "ansIdx": 2,
+          "exp": "Any prefix (0+1)*, followed by at least one '0', followed by any suffix (0+1)* represents all binary strings containing at least one 0 (printed on paper without Kleene stars as (0+1)0(0+1)).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "2. An NFA detects strings ending with 01. After subset construction, the DFA must have at least:",
+          "options": [
+            "one state",
+            "two states",
+            "three states",
+            "four states"
+          ],
+          "ansIdx": 2,
+          "exp": "A minimal DFA for strings ending in '01' requires 3 states: start/no-match, last symbol was '0', and last two symbols were '01' (accepting).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "3. Two DFA states p and q can be merged during minimization if:",
+          "options": [
+            "Both have outgoing transitions",
+            "They produce the same outputs",
+            "They lead to the same next state",
+            "They cannot be distinguished by any input string"
+          ],
+          "ansIdx": 3,
+          "exp": "States p and q are equivalent and mergeable iff no string w ∈ Σ* distinguishes them (both accept or both reject every suffix w).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "4. A Moore machine produces an output string:",
+          "options": [
+            "Same length as input",
+            "One shorter than input",
+            "One longer than input",
+            "Twice the length of input"
+          ],
+          "ansIdx": 2,
+          "exp": "A Moore machine outputs a symbol for its initial state before reading input, so for an input of length n it produces n + 1 output symbols.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Alternative (25 Marks)",
+          "q": "5. When converting a Moore machine into a Mealy machine:",
+          "options": [
+            "Number of states always increases",
+            "Number of states remains the same",
+            "Number of states always decreases",
+            "Output length doubles"
+          ],
+          "ansIdx": 1,
+          "exp": "Converting Moore to Mealy moves each state's output onto its incoming transitions, preserving the exact same number of states.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "2- An NFA detects strings ending with OL After subset construction, the DFA must have at least:\nAvonestate B.twostates C. three states D. four states\n3 Two DFA states p and q can be merged during minimization if:\nA. Both have outgoing transitions C. They lead to the same next state\nB, They produce the same outputs D. They cannot be distinguished by any input string",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025-Theory.pdf",
+          "section": "Q2) Complete the Sentences (25 Marks)",
+          "q": "1. A language is considered regular if and only if it can be recognized by a ________.",
+          "answer": "finite automaton (DFA or NFA)",
+          "exp": "By definition (and Kleene's theorem), regular languages are exactly those recognized by finite automata.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "4- A Moore machine produces an output string:\n‘A. Same length as input C. One longer than input\nB, One shorter than input D. Twice the length of input",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025-Theory.pdf",
+          "section": "Q2) Complete the Sentences (25 Marks)",
+          "q": "2. The primary difference between a DFA and an NFA is that an NFA may have multiple transitions for the same symbol or even ________ transitions.",
+          "answer": "epsilon (ε / λ)",
+          "exp": "NFAs allow nondeterministic branching and ε-transitions without consuming input.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "5- When converting a Moore machine into a Mealy machine:\nA. Number of states always increases C. Number of states always decreases\nB, Number of states remains the same D. Output length doubles\nQz/Complete the sentences (25Marks)\n1+ A language is considered regular if and only if'it can be recognized by a .",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025-Theory.pdf",
+          "section": "Q2) Complete the Sentences (25 Marks)",
+          "q": "3. In DFA minimization, two states are equivalent if for every possible input string they lead to either both acceptance or both ________.",
+          "answer": "rejection",
+          "exp": "Indistinguishable states must agree on acceptance/rejection for every string w ∈ Σ*.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "2- The primary difference between a DFA and an NFA is that an NFA may have multiple transitions for the same\nsymbol or even transitions.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025-Theory.pdf",
+          "section": "Q2) Complete the Sentences (25 Marks)",
+          "q": "4. In regular expressions, the operator \"?\" denotes that the preceding symbol or group occurs ________.",
+          "answer": "zero or one time (is optional)",
+          "exp": "The '?' quantifier means 0 or 1 occurrence (optional).",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "3- In DFA minimization, two states are equivalent if for every possible input string they lead to either both\nacceptance or both\n4 In regular expressions, the operator “?” denotes that the preceding symbol or group occurs :",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025-Theory.pdf",
+          "section": "Q2) Complete the Sentences (25 Marks)",
+          "q": "5. During DFA minimization, states in the same group are split if their transitions on an input symbol lead to ________ groups.",
+          "answer": "different",
+          "exp": "In partition refinement (Hopcroft / equivalence partitioning), two states stay in the same block only if their transitions for every symbol land in the same block.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "5- During DFA minimization, states in the same group are split if their transitions on an input symbol lead to\n———__sr0ups. .",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025-Theory.pdf",
-          "imageUrl": null,
+          "section": "Q3) Arden's Theorem (25 Marks)",
+          "q": "Construct a regular expression corresponding to the given 2-state automaton (q1 start with loop d and transition a->q2; q2 final with loop c and transition b->q1) using Arden's Theorem.",
+          "answer": "Equations:\n1) q1 = ε + q1·d + q2·b\n2) q2 = q1·a + q2·c\n\nApply Arden's Theorem (R = Q + RP => R = QP*) to (2):\n  q2 = q1·a·c*\n\nSubstitute q2 into (1):\n  q1 = ε + q1·d + q1·a·c*·b = ε + q1·(d + a·c*·b)\n\nApply Arden's Theorem to q1:\n  q1 = (d + a·c*·b)*\n\nSubstitute back into q2 (final state):\n  RE = (d + a·c*·b)* · a · c*",
+          "exp": "Arden's theorem eliminates self-loops cleanly when P does not contain ε.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz/preview"
         },
         {
           "type": "open",
-          "section": "Q8",
-          "q": "Construct a regular expression corresponding to the automata given below (using Arden’s Theorem).\n(25Marks)\nSorc\nSo) (",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025-Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q9 (25Marks)",
-          "q": "Minimizing this DFA (Avoid using table filling method). (25Marks)\nyOu\n45 _C) A A\n“Assistant lectfirer: Niyaz Muhamad",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025-Theory.pdf",
-          "imageUrl": null,
+          "section": "Q4) DFA Minimization (25 Marks)",
+          "q": "Minimize the given 6-state DFA (A..F, A start, E final) using equivalence partitioning (avoiding the table-filling method).",
+          "answer": "Transitions: A(0->B, 1->C), B(0->A, 1->D), C(0->E, 1->F), D(0->E, 1->F), E(final: 0->E, 1->F), F(dead: 0->F, 1->F).\n\nPartition refinement:\n- P0: {E}, {A, B, C, D, F}\n- P1 (check on 0): C,D->E (final), while A,B,F->non-final => {E}, {C, D}, {A, B, F}\n- P2 (check on 1): A->C, B->D (both in {C,D}), while F->F (in {A,B,F}) => {E}, {C, D}, {A, B}, {F}\n- P3: no further splits.\n\nMinimized DFA (4 states): [AB] (start): 0->[AB], 1->[CD]; [CD]: 0->[E], 1->[F]; [E] (final): 0->[E], 1->[F]; [F]: 0->[F], 1->[F].",
+          "exp": "Partition refinement stabilizes at 4 equivalence classes: {A,B}, {C,D}, {E}, {F}.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/17YD0sG8Ny6-l4NhWTZy-XD4l-EpVy1Lz/preview"
         }
       ],
@@ -437,13 +589,13 @@
       "id": "cot502-bdfc04c1",
       "driveId": "1AEtedIm31tFlgfn7yDla52v37FJ9_nqV",
       "year": "2024–2025",
-      "title": "Asila - (2024-2025) 1 & 2 Trials",
+      "title": "2024–2025 Final Exams — 1st & 2nd Attempts (Theory & Practical)",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "pdf",
       "pages": 5,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Asila - (2024-2025) 1 & 2 Trials.pdf",
       "sourcePath": "Asila / Asila - (2024-2025) 1 & 2 Trials.pdf",
@@ -451,155 +603,290 @@
       "questions": [
         {
           "type": "open",
-          "section": "",
-          "q": "Final Exam \\iAttept\nQl/ Design a NFA that accept any strings of length 3 from ¥ {a, b}.\n(15 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
+          "section": "1st Attempt Theory — Q1 (15 Marks)",
+          "q": "Design an NFA that accepts any strings of length 3 from Σ = {a, b}.",
+          "answer": "4-state NFA: q0 (start) --a,b--> q1 --a,b--> q2 --a,b--> q3 (final). No outgoing transitions from q3.",
+          "exp": "Every path of length 3 from q0 reaches accepting state q3; shorter or longer strings are not accepted.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
         },
         {
           "type": "open",
-          "section": "Q2",
-          "q": "Design a mearly machine that print ‘a’ when the string “010” appears, 51{0,1\notherwise print ‘b’,\n(15 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
+          "section": "1st Attempt Theory — Q2 (15 Marks)",
+          "q": "Design a Mealy machine that prints 'a' whenever the string \"010\" appears over Σ = {0, 1}, and otherwise prints 'b'.",
+          "answer": "3-state Mealy machine:\n- q0 (start): 0/b -> q1, 1/b -> q0\n- q1 (saw '0'): 0/b -> q1, 1/b -> q2\n- q2 (saw '01'): 0/a -> q1 (detects '010' and keeps trailing '0' for overlaps), 1/b -> q0.",
+          "exp": "Transitioning q2 --0/a--> q1 allows overlapping '010' occurrences (e.g., '01010' prints 'bbaba').",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "1st Attempt Theory — Q3 True/False (35 Marks)",
+          "q": "1. When we minimize the given 5-state finite automaton (q0..q4, q4 final), the number of nodes will become 3.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. Minimizing the DFA yields 4 states: {q0, q2} are equivalent? Check: q0(a->q1,b->q2), q1(a->q1,b->q3), q2(a->q1,b->q4_F), q3(a->q1,b->q4_F), q4(a->q1,b->q2). Only {q2, q3} merge (both: a->q1, b->q4), leaving 4 states: {q0}, {q1}, {q2,q3}, {q4}.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=1AEtedIm31tFlgfn7yDla52v37FJ9_nqV&sz=w1200",
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "1st Attempt Theory — Q3 True/False (35 Marks)",
+          "q": "2. The regular expression for the given 4-state finite automaton (q1 start & final, a->q2->b->q1, b->q3->a->q1, other paths to dead state q4) is (ab + ab)*.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. The two accepting cycles from q1 are 'ab' (via q2) and 'ba' (via q3), so the correct regular expression is (ab + ba)*.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=1AEtedIm31tFlgfn7yDla52v37FJ9_nqV&sz=w1200",
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "1st Attempt Theory — Q3 True/False (35 Marks)",
+          "q": "3. A language L = {w w^R : w ∈ {0, 1}*} can be designed using a Mealy machine.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. Even-length palindromes {w w^R} are context-free, not regular, so they require a Pushdown Automaton (PDA), not a finite-memory Mealy machine.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "1st Attempt Theory — Q3 True/False (35 Marks)",
+          "q": "4. When every element in set 'A' is an element of set 'B', we say that 'A' is a subset of 'B'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True. By definition, A ⊆ B iff ∀x (x ∈ A → x ∈ B).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "1st Attempt Theory — Q3 True/False (35 Marks)",
+          "q": "5. In a tree structure, a node with children is called a leaf.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. A node with NO children is called a leaf; a node with children is an internal node.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
         },
         {
           "type": "open",
-          "section": "Q3/",
-          "q": "1. When we minimize this finite automata the number of nodes will become 3.\nA aoe >)\nab] e\nb 5\npe",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
+          "section": "1st Attempt Practical — Q1 (Java Moore Machine)",
+          "q": "In Java, construct a MOORE MACHINE that prints 'a' whenever the sequence '110' or '001' is encountered in any input string over {0, 1}, and 'b' otherwise, printing step-by-step transitions and Final Output.",
+          "answer": "Practical Advice: Define states tracking the last 1–2 bits plus accepting states with Moore outputs:\n- Q0 (start, out='b'), Q1 ('1', 'b'), Q2 ('11', 'b'), Q3 ('0', 'b'), Q4 ('110' -> 'a'), Q5 ('00', 'b'), Q6 ('001' -> 'a').\nIn Java, maintain `currentState`, loop over each input character, print `Step i: (ch/out) Previous State=..., Current State=...`, append the new state's output to a `StringBuilder`, and print `Final Output: ...`.",
+          "exp": "Notice that entering Q4 ('110') has trailing '0' (so next '0' goes to Q5='00', next '1' goes to Q1='1'), and entering Q6 ('001') has trailing '1'.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
         },
         {
           "type": "open",
-          "section": "Q3/",
-          "q": "2. The regular expression for this finite automata is (ab+ab)*,\nHB\nal /y .\nOnan o ob",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
+          "section": "2nd Attempt Theory — Q1 (15 Marks)",
+          "q": "Design an NFA that accepts any strings containing \"abb\" as a substring over Σ = {a, b}.",
+          "answer": "4-state NFA: q0 (start, self-loop a,b) --a--> q1 --b--> q2 --b--> q3 (final, self-loop a,b).",
+          "exp": "The self-loops on q0 and q3 allow any prefix before 'abb' and any suffix after 'abb'.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
         },
         {
           "type": "open",
-          "section": "Q3/",
-          "q": "3. A language L=(ww\" :w2(0,1)', >=0} can be designed using Mearly machine. .",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
+          "section": "2nd Attempt Theory — Q2 (15 Marks)",
+          "q": "Design a Mealy machine that prints 'a' whenever it reads an even number of consecutive 0s or 1s (e.g., input \"011001\" prints \"bbaabb\").",
+          "answer": "3-state Mealy machine:\n- q0 (start): 0/b -> q1, 1/b -> q2\n- q1 (odd 0s seen): 0/a -> q0, 1/b -> q2\n- q2 (odd 1s seen): 0/b -> q1, 1/a -> q0\nCheck on \"011001\": 0(b)->q1, 1(b)->q2, 1(a)->q0, 0(b)? Wait: for \"011001\" -> \"bbaabb\", the 4th symbol '0' prints 'a' only if counting total parity of 0s and 1s independently! Let states be (parity0, parity1) ∈ {EE, EO, OE, OO}: start EE; on 0 flip parity0 (print 'a' if new parity0 is even, else 'b'); on 1 flip parity1 (print 'a' if new parity1 is even, else 'b'). Trace \"011001\": 0->OE(b), 1->OO(b), 1->OE(a), 0->EE(a), 0->OE(b), 1->OO(b) => \"bbaabb\"!",
+          "exp": "Tracking independent (parity0, parity1) in 4 states {EE, EO, OE, OO} reproduces the exact example \"011001\" -> \"bbaabb\".",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2nd Attempt Theory — Q3 True/False (35 Marks)",
+          "q": "1. Push Down Automata cannot design the language a^n b^n.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. L = {a^n b^n} is a classic context-free language that CAN be accepted by a Pushdown Automaton (push 'a's, pop on 'b's).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2nd Attempt Theory — Q3 True/False (35 Marks)",
+          "q": "2. Every DFA is an NFA.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True. A DFA is a special case of an NFA with no ε-transitions and exactly one transition per (state, symbol).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2nd Attempt Theory — Q3 True/False (35 Marks)",
+          "q": "3. A language that recognizes all strings of length 3 from Σ = {a, b} only contains 9 strings.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. Over a 2-symbol alphabet, there are 2^3 = 8 strings of length 3, not 9.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2nd Attempt Theory — Q3 True/False (35 Marks)",
+          "q": "4. The language of the regular expression (a + b)* is {ε, a, ab, aa, b, aabb, bbaa, ...}.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True. (a + b)* generates all finite strings over {a, b}, including the empty string ε.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2nd Attempt Theory — Q3 True/False (35 Marks)",
+          "q": "5. If A = {a, b} then |A| = 2.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True. The cardinality |A| is the number of elements in set A, which is 2.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2nd Attempt Theory — Q4 MCQ (35 Marks)",
+          "q": "1. In a PDA, the transition from q1 to q2 labeled `x, y -> z` means:",
+          "options": [
+            "Read z, pop x, push y",
+            "None of them",
+            "Read x, pop y, push z",
+            "Read y, pop x, push z"
+          ],
+          "ansIdx": 2,
+          "exp": "Standard PDA transition notation `input, pop -> push` means read x from input, pop y from stack, and push z onto stack.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2nd Attempt Theory — Q4 MCQ (35 Marks)",
+          "q": "2. The KMP prefix table for the string \"abcdabcdecd\" is:",
+          "options": [
+            "00120012340",
+            "00001234000",
+            "00012345000",
+            "0000123400"
+          ],
+          "ansIdx": 1,
+          "exp": "For \"abcdabcdecd\" (len 11): a(0) b(0) c(0) d(0) a(1) b(2) c(3) d(4) e(0) c(0) d(0) -> 00001234000.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2nd Attempt Theory — Q4 MCQ (35 Marks)",
+          "q": "3. The regular expression for the automaton q0 (start) --a--> q1 (final, with self-loop b) is:",
+          "options": [
+            "a* b*",
+            "ab*",
+            "a + b*",
+            "b + a*"
+          ],
+          "ansIdx": 1,
+          "exp": "Must read a single 'a' to reach final state q1, followed by zero or more 'b's: ab*.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2nd Attempt Theory — Q4 MCQ (35 Marks)",
+          "q": "4. A PDA for the palindrome language L = {w w^R | w ∈ (a + b)*} accepts which string?",
+          "options": [
+            "abaaba",
+            "aabbab",
+            "ababab",
+            "bababa"
+          ],
+          "ansIdx": 0,
+          "exp": "\"abaaba\" = w w^R with w = \"aba\" and w^R = \"aba\".",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2nd Attempt Theory — Q4 MCQ (35 Marks)",
+          "q": "5. The type and strings of the language L = {0^n 1^m : m = 2n, n >= 0} are:",
+          "options": [
+            "NFA {010, 11011, 1001, 110011, ...}",
+            "CFL {ε, 011, 001111, 000111111, ...}",
+            "DFA {01, 10, 1001, 0110, 110011, ...}",
+            "CFL {01, 0011, 000111, ...}"
+          ],
+          "ansIdx": 1,
+          "exp": "L = {0^n 1^(2n) : n >= 0} is a Context-Free Language containing ε (n=0), 011 (n=1), 001111 (n=2), etc.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2nd Attempt Theory — Q4 MCQ (35 Marks)",
+          "q": "6. The transition function 'δ' for a deterministic finite automaton (DFA) is:",
+          "options": [
+            "A × B → Σβ",
+            "Q × Σ → 2^Q",
+            "Q × Σ → β",
+            "Q × Σ → Q"
+          ],
+          "ansIdx": 3,
+          "exp": "A DFA transition function maps Q × Σ → Q (whereas Q × Σ → 2^Q is for an NFA).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2nd Attempt Theory — Q4 MCQ (35 Marks)",
+          "q": "7. A finite state machine with output is:",
+          "options": [
+            "CFG",
+            "DFA",
+            "Mealy and Moore",
+            "PDA"
+          ],
+          "ansIdx": 2,
+          "exp": "Mealy and Moore machines are finite state transducers (FSMs with output).",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
         },
         {
           "type": "open",
-          "section": "Q3/",
-          "q": "4. When every elements in set ‘A’ is an element of set “B’ we say that ‘A’ isa\nsubset of ‘B°.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "5. In the tree structure the node with children called leaf.\n(5 marks)\n\nAcademie year: 2024 — 2025\n\nQI/ In Java Programming Language, construct a MOORE MACHINE that prints ‘a!\nwhenever the sequence 110’ or ‘001\" is encountered in any input string over {0,1}. The\noutput must be like as the below figure,\n\nStep-by-step transitiona?\n\nIstep 1: (176) Previous State, Current Statesdi\n\nIstep 2: (1/6) Previous StatesQl, Current Stote-Q2\n\nIsten 2: (0/6) Previous State-02, Current State-04\n\nStep 4: (0/2) Previous State-08, Current Stete=03\n\nIstep 5: (4/6) Previous stateng3, Current statead5\n\nIstep 6: (4/a) Previous State-05, Current Stete-d¢\n\nFinal output: Bbbabs a\n\nLecturer ——~ Assistant Tecturer\n\nDr. Sara Raouf Muhamad Amin ‘Niyaz Muhamad\n\naS .\nExbil Polytechnic University Theory\nQU/ Design a NFA that accept any strings that contain “abb” as a substring.\n(15 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/",
-          "q": "Example when we read the string “011001” will print beaeats. ' bb ocr b b!\n(15 marks)\n03/ Write True or False then correct the false!",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview",
-          "isTrueFalse": true
-        },
-        {
-          "type": "open",
-          "section": "Q2/",
-          "q": "1. Push Dawn Automata cannot design language a\"b\"!",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/",
-          "q": "2. Every DFA is NFA.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/",
-          "q": "3. A language that recognize all strings of length 3 from Y{a, b} only contains 9 strings.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/",
-          "q": "4. The language of this Regular expression (a+b)* is ={c, a, ab, aa, b, aabb, bbaa, ...}.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/",
-          "q": "5. If A={a, b} then [A] = 2.\n(35 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q4/",
-          "q": "1. In PDA the transactions function from q1 to q2 is x, y > z that means:\na) Read z pop x push y c) Read x pop y push z\nb) None of them d) Read y pop x push z",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q4/",
-          "q": "2. The prefix table for this string “abcdabcdecd” is :\na) 00120012340 c) 00012345000\nb) 00001234000 d) 0000123400",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q4/",
-          "q": "3. The regular expression for g i)\na) ab\" ©) atb\nb) ab? d) brat",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q4/",
-          "q": "4. InPDA for the language L= { ww® w= (atb)\" } is accept which string?\na) abaaba c) ababab\nb) aabbab d) bababa\nPage of 2",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Asila - (2024-2025) 1 & 2 Trials.pdf",
+          "section": "2nd Attempt Practical — Q1 (Java Mealy Machine)",
+          "q": "In Java, construct a MEALY MACHINE that prints '1' whenever the sequence 'aba' or 'bab' is encountered in any input string over {a, b}, and '0' otherwise, printing step-by-step transitions and Final Output.",
+          "answer": "Practical Advice: Track the last 1–2 characters in 5 states:\n- Q0 (start): a/0->Q1, b/0->Q2\n- Q1 ('a'): a/0->Q1, b/0->Q3 ('ab')\n- Q2 ('b'): a/0->Q4 ('ba'), b/0->Q2\n- Q3 ('ab'): a/1->Q4 ('aba' detected, trailing 'ba'!), b/0->Q2\n- Q4 ('ba'): a/0->Q1, b/1->Q3 ('bab' detected, trailing 'ab'!)\nImplement with a `switch(state)` loop in Java, printing `Step i: (ch/out) Previous State=..., Current State=...` and concatenating outputs.",
+          "exp": "Note how 'aba' ends in 'ba' (Q4) and 'bab' ends in 'ab' (Q3), enabling overlapping detection like 'ababa' -> '00111'.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1AEtedIm31tFlgfn7yDla52v37FJ9_nqV/preview"
         }
@@ -614,13 +901,13 @@
       "id": "cot502-29c5bf9c",
       "driveId": "1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX",
       "year": "2020–2021",
-      "title": "COM Theory",
+      "title": "2020–2022 Past Theory Exams Compilation (Midterms & Final)",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "pdf",
       "pages": 28,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "COM Theory.PDF",
       "sourcePath": "Asila / COM Theory.PDF",
@@ -628,127 +915,222 @@
       "questions": [
         {
           "type": "open",
-          "section": "‘hecauctiisha ache LE",
-          "q": "Mid-term Examination Gok a\n& 7 QI/ Minimize this DFA. \\y 9\nG) AAW Ic hab\nTe SS —\n6 Onn GS-0\n(¢ ws\no Oo. ep °\nFy b :\n(30 Marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
+          "section": "2020–2021 Midterm — Q1 (30 Marks)",
+          "q": "Minimize the given 4-state DFA (q0 start, q1 & q2 final, q3 unreachable).",
+          "answer": "Step 1: Remove unreachable state q3 (no incoming transitions from q0).\nStep 2: Remaining states: q0 (non-final), q1 & q2 (final). Transitions: q0(a->q1, b->q0), q1(a->q2, b->q1), q2(a->q1, b->q2).\nStep 3: Both q1 and q2 are final and transition only within {q1, q2} on both a and b, so {q1, q2} are equivalent and merge into one state!\nMinimized DFA (2 states): q0 (start, non-final): b->q0, a->[q1q2]; [q1q2] (final): a,b->[q1q2].",
+          "exp": "Always check reachability first (q3 is unreachable), then merge equivalent final states q1 and q2.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX&sz=w1200",
+          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
+        },
+        {
+          "type": "open",
+          "section": "2020–2021 Midterm — Q2 (30 Marks)",
+          "q": "Draw a DFA for the language accepting strings starting with 'ab' over input alphabet Σ = {a, b}.",
+          "answer": "4-state DFA:\n- q0 (start): a->q1, b->q3 (dead)\n- q1: a->q3 (dead), b->q2 (final)\n- q2 (final): a,b->q2\n- q3 (dead): a,b->q3",
+          "exp": "Once the prefix 'ab' is read, q2 loops on both a and b; any mismatch in the first two characters enters dead state q3.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2020–2021 Midterm — Q3 True/False (10 Marks)",
+          "q": "1. Two sets are disjoint if they have no elements in common, that is, if A ∪ B = ∅.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. Two sets are disjoint if their INTERSECTION is empty: A ∩ B = ∅ (not union).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2020–2021 Midterm — Q3 True/False (10 Marks)",
+          "q": "2. A walk is a sequence of edges where the finish vertex of each edge is the start vertex of the next edge.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True. That is the standard graph-theory definition of a walk.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2020–2021 Midterm — Q3 True/False (10 Marks)",
+          "q": "3. The class of Regular Languages is not closed under UNION.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. Regular languages ARE closed under union (if L1, L2 are regular, L1 ∪ L2 is regular).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2020–2021 Midterm — Q3 True/False (10 Marks)",
+          "q": "4. In an NFA, given the current state and input, we always uniquely know what the next state will be.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. An NFA can have multiple next states (or none) for a given state and input symbol; determinism holds only for DFAs.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2020–2021 Midterm — Q3 True/False (10 Marks)",
+          "q": "5. In computational theory, L (language) means a computer programming language such as C++ or Java.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. In theory of computation, a formal language L is simply a set of strings over a finite alphabet Σ (L ⊆ Σ*).",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
         },
         {
           "type": "open",
-          "section": "Q2",
-          "q": "Draw a DFA for the language accepting strings starting with ‘ab’ over input\nalphabets ©’ = {a, b\n(30 Marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
+          "section": "2020–2021 Midterm — Q4 (30 Marks)",
+          "q": "Design an NFA that accepts any binary strings that end with 00 or 1 over Σ = {0, 1}.",
+          "answer": "NFA (4 states: q0 start, q2 & q3 final):\n- q0: 0 -> {q0, q1}, 1 -> {q0, q3}\n- q1: 0 -> {q2}\n- q2 (final, ends with 00): no outgoing\n- q3 (final, ends with 1): no outgoing",
+          "exp": "Nondeterministically guess when the suffix '00' or '1' begins from q0.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
         },
         {
           "type": "open",
-          "section": "Q3/",
-          "q": "1. Two sets are disjoint if they have no elements in common, that is, ifA U B= F",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
+          "section": "2020–2021 Postponed Midterm — Q4 (30 Marks)",
+          "q": "Design a DFA over Σ = {0, 1} that recognizes the language of all strings that do NOT contain three consecutive 1's (\"111\").",
+          "answer": "4-state DFA:\n- q0 (start, final, 0 trailing 1s): 0->q0, 1->q1\n- q1 (final, 1 trailing 1): 0->q0, 1->q2\n- q2 (final, 2 trailing 1s): 0->q0, 1->q3\n- q3 (dead, saw '111'): 0->q3, 1->q3\nAccepting states: F = {q0, q1, q2}.",
+          "exp": "Reset to q0 on any '0'; entering q3 after three consecutive '1's traps the machine in the non-accepting dead state.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
         },
         {
           "type": "open",
-          "section": "Q3/",
-          "q": "2. A walk is a sequence of edges, where the finish vertex of each edge is the start gr T\nvertex of the next edge. .\n. 3. The class of Regular Language is not closed under UNION. * +",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
+          "section": "2020–2021 Final 1st Trial — Q1 (20 Marks)",
+          "q": "Design a DFA over Σ = {0, 1} that accepts all strings ending with 0.",
+          "answer": "2-state DFA:\n- q0 (start, non-final): 0->q1, 1->q0\n- q1 (final): 0->q1, 1->q0",
+          "exp": "q1 tracks that the most recently read symbol was '0'.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
         },
         {
           "type": "open",
-          "section": "Q3/",
-          "q": "4. In NFA, given the current input we know what the next state will be. aa",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
+          "section": "2020–2021 Final 1st Trial — Q3 (20 Marks)",
+          "q": "Write the differences between: (1) DFA and NFA, (2) Moore machine and Mealy machine.",
+          "answer": "1) DFA vs NFA:\n- DFA has exactly one transition per (state, symbol); NFA may have 0, 1, or multiple transitions.\n- DFA does not allow ε-transitions; NFA allows ε-transitions.\n- DFA is easier to implement directly; NFA is easier to design.\n\n2) Moore vs Mealy:\n- Moore output depends ONLY on the current state (output length = n + 1); Mealy output depends on both current state AND input symbol (output length = n).\n- Moore machines generally require equal or more states than equivalent Mealy machines.",
+          "exp": "Both DFA/NFA have equal expressive power (regular languages), and Moore/Mealy machines are equivalent transducers.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
         },
         {
           "type": "open",
-          "section": "Q3/",
-          "q": "5. In computational theory the L (language) means computer language or programming\nlanguage ex. C++, Java. . f ct\nJas Conte.ce QReovlatr onyu <\n= a : 2 (10 Marks) 2",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
+          "section": "2020–2021 Final 1st Trial — Q4 & Q5 (30 Marks)",
+          "q": "Q4: Construct a Moore machine that prints 'a' whenever '01' is encountered in a binary string (else 'b'). Q5: Design a Mealy machine for Σ = {a, b} outputting '1' when a string ends with 'aa' or 'bb' (else '0').",
+          "answer": "Q4 (Moore for '01'):\n- q0 (start, out=b): 0->q1, 1->q0\n- q1 ('0', out=b): 0->q1, 1->q2\n- q2 ('01', out=a): 0->q1, 1->q0\n\nQ5 (Mealy for 'aa' or 'bb'):\n- q0 (start): a/0->q1, b/0->q2\n- q1 (last='a'): a/1->q1, b/0->q2\n- q2 (last='b'): a/0->q1, b/1->q2",
+          "exp": "In Q5, staying in q1 on 'a/1' and q2 on 'b/1' automatically detects every consecutive pair 'aa' or 'bb'.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
         },
         {
           "type": "open",
-          "section": "Q7",
-          "q": "Design a NFA that accept any strings that ends with 00 or 1.\n(30 Marks)\nLecturer Name: Dr. Sara Raouf Muhamad Amin\n\nrr ae\nSeed\n\nMid-term Examination\nQI/ Minimize this DFA.\nA fo) (a3)\nce\na b\n(30 Marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
+          "section": "2020–2021 Final 1st Trial — Q6 (10 Marks)",
+          "q": "Write regular expressions for: (A) all binary strings starting with 1 and ending with 0 over {0, 1}; (B) all strings starting and ending with 'a' with any combination of 'b's in between over {a, b}.",
+          "answer": "A) 1(0 + 1)*0\nB) ab*a",
+          "exp": "In (A), 1(0+1)*0 enforces first symbol 1 and last symbol 0; in (B), ab*a enforces only 'b's between the starting and ending 'a'.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2021–2022 Midterm — Q1 MCQ (15 Marks)",
+          "q": "1. A simple graph is a set of points with lines connecting some of the points. The points are called ________.",
+          "options": [
+            "edges",
+            "nodes",
+            "lines",
+            "vertices"
+          ],
+          "ansIdx": 3,
+          "exp": "In graph theory, the points are formally called vertices (also informally nodes).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2021–2022 Midterm — Q1 MCQ (15 Marks)",
+          "q": "2. A set is a collection of things called the ________ of the set.",
+          "options": [
+            "elements",
+            "languages",
+            "members",
+            "grammars"
+          ],
+          "ansIdx": 0,
+          "exp": "Objects in a set are called elements (or members; 'elements' is the primary textbook term).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2021–2022 Midterm — Q1 MCQ (15 Marks)",
+          "q": "3. The cardinality of a set A, written |A|, is the ________ of elements in set A.",
+          "options": [
+            "power",
+            "number",
+            "degree",
+            "set"
+          ],
+          "ansIdx": 1,
+          "exp": "Cardinality |A| is the number (count) of elements in A.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2021–2022 Midterm — Q1 MCQ (15 Marks)",
+          "q": "4. A ________ is a path that doesn't repeat any nodes.",
+          "options": [
+            "direct path",
+            "simple path",
+            "connected graph",
+            "cycle path"
+          ],
+          "ansIdx": 1,
+          "exp": "A simple path visits no vertex more than once.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2021–2022 Midterm — Q1 MCQ (15 Marks)",
+          "q": "5. The DFA A --0,1--> B --0,1--> C(final) --0,1--> D(loop 0,1) accepts:",
+          "options": [
+            "Strings starting with 0",
+            "Strings starting with 1",
+            "Strings starting with 0 or 1",
+            "Strings of length 2"
+          ],
+          "ansIdx": 3,
+          "exp": "Exactly 2 transitions (any 0 or 1) reach final state C; a 3rd symbol moves to dead state D. Thus L = {00, 01, 10, 11} (strings of length 2).",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
         },
         {
           "type": "open",
-          "section": "Q8",
-          "q": "Draw a DFA for the language accepting strings starting with ‘ab’ over input\nalphabets ¥ = {a, b\n(30 Marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "1. Two sets are disjoint if they have no elements in common, that is, if A U B=.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "2. A walk is a sequence of edges, where the finish vertex of each edge is the start\no vertex of the next edge,",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "3. The class of Regular Language is not closed under UNION. .",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "4. In NFA, given the current input we know what the next state will be.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "5. In computational theory the L (language) means computer language or programming\nlanguage ex. C++, Java.\n(10 Marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q14",
-          "q": "Design a NFA that accept any strings that ends with 00 or 1.\n(30 Marks)\nre ba\nLecturer Name: Dr. Sara Raouf Muhamad Amin\n. ’ 25)\n2h OBA eR\naay ye ONG",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: COM Theory.PDF",
+          "section": "2021–2022 Midterm — Q2, Q3, Q4 (85 Marks)",
+          "q": "Q2: Design a DFA over {a, b} recognizing strings that start and end with different symbols.\nQ3: Construct the string-matching automaton transition table δ for pattern 'ababaca' over {a, b, c}.\nQ4: Find the regular expression for the 2-state NFA: q1 (start & final) --a--> q2, q2 --a--> q1.",
+          "answer": "Q2 (5 states: q0 start, q1 started-a/ended-a, q2 started-a/ended-b [F], q3 started-b/ended-b, q4 started-b/ended-a [F]):\n- q0: a->q1, b->q3\n- q1: a->q1, b->q2; q2(F): a->q1, b->q2\n- q3: b->q3, a->q4; q4(F): b->q3, a->q4\n\nQ3 (δ for P='ababaca', states 0..7):\n- 0: a->1, b->0, c->0\n- 1: a->1, b->2, c->0\n- 2: a->3, b->0, c->0\n- 3: a->1, b->4, c->0\n- 4: a->5, b->0, c->0\n- 5: a->1, b->4, c->6\n- 6: a->7, b->0, c->0\n- 7(F): a->1, b->2, c->0\n\nQ4: Every return from q1 to q1 consumes 'aa', so RE = (aa)*.",
+          "exp": "In Q4, since q1 is both start and final, ε is accepted along with any even number of 'a's: (aa)*.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1jP5nQ85Xcgu-7xFQ8Bc2w2DwzAJ7ThSX/preview"
         }
@@ -763,13 +1145,13 @@
       "id": "cot502-9a8ff51a",
       "driveId": "1_LTiVc1KBldKMKD-DHMEmAPhjVPfJ-Y3",
       "year": "2019–2020",
-      "title": "asila-F.F",
+      "title": "2019–2020 Midterm Examination (Theory)",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "docx",
       "pages": 1,
-      "method": "docx",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "asila-F.F.docx",
       "sourcePath": "Asila / asila-F.F.docx",
@@ -777,138 +1159,104 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1 (25 marks)",
-          "q": "Minimize this DFA by using one of the minimizing methods. (25 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
+          "section": "Q1) DFA Minimization (25 Marks)",
+          "q": "Minimize the 8-state DFA (q0..q7, q0 start, q2 final) with transitions: q0(0->q1,1->q5), q1(0->q6,1->q2), q2(0->q0,1->q2), q3(0->q2,1->q6), q4(0->q7,1->q5), q5(0->q2,1->q6), q6(0->q6,1->q4), q7(0->q6,1->q2).",
+          "answer": "Partition refinement:\n- 0-equivalence: {q0, q1, q3, q4, q5, q6, q7}, {q2}\n- 1-equivalence: {q0, q4, q6}, {q1, q7}, {q3, q5}, {q2}\n- 2-equivalence: {q0, q4}, {q6}, {q1, q7}, {q3, q5}, {q2}\n- 3-equivalence: {q0, q4}, {q6}, {q1, q7}, {q3, q5}, {q2} (converged!)\n\nMinimized DFA has 5 states: [q0q4] (start), [q1q7], [q2] (final), [q3q5], [q6].",
+          "exp": "Note: q3 is actually unreachable from q0, so if unreachable states are removed first, the minimal reachable DFA has 5 states with [q5] instead of [q3q5].",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1_LTiVc1KBldKMKD-DHMEmAPhjVPfJ-Y3/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) Yes/No with Justification (25 Marks)",
+          "q": "1. Is a Finite State Machine (FSM) a basic building block of computing models?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "ansIdx": 0,
+          "exp": "Yes. An FSM is the simplest abstract model of computation with finite memory, used to recognize regular languages and model sequential logic.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1_LTiVc1KBldKMKD-DHMEmAPhjVPfJ-Y3/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) Yes/No with Justification (25 Marks)",
+          "q": "2. In an NFA, given the current state and input symbol, do we always know a single unique next state?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "ansIdx": 1,
+          "exp": "No. In an NFA, there may be multiple possible next states (chosen nondeterministically/in parallel) or no transition at all.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1_LTiVc1KBldKMKD-DHMEmAPhjVPfJ-Y3/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) Yes/No with Justification (25 Marks)",
+          "q": "3. Is set A always a subset of B (A ⊆ B) when every element of A is also an element of B?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "ansIdx": 0,
+          "exp": "Yes. That is the exact definition of a subset: A ⊆ B iff ∀x ∈ A, x ∈ B.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1_LTiVc1KBldKMKD-DHMEmAPhjVPfJ-Y3/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) Yes/No with Justification (25 Marks)",
+          "q": "4. When all characters of a string have been read by a finite automaton, is the string always accepted?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "ansIdx": 1,
+          "exp": "No. The string is accepted ONLY if the machine ends in an accepting (final) state; otherwise it is rejected.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1_LTiVc1KBldKMKD-DHMEmAPhjVPfJ-Y3/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) Yes/No with Justification (25 Marks)",
+          "q": "5. Can we design a Finite State Machine (FSM) that accepts the language L = {a^n b^n : n >= 0}?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "ansIdx": 1,
+          "exp": "No. L = {a^n b^n} requires unbounded counting to match the number of 'a's and 'b's, which exceeds finite-state memory (it requires a PDA).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1_LTiVc1KBldKMKD-DHMEmAPhjVPfJ-Y3/preview"
         },
         {
           "type": "open",
-          "section": "q 2",
-          "q": "0 equivalence {q0, q1, q3, q4, q5, q6, q7} {q2\n1 equivalence {q0, q4, q6} {q1, q7} {q3, q5} {q2\n2 equivalence {q0, q4} {q6} {q1, q7} {q3, q5} {q2\n3 equivalence {q0, q4} {q6} {q1, q7} {q3, q5} {q2",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
+          "section": "Q3) DFA for Substring 001 (15 Marks)",
+          "q": "Assume Σ = {0, 1}. Design a DFA that accepts all strings matching Σ*001Σ* (strings containing \"001\" as a substring).",
+          "answer": "4-state DFA:\n- q0 (start): 0->q1, 1->q0\n- q1 (saw '0'): 0->q2, 1->q0\n- q2 (saw '00'): 0->q2, 1->q3\n- q3 (final, saw '001'): 0->q3, 1->q3",
+          "exp": "q2 loops on '0' so strings like '0001' still match '001' upon reading '1'.",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1_LTiVc1KBldKMKD-DHMEmAPhjVPfJ-Y3/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "1- Finite State Machine is a basic block of computing level?\nYes - It is one of the simplest model of computation and it has a very limited amount of memory and can compute a very low level of operation and calculation. FSM is a basic block of computing level.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
+          "section": "Q4) DFA for Tripled 'a's (15 Marks)",
+          "q": "Design a DFA over Σ = {a, b} to accept L, the set of strings in which 'a' always appears in groups of three (tripled), e.g., {aaa, baaa, aaab, aaabaaa}.",
+          "answer": "5-state DFA (q0 start, q3 final, q4 dead):\n- q0: a->q1, b->q0\n- q1: a->q2, b->q4\n- q2: a->q3, b->q4\n- q3 (final): a->q1, b->q3\n- q4 (dead): a->q4, b->q4\n(Note: if strings with zero 'a's like 'bb' are also allowed, make q0 final as well.)",
+          "exp": "Every 'a' must be followed immediately by two more 'a's to reach q3; a premature 'b' sends the DFA to dead state q4.",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1_LTiVc1KBldKMKD-DHMEmAPhjVPfJ-Y3/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "2- In NFA, given the current input we know what the next state will be!\nYes\nThe next state may be chosen at random\nAll the next state may be chosen in parallel",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
+          "section": "Q5) NFA & DFA Design (20 Marks)",
+          "q": "A) Draw an NFA accepting strings over {a..z} containing \"the\" anywhere.\nB) Construct a DFA over {a, b} accepting all strings that begin with 'b' and do NOT contain \"bba\" as a substring.",
+          "answer": "A) 4-state NFA:\n- q0 (start, self-loop a-z) --t--> q1 --h--> q2 --e--> q3 (final, self-loop a-z).\n\nB) 4-state DFA (q0 start, F={q1, q2}, q3 dead):\n- q0: a->q3, b->q1\n- q1 (final, started with 'b', last not 'bb'): a->q1, b->q2\n- q2 (final, saw 'bb'): a->q3 (seen 'bba'!), b->q2\n- q3 (dead): a,b->q3",
+          "exp": "In (B), starting with 'a' immediately enters dead state q3; after seeing 'bb' (q2), reading 'a' completes 'bba' and enters q3.",
           "imageUrl": null,
-          "previewUrl": null
-        },
-        {
-          "type": "open",
-          "section": "Q2)",
-          "q": "3- Always set A is a subset of B, and write as A B?\nYes - If every element of set A is also an element of set B.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
-          "imageUrl": null,
-          "previewUrl": null
-        },
-        {
-          "type": "open",
-          "section": "Q2)",
-          "q": "4- When all the characters have been read then the string is accepted!\nWhen all characters have been read, accept the string if the current state is a final state, Otherwise reject the string.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
-          "imageUrl": null,
-          "previewUrl": null
-        },
-        {
-          "type": "open",
-          "section": "Q2)",
-          "q": "5- We can design a FSM that accept the language ?\nThe number of ‘a’ it should be equal the number of ‘b’ like aaabbb, aaaabbbb. Then this language cannot be regular because we need to count the number of ‘a’ to write the same amount of ‘b’",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
-          "imageUrl": null,
-          "previewUrl": null
-        },
-        {
-          "type": "open",
-          "section": "Q8",
-          "q": "Assume that the {0, 1} design a DFA that makes this condition true 001 .\n(15 marks)\n\n•∑0= set of all strings of length 0 : ∑0 ={ ε\n•∑1 = set of all strings of length 1 : ∑1={ 0,1\n•∑2= set of all strings of length 2 : ∑2 ={ 00,01,10,11\n•∑3= set of all strings of length 3 : ∑3 ={ 000,001,010,011, 100,101,110,111\n∑n= set of all strings of length n",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
-          "imageUrl": null,
-          "previewUrl": null
-        },
-        {
-          "type": "open",
-          "section": "Q9 (15 marks)",
-          "q": "Design DFA to accept L. Where L is set of strings in which ‘a’ always appears tripled over {a,b}. . (15 marks)\na,ba,bL={ aaa , baaa , aaab , aaabaaa\na,b\na,b",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
-          "imageUrl": null,
-          "previewUrl": null
-        },
-        {
-          "type": "open",
-          "section": "q 4",
-          "q": "bb\nbbbbbb\naaaaaaq 1q 1q 0q 0q 2q 2q 3q 3",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
-          "imageUrl": null,
-          "previewUrl": null
-        },
-        {
-          "type": "open",
-          "section": "Q4",
-          "q": "Q=(q0,q1,q2,q3,q4)\n∑=(a,b)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
-          "imageUrl": null,
-          "previewUrl": null
-        },
-        {
-          "type": "open",
-          "section": "Q12 (10 marks)",
-          "q": "A- Draw non-deterministic finite automata which accept a string containing “the” anywhere in a string of {a-z}, e.g., “there” is accepted but “those” is not accepted. . (10 marks)\nHere, q0 shows the initial state, q1 and q2 are the transition states, and q3 is the final state.\nQ=(q0,q1,q2,q3)\n∑=(a-z)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
-          "imageUrl": null,
-          "previewUrl": null
-        },
-        {
-          "type": "open",
-          "section": "Q0={q0",
-          "q": "F={q3)\n\na:z",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
-          "imageUrl": null,
-          "previewUrl": null
-        },
-        {
-          "type": "open",
-          "section": "Q3",
-          "q": "B- Construct a DFA that accepts a language L over input alphabets {a,b} such that L is the set of all strings that begin with ’b’ but do not contain ‘bba’ as a substring. . (10 marks)\naa\n\na,ba,bbbaaaaQ3Q3bbbbQ2Q2Q1Q1Q0Q0\na,b\na,b",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
-          "imageUrl": null,
-          "previewUrl": null
-        },
-        {
-          "type": "open",
-          "section": "Q0",
-          "q": "Q=(q0,q1,q2,q3)\n∑=(a,b)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila-F.F.docx",
-          "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1_LTiVc1KBldKMKD-DHMEmAPhjVPfJ-Y3/preview"
         }
       ],
       "codeBlocks": [],
@@ -918,358 +1266,190 @@
       "isVisual": false
     },
     {
-      "id": "cot502-17266fac",
-      "driveId": "1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS",
-      "year": "Archive",
-      "title": "Computational Theory",
-      "track": "Theoretical",
-      "category": "Final",
-      "badge": "Final",
-      "ext": "pdf",
-      "pages": 21,
-      "method": "pdftotext",
-      "lang": "Java",
-      "sourceName": "Computational Theory.pdf",
-      "sourcePath": "Asila / Computational Theory.pdf",
-      "rawPreview": "D/0 or (!)LA,9Pt.A-1 -\\70 ) w~ vJ t- C,o \\J-e,i t e..J Mu . 'lt-~ -Moot C\\/ ➔ C B C D C C E\" f>o-<e fl -[ ' .A1i? ,< 3 <K re, ~ o \\o Mid-term Examinat",
-      "questions": [
-        {
-          "type": "open",
-          "section": "",
-          "q": "D/0\n\nor (!)LA,9Pt.A-1 -\\70\n) w~ vJ t- C,o \\J-e,i t e..J\n\nMu .\n\n'lt-~ -Moot\nC\\/ ➔ C\n\nB C D\nC C E\"\n\nf>o-<e\n\nfl -[ '\n.A1i? ,<\n3 <K\n\nre,\n~ o \\o\n\nMid-term Examination\n\nQI/ Minimize this DFA.\n\n(30 Marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2",
-          "q": "D.raw a DFA for the language accepting strings ~tarting with 'ab' over input\nalphabets I= {a, b\n(30 Marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "1. Two sets are disjoint if they have no elements in common, that is, if A U B =ct> .f",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "2. A walk is a sequence of edg~s, where the finish vertex of each edge is the start FT\nvertex of the next edge.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "3. The class of Regular Language is not ck>sed under UNION. , \\ t) p,",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "4. In NFA, given the current input we know what the next state will be. c--",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "5. In computational theory the L (language) means computer language or Jrogramming",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q8",
-          "q": "Design a NF A that accept any strings that ends with 00 or I.\n(30 Marks)\n\nLecturer Name: Dr. Sara Raouf Muhamad An1in\n\n,d,d~ (!f Higher Education &\nMid-tenn Examination\n\nQI/ Minimize this DFA.\n\n(30 Marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q9",
-          "q": "Draw a DFA for the language accepting strings starting with 'ab' over input\nalphabets I = {a, b\n(30 Marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "1. Twb sets are disjoint if they have no elements in common, that is, if A U B =<P .\n2./A walk is a sequence of edges, where the finish vertex of each edge is the start\nvertex of the next edge.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "3. The class of Regular Language is not closed under UNION.\n4. 1n NFA, given the current input we know what the next state will be.\ns.- In computational theory the L {language) means computer language or programming\nlanguage ex. C++, Java.\n10 Marks",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q12",
-          "q": "Design a NFA that accept any strings that ends with 00 or 1.\n(30 Marks)\n\nLecturer Name: Dr. Sara Raouf Muhamad Amin\n\nf)6\n\n:ztf1\n\ni of Higher £duc\nati<\n.,11tific Researc universi\nrbil po\\yteehni C\nBrb il Techn ielll E,ngineeri:\nems En\nInformation Syst\n\n.,cry of Higher Education &\nCode :FF3 01\nMid-term Examination/ posponded\n\nQl/ I Minimize this DFA.\n\n(30 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Answer these question by Yes or No then writ",
-          "q": "e Why for both Yes and No!",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Answer these question by Yes or No then writ",
-          "q": "1. In NFA, each state should have all the",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Answer these question by Yes or No then writ",
-          "q": "2. Always set A is a subset of B, and write-A",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Answer these question by Yes or No then writ",
-          "q": "3. When all characters have been read then",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Answer these question by Yes or No then writ",
-          "q": "4. We can· design a FSM .th~fa·ccept.the lang\nuage anbn?\n\n(12 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/ Draw non-deterministic finite automata whic",
-          "q": "h accept a string containing •the• anywhere in\na string of {a-z}, e.g., \"there\" is accepted but \"thos\ne• is not accepted.\n(28 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q4/ Design a DFA with I {0,1 } that recognize any",
-          "q": "languages that does not contain three\n\n(30 Marks)\n\nrv of Higher Education\n\nFinal Year Exam. (1•Trial)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "strings ending with 0. (20 Marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/ Convert this NFA to DFA.",
-          "q": "(20 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/ write the difference between",
-          "q": "1. DFAandNFA",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/ write the difference between",
-          "q": "2. Moore machine and Mealy machine",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Computational Theory.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview"
-        }
-      ],
-      "codeBlocks": [],
-      "date": "Final",
-      "imageUrl": "https://drive.google.com/thumbnail?id=1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS&sz=w1200",
-      "previewUrl": "https://drive.google.com/file/d/1IBlyyz-q6g5X_UqgtpGYJmkUC9Hqw4MS/preview",
-      "isVisual": false
-    },
-    {
       "id": "cot502-51740f16",
       "driveId": "1EXRq-0S2qNoBEaUt4vO10WXj1sHKZs5x",
       "year": "Archive",
-      "title": "asila",
+      "title": "Theory Question Bank — MCQs & True/False",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "docx",
       "pages": 1,
-      "method": "docx",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "asila.docx",
       "sourcePath": "Asila / asila.docx",
       "rawPreview": "1-It is not possible to design a machine that rejects all binary strings that begin with ‘1False it is possible",
       "questions": [
         {
-          "type": "open",
-          "section": "Q1",
-          "q": "1-It is not possible to design a machine that rejects all binary strings that begin with ‘1False it is possible",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila.docx",
+          "type": "mcq",
+          "section": "True / False & Multiple Choice",
+          "q": "1. It is not possible to design a machine that rejects all binary strings that begin with '1'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. A simple 2-state DFA can reject all binary strings starting with '1' (transition on '1' to a non-accepting dead state).",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1EXRq-0S2qNoBEaUt4vO10WXj1sHKZs5x/preview"
         },
         {
-          "type": "open",
-          "section": "Q2",
-          "q": "What is the full form of FSM?- Finite String Machine-Finite State Machine- Finite Sensitive Machine-Final State Machine",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila.docx",
+          "type": "mcq",
+          "section": "True / False & Multiple Choice",
+          "q": "2. What is the full form of FSM?",
+          "options": [
+            "Finite String Machine",
+            "Finite State Machine",
+            "Finite Sensitive Machine",
+            "Final State Machine"
+          ],
+          "ansIdx": 1,
+          "exp": "FSM stands for Finite State Machine.",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1EXRq-0S2qNoBEaUt4vO10WXj1sHKZs5x/preview"
         },
         {
-          "type": "open",
-          "section": "Q3",
-          "q": "2-The “Language” in Context Free Language means “Programming Language. False",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila.docx",
+          "type": "mcq",
+          "section": "True / False & Multiple Choice",
+          "q": "3. The \"Language\" in Context-Free Language means \"Programming Language\".",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. It refers to a formal language (a set of strings generated by a Context-Free Grammar).",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1EXRq-0S2qNoBEaUt4vO10WXj1sHKZs5x/preview"
         },
         {
-          "type": "open",
-          "section": "Q4",
-          "q": "3-Finite State Machine is more powerful than Turing Machine. False not more powerfull",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila.docx",
+          "type": "mcq",
+          "section": "True / False & Multiple Choice",
+          "q": "4. A Finite State Machine is more powerful than a Turing Machine.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. A Turing Machine is strictly more powerful than an FSM (regular ⊂ context-free ⊂ recursive ⊂ recursively enumerable).",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1EXRq-0S2qNoBEaUt4vO10WXj1sHKZs5x/preview"
         },
         {
-          "type": "open",
-          "section": "Q5",
-          "q": "4-Language is given as {a, b, aa, ab, ba, bb}. What will be the Alphabet for this Language?{a}{a,b}{b}{a,b,c",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila.docx",
+          "type": "mcq",
+          "section": "True / False & Multiple Choice",
+          "q": "5. A language is given as {a, b, aa, ab, ba, bb}. What is the alphabet for this language?",
+          "options": [
+            "{a}",
+            "{a, b}",
+            "{b}",
+            "{a, b, c}"
+          ],
+          "ansIdx": 1,
+          "exp": "The unique symbols appearing in the strings of the language are 'a' and 'b', so Σ = {a, b}.",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1EXRq-0S2qNoBEaUt4vO10WXj1sHKZs5x/preview"
         },
         {
-          "type": "open",
-          "section": "Q6",
-          "q": "5-How many Strings would be present in a Language that contains the set of all strings over {0,1) of length 4?24816",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila.docx",
+          "type": "mcq",
+          "section": "True / False & Multiple Choice",
+          "q": "6. How many strings are present in a language that contains all strings over {0, 1} of length 4?",
+          "options": [
+            "2",
+            "4",
+            "8",
+            "16"
+          ],
+          "ansIdx": 3,
+          "exp": "With |Σ| = 2 and length n = 4, there are 2^4 = 16 strings.",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1EXRq-0S2qNoBEaUt4vO10WXj1sHKZs5x/preview"
         },
         {
-          "type": "open",
-          "section": "Q7",
-          "q": "6-What is the Cardinality of a set over {0,1} which contains all strings of length n?\nn-1\n2^n",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila.docx",
+          "type": "mcq",
+          "section": "True / False & Multiple Choice",
+          "q": "7. What is the cardinality of a set over {0, 1} containing all strings of length n?",
+          "options": [
+            "n",
+            "n - 1",
+            "1",
+            "2^n"
+          ],
+          "ansIdx": 3,
+          "exp": "Each of the n positions has 2 choices (0 or 1), giving 2^n strings.",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1EXRq-0S2qNoBEaUt4vO10WXj1sHKZs5x/preview"
         },
         {
-          "type": "open",
-          "section": "Q8",
-          "q": "7-DFA has very limited memory.True",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila.docx",
+          "type": "mcq",
+          "section": "True / False & Multiple Choice",
+          "q": "8. A DFA has very limited (finite) memory.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True. A DFA's memory is strictly bounded by its finite number of states.",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1EXRq-0S2qNoBEaUt4vO10WXj1sHKZs5x/preview"
         },
         {
-          "type": "open",
-          "section": "Q9",
-          "q": "8-The set of all states in a DFA is denoted by\nqo",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila.docx",
+          "type": "mcq",
+          "section": "True / False & Multiple Choice",
+          "q": "9. The set of all states in a DFA is denoted by:",
+          "options": [
+            "Q",
+            "q0",
+            "F",
+            "Σ"
+          ],
+          "ansIdx": 0,
+          "exp": "In M = (Q, Σ, δ, q0, F), Q denotes the finite set of all states.",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1EXRq-0S2qNoBEaUt4vO10WXj1sHKZs5x/preview"
         },
         {
-          "type": "open",
-          "section": "Q10",
-          "q": "9-The transition function in a DFA maps\nQ X F → Q\nQ X qo → Q",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila.docx",
+          "type": "mcq",
+          "section": "True / False & Multiple Choice",
+          "q": "10. The transition function in a DFA maps:",
+          "options": [
+            "Q × F → Q",
+            "Q × Σ → Q",
+            "Q × q0 → Q",
+            "Q × Σ → F"
+          ],
+          "ansIdx": 1,
+          "exp": "The DFA transition function is δ: Q × Σ → Q.",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1EXRq-0S2qNoBEaUt4vO10WXj1sHKZs5x/preview"
         },
         {
-          "type": "open",
-          "section": "Q11",
-          "q": "10-Every state in a DFA must have a transition for\nEvery inputs\nAt least one input\nOne input\nNot more than one input",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila.docx",
+          "type": "mcq",
+          "section": "True / False & Multiple Choice",
+          "q": "11. Every state in a DFA must have a transition for:",
+          "options": [
+            "Every input symbol",
+            "At least one input symbol",
+            "One input symbol",
+            "Not more than one input symbol"
+          ],
+          "ansIdx": 0,
+          "exp": "In a complete DFA, every state must have exactly one outgoing transition for every symbol in Σ.",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1EXRq-0S2qNoBEaUt4vO10WXj1sHKZs5x/preview"
         },
         {
-          "type": "open",
-          "section": "Q12",
-          "q": "11-A DFA should have only one Final State. False we have one and more than one",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: asila.docx",
+          "type": "mcq",
+          "section": "True / False & Multiple Choice",
+          "q": "12. A DFA can have only one final state.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. The set of final states F ⊆ Q may contain zero, one, or multiple accepting states.",
           "imageUrl": null,
-          "previewUrl": null
+          "previewUrl": "https://drive.google.com/file/d/1EXRq-0S2qNoBEaUt4vO10WXj1sHKZs5x/preview"
         }
       ],
       "codeBlocks": [],
@@ -1282,139 +1462,175 @@
       "id": "cot502-4989feb9",
       "driveId": "1T8myM0rowDkFsndNkV5Q-geuA2LSfspH",
       "year": "Archive",
-      "title": "Midterm - Final Exam",
+      "title": "2024–2025 Midterm & Final 1st Attempt (Theory)",
       "track": "Theoretical",
       "category": "Midterm",
       "badge": "Midterm",
       "ext": "pdf",
       "pages": 3,
-      "method": "pdftotext",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Midterm - Final Exam.pdf",
       "sourcePath": "Asila / Midterm - Final Exam.pdf",
       "rawPreview": "Final Exam \\S}\\ttept",
       "questions": [
         {
-          "type": "open",
-          "section": "",
-          "q": "Final Exam \\S}\\ttept",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm - Final Exam.pdf",
+          "type": "mcq",
+          "section": "2024–2025 Final 1st Attempt — Q4 MCQ (35 Marks)",
+          "q": "1. The language accepted by the regular expression (a + bc)* is:",
+          "options": [
+            "L = {a, bc, abc, bca, aa, bcbc, aabc, ...}",
+            "L = {a, cb, cba, bca, aa, cbcb, bcbc, ...}",
+            "L = {ε, a, bc, abc, bca, aa, bcbc, aabc, ...}",
+            "L = {ε, a, cb, cba, bca, aa, cbcb, bcbc, ...}"
+          ],
+          "ansIdx": 2,
+          "exp": "The Kleene star * includes the empty string ε, and concatenates any sequence of 'a' and 'bc'.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2024–2025 Final 1st Attempt — Q4 MCQ (35 Marks)",
+          "q": "2. The output function in a Mealy machine is:",
+          "options": [
+            "Σ × Q → Δ",
+            "Σ × Q → Q",
+            "Q → Δ",
+            "Σ → Q"
+          ],
+          "ansIdx": 0,
+          "exp": "A Mealy machine's output depends on both current state and input symbol: λ: Q × Σ → Δ (or Σ × Q → Δ).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2024–2025 Final 1st Attempt — Q4 MCQ (35 Marks)",
+          "q": "3. The grammar G = ({S}, {a, b}, {S → aSb, S → ε}, S) generates the language:",
+          "options": [
+            "L = {ab, aabb, aaabbb, aaaabbbb, ...}",
+            "L = {a, b, aab, abb, aabb, ...}",
+            "L = {aab, abb, aabbb, aaabb, ...}",
+            "L = {ε, ab, aabb, aaabbb, aaaabbbb, ...}"
+          ],
+          "ansIdx": 3,
+          "exp": "Because S → ε is a production, L(G) = {a^n b^n : n >= 0}, which includes ε.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2024–2025 Final 1st Attempt — Q4 MCQ (35 Marks)",
+          "q": "4. The KMP prefix table of the string \"aabcabcaabc\" is:",
+          "options": [
+            "011001001234",
+            "01001001234",
+            "0120012340",
+            "01010012340"
+          ],
+          "ansIdx": 1,
+          "exp": "Prefix lengths for \"aabcabcaabc\": a(0) a(1) b(0) c(0) a(1) b(0) c(0) a(1) a(2) b(3) c(4) = 01001001234.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2024–2025 Final 1st Attempt — Q4 MCQ (35 Marks)",
+          "q": "5. The regular expression for the given 3-state finite automaton (q1 start/final with loop a, b->q2; q2 with loop b, a->q3; q3 with b->q2, a->q1) is:",
+          "options": [
+            "(b + a(b + ba)*aa)*",
+            "(a + b(b + ab)*aa)*",
+            "(a + b(b + ba)*aa)*",
+            "(b + a(a + ab)*a)*"
+          ],
+          "ansIdx": 1,
+          "exp": "From q1: either loop on 'a', or take 'b' to q2, loop on (b + ab)* at q2, and return to q1 via 'aa'. Thus (a + b(b + ab)*aa)*.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=1T8myM0rowDkFsndNkV5Q-geuA2LSfspH&sz=w1200",
+          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2024–2025 Midterm — Q1 True/False (30 Marks)",
+          "q": "1. Finite automata cannot design the language a^n b^n.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True. By the Pumping Lemma, {a^n b^n} is not regular and cannot be recognized by any finite automaton.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2024–2025 Midterm — Q1 True/False (30 Marks)",
+          "q": "2. Every DFA is an NFA.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True. Every DFA satisfies the definition of an NFA.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2024–2025 Midterm — Q1 True/False (30 Marks)",
+          "q": "3. A language that recognizes all strings of length 2 from Σ = {a, b} only contains two strings.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. There are 2^2 = 4 strings of length 2: {aa, ab, ba, bb}.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2024–2025 Midterm — Q1 True/False (30 Marks)",
+          "q": "4. The language of the regular expression a*b* is {a, ab, aa, b, aabb, bbaa, ...}.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. a*b* includes ε and CANNOT contain 'bbaa' (all 'a's must precede all 'b's).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2024–2025 Midterm — Q1 True/False (30 Marks)",
+          "q": "5. If A = {a, b} and B = {c, d}, then A·B = {ac, da, bc, db}.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. Concatenation preserves order: A·B = {ac, ad, bc, bd} (not da or db).",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
         },
         {
           "type": "open",
-          "section": "Q2",
-          "q": "Design a NFA that accept any strings of length 3 from L {a, b}.\n(15 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm - Final Exam.pdf",
+          "section": "2024–2025 Midterm — Q2 (30 Marks)",
+          "q": "Design an NFA for the regular expression (aa)*c(bb)* over Σ = {a, b, c}.",
+          "answer": "4-state NFA:\n- q0 (start): a->q1, c->q2\n- q1: a->q0 (ensures even number of 'a's before 'c')\n- q2 (final): b->q3\n- q3: b->q2 (ensures even number of 'b's after 'c')",
+          "exp": "q0<->q1 loops on pairs of 'a', 'c' moves to accepting state q2, and q2<->q3 loops on pairs of 'b'.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
         },
         {
           "type": "open",
-          "section": "Q3",
-          "q": "Design a mearly machine that print 'a' when the string \"0 10\" appears, I {0, 1\notherwise print 'b'.\n(15 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm - Final Exam.pdf",
-          "imageUrl": null,
+          "section": "2024–2025 Midterm — Q3 (40 Marks)",
+          "q": "Minimize the given 6-state DFA (Q0..Q5; F = {Q1, Q2, Q5}) where Q0(0->Q1,1->Q2), Q1(0->Q3,1->Q4), Q2(0->Q4,1->Q3), Q3(0,1->Q5), Q4(0,1->Q5), Q5(0,1->Q5).",
+          "answer": "Partition refinement:\n- Final states: {Q1, Q2, Q5}; Non-final: {Q0, Q3, Q4}.\n- On 0,1: Q5 stays in Final ({Q5}), while Q1,Q2 go to {Q3,Q4} (Non-final) => {Q1, Q2} and {Q5} split.\n- On 0,1: Q0 goes to {Q1,Q2} and Q3,Q4 go to {Q5} => {Q0} and {Q3, Q4} split.\nMinimized DFA (4 states): [Q0] --0,1--> [Q1Q2](F) --0,1--> [Q3Q4] --0,1--> [Q5](F, self-loop 0,1).",
+          "exp": "Accepts all strings of length 1 or length >= 3; equivalent pairs are {Q1, Q2} and {Q3, Q4}.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=1T8myM0rowDkFsndNkV5Q-geuA2LSfspH&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "if there's any.\n\nF- U moder",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm - Final Exam.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "1. When we minimize this finite automata the number of nodes will become 3.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm - Final Exam.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "2. The regular expression for this finite automata is (ab+ab)*.\n\nCFO",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm - Final Exam.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "3. A language L={wwr :w?(0,1)*, r>=O} can be designed using Mearly machine.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm - Final Exam.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "4. When every elements in set 'A' is an element of set 'B' we say that 'A' is a\nsubset of 'B'.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm - Final Exam.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "5. In the tree structure the node with children called leaf. F\n\nPage 1 of2",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm - Final Exam.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q4/ choose the correct answ er for the following",
-          "q": "1. The Language that can be accepted by this regu\nlar expression (a+bc)* is:",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm - Final Exam.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q4/ choose the correct answ er for the following",
-          "q": "2. The output function in Mearly machine is:\na) Ix Q\nb) IxQ ~Q",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm - Final Exam.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q4/ choose the correct answ er for the following",
-          "q": "3. The grammar G=({S},{a,b}{S a S b,S E},S) is acce pt L that:\n\nc) L={ aab, abb, aabbb, aaabb, ....\naaaabbbb, ...",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm - Final Exam.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q4/ choose the correct answ er for the following",
-          "q": "4. The prefix table of the string \"aabcabcaabc\" is:\n\ns. The regular expression for this finite automata\nis:\n\nA. (b+a(b+ba)*aa)*\nC. (a+b(b+ba)*aa)*\nB. (a+b(b+ab)*aa)*",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm - Final Exam.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1T8myM0rowDkFsndNkV5Q-geuA2LSfspH/preview",
-          "choicesPreview": [
-            "A. (b+a(b+ba)*aa)*",
-            "C. (a+b(b+ba)*aa)*",
-            "B. (a+b(b+ab)*aa)*"
-          ]
         }
       ],
       "codeBlocks": [],
@@ -1427,13 +1643,13 @@
       "id": "cot502-560fafb8",
       "driveId": "1YVDjb4_L5AN8Aflj1gF0aYT6di6KiVal",
       "year": "Archive",
-      "title": "Quiz-1",
+      "title": "Quiz 1 — Regular Expressions to Finite Automata (Groups A–D)",
       "track": "Theoretical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "Quiz-1",
       "sourcePath": "Asila / Quiz-1",
@@ -1441,14 +1657,38 @@
       "questions": [
         {
           "type": "open",
-          "section": "Exam Questions",
-          "q": "ae oa ; eS ne =~ a 3 « fl é Rebtel Repeal mapas a aoe Aab ele ems mre = 2 te\nont Aad sm@re- He Ors : ¢ Reed U dee Se tomy ma Z a\nGroupA\nGroup B I\nGroup C\nGroup D\n. Dw ad a fm —\na we Oat",
-          "code": "",
-          "filename": "Quiz-1",
-          "lang": "Java",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Quiz-1",
+          "section": "Quiz 1 — Group A",
+          "q": "Construct an NFA/DFA for the regular expression: (a + b)*abb",
+          "answer": "NFA (4 states): q0 (start, self-loop a,b) --a--> q1 --b--> q2 --b--> q3 (final).\nMinimal DFA (4 states): q0(a->q1,b->q0), q1(a->q1,b->q2), q2(a->q1,b->q3), q3(F: a->q1,b->q0).",
+          "exp": "Matches all strings over {a, b} ending with 'abb'.",
           "imageUrl": "https://drive.google.com/thumbnail?id=1YVDjb4_L5AN8Aflj1gF0aYT6di6KiVal&sz=w1200",
+          "previewUrl": "https://drive.google.com/file/d/1YVDjb4_L5AN8Aflj1gF0aYT6di6KiVal/preview"
+        },
+        {
+          "type": "open",
+          "section": "Quiz 1 — Group B",
+          "q": "Construct an NFA/DFA for the regular expression: (a + (ab)*)b",
+          "answer": "Language: either 'ab' (from 'a' followed by 'b') or (ab)^n b for n >= 0 (i.e., 'b', 'abb', 'ababb', ...).\nMinimal DFA: q0(a->q1, b->q2[F]), q1(a->dead, b->q3[F]), q2(a,b->dead), q3(a->q4, b->q2[F]), q4(b->q3[F], a->dead).",
+          "exp": "Note that (a + (ab)*)b = ab + (ab)*b; 'ab' is accepted at q3, and any (ab)^k followed by 'b' is accepted at q2.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1YVDjb4_L5AN8Aflj1gF0aYT6di6KiVal/preview"
+        },
+        {
+          "type": "open",
+          "section": "Quiz 1 — Group C",
+          "q": "Construct an NFA/DFA for the regular expression: (ab + ba)*",
+          "answer": "Minimal DFA (4 states, q0 start & final, q3 dead):\n- q0 (F): a->q1, b->q2\n- q1: b->q0, a->q3\n- q2: a->q0, b->q3\n- q3 (dead): a,b->q3",
+          "exp": "Accepts ε and any concatenation of 'ab' and 'ba' blocks.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1YVDjb4_L5AN8Aflj1gF0aYT6di6KiVal/preview"
+        },
+        {
+          "type": "open",
+          "section": "Quiz 1 — Group D",
+          "q": "Construct an NFA/DFA for the regular expression: a(b + c)*d",
+          "answer": "Minimal DFA (4 states, q0 start, q2 final, q3 dead):\n- q0: a->q1, b,c,d->q3\n- q1: b,c->q1, d->q2, a->q3\n- q2 (F): a,b,c,d->q3\n- q3 (dead): a,b,c,d->q3",
+          "exp": "Strings must start with 'a', have zero or more 'b'/'c' in the middle, and end with a single 'd'.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1YVDjb4_L5AN8Aflj1gF0aYT6di6KiVal/preview"
         }
       ],
@@ -1587,89 +1827,109 @@
     {
       "id": "cot502-4edfac27",
       "driveId": "1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc",
-      "year": "Archive",
-      "title": "Practical – Answer-Midterm (1)",
-      "track": "Practical",
+      "year": "2023–2024",
+      "title": "2023–2024 Midterm Examination (Theory)",
+      "track": "Theoretical",
       "category": "Midterm",
       "badge": "Midterm",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Java",
       "sourceName": "1.jpg",
       "sourcePath": "Practical / Answer-Midterm / 1.jpg",
       "rawPreview": "Ministry of High Bee | @ Time : 60 ee E 2023 — 2024 = idterm Examination “Wee",
       "questions": [
         {
+          "type": "mcq",
+          "section": "Q1) True or False — Correct the False (35 Marks)",
+          "q": "1. If A = {1, 2} and B = {1, 2, 3}, then we say that B is a proper subset of A.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. A is a proper subset of B (A ⊂ B), because every element of A is in B and A ≠ B.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) True or False — Correct the False (35 Marks)",
+          "q": "2. If there is an edge from A to B in a tree digraph, then B is a parent of A.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. A is the parent of B (and B is a child of A).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) True or False — Correct the False (35 Marks)",
+          "q": "3. A language that recognizes all strings of length 3 over Σ = {0, 1} is a finite set with eight elements.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True. Over a binary alphabet, |Σ^3| = 2^3 = 8 strings.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) True or False — Correct the False (35 Marks)",
+          "q": "4. Σ^0 = set of all strings of length 0: Σ^0 = {∅}.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. Σ^0 = {ε} (the set containing the empty string ε, not the empty set ∅).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) True or False — Correct the False (35 Marks)",
+          "q": "5. The language L = {a^n b^n} can be designed by a finite state machine.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False. L = {a^n b^n} requires unbounded counting, which an FSM with finite memory cannot perform (needs a PDA).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc/preview"
+        },
+        {
           "type": "open",
-          "section": "",
-          "q": "Ministry of High\n\nBee @ Time : 60 ee\nE 2023 — 2024\n\n= idterm Examination\n“Wee",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
+          "section": "Q2) DFA Language Recognition (20 Marks)",
+          "q": "Which language is recognized by the given DFA: A (start) --0,1--> B --0,1--> C (final) --0,1--> D (self-loop 0,1)?",
+          "answer": "L = {00, 01, 10, 11} — the set of all binary strings of length exactly 2.",
+          "exp": "Starting at A, any 2 symbols reach final state C; any 3rd symbol enters dead state D.",
           "imageUrl": "https://drive.google.com/thumbnail?id=1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc/preview"
         },
         {
           "type": "open",
-          "section": "Q1)",
-          "q": "1. If A={1,2} and B={1,2,3} then we say that B is a proper subset of A. g, aS c 3",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc&sz=w1200",
+          "section": "Q3) NFA Construction (20 Marks)",
+          "q": "Design an NFA that recognizes any binary string ending with 001.",
+          "answer": "4-state NFA:\n- q0 (start, self-loop 0,1) --0--> q1 --0--> q2 --1--> q3 (final).",
+          "exp": "The self-loop on q0 consumes any prefix, then transitions through 0 -> 0 -> 1 to accepting state q3.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc/preview"
         },
         {
           "type": "open",
-          "section": "Q1)",
-          "q": "2. If there is an edge from A to B in a tree diagraph then we B is a parent of A. A's Rarer",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "3. A language that recognize all strings of length 3 then the language is a finite set with eight\n\nelements. ~{ 7\n\n4. ¥° = set of all strings of length 0: 2° ={ g}. Gy ys { &3%",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "5. The language L={a\"b\"} can be designed by finite 22 machine. : { eal\n6 because need Coanh ame \\(Foms hes \\imiten 3s marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2 ) Which language can be recognized by this DFA.",
-          "q": "lee ie pos 2\n\nlz Bt, Hoy, 28S i.\nSek SOS\n\n(20 marks)\n\nby",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q7",
-          "q": "Design g/NFA that can recognize any string ends with 001.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q8",
-          "q": "Consider the alphabet > = {a, b}, describe (write) the regular expression aa for all\nstrings having bbbb as substring. RE. (a+b)* Chibé ) (a+4)”\nae Gur Uhh ae om\n\nLecturer Name:\nDr. Sara Raouf Muhamad Amin\n\nPage of\n\nee coe",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc&sz=w1200",
+          "section": "Q4) Regular Expression (25 Marks)",
+          "q": "Consider the alphabet Σ = {a, b}. Write the regular expression for all strings having \"bbbb\" as a substring.",
+          "answer": "(a + b)* bbbb (a + b)*",
+          "exp": "Allows any prefix over {a, b}, followed by four consecutive 'b's, followed by any suffix over {a, b}.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1O-s0R-GfMah59NqVSlPdYiMr5nBCPWFc/preview"
         }
       ],

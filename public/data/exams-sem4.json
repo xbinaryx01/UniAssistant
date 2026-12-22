@@ -5599,235 +5599,424 @@
       "id": "mus404-08db34d9",
       "driveId": "1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9",
       "year": "2025",
-      "title": "Final-1st-2025",
+      "title": "2024–2025 Final Exam — 1st Attempt (Theory)",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "pdf",
       "pages": 3,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Media",
       "sourceName": "Final-1st-2025.pdf",
       "sourcePath": " Previous Years / Theory / Asila / Final-1st-2025.pdf",
       "rawPreview": "Department Final Exam. - 1! Attempt. Answer all the questions QI/ Choose the correct or best alternative in the following: (45 marks) 1, Which of the ",
       "questions": [
         {
-          "type": "open",
-          "section": "Min\\try of Higher Education Semester: 4th",
-          "q": "Department\n\nFinal Exam. - 1! Attempt.\n\nAnswer all the questions\nQI/ Choose the correct or best alternative in the following: (45 marks)\n\n1. Which of the following image enhancement operations modifies each pixel\nindependently of its neighbors?\nA) Point operation ask operation C) Global operation D) Spatial filtering\nC2_ In the RGB color model, what is the hue value corresponding to pure green in the\n\nHSV space?\n‘A) 0° sy C) 120° B)-246°",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "1. Which of the following image enhancement operations modifies each pixel independently of its neighbors?",
+          "options": [
+            "A) Point operation",
+            "B) Mask operation",
+            "C) Global operation",
+            "D) Spatial filtering"
+          ],
+          "ansIdx": 0,
+          "exp": "Point operations compute each output pixel solely from its own input value (e.g., contrast stretching, thresholding).",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
-          "type": "open",
-          "section": "Min\\try of Higher Education Semester: 4th",
-          "q": "3. Which of the following formats is-vector-based And commonly used for high-end\nprinters due to its typesetting capabilities?\nPNG PEG C) PostScript (PS) BY-GIF_",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "2. In the RGB color model, what is the hue value corresponding to pure green in the HSV space?",
+          "options": [
+            "A) 0°",
+            "B) 60°",
+            "C) 120°",
+            "D) 240°"
+          ],
+          "ansIdx": 2,
+          "exp": "On the HSV color wheel: Red = 0°, Yellow = 60°, Green = 120°, Cyan = 180°, Blue = 240°, Magenta = 300°.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
-          "type": "open",
-          "section": "Min\\try of Higher Education Semester: 4th",
-          "q": "4. What is the main disadvantage of bitmap graphics compared to draw-type\n\ngraphics?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview",
-          "choicesPreview": [
-            "A. Cannot represent 3D",
-            "B. Lower color depth",
-            "C. Lack of interactivi sD) seer file size and distortion during scaling + 5. Which feature of multimedia authoring tools allows for building a project that doesn’t require the full authoring software to run? ‘ A) Interactivity features B) Playback features C) Runtime delivery feature/D) Editing features <"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Min\\try of Higher Education Semester: 4th",
-          "q": "6. In digital image processing, reducing continuous measurement values to discrete\nlevels is known as:\nSampling B)Clipping C) Quantization BD Tensformaton",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "3. Which of the following formats is vector-based and commonly used for high-end printers due to its typesetting capabilities?",
+          "options": [
+            "A) PNG",
+            "B) JPEG",
+            "C) PostScript (PS)",
+            "D) GIF"
+          ],
+          "ansIdx": 2,
+          "exp": "PostScript (PS) is an Adobe page-description vector language designed for high-resolution printing and typesetting.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
-          "type": "open",
-          "section": "Min\\try of Higher Education Semester: 4th",
-          "q": "7. Which file format supports up to 48° jit color and includes alpha-channel and\ngamma correction?\nA) JPE B))BMP C) PNG D) GIF",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "4. What is the main disadvantage of bitmap graphics compared to draw-type (vector) graphics?",
+          "options": [
+            "A) Cannot represent 3D",
+            "B) Lower color depth",
+            "C) Lack of interactivity",
+            "D) Larger file size and distortion during scaling"
+          ],
+          "ansIdx": 3,
+          "exp": "Bitmaps store pixel grids, leading to larger files and pixelation/aliasing when scaled up.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
-          "type": "open",
-          "section": "Min\\try of Higher Education Semester: 4th",
-          "q": "8. What distinguishes the CMYK color model from RGB?\nA) CMYK is used for digital displays\nOrcs is subtractive; CMYK is additive\n) CMYK uses ink absorption, RGB uses light emission\nD) CMYK has lower resolution",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "5. Which feature of multimedia authoring tools allows for building a project that doesn't require the full authoring software to run?",
+          "options": [
+            "A) Interactivity features",
+            "B) Playback features",
+            "C) Runtime delivery feature",
+            "D) Editing features"
+          ],
+          "ansIdx": 2,
+          "exp": "Runtime delivery (cross-platform/standalone player) lets end users run the compiled multimedia project without installing the authoring suite.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
-          "type": "open",
-          "section": "Min\\try of Higher Education Semester: 4th",
-          "q": "9. Which of the following techniques would be best suited to extract features from an\nimage using frequency components?\nAj-Region growing BY Boundary detec) requency domain transformation D) Spatial\nfiltering\n\n3 of 1Page\n\nCamScanner\n\n> Which\nIfe wv,",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "6. In digital image processing, reducing continuous measurement values to discrete levels is known as:",
+          "options": [
+            "A) Sampling",
+            "B) Clipping",
+            "C) Quantization",
+            "D) Transformation"
+          ],
+          "ansIdx": 2,
+          "exp": "Sampling discretizes spatial coordinates; quantization discretizes amplitude/intensity values into finite levels.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
-          "type": "open",
-          "section": "Min\\try of Higher Education Semester: 4th",
-          "q": "10. The image segmentation technique that groups data not based on spatial proximity\n\nbut on similar characteristics is:\n\nA. Boundary detection B) Region growing g Clustering Oy Flexing\nB. Directs interface design\nC. Oversees overall project and funding\nD. Creates multimedia scripts",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "7. Which file format supports up to 48-bit color and includes alpha-channel and gamma correction?",
+          "options": [
+            "A) JPEG",
+            "B) BMP",
+            "C) PNG",
+            "D) GIF"
+          ],
+          "ansIdx": 2,
+          "exp": "PNG supports up to 48-bit truecolor, lossless compression, alpha transparency, and gamma correction.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview",
-          "choicesPreview": [
-            "A. Boundary detection B) Region growing g Clustering Oy Flexing",
-            "B. Directs interface design",
-            "C. Oversees overall project and funding",
-            "D. Creates multimedia scripts"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
-          "type": "open",
-          "section": "Min\\try of Higher Education Semester: 4th",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "8. What distinguishes the CMYK color model from RGB?",
+          "options": [
+            "A) CMYK is used for digital displays",
+            "B) RGB is subtractive; CMYK is additive",
+            "C) CMYK uses ink absorption, RGB uses light emission",
+            "D) CMYK has lower resolution"
+          ],
+          "ansIdx": 2,
+          "exp": "CMYK is a subtractive model based on ink absorbing wavelengths on paper; RGB is an additive model based on emitting light on screens.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "9. Which of the following techniques would be best suited to extract features from an image using frequency components?",
+          "options": [
+            "A) Region growing",
+            "B) Boundary detection",
+            "C) Frequency domain transformation",
+            "D) Spatial filtering"
+          ],
+          "ansIdx": 2,
+          "exp": "Frequency domain transforms (e.g., DFT/DCT) represent an image by its spatial frequency components.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "10. The image segmentation technique that groups data not based on spatial proximity but on similar characteristics is:",
+          "options": [
+            "A) Boundary detection",
+            "B) Region growing",
+            "C) Clustering",
+            "D) Filtering"
+          ],
+          "ansIdx": 2,
+          "exp": "Clustering (e.g., K-means) partitions pixels in feature space by similarity rather than spatial adjacency.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "11. What role does the Executive Producer play in a multimedia team?",
+          "options": [
+            "A) Manages technical implementation",
+            "B) Directs interface design",
+            "C) Oversees overall project and funding",
+            "D) Creates multimedia scripts"
+          ],
+          "ansIdx": 2,
+          "exp": "The Executive Producer is responsible for overall project direction, financing, and business oversight.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "12. What is the primary role of a frame buffer in an interactive graphics display?",
+          "options": [
+            "A) To manage network communication",
+            "B) To convert vectors into bitmaps",
+            "C) To store image data for the display system",
+            "D) To interpret user input devices"
+          ],
+          "ansIdx": 2,
+          "exp": "The frame buffer is video memory that holds the pixel intensity matrix currently being scanned to the monitor.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
           "q": "13. Which protocol ensures secure data transmission over the web using encryption?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "options": [
+            "A) HTTP",
+            "B) FTP",
+            "C) HTTPS",
+            "D) TCP"
+          ],
+          "ansIdx": 2,
+          "exp": "HTTPS layers HTTP over TLS/SSL to encrypt web traffic.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview",
-          "choicesPreview": [
-            "A. HTTP",
-            "B. FTP",
-            "C. HTTPS",
-            "D. TCP . What distinguishes hypermedia from hypertext? .) Hypermedia only supports text Hypermedia cannot be used on the web lypermedia includes text, graphics, sound, and video D) Hypermedia lacks interactivity ."
-          ]
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
-          "type": "open",
-          "section": "Min\\try of Higher Education Semester: 4th",
-          "q": "15. Which of the following is true regarding the quantization step in image digitization?\n\nA. It affects spatial resolution .\nC. It maps sampled values to discrete gray levels\nD. It enhances image brightness",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "14. What distinguishes hypermedia from hypertext?",
+          "options": [
+            "A) Hypermedia only supports text",
+            "B) Hypermedia cannot be used on the web",
+            "C) Hypermedia includes text, graphics, sound, and video",
+            "D) Hypermedia lacks interactivity"
+          ],
+          "ansIdx": 2,
+          "exp": "Hypermedia extends hypertext by linking non-text media (images, audio, video, animation) as well as text.",
           "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview",
-          "choicesPreview": [
-            "A. It affects spatial resolution .",
-            "C. It maps sampled values to discrete gray levels",
-            "D. It enhances image brightness"
-          ]
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
-          "type": "open",
-          "section": "Q2/",
-          "q": "statement is false describe why. (30 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (45 Marks)",
+          "q": "15. Which of the following is true regarding the quantization step in image digitization?",
+          "options": [
+            "A) It affects spatial resolution",
+            "B) It converts analog coordinates to digital",
+            "C) It maps sampled values to discrete gray levels",
+            "D) It enhances image brightness"
+          ],
+          "ansIdx": 2,
+          "exp": "Quantization maps continuous sampled intensity values to a finite set of discrete gray/color levels.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "1. A printing machine uses additive mixing to create images by combining colors.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — printing uses subtractive mixing (CMYK inks absorb light).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "2. In printing, the initial brightness of a color stays the same as layers of ink are applied.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — adding ink layers absorbs more light and reduces brightness.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "3. The Windows function typically used to 'play' a WMF file is `DisplayMetaFile()`.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — the Win32 API function is `PlayMetaFile()`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "4. WMF files are limited to 4 GB in size.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — WMF files are limited to 16-bit coordinates / small legacy limits (or not 4 GB; EMF lifted WMF's 16-bit limitations).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "5. A WMF file typically describes bitmap graphics.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — WMF (Windows Metafile) primarily stores vector graphics (GDI drawing commands), though it can also embed bitmaps.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "6. In the HSV color model, Saturation specifies the angle of the color on the RGB color circle.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — Hue (0°–360°) specifies the angle on the color wheel; Saturation specifies color purity.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "7. In the HSV color model, a saturation level of 50% yields grayscale.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — 0% saturation yields grayscale (shades of gray).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "8. The common follow-up process after finding lines or edges in boundary detection is Clustering.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — the follow-up step is post-processing (edge linking / thinning / boundary following).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "9. Point operations modify each pixel based on its own value as well as its neighbors.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — Mask (neighborhood) operations use neighboring pixels; point operations use only the pixel's own value.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "10. It is essential to ensure that the programs meet the objectives of the project during the Testing Stage.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — the Testing stage verifies functionality, platform compatibility, and alignment with project objectives.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
           "type": "open",
-          "section": "Q2/",
-          "q": "1- What process does a printing machine use to create images by combining colors? >\nAdditive mixing, SUPLTYactive MK AW",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "section": "Q3) Fill in the Blanks (15 Marks)",
+          "q": "1. The process of measuring the value of the image function f(x, y) at discrete intervals in space is known as ________.",
+          "answer": "sampling",
+          "exp": "Sampling discretizes continuous spatial coordinates (x, y) into a grid of pixels.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
           "type": "open",
-          "section": "Q2/",
-          "q": "2- In the context of printing, what happens Nee brightness of a color as layers of ink\n\nare applied? > It stays the same. e",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "section": "Q3) Fill in the Blanks (15 Marks)",
+          "q": "2. The ________ image enhancement operation modifies each pixel based on its own value and the values of its neighboring pixels.",
+          "answer": "mask (or neighborhood)",
+          "exp": "Mask/spatial filtering operations compute a new pixel value using a kernel over its neighborhood.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
           "type": "open",
-          "section": "Q2/",
-          "q": "3- Which function is typically used to \"play\" a WMF file in Windows? >\nDisplayMetaFileQ .",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "section": "Q3) Fill in the Blanks (15 Marks)",
+          "q": "3. In the HSV color space, a hue angle of 240° corresponds to the color ________.",
+          "answer": "blue",
+          "exp": "In HSV: 0° = Red, 120° = Green, 240° = Blue.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
           "type": "open",
-          "section": "Q2/",
-          "q": "4- What is a characteristic of WMF files regarding size limitations? > They are limited to 4\nGBin size. UA\\VWt teal Yenole’",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "section": "Q3) Fill in the Blanks (15 Marks)",
+          "q": "4. The ________ protocol is used for securely transmitting web content and is based on HTTP combined with SSL/TLS encryption.",
+          "answer": "HTTPS",
+          "exp": "HTTPS encrypts HTTP traffic using SSL/TLS.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
           "type": "open",
-          "section": "Q2/",
-          "q": "5- What type of graphics does a WMF file typically describe? > Bitmap graphics .",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "section": "Q3) Fill in the Blanks (15 Marks)",
+          "q": "5. In multimedia authoring, ________ tools organize media elements along branching paths using icons or events.",
+          "answer": "icon-based (or event-driven)",
+          "exp": "Icon-based / event-driven authoring tools (e.g., Authorware) arrange objects as flowcharts of icons and events.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         },
         {
           "type": "open",
-          "section": "Q2/",
-          "q": "6- Which dimension of the HSV color model specifies the angle of the color on the RGB\n\ncolor circle? > Saturation . \\\\U@",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/",
-          "q": "7- In the HSV color model, what level of saturation yields grayscale? > por.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/",
-          "q": "8- What is the common follow-up process after finding lines or edges in boundary detection?\n\n> Clustering . p est 0 fo cessing\n\n3 of 2Page\n\nCamScanner\n\nMes",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q2/",
-          "q": "9- Which type of operation requires modification of each pixel based on its values as well as\nits neighbors? > Point operations.\n\n10- _It is essential to ensure that the programs meet the objectives of the project during the\n\n/ > Testing Stage.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "1. The process of measuring the value of the image function f(x,y) at discrete intervals in\nspace is known as __ Ly) © went one,",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q3/",
-          "q": "2. The ? six __ image enhancement operation modifies each pixel based on its own\nvalue and the values of its neighboring pixels.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Final-1st-2025.pdf",
+          "section": "Q4) Matching (10 Marks)",
+          "q": "Match each multimedia term to its definition:\n1. YIQ Color Space | 2. Region Growing | 3. CMYK | 4. Quantization | 5. PostScript | 6. Java 3D | 7. GIF | 8. Point Operations | 9. URL | 10. Time-based Authoring Tools",
+          "answer": "1→B (NTSC format separating luminance from chrominance)\n2→D (Captures features like homogeneity to segment similar areas)\n3→E (Subtractive 4-component print color model)\n4→A (Reduces continuous signals to discrete brightness levels)\n5→C (Vector-based graphic format used by printers)\n6→F (Tool for constructing and rendering 3D objects)\n7→G (Limited to 8 bpp, uses LZW compression)\n8→H (Modifies each pixel independently of its neighborhood)\n9→I (Structured address identifying an Internet resource)\n10→J (Organizes media elements along a timeline)",
+          "exp": "Exact 1-to-1 matching from Q4 of the 2024–2025 Final Exam.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1At3vE8fNSWYfeWiMX0aXjX8H_wnWduj9/preview"
         }
@@ -5842,13 +6031,13 @@
       "id": "mus404-b707ef16",
       "driveId": "1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh",
       "year": "2025–2026",
-      "title": "Theory – Final 2026 (1)",
+      "title": "2025–2026 Final Exam — 1st Attempt (Theory)",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Media",
       "sourceName": "1.jpg",
       "sourcePath": "( 2025-2026)Files  / Theory / Final 2026 / 1.jpg",
@@ -5856,74 +6045,74 @@
       "questions": [
         {
           "type": "open",
-          "section": "(Final Exam_(S‘attem pt)",
-          "q": "QI/ What are the basic components of a multimedia s\nexplain how they differ in handling multimedia tasks.\n\nWut devs ce)\n\nOur Pur\n\nfre 5 ¢ OK\n\nProcessing “NIT",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh&sz=w1200",
+          "section": "Q1) Multimedia System Components (5 Marks)",
+          "q": "What are the basic components of a multimedia system? Describe each component and explain how they differ in handling multimedia tasks. Support your answer with an example.",
+          "answer": "1. Input Devices (microphone, camera, scanner, keyboard): capture raw analog/digital media.\n2. Processing Unit (CPU + GPU/DSP): CPU handles logic, control, and coordination; GPU accelerates parallel graphics, video decoding, and 3D rendering.\n3. Storage Devices (SSD, HDD, RAM): RAM holds active frame/audio buffers; SSD/HDD store large media assets.\n4. Output Devices (monitor, speakers, projector): render visual and audio streams to the user.\nExample: Recording a video lecture uses a webcam/mic (input), CPU/GPU encodes H.264 video (processing), saves the MP4 to SSD (storage), and plays it on screen/speakers (output).",
+          "exp": "Each hardware tier plays a distinct role in capturing, processing, storing, and presenting synchronized media.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh/preview"
         },
         {
           "type": "open",
-          "section": "Q2/ Explain the stages of develo",
-          "q": "possible consequences if the testin",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh&sz=w1200",
+          "section": "Q2) Multimedia Project Stages (5 Marks)",
+          "q": "Explain the stages of developing a multimedia project. Then, critically discuss the possible consequences if the testing stage is skipped in the development process.",
+          "answer": "Four core stages: (1) Planning & Costing — define goals, audience, budget, timeline, and team; (2) Designing & Producing — create storyboards, UI, media assets, and assemble the product; (3) Testing — alpha/beta testing to verify functionality, usability, and cross-platform compatibility; (4) Delivering — package, deploy, and maintain the product.\nConsequences of skipping Testing: undetected bugs/crashes, broken navigation/links, incompatible media codecs on user devices, poor UX, costly post-release patches, and loss of client trust.",
+          "exp": "Testing catches technical and usability defects before costly public deployment.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh/preview"
         },
         {
           "type": "open",
-          "section": "Q3",
-          "q": "Compare three image file formats (JPEG, PNG, GIF, TIFF) in terms of:\n1. Compression\n2. Quality\n\n3. Use cases\n\nThen justify which format is most suitable for:\n\n1. Web images\n2. Professional printing",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh&sz=w1200",
+          "section": "Q3) Image File Formats Comparison (5 Marks)",
+          "q": "Compare three image file formats (from JPEG, PNG, GIF, TIFF) in terms of Compression, Quality, and Use cases. Then justify which format is most suitable for: (1) Web images, (2) Professional printing.",
+          "answer": "Comparison:\n- JPEG: Lossy compression; good for photos but degrades with repeated saves; ideal for web photography.\n- PNG: Lossless compression with alpha transparency; sharp quality; ideal for web UI, logos, and screenshots.\n- TIFF: Uncompressed or lossless (LZW/ZIP), supports CMYK and high bit depth; huge files; ideal for print/publishing.\nJustification:\n1. Web images: JPEG (for photographs, small size/fast load) and PNG (for logos/transparency).\n2. Professional printing: TIFF because it preserves lossless detail, high bit depth, and native CMYK color space.",
+          "exp": "Format selection balances compression ratio, lossless fidelity, transparency, and color space support.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh/preview"
         },
         {
           "type": "open",
-          "section": "Q4/ Fill in the Blank Questions",
-          "q": "1. In the multimedia pre\ntasks happens in the\n\nStage.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh&sz=w1200",
+          "section": "Q4) Fill in the Blanks (5 Marks)",
+          "q": "1. In the multimedia project stages, creating the actual product and performing planned tasks happens in the ________ stage.",
+          "answer": "Designing and Producing (Production)",
+          "exp": "The Designing & Producing stage executes the plan to build media assets and the working application.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh/preview"
         },
         {
           "type": "open",
-          "section": "Q4/ Fill in the Blank Questions",
-          "q": "2. In computer graphics, the\n\n5 : Stores the image as a matrix of intensi\nvalues before displaying it on the monitor : Z",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh&sz=w1200",
+          "section": "Q4) Fill in the Blanks (5 Marks)",
+          "q": "2. In computer graphics, the ________ stores the image as a matrix of intensity values before displaying it on the monitor.",
+          "answer": "frame buffer",
+          "exp": "The frame buffer holds the rasterized pixel intensity matrix sent to the display controller.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh/preview"
         },
         {
           "type": "open",
-          "section": "Q4/ Fill in the Blank Questions",
-          "q": "3. In raster graphics, images are Tepresented usin:\n\n. . 7; h\nTepresenting a tiny part of the image, SE Gall OF cae",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh&sz=w1200",
+          "section": "Q4) Fill in the Blanks (5 Marks)",
+          "q": "3. In raster graphics, images are represented using a grid of ________, each representing a tiny part of the image.",
+          "answer": "pixels",
+          "exp": "A raster (bitmap) image is a 2D array of picture elements (pixels).",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh/preview"
         },
         {
           "type": "open",
-          "section": "Q4/ Fill in the Blank Questions",
-          "q": "4. JPEG uses Compression, which : .\n‘ > Ted\nquality. uces file size but may reduce image",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh&sz=w1200",
+          "section": "Q4) Fill in the Blanks (5 Marks)",
+          "q": "4. JPEG uses ________ compression, which reduces file size but may reduce image quality.",
+          "answer": "lossy",
+          "exp": "JPEG discards imperceptible high-frequency visual information via DCT quantization.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh/preview"
         },
         {
           "type": "open",
-          "section": "Q4/ Fill in the Blank Questions",
-          "q": "5. Inthe CM “Ne\nblack. :\n\nystem? Describe each component and\nSupport your answer with an example.\n\nping a multimedia project. Then, Critically discuss the\nig Stage is skipped in the development process.\n\n‘oject Stages, Creating the actual product and performing planned\n\ncolor model, colors are created using cyan, magenta, yellow, and\n\nClass: Second Stage\n\nDatel} Z 2026\n\n(S marks)\n\n(S marks)\n\n( marks)\n\n(S marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 1.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh&sz=w1200",
+          "section": "Q4) Fill in the Blanks (5 Marks)",
+          "q": "5. In the ________ color model, colors are created using cyan, magenta, yellow, and black.",
+          "answer": "CMYK",
+          "exp": "CMYK (Cyan, Magenta, Yellow, Key/Black) is the standard subtractive model for color printing.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1d0eeCTLFg4C3tNkegGfbgaOPdw1XLWeh/preview"
         }
       ],
@@ -5937,260 +6126,394 @@
       "id": "mus404-54f48588",
       "driveId": "1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt",
       "year": "2025",
-      "title": "Midterm-2025",
+      "title": "2024–2025 Midterm Exam (Theory)",
       "track": "Theoretical",
       "category": "Midterm",
       "badge": "Midterm",
       "ext": "pdf",
       "pages": 3,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Media",
       "sourceName": "Midterm-2025.pdf",
       "sourcePath": " Previous Years / Theory / Asila / Midterm-2025.pdf",
       "rawPreview": "Department/ Information System Eng. ‘ Mid Term Examination",
       "questions": [
         {
-          "type": "open",
-          "section": "",
-          "q": "Department/ Information System Eng. ‘\n\nMid Term Examination",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (30 Marks)",
+          "q": "1. In the context of multimedia, how is a 'frame' specifically defined?",
+          "options": [
+            "A) A single static image utilized in multimedia applications.",
+            "B) A dynamic composition of various media elements synchronized within a specific time interval.",
+            "C) A temporal sequence of identical images sharing similar characteristics occurring at a specific frame rate.",
+            "D) A unit of measurement denoting the storage capacity of multimedia files."
+          ],
+          "ansIdx": 0,
+          "exp": "A frame is a single static image in a video or animation sequence.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (30 Marks)",
+          "q": "2. How does 'audio' as a concept differ from the more general idea of 'sound' within multimedia discussions?",
+          "options": [
+            "A) Sound encompasses all auditory phenomena, whereas audio is limited to human-perceptible frequencies.",
+            "B) Audio pertains solely to recorded sounds, whereas sound encompasses both natural and synthetic auditory inputs.",
+            "C) Sound denotes acoustic vibrations across all spectrums, while audio refers specifically to human-discernible frequencies.",
+            "D) Audio is exclusively associated with digital media, whereas sound is inclusive of both analog and digital auditory elements."
+          ],
+          "ansIdx": 2,
+          "exp": "Sound covers all acoustic vibrations, whereas audio specifically refers to sounds within the human hearing range (~20 Hz–20 kHz) used in media.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (30 Marks)",
+          "q": "3. What best characterizes a multimedia system that supports interactivity?",
+          "options": [
+            "A) A system where the user passively receives content from a single source.",
+            "B) A system where the user can control the delivery and timing of elements.",
+            "C) A system where the user is restricted to linear navigation through the content.",
+            "D) A system where the user has limited control over the media playback speed."
+          ],
+          "ansIdx": 1,
+          "exp": "Interactive multimedia gives the user control over what elements are delivered and when.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (30 Marks)",
+          "q": "4. How do the features of linear and nonlinear multimedia differ?",
+          "options": [
+            "A) Linear multimedia allows users to control navigation, while nonlinear multimedia is passive viewing.",
+            "B) Linear multimedia provides interactive features, while nonlinear multimedia restricts user interaction.",
+            "C) Linear multimedia is interactive with navigational control, while nonlinear multimedia offers passive viewing.",
+            "D) Linear multimedia is passive viewing, while nonlinear multimedia grants users navigational control."
+          ],
+          "ansIdx": 3,
+          "exp": "Linear media plays start-to-finish without user control (e.g., cinema movie); nonlinear media allows interactive navigation (e.g., website, game).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (30 Marks)",
+          "q": "5. What accurately explains the differences between hypermedia, hypertext, and hyperlinks?",
+          "options": [
+            "A) Hypermedia refers to interconnected multimedia elements, while hypertext denotes text-based links, and hyperlink is a broader term encompassing both.",
+            "B) Hypermedia is used interchangeably with hypertext, while hyperlink refers to embedded media.",
+            "C) Hypertext is a subset of hypermedia focusing on linked text, while hyperlink denotes the navigational elements used within hypertext documents.",
+            "D) Hypermedia and hypertext are synonymous, while hyperlink refers to text-based links."
+          ],
+          "ansIdx": 2,
+          "exp": "Hypertext is a text-only subset of hypermedia, and hyperlinks are the clickable navigational links connecting nodes.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (30 Marks)",
+          "q": "6. Which digital audio software is ideal for creating and manipulating MIDI, as well as offering advanced capabilities for audio mixing, recording, and editing?",
+          "options": [
+            "A) Cool Edit",
+            "B) Sound Forge",
+            "C) Pro Tools",
+            "D) None of the above"
+          ],
+          "ansIdx": 2,
+          "exp": "Avid Pro Tools is an industry-standard DAW supporting MIDI sequencing, multitrack recording, mixing, and editing.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (30 Marks)",
+          "q": "7. Which statement accurately describes a key feature of multimedia authoring tools?",
+          "options": [
+            "A) Organizational tools focus primarily on coding and scripting techniques.",
+            "B) Programming features in authoring tools typically involve low-level languages.",
+            "C) Interactivity features in authoring tools enable users to control navigation based on decision outcomes.",
+            "D) Playback features in authoring tools allow for prolonged testing periods without user interaction."
+          ],
+          "ansIdx": 2,
+          "exp": "Interactivity features allow branching and user-controlled navigation based on input/decisions.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (30 Marks)",
+          "q": "8. During which stage of the multimedia development life cycle do developers work iteratively with the client to ensure their requirements are fully met?",
+          "options": [
+            "A) Designing and producing",
+            "B) Testing",
+            "C) Delivering",
+            "D) Planning"
+          ],
+          "ansIdx": 0,
+          "exp": "During Designing and Producing, developers perform planned tasks with iterative feedback cycles from the client.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (30 Marks)",
+          "q": "9. What statement best encapsulates the core nature of multimedia development?",
+          "options": [
+            "A) Multimedia developers must possess extensive computer science experience to excel.",
+            "B) Multimedia developers are exclusively referred to as computer scientists.",
+            "C) Successful multimedia development necessitates proficiency in various disciplines such as computers, text, graphic arts, sound, and video.",
+            "D) The multimedia skill set is typically confined to a single individual."
+          ],
+          "ansIdx": 2,
+          "exp": "Multimedia production is interdisciplinary, combining computing, text, graphic design, audio, and video.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Correct Answer (30 Marks)",
+          "q": "10. Which of the following accurately describes the function of the display controller in a modern graphics display system?",
+          "options": [
+            "A) It stores the displayed image as a matrix of intensity values.",
+            "B) It generates the visual output on the display monitor.",
+            "C) It serves as an interface between the frame buffer and the monitor.",
+            "D) It determines the resolution of the displayed image."
+          ],
+          "ansIdx": 2,
+          "exp": "The display controller reads pixel data from the frame buffer and converts it into signals driving the monitor.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "1. 3D capture technology is designed for capturing multiple actors simultaneously, enabling realistic animated models with natural movements for virtual studios.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — 3D motion capture records live actors' movements to drive realistic 3D character animation.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "2. 'Multiple views' facilitates the development of interfaces that connect real and virtual humans, supporting augmented storytelling.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — that describes Augmented Interaction applications.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "3. 'Web site' refers to a computer system responsible for delivering requested web pages to users' devices.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — a Web server (not web site) is the computer/software that delivers requested web pages.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "4. Digital Audio software simulates a professional audio studio environment, enabling multitrack production, sound file editing, and DSP effects.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — Digital Audio editors/DAWs provide multitrack mixing, editing, and DSP effects.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "5. Adobe Photoshop is a robust publishing tool capable of exporting graphics for web use.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — Adobe PageMaker / InDesign is the desktop publishing tool (Photoshop is an image-editing tool).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "6. Macromedia Freehand is specialized software for creating web-optimized graphics.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — Macromedia Fireworks is specialized for web-optimized graphics (FreeHand is vector illustration).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "7. Adobe Premiere is a user-friendly nonlinear video editing tool supporting multiple video/audio tracks, superimpositions, and virtual clips.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — Adobe Premiere is a nonlinear video editor with multi-track editing and compositing.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "8. Camtasia is a video editing software developed by Apple, exclusively available for Macintosh systems.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — Final Cut Pro / iMovie is Apple's Mac-exclusive editor; Camtasia is made by TechSmith for Windows and macOS.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "9. Programming features involve the organization, design, and production process including storyboarding and flowcharting.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — that describes Organizing features of authoring tools.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (30 Marks)",
+          "q": "10. Flash became popular for handling vector and raster images, interactive advertising, web components, games, movies, and phone apps.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — Adobe/Macromedia Flash was widely used for interactive vector/raster web animations and apps.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
         },
         {
           "type": "open",
-          "section": "Q1)",
-          "q": "1- In the context of multimedia, how is a \"frame\" specifically defined?\n\nA. A single static image utilized in multimedia applications.\nB. A dynamic composition of various media elements synchronized within a specific time\nC. A temporal sequence of identical images sharing similar characteristics occurring at a specific",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview",
-          "choicesPreview": [
-            "A. A single static image utilized in multimedia applications.",
-            "B. A dynamic composition of various media elements synchronized within a specific time",
-            "C. A temporal sequence of identical images sharing similar characteristics occurring at a specific"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "2- How does \"audio\" as a concept differ from the more general idea of \"sound\" within\nmultimedia discussions?\n\nA. Sound encompasses all auditory phenomena, whereas audio is limited to human-perceptible\nB. Audio pertains solely to recorded sounds, whereas sound encompasses both natural and\nC. Sound denotes acoustic vibrations across all spectrums, while audio refers specifically to\nD. Audio is exclusively associated with digital media, whereas sound is inclusive of both analog",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview",
-          "choicesPreview": [
-            "A. Sound encompasses all auditory phenomena, whereas audio is limited to human-perceptible",
-            "B. Audio pertains solely to recorded sounds, whereas sound encompasses both natural and",
-            "C. Sound denotes acoustic vibrations across all spectrums, while audio refers specifically to",
-            "D. Audio is exclusively associated with digital media, whereas sound is inclusive of both analog"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "3- What best characterizes a multimedia system that supports interactivity?\n\nA. A system where the user passively receives content from a single source.\nB. Asystem where the user can control the delivery and timing of elements.\nC. A system where the user is restricted to linear navigation through the content.\nD. A system where the user has limited control over the media playback speed.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview",
-          "choicesPreview": [
-            "A. A system where the user passively receives content from a single source.",
-            "B. Asystem where the user can control the delivery and timing of elements.",
-            "C. A system where the user is restricted to linear navigation through the content.",
-            "D. A system where the user has limited control over the media playback speed."
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "4- How do the features of linear and nonlinear multimedia differ, and which description best\ncaptures these distinctions?\n\nA. Linear multimedia allows users to control navigation, while nonlinear multimedia is passive\nB. Linear multimedia provides interactive features, while nonlinear multimedia restricts user\nD. Linear multimedia is passive viewing, while nonlinear multimedia grants users navigational",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview",
-          "choicesPreview": [
-            "A. Linear multimedia allows users to control navigation, while nonlinear multimedia is passive",
-            "B. Linear multimedia provides interactive features, while nonlinear multimedia restricts user",
-            "D. Linear multimedia is passive viewing, while nonlinear multimedia grants users navigational"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "5- What accurately explains the differences between hypermedia, hypertext, and hyperlinks?\n\nA. Hypermedia refers to a collection of interconnected multimedia elements, while hypertext\nC. Hypertext is a subset of hypermedia, focusing solely on multimedia content, while\nD. Hypermedia and hypertext are synonymous terms, both describing the interconnected",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview",
-          "choicesPreview": [
-            "A. Hypermedia refers to a collection of interconnected multimedia elements, while hypertext",
-            "C. Hypertext is a subset of hypermedia, focusing solely on multimedia content, while",
-            "D. Hypermedia and hypertext are synonymous terms, both describing the interconnected"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "6- Which digital audio software is ideal for creating and manipulating MIDI, as well as offering\nadvanced capabilities for audio mixing, recording, and editing?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview",
-          "choicesPreview": [
-            "A. Cool Edit",
-            "B. Sound Forge",
-            "C. Pro Tools",
-            "D. None of the above"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "7- Which digital audio software is ideal for creating and manipulating MIDI, as well as offerin\nadvanced capabilities for audio mixing, recording, and editing?\n\nA. Organizational tools focus primarily on coding and scripting techniques.\nB. Programming features in authoring tools typically involve low-level languages.\nC. Interactivity features in authoring tools enable users to control navigation based on decision\nD. Playback features in authoring tools allow for prolonged testing periods without user interaction",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview",
-          "choicesPreview": [
-            "A. Organizational tools focus primarily on coding and scripting techniques.",
-            "B. Programming features in authoring tools typically involve low-level languages.",
-            "C. Interactivity features in authoring tools enable users to control navigation based on decision",
-            "D. Playback features in authoring tools allow for prolonged testing periods without user interaction"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "8- During which stage of the software development life cycle do developers work iteratively with\nthe client to ensure their requirements are fully met?",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview",
-          "choicesPreview": [
-            "A. Designing and producing",
-            "B. Testing",
-            "C. Delivering",
-            "D. Planning"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "9- What statement best encapsulates the core nature of multimedia development?\n\nA. Multimedia developers must possess extensive computer science experience to excel in their\nB. Multimedia developers are exclusively referred to as computer scientists within the information\nC. Successful multimedia development necessitates proficiency in various disciplines such as\nD. The multimedia skill set is typically confined to a single individual rather than being distributed",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview",
-          "choicesPreview": [
-            "A. Multimedia developers must possess extensive computer science experience to excel in their",
-            "B. Multimedia developers are exclusively referred to as computer scientists within the information",
-            "C. Successful multimedia development necessitates proficiency in various disciplines such as",
-            "D. The multimedia skill set is typically confined to a single individual rather than being distributed"
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q1)",
-          "q": "10- Which of the following accurately describes the function of the display controller in a mode\ngraphics display system?\n\nA. It stores the displayed image as a matrix of intensity values.\nB. It generates the visual output on the display monitor.\nD. It determines the resolution of the displayed image.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview",
-          "choicesPreview": [
-            "A. It stores the displayed image as a matrix of intensity values.",
-            "B. It generates the visual output on the display monitor.",
-            "D. It determines the resolution of the displayed image."
-          ]
-        },
-        {
-          "type": "open",
-          "section": "Q2)",
-          "q": "statement is false describe why. (30 marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
+          "section": "Q3) Fill in the Blanks (30 Marks)",
+          "q": "1. During the ________ stage, tasks are completed to produce a final product, typically requiring several feedback cycles with the client.",
+          "answer": "Designing and Producing",
+          "exp": "Iterative asset creation and client review take place during Designing and Producing.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "1- Designed for capturing multiple actors simultaneously, enabling the creation of realistic\nanimated models with natural movements for use in virtual studios 3D capture technology\nFacilitates the development of interfaces that connect real and virtual humans, supporting\napplications like augmented storytelling. Multiple views\nRefers to a computer system responsible for delivering requested web pages to users'\ndevices. Web site\nSimulates a professional audio studio environment, enabling multitrack production, sound file\nediting, and digital signal processing effects. Digital Audio",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
+          "section": "Q3) Fill in the Blanks (30 Marks)",
+          "q": "2. In the ________ stage, programs are tested to ensure they align with project objectives, work on the required platforms, and meet client expectations.",
+          "answer": "Testing",
+          "exp": "The Testing stage validates functionality, compatibility, and requirements.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
         },
         {
           "type": "open",
-          "section": "Q2)",
-          "q": "5- A robust publishing tool developed by Adobe, capable of exporting graphics for web use.\n— Adobe Photoshop\nSpecialized software for creating web-optimized graphics > Macromedia Freehand\nA user-friendly video editing tool for nonlinear editing, allowing video clips to be arranged in\nany order, It supports multiple video and audio tracks, superimpositions, and virtual clips. >\nAdobe Premiere\nA video editing software developed by Apple, exclusively available for Macintosh systems—\nCamtasia\nInvolves the organization, design, and production process, which includes storyboarding and\nflowcharting as key components. — Programming features\n\n10-This software became more popular because of its capability to handle and manipulate vector\nand raster images, create interactive advertising and web components. Creation of games,\nmovies, application for phones and more > Flash",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
+          "section": "Q3) Fill in the Blanks (30 Marks)",
+          "q": "3. ________ refers to tools or programs that enable computers to display and work with visual images.",
+          "answer": "Graphics software (or Computer Graphics)",
+          "exp": "Graphics software enables creation, manipulation, and display of visual images.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
         },
         {
           "type": "open",
-          "section": "Q3)",
-          "q": "1- During the Stage, tasks are completed to produce a final product, typicall\n\nrequiring several feedback cycles with the client.\n\nCamScanner\n\nIn the stage, programs are tested to ensure they align with project objectives, work\non the required platforms, and meet client expectations.\n\n3- _____ refers to tools or programs that enable computers to display and work with visual\nimages.\n\n4- _______ programs enable the creation of freehand drawings stored as bitmaps, which are\nsimple to edit.\n\n5- ___ software is used to create visual elements such as bar charts, pie charts, and\ngraphics for presentations and reports..\n\n6- ________software arranges a series of images to create the illusion of movement, with each\nimage acting as a frame.\n\nT- software is utilized by architects and engineers to draft detailed technical designs.\n\n8 _______ tools combine word-processing features with precise control over text and graphics\nto produce professional documents such as newsletters and books.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
+          "section": "Q3) Fill in the Blanks (30 Marks)",
+          "q": "4. ________ programs enable the creation of freehand drawings stored as bitmaps, which are simple to edit.",
+          "answer": "Paint",
+          "exp": "Paint programs (raster editors) create bitmap drawings directly.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
         },
         {
           "type": "open",
-          "section": "Q3)",
-          "q": "9- A is a system capable of handling multimedia data and applications, supporting\nmultiple types of media.\n\n10-A system is considered if the user can control what elements are delivered and\nwhen they are delivered.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
+          "section": "Q3) Fill in the Blanks (30 Marks)",
+          "q": "5. ________ software is used to create visual elements such as bar charts, pie charts, and graphics for presentations and reports.",
+          "answer": "Presentation graphics",
+          "exp": "Presentation graphics software generates charts, diagrams, and slides.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
         },
         {
           "type": "open",
-          "section": "Q4) Match the following: (10 marks)",
-          "q": "- CAD- Computer Aided A- Used to develop interfaces between real and virtual humans\nDesign for tasks such as augmented storytelling\n\n- sequencer B- create software that lets the user access or modify the\ncontent\n\nC- ensure that the project is visually pleasing and friendly\n\nQ- is a device or application software that can record, edit, or\nplay back music, by handling note and performance\ninformation in several forms",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
+          "section": "Q3) Fill in the Blanks (30 Marks)",
+          "q": "6. ________ software arranges a series of images to create the illusion of movement, with each image acting as a frame.",
+          "answer": "Animation",
+          "exp": "Animation software sequences frames rapidly to produce motion.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
         },
         {
           "type": "open",
-          "section": "Q4) Match the following: (10 marks)",
-          "q": "5- Telemedicine\n\nE- Application such as apache which wait a request from client\nthen fetch requested document from disk and transmitted to\nclient\n\n¥- the name of-the website that people type into a browser to\n\nvisit it, part of the URL",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
+          "section": "Q3) Fill in the Blanks (30 Marks)",
+          "q": "7. ________ software is utilized by architects and engineers to draft detailed technical designs.",
+          "answer": "CAD (Computer-Aided Design)",
+          "exp": "CAD tools support precise 2D/3D engineering and architectural drafting.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
         },
         {
           "type": "open",
-          "section": "Q4) Match the following: (10 marks)",
-          "q": "7- Augmented Interaction G, Sophisticated type of application software that assists a\napplications professional user to create engineering, architectural and\n\nscientific designs.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
+          "section": "Q3) Fill in the Blanks (30 Marks)",
+          "q": "8. ________ tools combine word-processing features with precise control over text and graphics to produce professional documents such as newsletters and books.",
+          "answer": "Desktop Publishing (DTP)",
+          "exp": "DTP tools manage page layout, typography, and embedded graphics.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
         },
         {
           "type": "open",
-          "section": "Q4) Match the following: (10 marks)",
-          "q": "9- Interface designers",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
+          "section": "Q3) Fill in the Blanks (30 Marks)",
+          "q": "9. A ________ is a system capable of handling multimedia data and applications, supporting multiple types of media.",
+          "answer": "multimedia system",
+          "exp": "A multimedia system processes, stores, and presents multiple media types.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
         },
         {
           "type": "open",
-          "section": "Q4) Match the following: (10 marks)",
-          "q": "10- multimedia designer\n\nH- The use of medical information exchanged from one site to\nanother via electronic communications for the health and\neducation of the patient or healthcare\n\n‘Ik Not constrained to be text-based. Can include other media\n\n(graphics, images, audio & video)\n\nNI- a video adapter used to connect PCs to their monitors\n\nOmar Shirko Mustafa\n\nCamScanner",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Midterm-2025.pdf",
+          "section": "Q3) Fill in the Blanks (30 Marks)",
+          "q": "10. A system is considered ________ if the user can control what elements are delivered and when they are delivered.",
+          "answer": "interactive",
+          "exp": "Interactivity allows user-driven control over content delivery and timing.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q4) Matching (10 Marks)",
+          "q": "Match each term (1–10) to its definition (A–J):\n1. CAD | 2. Sequencer | 3. Domain | 4. Hypermedia | 5. Telemedicine | 6. VGA | 7. Augmented Interaction applications | 8. Web server | 9. Interface designers | 10. Multimedia designer",
+          "answer": "1→G (Engineering/architectural design software)\n2→D (Records, edits, and plays back music/MIDI)\n3→F (Website name typed into a browser, part of URL)\n4→I (Not constrained to text; includes graphics, audio, video)\n5→H (Medical information exchanged electronically for healthcare)\n6→J (Video adapter connecting PCs to monitors)\n7→A (Interfaces between real and virtual humans, e.g. augmented storytelling)\n8→E (Application like Apache serving requested documents to clients)\n9→B (Creates software letting users access/modify content)\n10→C (Ensures the project is visually pleasing and friendly)",
+          "exp": "Exact 1-to-1 matching from Q4 of the 2024–2025 Midterm Exam.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Q0iwLuQhqZaYQh6Ej9mdeVurwWAnRkCt/preview"
         }
@@ -6205,33 +6528,282 @@
       "id": "mus404-1511a4fb",
       "driveId": "1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc",
       "year": "2025–2026",
-      "title": "multimedia",
+      "title": "2025–2026 Midterm Exam (Multimedia Fundamentals & Protocols)",
       "track": "Theoretical",
       "category": "Midterm",
       "badge": "Midterm",
       "ext": "pdf",
       "pages": 3,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Media",
       "sourceName": "multimedia.pdf",
       "sourcePath": "( 2025-2026)Files  / Theory / Midterm 2026 / multimedia.pdf",
       "rawPreview": "4 Sere ee A el ee a4 | BtbitPtytechnie University . / | Techni Cotege ey | and Informaties Engineerin _ i Vis a ——— f ee f | ae oer y i 7 ee! Choo he ",
       "questions": [
         {
-          "type": "open",
-          "section": "",
-          "q": "4 Sere ee\nA el ee\na4 BtbitPtytechnie University\n. / Techni Cotege\ney and Informaties Engineerin _ i\nVis a ———\nf ee\nf ae oer\ny i 7 ee! Choo he BI ns -\n1 Page\n\nBras) Se\nieeectee Pts\nPe fee Sole\n- yi i ?\net ee DSO\nSa el 8. A blue underlined click i n\n= Pata Ae, r\ni Meee a) Multimedia\n-———_b) Hypermedia\nee akan: @) Aypertext\nWwW\nGPU is aly used for graphic 0\neaming technology require:\nHTML is used to structure web onte\nFill in the Blanks 25 Marks\nWientaiailtimediateenie\nne is considered",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: multimedia.pdf",
+          "type": "mcq",
+          "section": "Q1) Choose the Best Answer (27 Marks)",
+          "q": "1. Multimedia means:",
+          "options": [
+            "a) Using only text",
+            "b) Using one type of media",
+            "c) Integrating more than one type of media in digital form",
+            "d) Using the Internet only"
+          ],
+          "ansIdx": 2,
+          "exp": "Multimedia integrates multiple digital media types (text, images, audio, video, animation).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Answer (27 Marks)",
+          "q": "2. A video displayed at 30 pictures per second means:",
+          "options": [
+            "a) 30 pixels per image",
+            "b) 30 frames shown every second",
+            "c) 30 videos combined together",
+            "d) 30 images stored"
+          ],
+          "ansIdx": 1,
+          "exp": "30 fps means 30 individual still frames are displayed per second.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Answer (27 Marks)",
+          "q": "3. Which multimedia element mainly supports emotion and atmosphere?",
+          "options": [
+            "a) Text",
+            "b) Images",
+            "c) Audio",
+            "d) Graphics"
+          ],
+          "ansIdx": 2,
+          "exp": "Audio (music, voice, sound effects) strongly conveys mood, emotion, and atmosphere.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Answer (27 Marks)",
+          "q": "4. Which part of a multimedia system handles logic, calculations, and system control?",
+          "options": [
+            "a) GPU",
+            "b) CPU",
+            "c) Storage",
+            "d) Output device"
+          ],
+          "ansIdx": 1,
+          "exp": "The CPU executes general-purpose logic, arithmetic, and system coordination.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Answer (27 Marks)",
+          "q": "5. Which example represents non-linear multimedia?",
+          "options": [
+            "a) Watching TV",
+            "b) Listening to radio",
+            "c) An e-learning module where users choose chapters",
+            "d) Watching a movie in a cinema"
+          ],
+          "ansIdx": 2,
+          "exp": "Non-linear multimedia lets users jump between sections interactively.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Answer (27 Marks)",
+          "q": "6. Hypermedia is best described as:",
+          "options": [
+            "a) Text only",
+            "b) Multimedia without links",
+            "c) Multimedia connected by hyperlinks",
+            "d) Audio and video only"
+          ],
+          "ansIdx": 2,
+          "exp": "Hypermedia connects multiple media types via interactive hyperlinks.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Answer (27 Marks)",
+          "q": "7. Which protocol breaks data into parts and ensures reliable delivery?",
+          "options": [
+            "a) HTTP",
+            "b) FTP",
+            "c) SMTP",
+            "d) TCP"
+          ],
+          "ansIdx": 3,
+          "exp": "TCP segments data into packets and guarantees ordered, reliable delivery via acknowledgments and retransmission.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Answer (27 Marks)",
+          "q": "8. A blue underlined clickable word on a website is an example of:",
+          "options": [
+            "a) Multimedia",
+            "b) Hypermedia",
+            "c) Hypertext",
+            "d) Streaming"
+          ],
+          "ansIdx": 2,
+          "exp": "Clickable linked text is the defining feature of hypertext.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q1) Choose the Best Answer (27 Marks)",
+          "q": "9. The Internet started as a project called:",
+          "options": [
+            "a) WWW",
+            "b) LAN",
+            "c) ARPANET",
+            "d) Intranet"
+          ],
+          "ansIdx": 2,
+          "exp": "ARPANET (funded by ARPA in the late 1960s) was the precursor to the modern Internet.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (18 Marks)",
+          "q": "1. Multimedia is linear when users just sit and watch.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — linear multimedia plays sequentially without user control.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (18 Marks)",
+          "q": "2. Interactivity allows users to control what content is delivered and when.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — user control over delivery and timing defines interactivity.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (18 Marks)",
+          "q": "3. Hypermedia uses only text.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — hypertext uses text; hypermedia includes text, images, audio, and video.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (18 Marks)",
+          "q": "4. GPU is mainly used for graphics, video, and animation.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — GPUs specialize in parallel graphics, video, and animation processing.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (18 Marks)",
+          "q": "5. Streaming technology requires full download before watching.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — streaming plays media progressively as data arrives.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "Q2) True or False (18 Marks)",
+          "q": "6. HTML is used to structure web page content.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — HTML defines the semantic structure of web documents.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "‘ore, and present content ¢\nWhen your web br\nCP n i a 50 e\n2 Page",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: multimedia.pdf",
+          "section": "Q3) Fill in the Blanks (25 Marks)",
+          "q": "1. When a multimedia application allows users to choose what to view or interact with next, it is considered ________.",
+          "answer": "interactive (or non-linear)",
+          "exp": "User-controlled navigation defines interactive/non-linear multimedia.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q3) Fill in the Blanks (25 Marks)",
+          "q": "2. A multimedia system relies on both physical devices and ________ to process, store, and present content effectively.",
+          "answer": "software",
+          "exp": "Hardware (physical devices) and software work together in any multimedia system.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q3) Fill in the Blanks (25 Marks)",
+          "q": "3. When your web browser requests a webpage from a server, the standard protocol that manages this exchange is ________.",
+          "answer": "HTTP",
+          "exp": "HTTP governs client-server webpage requests and responses.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q3) Fill in the Blanks (25 Marks)",
+          "q": "4. To ensure that the data exchanged between a browser and a server remains private and encrypted, websites use ________.",
+          "answer": "HTTPS",
+          "exp": "HTTPS encrypts HTTP communications via TLS/SSL.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q3) Fill in the Blanks (25 Marks)",
+          "q": "5. TCP and IP are core Internet protocols: TCP is responsible for ________, IP is responsible for ________, and together they are used to ________.",
+          "answer": "breaking data into packets and ensuring reliable delivery; addressing and routing packets to their destination; enable reliable end-to-end communication across networks",
+          "exp": "TCP handles reliability/ordering; IP handles logical addressing and routing.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q4) Matching (30 Marks)",
+          "q": "Match Column A (1–10) with Column B (A–J):\n1. Multimedia | 2. Frame | 3. SMTP | 4. Interactivity | 5. GPU | 6. HTTPS | 7. FTP | 8. Hypertext | 9. Linear Multimedia | 10. URL",
+          "answer": "1→D (Combination of text, audio, video)\n2→A (Single image in a video)\n3→B (Sending emails)\n4→C (User controls content)\n5→F (Graphics processing)\n6→E (Secure version of HTTP)\n7→G (File transfer)\n8→H (Text connected by links)\n9→I (No user control)\n10→J (Address of a web page)",
+          "exp": "Exact 1-to-1 matching from Q4 of the 2025–2026 Midterm Exam.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1rEjy-6F3D8K8_cMSkr5T9RdYoAqLOQsc/preview"
         }
@@ -6329,13 +6901,13 @@
       "id": "mus404-f6b5a634",
       "driveId": "10UrOWWeFEwTm32ZnKZfG37nKYIGcY17d",
       "year": "2025",
-      "title": "Quiz-2-2025",
+      "title": "2024–2025 Quiz 2 (URLs, WWW & Hypertext)",
       "track": "Theoretical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "pdf",
       "pages": 1,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "Media",
       "sourceName": "Quiz-2-2025.pdf",
       "sourcePath": " Previous Years / Theory / Asila / Quiz-2-2025.pdf",
@@ -6343,13 +6915,37 @@
       "questions": [
         {
           "type": "open",
-          "section": "Exam Questions",
-          "q": "a Sc fc hee ent ean\nRen ea tanrenase ee eee fi\n_1.The___ portion of a URL specifies the method that will be used to retrieve the resource.\nPe rere ee eee ee i 2 3 :\nPees aa ae Tne are : pies\nieee eat CE Gay eset eo eee Gee aes\nfi i i Mf PT ONE nia aah eer eean me ar t gist a ae\neee iba a RN pth Ee iy aah eee\nEi H 2 ee le re sg « ee\nk i i Cec resins Meh psi I erie uiiitae trees ere eS I) te iia 2 Mite St\no ! fi TEs ie ee ee ee A as Uae area\n' erates on a clien erm =r lt ld het alta and we J\ni i : one Giga\n@camScanner™",
-          "code": "",
-          "filename": "Quiz-2-2025.pdf",
-          "lang": "Media",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Quiz-2-2025.pdf",
+          "section": "Q1) Fill in the Blanks",
+          "q": "1. The ________ portion of a URL specifies the method that will be used to retrieve the resource.",
+          "answer": "protocol (or scheme)",
+          "exp": "The URL scheme/protocol (e.g., `http://`, `https://`, `ftp://`) defines how the client fetches the resource.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/10UrOWWeFEwTm32ZnKZfG37nKYIGcY17d/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "2. The World Wide Web operates on a client-server model, where web browsers act as clients and web servers serve ________ to them.",
+          "answer": "web pages (or documents / resources)",
+          "exp": "Web servers respond to browser requests by serving HTML documents and media resources.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/10UrOWWeFEwTm32ZnKZfG37nKYIGcY17d/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "3. In hypertext, text is linked through ________, enabling non-linear navigation.",
+          "answer": "hyperlinks",
+          "exp": "Hyperlinks connect text nodes so readers can jump non-linearly between topics.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/10UrOWWeFEwTm32ZnKZfG37nKYIGcY17d/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "4. The path in a URL specifies the ________ of the resource on the server's file system.",
+          "answer": "location",
+          "exp": "The URL path identifies the directory and filename location of the requested resource on the server.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/10UrOWWeFEwTm32ZnKZfG37nKYIGcY17d/preview"
         }
@@ -6364,13 +6960,13 @@
       "id": "mus404-762ca4ed",
       "driveId": "1Kp6qg6KSu2chd63NMb0_M1iW8_fW8Ki3",
       "year": "2025–2026",
-      "title": "group B",
+      "title": "2025–2026 Theory Quiz — Group B (Project Lifecycle Scenario)",
       "track": "Theoretical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Media",
       "sourceName": "group B.jpg",
       "sourcePath": "( 2025-2026)Files  / Theory / Quiz / group B.jpg",
@@ -6378,14 +6974,20 @@
       "questions": [
         {
           "type": "open",
-          "section": "Exam Questions",
-          "q": "ba ies i\nea ™ wae 4g\naoe ———\nil =e\nf pal Shas *\na bo chee : :\nseo ats cs\nzor ¢\n= 3 mee 36S &\n= 0 mecas 3\n2} z @z3 8\na iz ees >\net S B22\n8 % age\ne z a3 8\n= 3. a29\n= g a2\nz 5 Sac\n& ra 253\n= Es aes 4\n4 c = 2 oF q\na FA a Zoe\n) = me 332\nz & Ae.\n; cs 3 See\ns ES BARS!\nleat vt soe et\nS 8 3&9\nz a a5 8.\na z 63\n3 2\"5 ‘\ne Zz Som\nz z 32.2\na i) Sos a\n2 = GEE\nS 3 eB\na2 3 8S ;\nz Fy 4° 5\nB ba) Se\ne bs $3\na Lay\ncf ov\ni Ly",
-          "code": "",
-          "filename": "group B.jpg",
-          "lang": "Media",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From group B.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1Kp6qg6KSu2chd63NMb0_M1iW8_fW8Ki3&sz=w1200",
+          "section": "Scenario — Multimedia Project Management",
+          "q": "Scenario: A company started developing a multimedia training application without clear planning. During development, they faced confusion, delays, and budget problems. After delivering the project, users reported errors and requested improvements.\n\nQ1) Which stage was missing at the beginning, and why is it important?",
+          "answer": "The Planning and Costing stage was missing.\nWhy it is important: It defines the project objectives, scope, target audience, required team/skills, realistic schedule, and budget estimate before production begins—preventing scope creep, delays, team confusion, and cost overruns.",
+          "exp": "Planning & Costing is the first and most critical stage of the multimedia development lifecycle.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1Kp6qg6KSu2chd63NMb0_M1iW8_fW8Ki3/preview"
+        },
+        {
+          "type": "open",
+          "section": "Scenario — Multimedia Project Management",
+          "q": "Q2) Based on the same scenario, which stage should handle user feedback after delivery, and what actions should be taken?",
+          "answer": "The Delivering (and Post-Delivery Maintenance / Evaluation) stage handles post-release feedback (and the Testing stage should have caught errors beforehand).\nActions to take: collect and prioritize user bug reports and enhancement requests, fix reported defects, test patches thoroughly, release updated versions, and document lessons learned.",
+          "exp": "Post-delivery evaluation and maintenance ensure continuous quality improvement after launch.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1Kp6qg6KSu2chd63NMb0_M1iW8_fW8Ki3/preview"
         }
       ],
@@ -6399,13 +7001,13 @@
       "id": "mus404-159f6bfe",
       "driveId": "1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X",
       "year": "2025–2026",
-      "title": "midterm multimedia 2026",
+      "title": "2025–2026 Midterm Practical Exam (Adobe XD — Education App)",
       "track": "Practical",
       "category": "Midterm",
       "badge": "Midterm",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Media",
       "sourceName": "midterm multimedia 2026.jpg",
       "sourcePath": "( 2025-2026)Files  / Practical / Midterm / midterm multimedia 2026.jpg",
@@ -6413,55 +7015,10 @@
       "questions": [
         {
           "type": "open",
-          "section": "4 Ai Yan Madi Saad 24",
-          "q": "Nou?) A",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: midterm multimedia 2026.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "Instructions:\n1. Create a folder on your D drive or E drive to save your work.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: midterm multimedia 2026.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "2. In Adobe XD, create a new document with the following settings: File Size: 430 x 932 pixels",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: midterm multimedia 2026.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "3. Use Prototype mode to create links between pages (artboards).",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: midterm multimedia 2026.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "4. Apply the following interactions:\n« Adda Hover State action to the Get Started button.\n« Adda Toggle State action to the Developer component.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: midterm multimedia 2026.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "5. When you finish your design, export your file in PDF formats (for example, single PDF).\n‘Main Page Log in Page ‘Sign Up Page Online Courses\nle Gen A\nWate P7 7 L G\nmata\nLecturer Name:\nDr.Ashna Kareem & Mr, Milad & Eng. Ranjdar Abdullah\nPati\nScanned with\nCamScanner’",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: midterm multimedia 2026.jpg",
+          "section": "Q1) Adobe XD Mobile UI & Interactive Prototype (15 Marks)",
+          "q": "Create a 4-screen 'Education App' UI design using Adobe XD (Artboard size: 430 × 932 px):\n- Artboards: Main Page, Log in Page, Sign Up Page, and Online Courses.\n- Use Prototype mode to wire navigation links between all four artboards (Get Start -> Online Courses, Login -> Log in Page, Sign Up <-> Log in, back arrows).\n- Apply a Hover State interaction to the 'Get Started' button.\n- Apply a Toggle State interaction to the 'Developer' course component.\n- Export the completed design as a single PDF in a folder on D: or E: drive.",
+          "answer": "Practical Advice:\n1. Create a folder on D: or E: first and save your `.xd` file immediately.\n2. Create 4 custom artboards (`430 × 932 px`) named Main Page, Log in Page, Sign Up Page, and Online Courses.\n3. Use Repeat Grid / Components for input fields and course cards so styling stays consistent.\n4. Convert the 'Get Started' button to a Component (`Ctrl+K`), click `+` in Component States -> add **Hover State**, and change fill color/shadow.\n5. Convert the 'Developer' card to a Component (`Ctrl+K`), add a **Toggle State**, and change its active border/fill so clicking toggles it.\n6. Switch to **Prototype** tab, drag blue wires between buttons and target artboards (use `Tap` trigger + `Auto-Animate` or `Transition`), test with the Play button, then go to `File -> Export -> All Artboards -> PDF (Single PDF)`.",
+          "exp": "Tests Adobe XD artboard layout, reusable components, Hover/Toggle states, interactive prototyping wires, and PDF export.",
           "imageUrl": "https://drive.google.com/thumbnail?id=1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1vZzhorvH2pQAgO-LWP2a2LjE3-FZVI6X/preview"
         }
@@ -6476,13 +7033,13 @@
       "id": "mus404-54e45e45",
       "driveId": "146tShvPk3m4gKmcEtI4iqtClLMzPirSR",
       "year": "2025–2026",
-      "title": "20260208 093517",
+      "title": "2025–2026 Practical Lab Exam (Adobe XD — UK Pizza Mobile App)",
       "track": "Practical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "Media",
       "sourceName": "20260208_093517.jpg",
       "sourcePath": "( 2025-2026)Files  / Practical / Quiz / Quiz 1  / 20260208_093517.jpg",
@@ -6490,10 +7047,10 @@
       "questions": [
         {
           "type": "open",
-          "section": "+. — F igeey saesessssssaseesssosysesssin —",
-          "q": "=§ saad ; gaveae sEpeeeseeeesscccssssczssessseeeeeeneesse\nE3 ee : seer Sere\n4 = se eessesesescesseecsestsssceeceezssageesssseeeesons\nEe a ee\n# 2 Ssereeresstenese soe cegeeeeeeene\n4 = EEE\n= a Sees\n— SES eee ccc Senet\nE z eeigteceinecserteiaeeeeee aa\n= = aaeasrs SUSSEGSESESSEGESEEGEESESESEEEESEESSESGSEEEES= 0 =) >\na . = speseasssevsesssusssesessssssssserssinesvsseseseesereeesec-g)20st:ssar0s!7Snsaeeeeees™ = 5\n= igssssesssssvvossses soe zesesensssscnesscseesssseeeeseevesss-127s:00vast2ns ssseesseses= c=\n2 : : Spgs careeensegasegsscesssstessssozezt22sstonsseeseepseoaneeee\n= = : Sessesssed= cc! 7\" 7 __sesssssevseagessscsszsazsesssasesenseteseemeeas\n= : este sggros a sbeseceesssbteczsseopvasseisstasteeeesenee 5\n$ ee ee eee\nSSuES sees gscssresss/7-snneaaaeneaee.\nHS aeeetat sais srsyreeessssiess =sss.\nseeepaesseencsisiirsssegesraeaas =\nBER Pru SSSe spereuveTeessees es ——\neediasisrsecestaeer= Sresataes 3\nBieessssnieenr='— iestftseaetenrt\na a Sinieuriid :\nRee eeesss pissaiseeetessais ae:\nSES =\n3 ss HES Es\n— te Siete rr",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 20260208_093517.jpg",
+          "section": "Q1) Adobe XD UI Design — UK Pizza App (2 Screens)",
+          "q": "Design the two-screen 'UK Pizza' mobile app interface in Adobe XD:\n- Screen 1 (Home): Large curved dark-red header shape (boolean/ellipse mask), top hamburger menu + search icon, vertical white navigation labels inside the red arc, category list (BURGER, PIZZA, SALAD, SIDES), and 'UK Pizza' logo at the bottom.\n- Screen 2 (Product Detail): Curved dark-red card displaying the pizza image, horizontal carousel preview of the next pizza, size selector buttons (S / M / L), price display, and rounded white 'Order Now' CTA button.",
+          "answer": "Practical Advice:\n1. Create two mobile artboards (e.g., iPhone `390 × 844` or `430 × 932`).\n2. Draw a large dark-red (`#7A1B1E`) circle/ellipse overlapping the top-left corner and clip it to the artboard (or use `Object -> Mask with Shape`) to achieve the smooth curved backdrop.\n3. Place vertical rotated category/nav text (`-90°`) along the left edge and align the menu categories cleanly using Adobe XD smart guides.\n4. On Screen 2, place transparent-background PNG pizza photos overlapping the curved red shape, create S/M/L circular size buttons with Toggle/Component states, and wire the PIZZA category on Screen 1 to Screen 2 in Prototype mode using **Auto-Animate**.",
+          "exp": "Merged from both exam screen photos (`20260208 093517` and `20260208 094556`) showing the Home and Detail screens of the same UK Pizza Adobe XD task.",
           "imageUrl": "https://drive.google.com/thumbnail?id=146tShvPk3m4gKmcEtI4iqtClLMzPirSR&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/146tShvPk3m4gKmcEtI4iqtClLMzPirSR/preview"
         }
@@ -6505,63 +7062,289 @@
       "isVisual": true
     },
     {
-      "id": "mus404-0c4dfb84",
-      "driveId": "1tdLcYD-yG0u2KImpObQlq0vAYTIOTFY9",
-      "year": "2025–2026",
-      "title": "20260208 094556",
-      "track": "Practical",
-      "category": "Quiz",
-      "badge": "Quiz",
-      "ext": "jpg",
-      "pages": 1,
-      "method": "img_ocr",
-      "lang": "Media",
-      "sourceName": "20260208_094556.jpg",
-      "sourcePath": "( 2025-2026)Files  / Practical / Quiz / Quiz 1  / 20260208_094556.jpg",
-      "rawPreview": "Ease senetanterenas os ihenaneus -eaeesenes STrterr THe; +43 aes. ssasnasssssnstssoasassnens eusessseasee nt iiss z.5 i iessasasissassssstazssszseisas",
-      "questions": [
-        {
-          "type": "open",
-          "section": "Q1",
-          "q": "Ease senetanterenas os ihenaneus -eaeesenes STrterr THe; +43\naes. ssasnasssssnstssoasassnens eusessseasee nt iiss z.5 i iessasasissassssstazssszseisassteeess\npce ae 2 == Soe eee eee\neos Sgessscsscssesizssisssesaasnasst oH = = at issecasnssnassassos;ciiecteetisssasereas\ncssssesassespessteasses=ssssseiissssasess’ j;, 7a ##SusnSESESESTSnewaSeaesoesess S——— EEE ssazezssssassaaszese=sseoeeaa\na Se ee 2a\na ag Se oe\nsEraraness fieaessessssse Se EO Ee “3+. _gassassos: — ___, sSaagguauaaeeeeeeaness =e\nSapsdearsssresesissssnesssccasssssssassates © scii2z= a — ras: -aS]SSSSRE\"TERISS eegUpagge so ciclalSe's pgitbasgaass -Seeeapeeeeeeeeeeeeee _—ooeeens\nee a eee eee ee ee iaaee Sitsiessssssessssss 2\nSg —— SE agg SARE te\na: es Se ee a SL eee\n= see ee ee ee SSE\nSSS = = 8a IE. spontecs 0 aeeagiti SSS twetteart ma\nGessessesseestesesesasssessessiessessrast mmo = SS Sa a\nESSE EE F od eae 7. sasuss_\"\"“QidSSSSeeeeeseesesss=: es\nguysebevesrastrsesseeeesssisssernasiezes a ce\nSeaeerssssnssssessssesseesanscsssseseresee = = : Ga esi\nSatine fii eann er (Be sggisssnsist eee\nSES = sg 553555022 25725-- saeeseees:\nSsspnstsgasesesssoesagats=22i22o02!25!0sseeeseaseasee-\" ssessesen== — #ybbgesssescsscsesssoeeteessaes\npessesasesseeysasesoaesevozcoz:2ictsiisasasssenensest=”_:s:ateseaenease amet ‘oesnais aoe\na 2282 22222\nmonsaabn noes sanseeseaeeese ess 0ere 2 see es d= sasaaeSSaE SSS SaagSoeTESE ee Suiiazszocsrsessss7sseeeseesens\nmeanest Sassasewsessayessozeiapeysosessassessorsasseseeretsnseesasiae - ESEEIEeicissises iopereeesese\n=f. scpnateensespesenesssszees:sosss1- eesssesszsesessseasaseneee SESeleissssrszz usssssevesse\nTisposspgegeeeesseseeso20cterovsnssssogeeeeensass\"seeroeeeeees Seareriseee eceesee ns\nSogn eee See : See\n,. i sbsyeueescasenagssoceaaeaszcsss22\"e5 PoE ites = ite ‘SER EISE testes\ngon eseaeepeeees teeter = See — eisai Speer\nfest cposzscszssstaissaseeresseees— : cS sejeszagtecgaiissaseneeaee\nTH se ee 7 = re pee\npesepuseseste= =-2o0sSSsEBSE\"\" H eyescausaessseases inn 3\nraressteissti:’: “secssseeeneeeoct Sdesespessrasssstes\npaeeseatesssee 7215 ‘Hygesstnsteserssseeee\nirapsesesee staas : r B jonssangessesees St\nSpescestitispresstc 3 aS ssgnaseseseesesatits\n; paberessessts: = : Bette\nssbereseapeataehts: Set ‘Besssresaeiage\neeressieresiere ona : SRBBaiees\ngure : S20 ee\ncinitsareresttrterstestel aaPeeait afore Tisded : a ieiesisstagtsse\nsree $ ei tinmerd iettebertiits thi sett patoieeesetieltsiiisritiits - reubees ies. at\nsisistuccierecaritaretyessspesrtsesiaterrepegtirrenegssetaeeetestireogrsranetesstessteaesy i! — — - rea itadaeesseataas.\ndeca satassatsepevecveseartta asi teeeeeeatcctadtessgeteeretecepecenassoseciuanaosteacare pg enaneenttaa Sispepasedtisasbesicsttscscdicsiaajespsistises-cttlesesee spree tees\nsiedoetsuasiests tees beapetesteseasstazcrosspats fost resateranetstexea sccsertepai ey teessteaed tteetectearres setae ae algestastanengteseaitesiftantesssestncitesstezted\neee er ee Isr ieytesesscteee inal rsegdasristarepesst reste sbsdorsssseretvatersegecsstateasyitdrtagaitstreaegsctistese starts: csrayiet=\npists siesttasetetetinsedbdedatettttsistietserttiti pice stisstrltbeteeeeteteenrtiial fad beneseset tote teteet : z { eter izeduettesceiagescessighi=seiseessceris\nserasreasesceeh bipertsrasspebercotstectigesseatecetss tress tecdasceeetiircpeaastecpebsandtitcrses tc oteerstaes7asbiEeey phases sataasserataetessbargrestedsesseaisttitictiss sess ciiees",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: 20260208_094556.jpg",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1tdLcYD-yG0u2KImpObQlq0vAYTIOTFY9&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/1tdLcYD-yG0u2KImpObQlq0vAYTIOTFY9/preview"
-        }
-      ],
-      "codeBlocks": [],
-      "date": "2025–2026",
-      "imageUrl": "https://drive.google.com/thumbnail?id=1tdLcYD-yG0u2KImpObQlq0vAYTIOTFY9&sz=w1200",
-      "previewUrl": "https://drive.google.com/file/d/1tdLcYD-yG0u2KImpObQlq0vAYTIOTFY9/preview",
-      "isVisual": true
-    },
-    {
       "id": "mus404-ab8ff30c",
       "driveId": "1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot",
       "year": "Archive",
-      "title": "Multimedia-Asila-Theory",
+      "title": "2023–2024 Final Exam & Theory Archive (Multimedia-Asila)",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "pdf",
       "pages": 15,
-      "method": "err",
+      "method": "curated",
       "lang": "Media",
       "sourceName": "Multimedia-Asila-Theory.pdf",
       "sourcePath": " Previous Years / Theory / Asila / Multimedia-Asila-Theory.pdf",
       "rawPreview": "Multimedia-Asila-Theory — Inspect the attached exam sheet/diagram and solve all questions.",
       "questions": [
         {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "1. Which of the following accurately characterizes the definition of a digital image in the context of spatial and amplitude values?",
+          "options": [
+            "A) A two-dimensional function F(x, y), where x and y denote spatial coordinates, and the amplitude at any (x, y) pair indicates intensity.",
+            "B) A three-dimensional function F(x, y, z)...",
+            "C) A four-dimensional function F(x, y, z, t)...",
+            "D) A one-dimensional function F(x)..."
+          ],
+          "ansIdx": 0,
+          "exp": "A digital image is modeled as a 2D discrete function f(x, y) whose value represents brightness/intensity.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "2. Which statement accurately describes the process of sampling in creating a digital image?",
+          "options": [
+            "A) Sampling involves converting the image into a continuous function.",
+            "B) Sampling converts the image into a continuous 1D function.",
+            "C) Sampling is the process of discretizing the image into a finite number of pixels.",
+            "D) Sampling reduces resolution to improve clarity."
+          ],
+          "ansIdx": 2,
+          "exp": "Sampling discretizes continuous spatial coordinates into a finite pixel grid.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "3. In digital image processing, quantization involves:",
+          "options": [
+            "A) Applying a logarithmic transformation for contrast.",
+            "B) Converting brightness into complex numbers.",
+            "C) Employing a non-linear mapping to widen dynamic range.",
+            "D) Reducing continuous brightness values to discrete integer values for digital representation."
+          ],
+          "ansIdx": 3,
+          "exp": "Quantization maps continuous intensity measurements to discrete integer gray/color levels.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "4. Why is 8-bit representation commonly used for gray-scale images?",
+          "options": [
+            "A) Due to the simplicity of calculation",
+            "B) Because it matches human perception",
+            "C) It aligns with the byte standard in digital computing",
+            "D) It reduces storage space"
+          ],
+          "ansIdx": 2,
+          "exp": "8 bits = 1 byte (256 gray levels, 0–255), aligning cleanly with byte-addressed computer memory.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "5. Which statement accurately describes a feature of EXIF (Exchangeable Image File) format?",
+          "options": [
+            "A) EXIF files primarily utilize JPEG2000.",
+            "B) EXIF files contain tags exclusively for printing.",
+            "C) EXIF supports the specification of file formats for audio, alongside digital images.",
+            "D) EXIF does not support any tags for conversion to FlashPix."
+          ],
+          "ansIdx": 2,
+          "exp": "EXIF (used by digital cameras) specifies metadata and supports both image (JPEG/TIFF) and audio (WAV) formats.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "6. Which dimension of the HSV color model controls the brightness of the color?",
+          "options": [
+            "A) Hue",
+            "B) Saturation",
+            "C) Value",
+            "D) Chroma"
+          ],
+          "ansIdx": 2,
+          "exp": "In HSV (Hue, Saturation, Value), Value controls brightness/lightness.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "7. Which best describes data reduction in image analysis?",
+          "options": [
+            "A) Transforming data into spatial domain only.",
+            "B) Transforming data into frequency domain only.",
+            "C) Either reducing data in the spatial domain or transforming it into the frequency domain, followed by feature extraction for analysis.",
+            "D) Frequency domain without further reduction."
+          ],
+          "ansIdx": 2,
+          "exp": "Data reduction operates in spatial or frequency domains to extract compact features for analysis.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "8. What is the primary purpose of feature analysis in image processing?",
+          "options": [
+            "A) To enhance image resolution.",
+            "B) To examine and evaluate features extracted through data reduction for their suitability in the application.",
+            "C) To segment images into regions.",
+            "D) To convert images into the spatial domain."
+          ],
+          "ansIdx": 1,
+          "exp": "Feature analysis evaluates extracted features to determine which best discriminate objects for the target application.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "9. What is the significance of filtering after data reduction and segmentation?",
+          "options": [
+            "A) Increases image dataset size.",
+            "B) Helps remove noise and further reduce data, facilitating extraction of required features.",
+            "C) Enables direct feature extraction without segmentation.",
+            "D) Converts images into the frequency domain."
+          ],
+          "ansIdx": 1,
+          "exp": "Filtering suppresses noise and irrelevant detail to simplify downstream feature extraction.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "10. What features can be used for measuring homogeneity and contrast in image segmentation?",
+          "options": [
+            "A) Brightness and saturation",
+            "B) Hue and intensity",
+            "C) Gray level, color, and texture",
+            "D) Edge detection and corner detection"
+          ],
+          "ansIdx": 2,
+          "exp": "Region-based segmentation evaluates homogeneity and contrast using gray level, color, and texture.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "11. Which accurately describes image enhancement techniques?",
+          "options": [
+            "A) Solely focused on blurring for aesthetics.",
+            "B) Operate only in the spectral domain.",
+            "C) Aim to de-emphasize image features.",
+            "D) Can operate either in the spatial domain (manipulating pixel data) or in the frequency domain (modifying spectral components)."
+          ],
+          "ansIdx": 3,
+          "exp": "Image enhancement is divided into spatial-domain methods and frequency-domain methods.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "12. What is the primary purpose of 3D motion capture technology?",
+          "options": [
+            "A) Creating static virtual environments",
+            "B) Generating artificial movements",
+            "C) Capturing movements of multiple actors for natural animation",
+            "D) Simulating real-world physics"
+          ],
+          "ansIdx": 2,
+          "exp": "3D motion capture tracks live actors to produce natural animated motion.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "13. Which component of a URL specifies the rules for transferring data?",
+          "options": [
+            "A) Server name",
+            "B) Path",
+            "C) Protocol",
+            "D) File name"
+          ],
+          "ansIdx": 2,
+          "exp": "The protocol (e.g., HTTP, HTTPS, FTP) specifies the transfer rules.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "14. Which best defines the term 'multimedia'?",
+          "options": [
+            "A) A single form of media across platforms.",
+            "B) Communication involving multiple languages.",
+            "C) A combination of various media types such as text, audio, video, and graphics.",
+            "D) Digital software for organizing media files."
+          ],
+          "ansIdx": 2,
+          "exp": "Multimedia combines text, graphics, audio, video, and animation.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Final Exam — Q1 MCQs (45 Marks)",
+          "q": "15. Which is a crucial step in planning and costing for multimedia authoring systems?",
+          "options": [
+            "A) Identifying the target audience",
+            "B) Selecting the appropriate software tools",
+            "C) Developing a creative 'look and feel'",
+            "D) Conducting market research"
+          ],
+          "ansIdx": 2,
+          "exp": "In EPU Multimedia lectures, Planning & Costing begins with developing an idea/creative 'look and feel', estimating time/cost, and building a prototype.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
           "type": "open",
-          "section": "Theoretical Final",
-          "q": "Multimedia-Asila-Theory — Inspect the attached exam sheet/diagram and solve all questions.",
-          "code": "",
-          "filename": "Multimedia-Asila-Theory.pdf",
-          "lang": "Media",
-          "answer": "Open the attached Original Scan / Answer Sheet to compare your complete solution with the official exam paper.",
-          "exp": "Visual exam paper (PDF) — diagrams and figures are shown directly above.",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot&sz=w1200",
+          "section": "2023–2024 Final Exam — Q3 Fill in the Blanks",
+          "q": "1. The ________ is a type of enhancement technique that requires modification of all pixel values in the image.",
+          "answer": "global operation",
+          "exp": "Global operations transform every pixel using information from the entire image (e.g., histogram equalization).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final Exam — Q3 Fill in the Blanks",
+          "q": "2. The ________ is a type of operation which is not dependent on other pixel values.",
+          "answer": "point operation",
+          "exp": "Point operations depend solely on the individual pixel's own value.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final Exam — Q3 Fill in the Blanks",
+          "q": "3. The ________ is typically employed to identify lines or edges in boundary detection.",
+          "answer": "edge detector (or gradient/mask operator)",
+          "exp": "Edge/line detectors locate sharp intensity discontinuities to find boundaries.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final Exam — Q3 Fill in the Blanks",
+          "q": "4. The ________ method explores data grouping in domains other than spatial.",
+          "answer": "clustering",
+          "exp": "Clustering groups pixels by feature similarity rather than spatial adjacency.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final Exam — Q3 Fill in the Blanks",
+          "q": "5. The ________ mode in multimedia allows users to actively engage with the content, often through interfaces such as touchscreens or clickable elements.",
+          "answer": "interactive",
+          "exp": "Interactive mode empowers users to control navigation and interact with media elements.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1U1tHCXoT2XZjn-NxzQ9ZFubfA1Bcg3ot/preview"
         }
       ],
@@ -7319,13 +8102,13 @@
       "id": "wed403-5efb455e",
       "driveId": "1EXOgibP6UUPRYSLCsPlIU9awj_4DWujo",
       "year": "2025–2026",
-      "title": "First Quiz Group A",
+      "title": "2025–2026 First Quiz — Group A (Bootstrap & Web Basics)",
       "track": "Theoretical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "HTML / PHP / JS",
       "sourceName": "First Quiz Group A",
       "sourcePath": " ( 2025-2026 ) Files / Theory / Asila / Quiz / First Quiz Group A",
@@ -7333,14 +8116,56 @@
       "questions": [
         {
           "type": "open",
-          "section": "Exam Questions",
-          "q": "f ee a (BE? aie (2° 2\" a a\n; a aad j cach — ae\nTene a Ene\nane fr nen nse\n\"there ar three types of web co : s such as\nif isa protocol for fetching resource: ne\nDenninninsnrninrnsnnnei 5 ange on\nyt HTML documents. Itis the foundation of any data exchang\nla Web.\n>THE sesnnnninen Class adds a blue color to any link, and a hover effect\ni inthe card.\n; 4. nininsuninsanClass adds a scrollbar to the table when needed (when it\nis too big horizontally)\n5-Bootstrap's grid system is built with flex box and allows up to\ni smosewnen COlUMMS across the page,\n6-use the\nne ermine Class aNd BOO i :\nfac handle the appropriate text color f eo TNO el\n: for each background color",
-          "code": "",
-          "filename": "First Quiz Group A",
-          "lang": "HTML / PHP / JS",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From First Quiz Group A",
-          "imageUrl": "https://drive.google.com/thumbnail?id=1EXOgibP6UUPRYSLCsPlIU9awj_4DWujo&sz=w1200",
+          "section": "Q1) Fill in the Blanks",
+          "q": "1. There are three types of web developer: ________, ________, and ________.",
+          "answer": "Front-end, Back-end, Full-stack",
+          "exp": "Web developers are categorized into front-end (client-side UI), back-end (server/database), and full-stack (both).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1EXOgibP6UUPRYSLCsPlIU9awj_4DWujo/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "2. ________ is a protocol for fetching resources such as HTML documents. It is the foundation of any data exchange on the Web.",
+          "answer": "HTTP (Hypertext Transfer Protocol)",
+          "exp": "HTTP is the application-layer client-server protocol that powers data exchange on the World Wide Web.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1EXOgibP6UUPRYSLCsPlIU9awj_4DWujo/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "3. The ________ class adds a blue color to any link and a hover effect in a Bootstrap card.",
+          "answer": ".card-link",
+          "exp": "In Bootstrap cards, `.card-link` styles `<a>` links with standard link color, hover effect, and spacing between adjacent links.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1EXOgibP6UUPRYSLCsPlIU9awj_4DWujo/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "4. The ________ class adds a scrollbar to the table when needed (when it is too big horizontally).",
+          "answer": ".table-responsive",
+          "exp": "Wrapping a `<table>` in `<div class=\"table-responsive\">` enables horizontal scrolling on smaller viewports.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1EXOgibP6UUPRYSLCsPlIU9awj_4DWujo/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "5. Bootstrap's grid system is built with flexbox and allows up to ________ columns across the page.",
+          "answer": "12",
+          "exp": "Bootstrap's responsive grid divides each `.row` into 12 equal logical columns.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1EXOgibP6UUPRYSLCsPlIU9awj_4DWujo/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "6. Use the ________ class and Bootstrap will automatically handle the appropriate text color for each background color.",
+          "answer": ".text-bg-* (e.g., .text-bg-primary, .text-bg-dark)",
+          "exp": "Bootstrap 5's `.text-bg-{color}` helper classes set both background color and a contrasting foreground text color automatically.",
+          "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1EXOgibP6UUPRYSLCsPlIU9awj_4DWujo/preview"
         }
       ],
@@ -7440,13 +8265,13 @@
       "id": "wed403-0e4e6884",
       "driveId": "173aCkDO99J-B6H63F2lyU2I-54kGjmak",
       "year": "2025–2026",
-      "title": "2026 خولی دووەم",
+      "title": "2025–2026 Final Practical Exam — 2nd Attempt (Student CRUD)",
       "track": "Practical",
       "category": "Final",
       "badge": "Final",
       "ext": "jpg",
       "pages": 1,
-      "method": "img_ocr",
+      "method": "curated",
       "lang": "HTML / PHP / JS",
       "sourceName": "2026 خولی دووەم ",
       "sourcePath": " ( 2025-2026 ) Files / Final practical 2026  2nd Attempt / 2026 خولی دووەم ",
@@ -7454,27 +8279,14 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1",
-          "q": "Department\nFinal Practical Exam (2y\\d\\)Attempt",
-          "code": "",
-          "filename": "2026 خولی دووەم ",
-          "lang": "HTML / PHP / JS",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From 2026 خولی دووەم ",
+          "section": "Q1) Bootstrap + PHP (PDO) + MySQL CRUD Application (20 Marks)",
+          "q": "Design and program the 'Student Details' application using Bootstrap, PHP (PDO), and MySQL:\n- Create a database in phpMyAdmin with your name and a table `student (ID INT PRIMARY KEY AUTO_INCREMENT, FullName VARCHAR(100), Stage INT, Age INT)`.\n- Connect and execute queries using PDO.\n- Show/filter students by Name when clicking the Show button.\n- Save a new student via the 'Add Student' form (Name, Stage, Age, Save).\n- Update a student by ID via the 'Update Student' form (Edit -> Update).\n- Delete a student by ID when clicking Delete.",
+          "answer": "Practical Advice: Start by creating the MySQL table in phpMyAdmin with `ID` as `INT AUTO_INCREMENT PRIMARY KEY`. Next, write a single `db.php` PDO connection with `PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION`. In `index.php`, handle POST actions (`save`, `update`, `delete`) using prepared statements (`?` or named placeholders), handle GET/POST search (`show`) with `WHERE FullName LIKE ?`, and render the Bootstrap table (`table table-striped`), search bar (`input-group`), and Add/Update forms (or Bootstrap modals).",
+          "exp": "Using PDO prepared statements prevents SQL injection and cleanly handles Create, Read/Search, Update, and Delete operations in one PHP + Bootstrap page.",
           "imageUrl": "https://drive.google.com/thumbnail?id=173aCkDO99J-B6H63F2lyU2I-54kGjmak&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/173aCkDO99J-B6H63F2lyU2I-54kGjmak/preview"
-        },
-        {
-          "type": "open",
-          "section": "",
-          "q": "Design and program the below image using Bootstrap, PHP, and MySQL (20Marks)\nNotes:\n* Create database in phpMyAdmin with (Zour name) and create a table student including (ID, Full name,\nStage, Age) and make sure that the (ID) will be primary key and store an auto incremented value.\n* Use (PDO) to connect and execute data from database,\n* Show information in the form elements by Name when click show button.\n¢ Save information from database when click save button.\n¢ Update information by ID when click update button.\nDelete information by ID when click delete button.\nStudent Details\nLed\n7 a ana ct 2\n6 Aram Ahmed Cae sere ai) [ oatee' _-_ Se spe tis\nAhmed Sal { 22 peal\n> ved Sle 2 Fey ee)\nSaat s Sees aA oA LAWN sited Nn CAO ere seer en eel ee\nls =e poor\n=¢ Lecturer\n‘i tabi, inner b\nLect. Dina Michiel Assis. Lect. Niyaz Muhamad Eman Scie",
-          "code": "",
-          "filename": "2026 خولی دووەم ",
-          "lang": "HTML / PHP / JS",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From 2026 خولی دووەم ",
-          "imageUrl": "https://drive.google.com/thumbnail?id=173aCkDO99J-B6H63F2lyU2I-54kGjmak&sz=w1200",
-          "previewUrl": "https://drive.google.com/file/d/173aCkDO99J-B6H63F2lyU2I-54kGjmak/preview"
+          "previewUrl": "https://drive.google.com/file/d/173aCkDO99J-B6H63F2lyU2I-54kGjmak/preview",
+          "code": "<?php\n// db.php — PDO connection\n$pdo = new PDO(\"mysql:host=localhost;dbname=my_db;charset=utf8mb4\", \"root\", \"\", [\n    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,\n    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC\n]);\n\n// Handle Save (INSERT)\nif (isset($_POST['save'])) {\n    $stmt = $pdo->prepare(\"INSERT INTO student (FullName, Stage, Age) VALUES (?, ?, ?)\");\n    $stmt->execute([$_POST['name'], $_POST['stage'], $_POST['age']]);\n}\n// Handle Update (UPDATE by ID)\nif (isset($_POST['update'])) {\n    $stmt = $pdo->prepare(\"UPDATE student SET FullName=?, Stage=?, Age=? WHERE ID=?\");\n    $stmt->execute([$_POST['name'], $_POST['stage'], $_POST['age'], $_POST['id']]);\n}\n// Handle Delete (DELETE by ID)\nif (isset($_POST['delete'])) {\n    $stmt = $pdo->prepare(\"DELETE FROM student WHERE ID=?\");\n    $stmt->execute([$_POST['id']]);\n}\n// Handle Show/Search by Name\n$search = $_GET['search'] ?? '';\nif ($search !== '') {\n    $stmt = $pdo->prepare(\"SELECT * FROM student WHERE FullName LIKE ?\");\n    $stmt->execute([\"%$search%\"]);\n} else {\n    $stmt = $pdo->query(\"SELECT * FROM student\");\n}\n$students = $stmt->fetchAll();\n?>",
+          "lang": "PHP / SQL / Bootstrap"
         }
       ],
       "codeBlocks": [],
@@ -7487,13 +8299,13 @@
       "id": "wed403-eba05bba",
       "driveId": "17iKE-qG1-Q7-wm857a2u3SIo3X27zT5C",
       "year": "2024–2025",
-      "title": "Quiz.1 A (2024-2025)",
+      "title": "2024–2025 Quiz 1 — Group A (Bootstrap & Databases)",
       "track": "Theoretical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "pdf",
       "pages": 1,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "HTML / PHP / JS",
       "sourceName": "Quiz.1 A (2024-2025).pdf",
       "sourcePath": " Previous Years / Theory / Asila / Quiz.1 A (2024-2025).pdf",
@@ -7501,13 +8313,64 @@
       "questions": [
         {
           "type": "open",
-          "section": "Exam Questions",
-          "q": "(Of) Web Development 1 quizpdf x + 4\n3 © File D:/Aweb%20Development/2024/Web%20Development%20 1%20%20%20%20%20%20%20% 20% 20% 20% 20% 20% 20% 20%20%20%20%20%20%2.. bed 8\n\"SY orw ~ OQ  AY a& AskCopilor - + 8B 2)/0a/9 ow ale S 27 S\nL-AvncsssscesssseessesseesseeesseeeneedS an Organized collection of structured information,\nor data, typically stored electronically in a computer system\nDe eeseseseseeesteeseseeeeseseeseeeseeeeeseeees BOOTStrap Package provides a basic structure with Grid\nSystem, link styles, background\nB-The ....esesessessessesessesseeseesseseeseeseClass adds a heading to the card .\n4-ThE on... eesseeeseseseseeeee Class is used to “highlight\" the current page in Pagination.\n5-..sseseseeeeeeeClass adds a scrollbar to the table when needed (when it is too big\nhorizontally)\n6-............attribute tells Bootstrap to begin animating the carousel immediately\nwhen the page loads.\nT-COMBINE ..........s.ssceeeeeesee CLASS AN .......s+sssseeeeeClass to create a dark, striped\ntable.\nwwenere to search 2X CL) ESS ee ee ery\nCB camscanner",
-          "code": "",
-          "filename": "Quiz.1 A (2024-2025).pdf",
-          "lang": "HTML / PHP / JS",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From Quiz.1 A (2024-2025).pdf",
+          "section": "Q1) Fill in the Blanks",
+          "q": "1. A ________ is an organized collection of structured information, or data, typically stored electronically in a computer system.",
+          "answer": "database",
+          "exp": "A database stores structured data electronically so it can be easily accessed, managed, and updated.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17iKE-qG1-Q7-wm857a2u3SIo3X27zT5C/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "2. ________ Bootstrap Package provides a basic structure with Grid System, link styles, and background.",
+          "answer": "Scaffolding",
+          "exp": "In Bootstrap's package architecture, Scaffolding provides the foundational grid system, link styles, and default background styling.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17iKE-qG1-Q7-wm857a2u3SIo3X27zT5C/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "3. The ________ class adds a heading to the card.",
+          "answer": ".card-title (or .card-header)",
+          "exp": "Use `.card-title` on heading elements inside `.card-body` (or `.card-header` for a top header bar).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17iKE-qG1-Q7-wm857a2u3SIo3X27zT5C/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "4. The ________ class is used to 'highlight' the current page in Pagination.",
+          "answer": ".active",
+          "exp": "Adding `.active` to a `.page-item` highlights the currently selected page in Bootstrap pagination.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17iKE-qG1-Q7-wm857a2u3SIo3X27zT5C/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "5. ________ class adds a scrollbar to the table when needed (when it is too big horizontally).",
+          "answer": ".table-responsive",
+          "exp": "`.table-responsive` wraps a table to allow horizontal scrolling on small screens.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17iKE-qG1-Q7-wm857a2u3SIo3X27zT5C/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "6. ________ attribute tells Bootstrap to begin animating the carousel immediately when the page loads.",
+          "answer": "data-bs-ride=\"carousel\" (or data-ride=\"carousel\")",
+          "exp": "Setting `data-bs-ride=\"carousel\"` on the `.carousel` element starts automatic cycling on page load.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/17iKE-qG1-Q7-wm857a2u3SIo3X27zT5C/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "7. Combine ________ class and ________ class to create a dark, striped table.",
+          "answer": ".table-dark and .table-striped",
+          "exp": "Applying `<table class=\"table table-dark table-striped\">` renders alternating row shades on a dark background.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/17iKE-qG1-Q7-wm857a2u3SIo3X27zT5C/preview"
         }
@@ -7522,13 +8385,13 @@
       "id": "wed403-afe64185",
       "driveId": "1BLE5c6mbqj_3FqrINDug_KQZ-2YwmSCM",
       "year": "2024–2025",
-      "title": "Quiz.1 B (2024-2025)",
+      "title": "2024–2025 Quiz 1 — Group B (Bootstrap & Web Basics)",
       "track": "Theoretical",
       "category": "Quiz",
       "badge": "Quiz",
       "ext": "pdf",
       "pages": 1,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "HTML / PHP / JS",
       "sourceName": "Quiz.1 B (2024-2025).pdf",
       "sourcePath": " Previous Years / Theory / Asila / Quiz.1 B (2024-2025).pdf",
@@ -7536,19 +8399,64 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1",
-          "q": "Le sasssssetesssesssstssseessserseseeseeees IS @ large global network consisting of thousands of smaller\n\ncomputer networks and millions of individual computers.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz.1 B (2024-2025).pdf",
+          "section": "Q1) Fill in the Blanks",
+          "q": "1. ________ is a large global network consisting of thousands of smaller computer networks and millions of individual computers.",
+          "answer": "The Internet",
+          "exp": "The Internet is the global interconnected network of computer networks.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1BLE5c6mbqj_3FqrINDug_KQZ-2YwmSCM/preview"
         },
         {
           "type": "open",
-          "section": "Q2",
-          "q": "sssssssssssnesseesseneeessqueneeseees IS protocol for fetching resources such as HTML documents. It is\nthe foundation of any data exchange on the Web.\n\ncoe HU ese ti eee Ley\nOo\ni a a\n\n\"Scanned with\nBcamScanner",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: Quiz.1 B (2024-2025).pdf",
+          "section": "Q1) Fill in the Blanks",
+          "q": "2. ________ is a protocol for fetching resources such as HTML documents. It is the foundation of any data exchange on the Web.",
+          "answer": "HTTP (Hypertext Transfer Protocol)",
+          "exp": "HTTP defines how browsers request and receive web resources from servers.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1BLE5c6mbqj_3FqrINDug_KQZ-2YwmSCM/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "3. The ________ class provides a full width container, spanning the entire width of the viewport.",
+          "answer": ".container-fluid",
+          "exp": "Unlike `.container` (fixed responsive max-width), `.container-fluid` is always `width: 100%` across all breakpoints.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1BLE5c6mbqj_3FqrINDug_KQZ-2YwmSCM/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "4. You can use the ________ classes and Bootstrap will automatically handle the appropriate text color for each background color.",
+          "answer": ".text-bg-* (contextual text-bg classes)",
+          "exp": "`.text-bg-{color}` sets background color and automatically selects readable light or dark text.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1BLE5c6mbqj_3FqrINDug_KQZ-2YwmSCM/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "5. Add ________ class or ________ class to an `<img>` tag to place the image at the top or at the bottom inside the card.",
+          "answer": ".card-img-top and .card-img-bottom",
+          "exp": "`.card-img-top` rounds the top corners of a card image; `.card-img-bottom` rounds the bottom corners.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1BLE5c6mbqj_3FqrINDug_KQZ-2YwmSCM/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "6. ________ class adds a scrollbar to the table when needed (when it is too big horizontally).",
+          "answer": ".table-responsive",
+          "exp": "`.table-responsive` enables horizontal overflow scrolling on wide tables.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1BLE5c6mbqj_3FqrINDug_KQZ-2YwmSCM/preview"
+        },
+        {
+          "type": "open",
+          "section": "Q1) Fill in the Blanks",
+          "q": "7. ________ attribute tells Bootstrap to begin animating the carousel immediately when the page loads.",
+          "answer": "data-bs-ride=\"carousel\" (or data-ride=\"carousel\")",
+          "exp": "This attribute auto-starts carousel slide transitions on load.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1BLE5c6mbqj_3FqrINDug_KQZ-2YwmSCM/preview"
         }
@@ -8403,13 +9311,13 @@
       "id": "wed403-4f96ee03",
       "driveId": "1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_",
       "year": "2023–2024",
-      "title": "All-Asila.pdf",
+      "title": "2021–2024 Theory Exams Compilation (Midterm & Final Archive)",
       "track": "Theoretical",
       "category": "Final",
       "badge": "Final",
       "ext": "pdf",
       "pages": 13,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "HTML / PHP / JS",
       "sourceName": "All-Asila.pdf.pdf",
       "sourcePath": " Previous Years / Theory / Asila / All-Asila.pdf.pdf",
@@ -8417,66 +9325,485 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1",
-          "q": "What does ($_Post) look like when the following form is submitted?\n(28 Marks)\n_. Make your caker —\ni Size Of the Cake i\n© Reund cake 6” - serves 8 peccie\nRound cake 8° - serves 12 pecpie\nQReund cake 10° - serves 16 pecole\ni © Round cake 12° - serves 20 pecoie\n(secs)\nFitings:\n1 Lemon\nOcustara\n1 OC Fuage\nOmecha\nRaspberry i\nCO Pineappie i\nj agree to the sSerms and conditions\n_._ Contact Details\nName __\nEnss\nAddress —s\n[erpb-aAnkawa as\nenone ssumner\nEee)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: All-Asila.pdf.pdf",
+          "section": "2023–2024 Final (1st Attempt) — Q1 & Q2",
+          "q": "Q1) What does `$_POST` look like when the 'Make your cake!' form is submitted with: Size = 'Round cake 8\" - serves 12 people', Flavor = 'Chocolate', Fillings = ['Lemon', 'Raspberry'], Agree = checked, Name = 'Enas', Address = 'Erbil-Ankawa', Phone = '07500000000'?",
+          "answer": "An associative array mapping each form input's `name` attribute to its submitted value (with multiple checkboxes submitted as a nested array if named `fillings[]`).",
+          "exp": "Radio buttons send the single selected value; `<select>` sends the chosen option; checkboxes send only checked items (`fillings[]` produces an indexed array); text fields send their strings.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview",
+          "code": "Array (\n    [size]     => Round cake 8\" - serves 12 people\n    [flavor]   => Chocolate\n    [fillings] => Array (\n        [0] => Lemon\n        [1] => Raspberry\n    )\n    [agree]    => on\n    [name]     => Enas\n    [address]  => Erbil-Ankawa\n    [phone]    => 07500000000\n)",
+          "lang": "PHP"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final (1st Attempt) — Q1 & Q2",
+          "q": "Q2) Mention 4 main differences between GET and POST methods (in a table).",
+          "answer": "1. Visibility: GET appends data to the URL query string (visible); POST sends data in the HTTP request body (hidden from URL).\n2. Security: GET is less secure (never use for passwords); POST is safer for sensitive data.\n3. Data Size Limit: GET is limited by URL length (~2048 chars); POST has no practical size limit and supports file uploads.\n4. Bookmarking & Caching: GET requests can be bookmarked and cached; POST requests cannot be bookmarked and are not cached.",
+          "exp": "GET is intended for retrieving/searching data, while POST is intended for submitting or modifying server state.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
         },
         {
           "type": "open",
-          "section": "Q2",
-          "q": "Mention 4 main differences between GET and POST methods?(arrange your\nanswer in table) (32marks)",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: All-Asila.pdf.pdf",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "1. ________ function sorts associative arrays in ascending order, according to the key.",
+          "answer": "ksort()",
+          "exp": "`ksort($arr)` sorts an associative array ascending by key; `asort()` sorts by value.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
         },
         {
           "type": "open",
-          "section": "Q3/ Fill the following blanks: (40 Marks)",
-          "q": "1. ...s.eses++e+++e+++efunction sorts associative arrays in ascending order, according to the key.\n\n2. ..sseseeeessee+es-function Strips unnecessary characters (extra space, tab, newline) from the\nstring.\n\n3. .ssesesseees++e+ee48 an information space where documents and other web resources are\nidentified.\n\n4. ..csseesseeeeseeesi8 a protocol for fetching resources such as HTML documents. It is the\nfoundation of any data exchange on the Web and it is a .................protocol\n\nSB. ceeecessseeeeesesseeeeeeees are \"Containers\" for storing information.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: All-Asila.pdf.pdf",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "2. ________ function strips unnecessary characters (extra space, tab, newline) from the string.",
+          "answer": "trim()",
+          "exp": "`trim($str)` removes leading and trailing whitespace characters.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
         },
         {
           "type": "open",
-          "section": "Q3/ Fill the following blanks: (40 Marks)",
-          "q": "6. A basic card is created with the .card class, and content inside the card has a",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: All-Asila.pdf.pdf",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "3. ________ is an information space where documents and other web resources are identified.",
+          "answer": "World Wide Web (WWW)",
+          "exp": "The World Wide Web (WWW) is the information space where resources are identified by URLs and linked via hypertext.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
         },
         {
           "type": "open",
-          "section": "Q3/ Fill the following blanks: (40 Marks)",
-          "q": "7. The PHP superglobals ............... aNd ...........4.-. are used to collect form-data.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: All-Asila.pdf.pdf",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "4. ________ is a protocol for fetching resources such as HTML documents. It is the foundation of any data exchange on the Web and it is a ________ protocol.",
+          "answer": "HTTP; client-server (stateless)",
+          "exp": "HTTP is a stateless client-server protocol.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
         },
         {
           "type": "open",
-          "section": "Q3/ Fill the following blanks: (40 Marks)",
-          "q": "8. Another form for pagination, is ................. Class.",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: All-Asila.pdf.pdf",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "5. ________ are 'containers' for storing information.",
+          "answer": "Variables",
+          "exp": "In PHP (and programming generally), variables (`$x`) are containers for storing data values.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
         },
         {
           "type": "open",
-          "section": "Q3/ Fill the following blanks: (40 Marks)",
-          "q": "9. You can change the size of .form-control inputs With ...........::++0+++class,\n\n10.Add the ................+....class to animate the progress bar:\n\nL1......ssseeeeeeeeeeeeeeee function returns the length of a string.\n\n12..........+++++++---function removes the first element from an array, and returns the value of\nthe removed element\n\n13.Some predefined variables in PHP are called \".......................e...-\", Which means that\nthey are always accessible, regardless of scope.\n\n14..................function is used to deletes the last element of an array\n\n15....esseeseeeessesseeeeeee iS the user's visible area of a web page\n\n16.PHP has three different variable scopes: 1-...........0.2sseccessesssssesDgersseeeeens\nLecturer Name: G © @D LUCK\nMiss. Dina Yousif",
-          "answer": "Verify your answer against the attached original exam sheet or lecture notes.",
-          "exp": "Source: All-Asila.pdf.pdf",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "6. A basic card is created with the `.card` class, and content inside the card has a ________ class.",
+          "answer": ".card-body",
+          "exp": "`.card-body` adds standard padding around the main content inside a Bootstrap `.card`.",
           "imageUrl": null,
           "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "7. The PHP superglobals ________ and ________ are used to collect form-data.",
+          "answer": "$_GET and $_POST",
+          "exp": "`$_GET` collects URL query parameters; `$_POST` collects HTTP POST body data.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "8. Another form for pagination is the ________ class.",
+          "answer": ".breadcrumb",
+          "exp": "Breadcrumbs (`.breadcrumb`) indicate the current page's location within a navigational hierarchy.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "9. You can change the size of `.form-control` inputs with ________ class.",
+          "answer": ".form-control-lg or .form-control-sm",
+          "exp": "`.form-control-lg` makes inputs larger and `.form-control-sm` makes them smaller.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "10. Add the ________ class to animate the progress bar.",
+          "answer": ".progress-bar-animated",
+          "exp": "Combine `.progress-bar-striped` with `.progress-bar-animated` to animate the stripes.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "11. ________ function returns the length of a string.",
+          "answer": "strlen()",
+          "exp": "`strlen($str)` returns the number of bytes/characters in a string in PHP.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "12. ________ function removes the first element from an array, and returns the value of the removed element.",
+          "answer": "array_shift()",
+          "exp": "`array_shift($arr)` pops off the first element and re-indexes numeric keys.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "13. Some predefined variables in PHP are called '________', which means that they are always accessible, regardless of scope.",
+          "answer": "superglobals",
+          "exp": "PHP superglobals (`$_GET`, `$_POST`, `$_SESSION`, `$_SERVER`, etc.) are built-in variables accessible in all scopes.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "14. ________ function is used to delete the last element of an array.",
+          "answer": "array_pop()",
+          "exp": "`array_pop($arr)` removes and returns the last element of an array.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "15. ________ is the user's visible area of a web page.",
+          "answer": "Viewport",
+          "exp": "The viewport varies with the device and is smaller on mobile phones than on desktop screens.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Final — Q3 Fill in the Blanks",
+          "q": "16. PHP has three different variable scopes: 1) ________, 2) ________, 3) ________.",
+          "answer": "local, global, static",
+          "exp": "Variables declared in PHP can have local, global, or static scope.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "1. Which of the following classes in Bootstrap is used to create a dropdown menu?",
+          "options": [
+            "a) .dropdown",
+            "b) .select",
+            "c) .select-list",
+            "d) None of the above"
+          ],
+          "ansIdx": 0,
+          "exp": "`.dropdown` wraps the dropdown toggle button and `.dropdown-menu`.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "2. Which of the following Bootstrap styles can be used to create a default progress bar?",
+          "options": [
+            "a) .nav-progress",
+            "b) .link-progress-bar",
+            "c) .progress, .progress-bar",
+            "d) All of the mentioned"
+          ],
+          "ansIdx": 2,
+          "exp": "Use outer `.progress` with an inner `.progress-bar` element.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "3. The Bootstrap grid system is based on how many columns?",
+          "options": [
+            "a) 4",
+            "b) 6",
+            "c) 12",
+            "d) 8"
+          ],
+          "ansIdx": 2,
+          "exp": "Bootstrap uses a 12-column responsive grid.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "4. Which plugin is used to cycle through elements, like a slideshow?",
+          "options": [
+            "a) Carousel Plugin",
+            "b) Modal Plugin",
+            "c) Tooltip Plugin",
+            "d) None of the mentioned"
+          ],
+          "ansIdx": 0,
+          "exp": "The Carousel plugin cycles through images or content slides.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "5. Which of the following classes in Bootstrap is used to provide a responsive fixed-width container?",
+          "options": [
+            "a) .container-fluid",
+            "b) .container",
+            "c) All of the above"
+          ],
+          "ansIdx": 1,
+          "exp": "`.container` sets a responsive fixed max-width at each breakpoint.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "6. Is Bootstrap 3 mobile-first?",
+          "options": [
+            "a) True",
+            "b) False",
+            "c) Can't say",
+            "d) Maybe"
+          ],
+          "ansIdx": 0,
+          "exp": "Starting from Bootstrap 3, Bootstrap adopted a mobile-first design philosophy.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "7. Which of the following Bootstrap styles can be used to get different size items of pagination?",
+          "options": [
+            "A. .lg, .sm",
+            "B. .pagination-lg, .pagination-sm",
+            "C. .menu-lg, .menu-sm",
+            "D. None of the above"
+          ],
+          "ansIdx": 1,
+          "exp": "`.pagination-lg` and `.pagination-sm` control pagination sizing.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "8. Which class is used to create a black/dark navigation bar?",
+          "options": [
+            "a. .navbar-default",
+            "b. .navbar-black",
+            "c. .navbar-dark",
+            "d. .navbar-inverse"
+          ],
+          "ansIdx": 2,
+          "exp": "In Bootstrap 4/5, `.navbar-dark` (paired with `.bg-dark`) creates a dark navbar with light text (in Bootstrap 3 it was `.navbar-inverse`).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "9. The `.container-fluid` class provides:",
+          "options": [
+            "a. Fixed width container",
+            "b. Table format",
+            "c. To create a Form",
+            "d. Full width container"
+          ],
+          "ansIdx": 3,
+          "exp": "`.container-fluid` spans 100% of the viewport width.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "10. Bootstrap is a free front-end framework.",
+          "options": [
+            "a. TRUE",
+            "b. FALSE"
+          ],
+          "ansIdx": 0,
+          "exp": "Bootstrap is a free, open-source front-end CSS/JS framework.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "11. `.btn-group` class will make a button group:",
+          "options": [
+            "a. Vertical",
+            "b. Horizontal",
+            "c. Menu",
+            "d. Dropdown"
+          ],
+          "ansIdx": 1,
+          "exp": "`.btn-group` arranges buttons horizontally (use `.btn-group-vertical` for vertical).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "12. Which of the following Bootstrap button styles creates a default/standard base button?",
+          "options": [
+            "A. .btn",
+            "B. .btn-primary",
+            "C. .btn-success",
+            "D. .btn-info"
+          ],
+          "ansIdx": 0,
+          "exp": "`.btn` is the base button class.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "13. Which class is used to ensure proper margins for labels and checkboxes?",
+          "options": [
+            "a) .form-check",
+            "b) .form-check-label",
+            "c) .form-check-input",
+            "d) None of the above"
+          ],
+          "ansIdx": 0,
+          "exp": "`.form-check` wraps the checkbox input and its label with proper spacing.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "14. Which class is used to style a color picker with `<input type=\"color\">`?",
+          "options": [
+            "a) .form-control-color",
+            "b) .form-color",
+            "c) .control-form-color"
+          ],
+          "ansIdx": 0,
+          "exp": "Bootstrap 5 uses `.form-control-color` alongside `.form-control` for color pickers.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2023–2024 Midterm — Q1 MCQs",
+          "q": "15. Which of the following classes in Bootstrap is used to add a zebra-stripe to a table?",
+          "options": [
+            "a) .tab-striped",
+            "b) .zebra-strip",
+            "c) .table-stripped",
+            "d) .table-striped"
+          ],
+          "ansIdx": 3,
+          "exp": "`.table-striped` adds alternating row backgrounds.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "open",
+          "section": "2023–2024 Midterm — Q3 Bootstrap Card",
+          "q": "Write Bootstrap code to design a Card with an image at the top, title 'John Doe', text 'John Doe is an architect and engineer', and a primary button 'See Profile'.",
+          "answer": "Use `.card`, `.card-img-top`, `.card-body`, `.card-title`, `.card-text`, and `.btn .btn-primary`.",
+          "exp": "Standard Bootstrap 5 profile card layout.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview",
+          "code": "<div class=\"card\" style=\"width: 18rem;\">\n  <img src=\"avatar.png\" class=\"card-img-top\" alt=\"John Doe\">\n  <div class=\"card-body\">\n    <h4 class=\"card-title\">John Doe</h4>\n    <p class=\"card-text\">John Doe is an architect and engineer</p>\n    <a href=\"#\" class=\"btn btn-primary\">See Profile</a>\n  </div>\n</div>",
+          "lang": "HTML / Bootstrap"
+        },
+        {
+          "type": "mcq",
+          "section": "2021–2023 Finals — Selected MCQs",
+          "q": "Which command in SQL is used to add or remove columns of a table?",
+          "options": [
+            "A. Drop columns",
+            "B. Add Columns",
+            "C. Alter Table",
+            "D. Modify Columns"
+          ],
+          "ansIdx": 2,
+          "exp": "`ALTER TABLE` adds, modifies, or drops columns in an existing SQL table.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2021–2023 Finals — Selected MCQs",
+          "q": "Bootstrap was developed by:",
+          "options": [
+            "A. James Gosling",
+            "B. Mark Jukervich",
+            "C. Mark Otto and Jacob Thornton",
+            "D. None of them"
+          ],
+          "ansIdx": 2,
+          "exp": "Mark Otto and Jacob Thornton created Bootstrap at Twitter.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2021–2023 Finals — Selected MCQs",
+          "q": "Which class styles a table with a light gray background on rows while the cursor hovers over them?",
+          "options": [
+            "A. .table",
+            "B. .table-striped",
+            "C. .table-hover",
+            "D. .table-bordered"
+          ],
+          "ansIdx": 2,
+          "exp": "`.table-hover` enables a hover state on table rows.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2021–2023 Finals — Selected MCQs",
+          "q": "A ________ developer is a person who can develop both client and server software.",
+          "options": [
+            "A. Back-end",
+            "B. Front-end",
+            "C. Web developer",
+            "D. Full-stack"
+          ],
+          "ansIdx": 3,
+          "exp": "Full-stack developers work on both front-end (client) and back-end (server/DB).",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "mcq",
+          "section": "2021–2023 Finals — Selected MCQs",
+          "q": "On mobile phones or screens less than 576px wide, the ________ will automatically stack on top of each other.",
+          "options": [
+            "A. rows",
+            "B. columns",
+            "C. A and B",
+            "D. None"
+          ],
+          "ansIdx": 1,
+          "exp": "Responsive columns (`col-sm-*`, `col-md-*`) stack vertically below their breakpoint.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview"
+        },
+        {
+          "type": "open",
+          "section": "2021–2023 Finals — PHP & SQL Coding",
+          "q": "Write a PHP function to find and print all prime numbers from 1 to 20, AND write SQL to create a `Students` table with auto-increment `Student_ID`, default `Department = 'ISE'`, `Age >= 20` check constraint, and insert the first row (`Aram Qadir, ISE, Third, 25`).",
+          "answer": "Use a helper `isPrime($n)` loop checking divisibility up to `sqrt($n)`, and SQL `CREATE TABLE` with `AUTO_INCREMENT`, `DEFAULT 'ISE'`, and `CHECK (Age >= 20)`.",
+          "exp": "Combines the classic EPU WED403 Final PHP function and MySQL DDL/DML questions.",
+          "imageUrl": null,
+          "previewUrl": "https://drive.google.com/file/d/1LaVkLmZFW5STxE6uZ7kwIl8GHhJwLhU_/preview",
+          "code": "<?php\nfunction printPrimes($limit) {\n    for ($n = 2; $n <= $limit; $n++) {\n        $prime = true;\n        for ($i = 2; $i * $i <= $n; $i++) {\n            if ($n % $i === 0) { $prime = false; break; }\n        }\n        if ($prime) echo $n . \" \";\n    }\n}\nprintPrimes(20); // Output: 2 3 5 7 11 13 17 19\n?>\n\n-- MySQL DDL + DML\nCREATE TABLE Students (\n    Student_ID INT PRIMARY KEY AUTO_INCREMENT,\n    Name VARCHAR(100) NOT NULL,\n    Department VARCHAR(50) DEFAULT 'ISE',\n    Stage VARCHAR(20),\n    Age INT CHECK (Age >= 20)\n);\nINSERT INTO Students (Name, Department, Stage, Age)\nVALUES ('Aram Qadir', 'ISE', 'Third', 25);",
+          "lang": "PHP / SQL"
         }
       ],
       "codeBlocks": [],
@@ -8986,13 +10313,13 @@
       "id": "wed403-4fe4c5fc",
       "driveId": "1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q",
       "year": "2023–2024",
-      "title": "All-Practical-Exam",
+      "title": "2023–2024 Practical Exams Compilation (Final, Midterm & Quizzes)",
       "track": "Practical",
       "category": "Final",
       "badge": "Final",
       "ext": "pdf",
       "pages": 6,
-      "method": "pdf_ocr",
+      "method": "curated",
       "lang": "HTML / PHP / JS",
       "sourceName": "All-Practical-Exam.pdf",
       "sourcePath": " Previous Years / Practical / Asila / All-Practical-Exam.pdf",
@@ -9000,50 +10327,62 @@
       "questions": [
         {
           "type": "open",
-          "section": "Q1",
-          "q": "Cobegs Date: [Lf /5 /2024\npr, \\Y >> cya) Final Practical Exam ZJAttempt\nUx : Group(A)",
-          "code": "",
-          "filename": "All-Practical-Exam.pdf",
-          "lang": "HTML / PHP / JS",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From All-Practical-Exam.pdf",
-          "imageUrl": null,
+          "section": "Final Practical Exam — 1st Attempt Group A (20 Marks)",
+          "q": "Design and program the 'Student Details' table + inline form (Show, Save, Update, Delete buttons) using Bootstrap, PHP (PDO), and MySQL:\n- Connect and execute via PDO.\n- Show info in form elements by ID on Show click.\n- Save, Update by ID, and Delete by ID.",
+          "answer": "Practical Advice: Build a Bootstrap `.container` with a `.table` displaying all rows from `students`, followed by 4 inputs (`ID`, `Full Name`, `Stage`, `Age`) in a `.row` and 4 submit buttons (`name=\"show\"`, `name=\"save\"`, `name=\"update\"`, `name=\"delete\"`). Populate input `value` attributes from the fetched record when `show` is clicked.",
+          "exp": "Single-form CRUD pattern tested repeatedly in EPU WED403 practical finals.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q&sz=w1200",
+          "previewUrl": "https://drive.google.com/file/d/1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q/preview",
+          "code": "<?php\n$pdo = new PDO(\"mysql:host=localhost;dbname=epu_db;charset=utf8mb4\", \"root\", \"\");\n$row = ['ID'=>'', 'FullName'=>'', 'Stage'=>'', 'Age'=>''];\nif (isset($_POST['show'])) {\n    $s = $pdo->prepare(\"SELECT * FROM student WHERE ID=?\");\n    $s->execute([$_POST['id']]);\n    $row = $s->fetch(PDO::FETCH_ASSOC) ?: $row;\n} elseif (isset($_POST['save'])) {\n    $pdo->prepare(\"INSERT INTO student (FullName, Stage, Age) VALUES (?,?,?)\")\n        ->execute([$_POST['fullname'], $_POST['stage'], $_POST['age']]);\n} elseif (isset($_POST['update'])) {\n    $pdo->prepare(\"UPDATE student SET FullName=?, Stage=?, Age=? WHERE ID=?\")\n        ->execute([$_POST['fullname'], $_POST['stage'], $_POST['age'], $_POST['id']]);\n} elseif (isset($_POST['delete'])) {\n    $pdo->prepare(\"DELETE FROM student WHERE ID=?\")->execute([$_POST['id']]);\n}\n$all = $pdo->query(\"SELECT * FROM student\")->fetchAll(PDO::FETCH_ASSOC);\n?>",
+          "lang": "PHP / Bootstrap"
+        },
+        {
+          "type": "open",
+          "section": "Quiz Group A — Add New Student Form",
+          "q": "Design and program the 'Add New Student' form (Name, Stage, Age, blue Save button) using Bootstrap, PHP, and MySQL.",
+          "answer": "Practical Advice: Wrap the form in `<div class=\"container mt-4 p-4 border\">`, use `.mb-3` + `.form-label` + `.form-control` for Name/Stage/Age, and `.btn .btn-primary` for Save. On POST, run a prepared `INSERT INTO student (Name, Stage, Age) VALUES (?, ?, ?)`.",
+          "exp": "Tests basic HTML form + Bootstrap `.form-control` + PDO INSERT.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q&sz=w1200",
+          "previewUrl": "https://drive.google.com/file/d/1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q/preview",
+          "code": "<form method=\"post\" class=\"container mt-4 p-4 border\">\n  <h2>Add New Student</h2>\n  <div class=\"mb-3\"><label class=\"form-label\">Name:</label><input name=\"name\" class=\"form-control\" required></div>\n  <div class=\"mb-3\"><label class=\"form-label\">Stage:</label><input name=\"stage\" class=\"form-control\" required></div>\n  <div class=\"mb-3\"><label class=\"form-label\">Age:</label><input name=\"age\" type=\"number\" class=\"form-control\" required></div>\n  <button name=\"save\" class=\"btn btn-primary\">Save</button>\n</form>",
+          "lang": "HTML / PHP / Bootstrap"
+        },
+        {
+          "type": "open",
+          "section": "Quiz Group B — Display User Data Table",
+          "q": "Design and program the 'User Data' Bootstrap striped table displaying ID, Name, Stage, and Age fetched from MySQL via PHP.",
+          "answer": "Practical Advice: Run `SELECT ID, Name, Stage, Age FROM student` via PDO and loop over `$rows` inside `<tbody>` of `<table class=\"table table-striped\">`.",
+          "exp": "Tests PDO SELECT + dynamic HTML table rendering.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q&sz=w1200",
+          "previewUrl": "https://drive.google.com/file/d/1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q/preview",
+          "code": "<table class=\"table table-striped\">\n  <thead><tr><th>ID</th><th>Name</th><th>Stage</th><th>Age</th></tr></thead>\n  <tbody>\n    <?php foreach ($pdo->query(\"SELECT * FROM student\") as $r): ?>\n      <tr><td><?= $r['ID'] ?></td><td><?= htmlspecialchars($r['Name']) ?></td><td><?= htmlspecialchars($r['Stage']) ?></td><td><?= $r['Age'] ?></td></tr>\n    <?php endforeach; ?>\n  </tbody>\n</table>",
+          "lang": "PHP / Bootstrap"
+        },
+        {
+          "type": "open",
+          "section": "Quiz Group C — Show Student Details by ID",
+          "q": "Design and program the 'Student Details' lookup form where entering an ID and clicking 'Show Data' populates the readonly Name, Stage, and Age inputs from MySQL.",
+          "answer": "Practical Advice: Keep the `ID` input editable and mark Name, Stage, and Age with `readonly`. On POST, execute `SELECT * FROM student WHERE ID = ?` and echo the fetched fields into each input's `value` attribute.",
+          "exp": "Tests parameterized SELECT by primary key and populating form fields.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q/preview"
         },
         {
           "type": "open",
-          "section": "",
-          "q": "Design and program the below image using Bootstrap, PHP, and MySQL (20Marks)\nNotes:\nUse (PDO) to connect and execute data from database.\n¢ Show information in the form elements by ID when click show button.\n¢ Save information from database when click save button.\n¢ Update information by ID when click update button.\n¢ Delete information by ID when click delete button.\nStudent Details\nwo Full Name ‘Stage Age\n1 Ahmed Saman ‘Second 20\n2 Zanyar Fourth 24\n3 ‘Amanj Jamal ‘second 2\nLecturer Letturer\nLect. Dina Michiel Assist. Lect. Niyaz Muhamad\n\nQuiz Group A",
-          "code": "",
-          "filename": "All-Practical-Exam.pdf",
-          "lang": "HTML / PHP / JS",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From All-Practical-Exam.pdf",
-          "imageUrl": null,
+          "section": "Quiz Group D — Update Student Details by ID",
+          "q": "Design and program the 'Update Student Details' form (ID, Name, Stage, Age, 'Update Data' button) that updates the matching MySQL record and prints 'Record updated successfully'.",
+          "answer": "Practical Advice: Execute `UPDATE student SET Name=?, Stage=?, Age=? WHERE ID=?` via PDO on POST, then display `<p class=\"mt-2 text-success\">Record updated successfully</p>` if `$stmt->rowCount() > 0`.",
+          "exp": "Tests PDO UPDATE with confirmation feedback.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q/preview"
         },
         {
           "type": "open",
-          "section": "Q3",
-          "q": "Add New Student\nName:\n\nAhmed\nStage:\n\nSecond\nAge:\n\nQuiz Group B",
-          "code": "",
-          "filename": "All-Practical-Exam.pdf",
-          "lang": "HTML / PHP / JS",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From All-Practical-Exam.pdf",
-          "imageUrl": null,
-          "previewUrl": "https://drive.google.com/file/d/1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q/preview"
-        },
-        {
-          "type": "open",
-          "section": "Q4",
-          "q": "User Data\n\n> Name stage Age\n1 Ahmed Second 24\n2 Acad Third 2B\n3 Aud Third 2\n5 samen second 2s\n6 Seman Second 25",
-          "code": "",
-          "filename": "All-Practical-Exam.pdf",
-          "lang": "HTML / PHP / JS",
-          "answer": "Check the original exam scan/solution sheet on Google Drive or verify with your lecturer's answer key.",
-          "exp": "From All-Practical-Exam.pdf",
-          "imageUrl": null,
+          "section": "Midterm Practical Exam — Group B (15 Marks)",
+          "q": "Redesign the responsive EPU ISE Department page in Bootstrap:\n- Dark collapsible navbar (`navbar-expand-md navbar-dark bg-dark`) with EPU brand logo, links (Home, About, Contact), and a Search input + Go button.\n- 2-column responsive row: left card with EPU image + `.card-img-overlay` + 'More Details' button; right heading 'ISE Department' + dark `.table .table-dark` (FullName, Stage, Email).\n- Bottom 'Data Usage' stacked `.progress` bar with 4 colored segments (20% Free Space, 30% Photo, 30% Video, 20% Documents).",
+          "answer": "Practical Advice: Use `col-md-3` for the EPU card and `col-md-9` for the ISE Department table so they stack automatically on mobile viewports. Use `navbar-toggler` + `collapse navbar-collapse` for the hamburger menu shown in the mobile preview, and place four `.progress-bar` divs inside one `.progress` container.",
+          "exp": "Covers Bootstrap 5 responsive navbar, grid system, card image overlay, dark table, and multi-segment progress bars.",
+          "imageUrl": "https://drive.google.com/thumbnail?id=1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q&sz=w1200",
           "previewUrl": "https://drive.google.com/file/d/1-ihwgE5I_7fl-5q1rQrRBFqLS124eD-q/preview"
         }
       ],

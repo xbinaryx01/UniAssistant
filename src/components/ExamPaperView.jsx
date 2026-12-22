@@ -118,6 +118,18 @@ export default function ExamPaperView({
             </div>
             <iframe src={drivePreviewUrl} title={exam.title} className="drive-iframe" allow="autoplay" />
           </div>
+        ) : Array.isArray(exam.images) && exam.images.length > 0 ? (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
+            {exam.images.map((src, idx) => (
+              <ExamImagePreview
+                key={src}
+                imageUrl={src}
+                previewUrl={exam.previewUrl}
+                driveId={exam.driveId}
+                title={`Original Exam Paper — Page ${idx + 1} of ${exam.images.length}`}
+              />
+            ))}
+          </div>
         ) : exam.imageUrl ? (
           <ExamImagePreview
             imageUrl={exam.imageUrl}

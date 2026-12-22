@@ -1,6 +1,372 @@
 {
   "exams": [
     {
+      "id": "iop-2026-2027-final-1st",
+      "year": "2026–2027",
+      "title": "2026–2027 Final Exam — 1st Attempt (IOP 301/302)",
+      "track": "Theoretical",
+      "category": "Final",
+      "badge": "Final 1st",
+      "date": "14/12/2026",
+      "code": "IOP302",
+      "lecturer": "Dr. Dana F. Doghramachi",
+      "imageUrl": "./exams/iop302-final-2026-1st-p1.jpg",
+      "images": [
+        "./exams/iop302-final-2026-1st-p1.jpg",
+        "./exams/iop302-final-2026-1st-p2.jpg",
+        "./exams/iop302-final-2026-1st-p3.jpg"
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q1: Pick the Correct Option (16 Marks)",
+          "q": "1. Which keyword is used to create an object in Java?",
+          "options": [
+            "A. class",
+            "B. static",
+            "C. new",
+            "D. void"
+          ],
+          "ansIdx": 2,
+          "exp": "The `new` keyword allocates memory for a new object and calls its constructor.",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "mcq",
+          "section": "Q1: Pick the Correct Option (16 Marks)",
+          "q": "2. Which statement about static methods is correct?",
+          "options": [
+            "A. They belong to an object.",
+            "B. They can directly access instance variables.",
+            "C. They belong to the class.",
+            "D. They must return an integer."
+          ],
+          "ansIdx": 2,
+          "exp": "Static methods belong to the class itself and cannot directly access non-static instance variables without an object reference.",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "mcq",
+          "section": "Q1: Pick the Correct Option (16 Marks)",
+          "q": "3. What is method overloading?",
+          "options": [
+            "A. Creating multiple classes.",
+            "B. Defining methods with the same name but different parameter lists.",
+            "C. Calling a method repeatedly.",
+            "D. Creating multiple objects."
+          ],
+          "ansIdx": 1,
+          "exp": "Method overloading defines two or more methods with the same name and different parameter types, counts, or orders.",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "mcq",
+          "section": "Q1: Pick the Correct Option (16 Marks)",
+          "q": "4. Which of the following is the correct way to declare an ArrayList of integers?",
+          "options": [
+            "A. ArrayList<int> list;",
+            "B. ArrayList<Integer> list;",
+            "C. Integer [] list;",
+            "D. ArrayList list<int>;"
+          ],
+          "ansIdx": 1,
+          "exp": "Java generics require reference/wrapper types (`Integer`), not primitives (`int`).",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "mcq",
+          "section": "Q1: Pick the Correct Option (16 Marks)",
+          "q": "5. What is the default value of an instance variable of type int?",
+          "options": [
+            "A. 1",
+            "B. -1",
+            "C. 0",
+            "D. null"
+          ],
+          "ansIdx": 2,
+          "exp": "Numeric integer instance variables default to `0` when an object is created.",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "mcq",
+          "section": "Q1: Pick the Correct Option (16 Marks)",
+          "q": "6. What is the main purpose of a constructor in Java?",
+          "options": [
+            "A. To initialize an object when it is created.",
+            "B. To destroy an object.",
+            "C. To return a value from a method.",
+            "D. To declare static variables."
+          ],
+          "ansIdx": 0,
+          "exp": "Constructors run automatically during `new` to set up an object's initial state.",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "mcq",
+          "section": "Q1: Pick the Correct Option (16 Marks)",
+          "q": "7. Which of the following is the correct way to define a method that receives an integer array?",
+          "options": [
+            "A. void display(int arr)",
+            "B. void display(int[] arr)",
+            "C. void display(array int arr)",
+            "D. void display(int arr())"
+          ],
+          "ansIdx": 1,
+          "exp": "`void display(int[] arr)` (or `int arr[]`) declares an integer array parameter.",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "mcq",
+          "section": "Q1: Pick the Correct Option (16 Marks)",
+          "q": "8. Which method is used to add an element to an ArrayList?",
+          "options": [
+            "A. insert()",
+            "B. put()",
+            "C. append()",
+            "D. add()"
+          ],
+          "ansIdx": 3,
+          "exp": "`list.add(element)` appends an element to an `ArrayList`.",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "open",
+          "section": "Q2: Fill in the Blanks (24 Marks)",
+          "q": "1. A ________ is a blueprint or template used to create objects in Java.",
+          "answer": "class",
+          "code": "",
+          "exp": "A class defines the fields and methods shared by all its objects.",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "open",
+          "section": "Q2: Fill in the Blanks (24 Marks)",
+          "q": "2. An ________ is an instance of a class that has its own state and behavior.",
+          "answer": "object",
+          "code": "",
+          "exp": "Objects are concrete instances created from a class using `new`.",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "open",
+          "section": "Q2: Fill in the Blanks (24 Marks)",
+          "q": "3. A method that belongs to the class rather than individual objects is called a ________ method.",
+          "answer": "static",
+          "code": "",
+          "exp": "Static methods are invoked on the class name (e.g., `Math.sqrt(16)`).",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "open",
+          "section": "Q2: Fill in the Blanks (24 Marks)",
+          "q": "4. The process of defining multiple methods with the same name but different parameter lists is called ________.",
+          "answer": "method overloading (overloading)",
+          "code": "",
+          "exp": "Compile-time polymorphism resolved by argument count/types.",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "open",
+          "section": "Q2: Fill in the Blanks (24 Marks)",
+          "q": "5. The first index of an array in Java is ________.",
+          "answer": "0 (zero)",
+          "code": "",
+          "exp": "Java arrays are 0-indexed (`arr[0]` to `arr[arr.length - 1]`).",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "open",
+          "section": "Q2: Fill in the Blanks (24 Marks)",
+          "q": "6. When an array is passed to a method, Java passes a copy of the ________ to the method.",
+          "answer": "reference (array reference / memory address)",
+          "code": "",
+          "exp": "Because the reference points to the same heap array, element edits inside the method modify the original array.",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "open",
+          "section": "Q2: Fill in the Blanks (24 Marks)",
+          "q": "7. Complete the method that multiplies two numbers:\nint multiply(int a, int b) {\n    ________ a * b;\n}",
+          "answer": "return",
+          "code": "",
+          "exp": "Non-void methods must return a value matching their return type using `return`.",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "open",
+          "section": "Q2: Fill in the Blanks (24 Marks)",
+          "q": "8. The ________ method is used in a for loop to traverse all elements of an ArrayList.",
+          "answer": "size() (and get(i) to access each element)",
+          "code": "",
+          "exp": "Standard loop: `for (int i = 0; i < list.size(); i++) { list.get(i); }`.",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "mcq",
+          "section": "Q3: True or False (18 Marks)",
+          "q": "1. A variable declared inside a method can be accessed directly from another method in the same class.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — variables declared inside a method are local variables whose scope is limited strictly to that method.",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "mcq",
+          "section": "Q3: True or False (18 Marks)",
+          "q": "2. A method can receive multiple parameters of different data types.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — e.g., `void setData(int id, String name, double gpa)`.",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "mcq",
+          "section": "Q3: True or False (18 Marks)",
+          "q": "3. A static method can directly access non-static instance variables without creating an object.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — static methods have no `this` reference and require an object instance to access instance variables.",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "mcq",
+          "section": "Q3: True or False (18 Marks)",
+          "q": "4. The length of an array can be changed after the array has been created.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 1,
+          "exp": "False — Java arrays have fixed size once allocated. Use `ArrayList` if you need dynamic resizing.",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "mcq",
+          "section": "Q3: True or False (18 Marks)",
+          "q": "5. In Java, an array can be passed as an argument to a method.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — e.g., `calculate(numbers);`.",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "mcq",
+          "section": "Q3: True or False (18 Marks)",
+          "q": "6. When an array is passed to a method, modifications to its elements inside that method can affect the original array.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "ansIdx": 0,
+          "exp": "True — the method receives a copy of the reference pointing to the exact same array object in heap memory.",
+          "code": "",
+          "filename": "Main.java",
+          "isCodeQuestion": false,
+          "codeAnswer": false
+        },
+        {
+          "type": "open",
+          "section": "Q4: Code Output Trace (10 Marks)",
+          "q": "What will be the output of the following Java program?",
+          "code": "public class Product {\n    int price;\n\n    Product() {\n        price = 100;\n        System.out.println(\"Default Constructor\");\n    }\n\n    Product(int p) {\n        price = p;\n        System.out.println(\"Parameterized Constructor\");\n    }\n\n    void display() {\n        System.out.println(\"Price = \" + price);\n    }\n\n    void display(int discount) {\n        System.out.println(\"Final Price = \" + (price - discount));\n    }\n\n    public static void main(String[] args) {\n        Product p1 = new Product();\n        Product p2 = new Product(300);\n\n        p1.display();\n        p2.display(50);\n        p2.display();\n    }\n}",
+          "answer": "Default Constructor\nParameterized Constructor\nPrice = 100\nFinal Price = 250\nPrice = 300",
+          "exp": "Verified with OpenJDK 21. `p1` calls `Product()` (price=100); `p2` calls `Product(300)`. `p2.display(50)` prints `300 - 50 = 250` without mutating `p2.price`, so `p2.display()` still prints `Price = 300`.",
+          "filename": "Product.java",
+          "isCodeQuestion": true,
+          "codeAnswer": false
+        },
+        {
+          "type": "open",
+          "section": "Q5: Code Output Trace (14 Marks)",
+          "q": "What will be the output of the following Java program?",
+          "code": "public class ArrayExam {\n    static void calculate(int arr[]) {\n        int result = 0;\n        int count = 0;\n        for (int i = 0; i < arr.length; i++) {\n            if (arr[i] % 2 == 0 && arr[i] > 10) {\n                result += arr[i];\n                count++;\n            } else if (arr[i] % 2 != 0 && arr[i] < 10) {\n                result -= arr[i];\n            }\n        }\n        System.out.println(\"Result = \" + result);\n        System.out.println(\"Count = \" + count);\n    }\n\n    public static void main(String args[]) {\n        int numbers[] = {8, 14, 5, 22, 9, 16, 3, 11};\n        calculate(numbers);\n    }\n}",
+          "answer": "Result = 35\nCount = 3",
+          "exp": "Verified with OpenJDK 21. Even & >10: +14, +22, +16 (sum = +52, count = 3). Odd & <10: -5, -9, -3 (sum = -17). 8 (even ≤10) and 11 (odd ≥10) match neither branch. 52 - 17 = 35.",
+          "filename": "ArrayExam.java",
+          "isCodeQuestion": true,
+          "codeAnswer": false
+        },
+        {
+          "type": "open",
+          "section": "Q6: Identify & Correct Errors (18 Marks)",
+          "q": "The following Java program contains several errors. Identify and correct them.",
+          "code": "class Employee {\n    int id;\n    String name;\n    static void setData(int i, String n) {\n        id = i;\n        name = n;\n    }\n    void display(int id) {\n        System.out.println(name);\n        System.out.println(id);\n    }\n    public static void main(String[] args) {\n        Employee e = Employee();\n        e.setData(101, \"Ahmed\");\n        e.display();\n    }\n}",
+          "answer": "3 Errors Found & Fixed:\n1. `static void setData(int i, String n)` — Static methods cannot directly access non-static instance fields (`id`, `name`). Fix: remove `static` → `void setData(int i, String n)`.\n2. `void display(int id)` — Declares an `int id` parameter that shadows `this.id` and causes a compile error when `e.display()` is called with 0 arguments. Fix: remove parameter → `void display()`.\n3. `Employee e = Employee();` — Missing `new` keyword when instantiating an object. Fix: `Employee e = new Employee();`.\n\nCorrected output (verified with OpenJDK 21):\nAhmed\n101",
+          "exp": "All 3 compile errors resolved; verified cleanly with OpenJDK 21.",
+          "filename": "Employee.java",
+          "isCodeQuestion": true,
+          "codeAnswer": false
+        }
+      ]
+    },
+    {
       "id": "iop-2026-2027-midterm",
       "year": "2026–2027",
       "title": "2026–2027 Midterm Theoretical (IOP 302)",
