@@ -4,11 +4,10 @@ import {
   BookOpen,
   Laptop,
   Play,
-  Eye,
   Calendar,
   Terminal,
   Trophy,
-  CheckCircle2
+  Image as ImageIcon
 } from 'lucide-react';
 
 export default function ExamCard({
@@ -17,7 +16,8 @@ export default function ExamCard({
   isInteractive,
   onOpenPaper,
   onStartQuiz,
-  onViewAnswers
+  onViewAnswers,
+  t
 }) {
   const isPractical = exam.track === 'Practical';
   const qCount = (exam.questions || []).length;
@@ -27,20 +27,20 @@ export default function ExamCard({
 
   const catBadge =
     exam.category === 'Final'
-      ? 'badge-emerald'
+      ? 'badge-indigo'
       : exam.category === 'Midterm'
       ? 'badge-amber'
-      : 'badge-neutral';
+      : 'badge-emerald';
 
   return (
-    <article className="card">
+    <article className={`card ${isPractical ? 'card-practical' : 'card-theory'}`}>
       <div>
         <div className="flagship-top" style={{ marginBottom: 10 }}>
-          <span className="code-chip">{exam.year || 'Archive'}</span>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+          <span className="code-chip">{exam.date || exam.year || 'Archive'}</span>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
             <span className={`badge ${isPractical ? 'badge-teal' : 'badge-neutral'}`}>
               {isPractical ? <Laptop size={12} /> : <BookOpen size={12} />}
-              <span>{exam.track || 'Theoretical'}</span>
+              <span>{isPractical ? t('practicalLabs') : t('theoretical')}</span>
             </span>
             <span className={`badge ${catBadge}`}>{exam.badge || exam.category || 'Exam'}</span>
           </div>
@@ -62,9 +62,14 @@ export default function ExamCard({
           )}
           <span className="card-meta-item">
             <FileText size={12} />
-            {qCount > 0 ? `${qCount} ${isPractical ? 'Steps' : 'Qs'}` : (exam.ext ? `${exam.ext.toUpperCase()} Paper` : 'Exam Sheet')}
+            {qCount} {isPractical ? 'Steps' : 'Qs'}
           </span>
-          {exam.pages > 1 && <span>{exam.pages} pages</span>}
+          {exam.isVisual && (
+            <span className="card-meta-item" style={{ color: 'var(--indigo)', fontWeight: 600 }}>
+              <ImageIcon size={12} />
+              Image
+            </span>
+          )}
         </div>
 
         {codeCount > 0 && (
@@ -72,25 +77,10 @@ export default function ExamCard({
             <span className="badge badge-amber" style={{ fontFamily: 'var(--font-mono)', fontSize: 11 }}>
               <Terminal size={12} />
               <span>
-                {codeCount} Code {codeCount === 1 ? 'Program' : 'Programs'}
+                {codeCount} {codeCount === 1 ? 'Code Block' : 'Code Blocks'}
               </span>
             </span>
           </div>
-        )}
-
-        {!isInteractive && exam.rawPreview && (
-          <p
-            className="card-desc"
-            style={{
-              display: '-webkit-box',
-              WebkitLineClamp: 2,
-              WebkitBoxOrient: 'vertical',
-              overflow: 'hidden',
-              marginTop: 10
-            }}
-          >
-            {exam.rawPreview}
-          </p>
         )}
 
         {score && (
@@ -105,60 +95,47 @@ export default function ExamCard({
               alignItems: 'center',
               justifyContent: 'space-between',
               fontSize: 12,
-              fontWeight: 600,
+              fontWeight: 700,
               color: 'var(--accent)'
             }}
           >
             <span className="card-meta-item">
-              {isInteractive ? <Trophy size={13} /> : <CheckCircle2 size={13} />}
-              {isInteractive ? 'Best Score' : 'Reviewed'}
+              <Trophy size={13} />
+              {t('score')}
             </span>
             <span>
-              {isInteractive ? `${score.earned}/${score.max} (${score.pct}%)` : score.date || 'Done'}
+              {score.earned}/{score.max} ({score.pct}%)
             </span>
           </div>
         )}
       </div>
 
+      {/* Unified Quiz + Answers + Paper actions for ALL subjects */}
       <div className="card-actions">
         <button
           type="button"
           className={`btn btn-sm ${isPractical ? 'btn-teal' : 'btn-primary'}`}
+          onClick={() => onStartQuiz(exam.id)}
+        >
+          <Play size={13} />
+          <span>{t('btnQuiz')}</span>
+        </button>
+        <button
+          type="button"
+          className="btn btn-sm btn-soft"
+          onClick={() => onViewAnswers(exam.id)}
+        >
+          <BookOpen size={13} />
+          <span>{t('btnAnswers')}</span>
+        </button>
+        <button
+          type="button"
+          className="btn btn-sm btn-secondary"
           onClick={() => onOpenPaper(exam.id, 'recreated')}
         >
           <FileText size={13} />
-          <span>Exam Paper</span>
+          <span>{t('btnPaper')}</span>
         </button>
-
-        {isInteractive ? (
-          <>
-            <button
-              type="button"
-              className="btn btn-sm btn-soft"
-              onClick={() => onStartQuiz(exam.id)}
-            >
-              <Play size={13} />
-              <span>{isPractical ? 'Steps' : 'Quiz'}</span>
-            </button>
-            <button
-              type="button"
-              className="btn btn-sm btn-secondary"
-              onClick={() => onViewAnswers(exam.id)}
-            >
-              <BookOpen size={13} />
-              <span>{isPractical ? 'Code' : 'Key'}</span>
-            </button>
-          </>
-        ) : (
-          <button
-            type="button"
-            className="btn btn-sm btn-secondary"
-            onClick={() => onOpenPaper(exam.id, 'original')}
-          >
-            <Eye size={13} />
-            <span>Original Scan</span>
-          </button>
-        )}
       </div>
     </article>
   );

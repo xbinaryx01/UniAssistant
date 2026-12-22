@@ -9,7 +9,8 @@ import {
   Lightbulb,
   Play,
   ListChecks,
-  RotateCcw
+  RotateCcw,
+  GraduationCap
 } from 'lucide-react';
 import YouTubeIcon from '../components/YouTubeIcon';
 import iopData from '../data/iop302.json';
@@ -26,20 +27,18 @@ import { QuizEngine, AnswerSheetView, TakeawaysView } from '../components/QuizEn
 import {
   loadSubjectScores,
   saveSubjectScore,
-  toggleReviewedScore,
   clearSubjectScores
 } from '../utils/highlight';
 
 const SEM_CACHE = {};
 
-export default function SubjectPage({ semester, subject, videoData, onNavigate }) {
+export default function SubjectPage({ semester, subject, videoData, onNavigate, t }) {
   const isInteractive = subject.code === 'IOP302' || subject.code === 'WED304';
 
   const [driveExams, setDriveExams] = useState([]);
   const [loading, setLoading] = useState(!isInteractive);
   const [scores, setScores] = useState(() => loadSubjectScores(subject));
 
-  // Navigation sub-view within a subject
   const [subView, setSubView] = useState({ type: 'home' }); // 'home' | 'paper' | 'quiz' | 'answers' | 'takeaways'
   const [mode, setMode] = useState('exams'); // 'exams' | 'code' | 'lectures' | 'videos'
   const [trackFilter, setTrackFilter] = useState('All');
@@ -48,7 +47,6 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
   const [search, setSearch] = useState('');
   const [confirmReset, setConfirmReset] = useState(false);
 
-  // Reset state whenever subject changes
   useEffect(() => {
     setScores(loadSubjectScores(subject));
     setSubView({ type: 'home' });
@@ -164,21 +162,22 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
   }, [exams, isInteractive, subject.code]);
 
   const codeMarathonItem = useMemo(() => {
-    if (!isInteractive || !codeItems.length) return null;
+    if (!codeItems.length) return null;
     return {
       id: `${subject.code.toLowerCase()}-code-marathon`,
-      title: `All ${codeItems.length} Code-Output Questions (${subject.shortName || subject.name})`,
+      title: `All ${codeItems.length} ${t('codeBankTitle')} (${subject.shortName || subject.name})`,
       questions: codeItems.map((cq) => ({
         type: 'open',
         section: `${cq.badge || cq.category} · ${cq.section || cq.examTitle}`,
-        q: `${cq.examTitle}\n${cq.q || 'What is the output of the following code?'}`,
-        answer: cq.answer,
+        q: `${cq.examTitle}\n${cq.q || 'Study and solve this code snippet:'}`,
+        answer: cq.answer || 'Check the original exam scan or solution key.',
         code: cq.code,
-        exp: cq.exp,
-        filename: cq.filename
+        exp: cq.exp || '',
+        filename: cq.filename,
+        lang: cq.lang
       }))
     };
-  }, [isInteractive, codeItems, subject]);
+  }, [codeItems, subject, t]);
 
   const videoCount =
     (videoData?.youtube?.length || 0) +
@@ -190,7 +189,6 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
   const pracCount = exams.filter((e) => e.track === 'Practical').length;
   const doneCount = exams.filter((e) => scores[e.id]).length;
 
-  // Filtered exams
   const filteredExams = useMemo(() => {
     const q = search.trim().toLowerCase();
     return exams.filter((e) => {
@@ -200,13 +198,13 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
         !q ||
         e.title.toLowerCase().includes(q) ||
         (e.year && e.year.toLowerCase().includes(q)) ||
+        (e.date && e.date.toLowerCase().includes(q)) ||
         (e.lecturer && e.lecturer.toLowerCase().includes(q)) ||
         (e.rawPreview && e.rawPreview.toLowerCase().includes(q));
       return mTrack && mType && mQ;
     });
   }, [exams, trackFilter, typeFilter, search]);
 
-  // Filtered code items
   const filteredCode = useMemo(() => {
     const q = search.trim().toLowerCase();
     return codeItems.filter((c) => {
@@ -220,7 +218,6 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
     });
   }, [codeItems, typeFilter, search]);
 
-  // Filtered lectures
   const lecCategories = useMemo(() => ['All', ...Array.from(new Set(lectures.map((l) => l.category)))], [lectures]);
   const filteredLectures = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -238,10 +235,6 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
     setScores(saveSubjectScore(subject, itemId, earned, max));
   };
 
-  const handleToggleReviewed = (examId) => {
-    setScores(toggleReviewedScore(subject, examId));
-  };
-
   // ---------------- SUB-VIEW ROUTING ----------------
   if (subView.type === 'paper') {
     const activeExam = exams.find((e) => e.id === subView.id);
@@ -249,14 +242,13 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
       return (
         <ExamPaperView
           exam={activeExam}
-          semester={semester}
           subject={subject}
           isInteractive={isInteractive}
           initialTab={subView.tab || 'recreated'}
-          isReviewed={!!scores[activeExam.id]}
-          onToggleReviewed={() => handleToggleReviewed(activeExam.id)}
           onBack={() => setSubView({ type: 'home' })}
-          onStartQuiz={isInteractive ? () => setSubView({ type: 'quiz', kind: 'exam', id: activeExam.id }) : null}
+          onStartQuiz={() => setSubView({ type: 'quiz', kind: 'exam', id: activeExam.id })}
+          onViewAnswers={() => setSubView({ type: 'answers', kind: 'exam', id: activeExam.id })}
+          t={t}
         />
       );
     }
@@ -278,6 +270,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
           onBack={() => setSubView({ type: 'home' })}
           onOpenPaper={subView.kind === 'exam' ? () => setSubView({ type: 'paper', id: item.id, tab: 'recreated' }) : null}
           onViewAnswers={subView.kind !== 'marathon' ? () => setSubView({ type: 'answers', kind: subView.kind, id: item.id }) : null}
+          t={t}
         />
       );
     }
@@ -296,6 +289,7 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
           onBack={() => setSubView({ type: 'home' })}
           onStartQuiz={() => setSubView({ type: 'quiz', kind: subView.kind, id: item.id })}
           onOpenPaper={subView.kind === 'exam' ? () => setSubView({ type: 'paper', id: item.id, tab: 'recreated' }) : null}
+          t={t}
         />
       );
     }
@@ -310,353 +304,359 @@ export default function SubjectPage({ semester, subject, videoData, onNavigate }
           subjectCode={subject.code}
           onBack={() => setSubView({ type: 'home' })}
           onStartQuiz={() => setSubView({ type: 'quiz', kind: 'lecture', id: lec.id })}
+          t={t}
         />
       );
     }
   }
 
-  // ---------------- MAIN SUBJECT PORTAL VIEW ----------------
   const trackBase = trackFilter === 'All' ? exams : exams.filter((e) => (e.track || 'Theoretical') === trackFilter);
   const typeCategories = Array.from(new Set(exams.map((e) => e.category).filter(Boolean)));
   const typeOptions = [
-    { key: 'All', label: `All (${trackBase.length})` },
+    { key: 'All', label: `${t('all')} (${trackBase.length})` },
     ...typeCategories.map((cat) => ({
       key: cat,
-      label: `${cat === 'Final' ? 'Finals' : cat === 'Midterm' ? 'Midterms' : cat === 'Quiz' ? 'Quizzes' : cat} (${trackBase.filter((e) => e.category === cat).length})`
+      label: `${cat === 'Final' ? t('finals') : cat === 'Midterm' ? t('midterms') : cat === 'Quiz' ? t('quizzes') : cat} (${trackBase.filter((e) => e.category === cat).length})`
     }))
   ];
 
   const trackOptions = [
-    { key: 'All', label: `All Tracks (${exams.length})` },
-    { key: 'Theoretical', label: `Theoretical (${theoCount})`, icon: <BookOpen size={12} /> },
-    { key: 'Practical', label: `Practical Labs (${pracCount})`, icon: <Laptop size={12} /> }
+    { key: 'All', label: `${t('allTracks')} (${exams.length})` },
+    { key: 'Theoretical', label: `${t('theoretical')} (${theoCount})`, icon: <BookOpen size={12} /> },
+    { key: 'Practical', label: `${t('practicalLabs')} (${pracCount})`, icon: <Laptop size={12} /> }
   ];
 
   return (
-    <div className="container">
-      <section className="hero-section" style={{ paddingTop: 28 }}>
-        <Breadcrumb
-          items={[
-            { label: 'All Semesters', to: '/' },
-            { label: semester.title, to: `/semester/${semester.num}` },
-            { label: `${subject.name} (${subject.code})` }
-          ]}
-          onNavigate={onNavigate}
-        />
+    <div>
+      {/* Dark Slate-to-Indigo Subject Hero */}
+      <section className="hero-band">
+        <div className="hero-glow-left" />
+        <div className="hero-glow-right" />
+        <div className="container hero-inner">
+          <Breadcrumb
+            items={[
+              { label: t('allSemesters'), to: '/' },
+              { label: semester.title, to: `/semester/${semester.num}` },
+              { label: `${subject.name} (${subject.code})` }
+            ]}
+            onNavigate={onNavigate}
+          />
 
-        <div className="hero-layout">
-          <div>
-            <div className="hero-eyebrow">
-              {semester.title} &middot; {semester.stage} &middot; {subject.code} &middot; {subject.ects} ECTS
-            </div>
-            <h1 className="hero-title">{subject.name}</h1>
-            <p className="hero-lead">
-              {subject.lecturer ? `Lecturer: ${subject.lecturer}. ` : ''}
-              {subject.desc}
-            </p>
+          <div className="hero-layout">
+            <div>
+              <div className="hero-brand-row">
+                <div className="hero-logo-box">
+                  <img src="./epu-logo.png" alt="EPU Logo" />
+                </div>
+                <div>
+                  <div className="hero-eyebrow">
+                    <GraduationCap size={14} />
+                    <span>{semester.title} &middot; {subject.code} &middot; {subject.ects} ECTS</span>
+                  </div>
+                  <h1 className="hero-title">{subject.name}</h1>
+                </div>
+              </div>
+              <p className="hero-lead">
+                {subject.lecturer ? `${subject.lecturer} · ` : ''}
+                {subject.desc}
+              </p>
 
-            {/* Quick sibling subjects switcher + Drive archive */}
-            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8, marginTop: 18 }}>
-              {videoData?.driveFolderId && (
-                <a
-                  href={`https://drive.google.com/drive/folders/${videoData.driveFolderId}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-soft btn-sm"
-                >
-                  <FolderOpen size={13} />
-                  <span>Open Subject Drive Folder</span>
-                  <ExternalLink size={12} />
-                </a>
-              )}
-              {semester.subjects
-                .filter((s) => s.code !== subject.code)
-                .map((s) => (
-                  <button
-                    key={s.code}
-                    type="button"
-                    className="btn btn-secondary btn-sm"
-                    onClick={() => onNavigate(`/subject/${s.code}`)}
+              <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8, marginTop: 18 }}>
+                {videoData?.driveFolderId && (
+                  <a
+                    href={`https://drive.google.com/drive/folders/${videoData.driveFolderId}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-emerald btn-sm"
                   >
-                    {s.shortName || s.code}
-                  </button>
-                ))}
+                    <FolderOpen size={13} />
+                    <span>{t('btnOpenDrive')}</span>
+                    <ExternalLink size={12} />
+                  </a>
+                )}
+                {semester.subjects
+                  .filter((s) => s.code !== subject.code)
+                  .map((s) => (
+                    <button
+                      key={s.code}
+                      type="button"
+                      className="btn btn-hero-ghost btn-sm"
+                      onClick={() => onNavigate(`/subject/${s.code}`)}
+                    >
+                      {s.shortName || s.code}
+                    </button>
+                  ))}
+              </div>
             </div>
-          </div>
 
-          <div className="hero-metrics">
-            <MetricTile
-              label="Exam Papers"
-              value={loading ? '…' : exams.length}
-              sub={`${theoCount} Theo · ${pracCount} Prac`}
-            />
-            <MetricTile
-              label="Code Questions"
-              value={loading ? '…' : codeItems.length}
-              sub={isInteractive ? 'Verified traces' : 'Extracted listings'}
-            />
-            <MetricTile
-              label="Videos & Links"
-              value={videoCount}
-              sub={`${videoData?.youtube?.length || 0} YouTube ${(videoData?.youtube?.length || 0) === 1 ? 'playlist' : 'playlists'}`}
-            />
-            <MetricTile
-              label="Progress"
-              value={`${doneCount} / ${exams.length}`}
-              sub="Papers completed"
-            />
+            <div className="hero-metrics">
+              <MetricTile
+                label={t('examPapers')}
+                value={loading ? '…' : exams.length}
+                sub={`${theoCount} ${t('theoretical')} · ${pracCount} ${t('practicalLabs')}`}
+              />
+              <MetricTile
+                label={t('tabCode')}
+                value={loading ? '…' : codeItems.length}
+                sub={isInteractive ? 'Verified traces' : 'Code listings'}
+              />
+              <MetricTile
+                label={t('videoLinks')}
+                value={videoCount}
+                sub={`${videoData?.youtube?.length || 0} YouTube ${(videoData?.youtube?.length || 0) === 1 ? 'playlist' : 'playlists'}`}
+              />
+              <MetricTile
+                label={t('progress')}
+                value={`${doneCount} / ${exams.length}`}
+                sub={t('completed')}
+              />
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Mode Switcher + Search + Filters */}
-      <div className="toolbar" style={{ flexDirection: 'column', alignItems: 'stretch', gap: 14 }}>
-        <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}>
-          <div className="mode-tabs" role="tablist">
-            <button
-              type="button"
-              className={`mode-tab ${mode === 'exams' ? 'active' : ''}`}
-              onClick={() => {
-                setMode('exams');
-                setSearch('');
-              }}
-            >
-              <FileText size={14} />
-              <span>Exam Papers ({exams.length})</span>
-            </button>
-
-            {codeItems.length > 0 && (
+      <div className="container page-body-overlap">
+        <div className="toolbar" style={{ flexDirection: 'column', alignItems: 'stretch', gap: 12 }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}>
+            <div className="mode-tabs" role="tablist">
               <button
                 type="button"
-                className={`mode-tab ${mode === 'code' ? 'active' : ''}`}
+                className={`mode-tab ${mode === 'exams' ? 'active' : ''}`}
                 onClick={() => {
-                  setMode('code');
-                  setSearch('');
-                  setTypeFilter('All');
-                }}
-              >
-                <Terminal size={14} />
-                <span>Code Questions ({codeItems.length})</span>
-              </button>
-            )}
-
-            {lectures.length > 0 && (
-              <button
-                type="button"
-                className={`mode-tab ${mode === 'lectures' ? 'active' : ''}`}
-                onClick={() => {
-                  setMode('lectures');
+                  setMode('exams');
                   setSearch('');
                 }}
               >
-                <BookOpen size={14} />
-                <span>Lectures &amp; Concepts ({lectures.length})</span>
+                <FileText size={14} />
+                <span>{t('tabExams')} ({exams.length})</span>
               </button>
-            )}
 
-            <button
-              type="button"
-              className={`mode-tab ${mode === 'videos' ? 'active-yt' : ''}`}
-              onClick={() => setMode('videos')}
-            >
-              <YouTubeIcon size={14} />
-              <span>YouTube &amp; Videos ({videoCount})</span>
-            </button>
-          </div>
-
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8, flex: '1 1 auto', justifyContent: 'flex-end' }}>
-            {mode !== 'videos' && (
-              <SearchInput
-                id="subject-search-input"
-                value={search}
-                onChange={setSearch}
-                placeholder={
-                  mode === 'exams'
-                    ? 'Search exams, years, topics...'
-                    : mode === 'code'
-                    ? 'Search code snippets...'
-                    : 'Search lectures...'
-                }
-              />
-            )}
-            {Object.keys(scores).length > 0 && (
-              <button
-                type="button"
-                className="btn btn-secondary btn-sm"
-                onClick={() => setConfirmReset(true)}
-                title="Reset subject progress"
-              >
-                <RotateCcw size={13} />
-                <span>Reset</span>
-              </button>
-            )}
-          </div>
-        </div>
-
-        {/* Sub-filters */}
-        {mode === 'exams' && exams.length > 0 && (
-          <div
-            style={{
-              display: 'flex',
-              flexWrap: 'wrap',
-              alignItems: 'center',
-              justifyContent: 'space-between',
-              gap: 12,
-              paddingTop: 12,
-              borderTop: '1px solid var(--border-hairline)'
-            }}
-          >
-            <FilterPills label="Track" options={trackOptions} value={trackFilter} onChange={setTrackFilter} tone="track" />
-            <FilterPills label="Type" options={typeOptions} value={typeFilter} onChange={setTypeFilter} tone="emerald" />
-          </div>
-        )}
-
-        {mode === 'lectures' && lecCategories.length > 1 && (
-          <div style={{ paddingTop: 12, borderTop: '1px solid var(--border-hairline)' }}>
-            <FilterPills
-              label="Topic"
-              options={lecCategories.map((c) => ({ key: c, label: c }))}
-              value={lecFilter}
-              onChange={setLecFilter}
-              tone="emerald"
-            />
-          </div>
-        )}
-      </div>
-
-      {/* Inline Reset Confirmation */}
-      {confirmReset && (
-        <div
-          className="toolbar"
-          style={{
-            background: 'var(--crimson-soft)',
-            borderColor: 'var(--crimson-border)',
-            color: 'var(--crimson)'
-          }}
-        >
-          <span style={{ fontSize: 13, fontWeight: 600 }}>
-            Reset all saved quiz scores and reviewed marks for {subject.code}?
-          </span>
-          <div style={{ display: 'flex', gap: 8 }}>
-            <button type="button" className="btn btn-secondary btn-sm" onClick={() => setConfirmReset(false)}>
-              Cancel
-            </button>
-            <button
-              type="button"
-              className="btn btn-crimson btn-sm"
-              onClick={() => {
-                clearSubjectScores(subject);
-                setScores({});
-                setConfirmReset(false);
-              }}
-            >
-              Confirm Reset
-            </button>
-          </div>
-        </div>
-      )}
-
-      {/* TAB CONTENT */}
-      {loading ? (
-        <div className="card" style={{ textAlign: 'center', padding: '48px 24px', color: 'var(--ink-muted)' }}>
-          Loading {semester.title} exam archive...
-        </div>
-      ) : mode === 'exams' ? (
-        filteredExams.length === 0 ? (
-          <div className="card" style={{ textAlign: 'center', padding: '44px 24px', alignItems: 'center' }}>
-            <p className="card-desc">
-              {exams.length === 0
-                ? `No past exam papers are stored in the Drive folder for ${subject.name}.`
-                : 'No exams match your current track, type, or search filter.'}
-            </p>
-            {exams.length > 0 && (
-              <button
-                type="button"
-                className="btn btn-soft btn-sm"
-                onClick={() => {
-                  setTrackFilter('All');
-                  setTypeFilter('All');
-                  setSearch('');
-                }}
-              >
-                Reset Filters
-              </button>
-            )}
-          </div>
-        ) : (
-          <div className="cards-grid-3">
-            {filteredExams.map((exam) => (
-              <ExamCard
-                key={exam.id}
-                exam={exam}
-                score={scores[exam.id]}
-                isInteractive={isInteractive}
-                onOpenPaper={(id, tab) => setSubView({ type: 'paper', id, tab })}
-                onStartQuiz={(id) => setSubView({ type: 'quiz', kind: 'exam', id })}
-                onViewAnswers={(id) => setSubView({ type: 'answers', kind: 'exam', id })}
-              />
-            ))}
-          </div>
-        )
-      ) : mode === 'code' ? (
-        <CodeBank
-          items={filteredCode}
-          isInteractive={isInteractive}
-          subjectCode={subject.code}
-          onPlayMarathon={codeMarathonItem ? () => setSubView({ type: 'quiz', kind: 'marathon', id: codeMarathonItem.id }) : null}
-          onOpenExamPaper={(examId) => setSubView({ type: 'paper', id: examId, tab: 'recreated' })}
-        />
-      ) : mode === 'lectures' ? (
-        <div className="cards-grid-3">
-          {filteredLectures.map((lec) => (
-            <article key={lec.id} className="card">
-              <div>
-                <div className="flagship-top" style={{ marginBottom: 10 }}>
-                  <span className="code-chip">{lec.badge}</span>
-                  <span className="badge badge-neutral">{lec.category}</span>
-                </div>
-                <h3 className="card-title">{lec.title}</h3>
-                <p className="card-desc">{lec.shortExplain}</p>
-                {lec.cardBullets && (
-                  <ul style={{ margin: '10px 0 0', paddingLeft: 18, fontSize: 12.5, color: 'var(--ink-secondary)', display: 'flex', flexDirection: 'column', gap: 4 }}>
-                    {lec.cardBullets.map((b, i) => (
-                      <li key={i}>{b}</li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-              <div className="card-actions">
+              {codeItems.length > 0 && (
                 <button
                   type="button"
-                  className="btn btn-soft btn-sm"
-                  onClick={() => setSubView({ type: 'takeaways', id: lec.id })}
+                  className={`mode-tab ${mode === 'code' ? 'active' : ''}`}
+                  onClick={() => {
+                    setMode('code');
+                    setSearch('');
+                    setTypeFilter('All');
+                  }}
                 >
-                  <Lightbulb size={13} />
-                  <span>Notes</span>
+                  <Terminal size={14} />
+                  <span>{t('tabCode')} ({codeItems.length})</span>
                 </button>
+              )}
+
+              {lectures.length > 0 && (
+                <button
+                  type="button"
+                  className={`mode-tab ${mode === 'lectures' ? 'active' : ''}`}
+                  onClick={() => {
+                    setMode('lectures');
+                    setSearch('');
+                  }}
+                >
+                  <BookOpen size={14} />
+                  <span>{t('tabLectures')} ({lectures.length})</span>
+                </button>
+              )}
+
+              <button
+                type="button"
+                className={`mode-tab ${mode === 'videos' ? 'active-yt' : ''}`}
+                onClick={() => setMode('videos')}
+              >
+                <YouTubeIcon size={14} />
+                <span>{t('tabVideos')} ({videoCount})</span>
+              </button>
+            </div>
+
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8, flex: '1 1 auto', justifyContent: 'flex-end' }}>
+              {mode !== 'videos' && (
+                <SearchInput
+                  id="subject-search-input"
+                  value={search}
+                  onChange={setSearch}
+                  placeholder={
+                    mode === 'exams'
+                      ? t('placeholderSearchExams')
+                      : mode === 'code'
+                      ? t('placeholderSearchCode')
+                      : t('placeholderSearchLectures')
+                  }
+                />
+              )}
+              {Object.keys(scores).length > 0 && (
                 <button
                   type="button"
                   className="btn btn-secondary btn-sm"
-                  onClick={() => setSubView({ type: 'answers', kind: 'lecture', id: lec.id })}
+                  onClick={() => setConfirmReset(true)}
                 >
-                  <ListChecks size={13} />
-                  <span>MCQs</span>
+                  <RotateCcw size={13} />
+                  <span>{t('btnReset')}</span>
                 </button>
+              )}
+            </div>
+          </div>
+
+          {mode === 'exams' && exams.length > 0 && (
+            <div
+              style={{
+                display: 'flex',
+                flexWrap: 'wrap',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: 12,
+                paddingTop: 12,
+                borderTop: '1px solid var(--border-hairline)'
+              }}
+            >
+              <FilterPills label={t('track')} options={trackOptions} value={trackFilter} onChange={setTrackFilter} tone="track" />
+              <FilterPills label={t('type')} options={typeOptions} value={typeFilter} onChange={setTypeFilter} tone="emerald" />
+            </div>
+          )}
+
+          {mode === 'lectures' && lecCategories.length > 1 && (
+            <div style={{ paddingTop: 12, borderTop: '1px solid var(--border-hairline)' }}>
+              <FilterPills
+                label={t('topic')}
+                options={lecCategories.map((c) => ({ key: c, label: c }))}
+                value={lecFilter}
+                onChange={setLecFilter}
+                tone="emerald"
+              />
+            </div>
+          )}
+        </div>
+
+        {confirmReset && (
+          <div
+            className="toolbar"
+            style={{
+              background: 'var(--crimson-soft)',
+              borderColor: 'var(--crimson-border)',
+              color: 'var(--crimson)'
+            }}
+          >
+            <span style={{ fontSize: 13, fontWeight: 700 }}>
+              {t('resetConfirmMsg')} {subject.code}?
+            </span>
+            <div style={{ display: 'flex', gap: 8 }}>
+              <button type="button" className="btn btn-secondary btn-sm" onClick={() => setConfirmReset(false)}>
+                {t('btnCancel')}
+              </button>
+              <button
+                type="button"
+                className="btn btn-crimson btn-sm"
+                onClick={() => {
+                  clearSubjectScores(subject);
+                  setScores({});
+                  setConfirmReset(false);
+                }}
+              >
+                {t('btnConfirmReset')}
+              </button>
+            </div>
+          </div>
+        )}
+
+        {loading ? (
+          <div className="card" style={{ textAlign: 'center', padding: '48px 24px', color: 'var(--ink-muted)' }}>
+            {t('loadingExams')}
+          </div>
+        ) : mode === 'exams' ? (
+          filteredExams.length === 0 ? (
+            <div className="card" style={{ textAlign: 'center', padding: '44px 24px', alignItems: 'center' }}>
+              <p className="card-desc">{t('noResults')}</p>
+              {exams.length > 0 && (
                 <button
                   type="button"
-                  className="btn btn-primary btn-sm"
-                  onClick={() => setSubView({ type: 'quiz', kind: 'lecture', id: lec.id })}
+                  className="btn btn-soft btn-sm"
+                  onClick={() => {
+                    setTrackFilter('All');
+                    setTypeFilter('All');
+                    setSearch('');
+                  }}
                 >
-                  <Play size={13} />
-                  <span>Quiz</span>
+                  {t('btnResetFilters')}
                 </button>
-              </div>
-            </article>
-          ))}
-        </div>
-      ) : (
-        <VideosHub subjectName={subject.name} videoData={videoData} />
-      )}
+              )}
+            </div>
+          ) : (
+            <div className="cards-grid-3">
+              {filteredExams.map((exam) => (
+                <ExamCard
+                  key={exam.id}
+                  exam={exam}
+                  score={scores[exam.id]}
+                  isInteractive={isInteractive}
+                  onOpenPaper={(id, tab) => setSubView({ type: 'paper', id, tab })}
+                  onStartQuiz={(id) => setSubView({ type: 'quiz', kind: 'exam', id })}
+                  onViewAnswers={(id) => setSubView({ type: 'answers', kind: 'exam', id })}
+                  t={t}
+                />
+              ))}
+            </div>
+          )
+        ) : mode === 'code' ? (
+          <CodeBank
+            items={filteredCode}
+            isInteractive={isInteractive}
+            subjectCode={subject.code}
+            onPlayMarathon={codeMarathonItem ? () => setSubView({ type: 'quiz', kind: 'marathon', id: codeMarathonItem.id }) : null}
+            onOpenExamPaper={(examId) => setSubView({ type: 'paper', id: examId, tab: 'recreated' })}
+          />
+        ) : mode === 'lectures' ? (
+          <div className="cards-grid-3">
+            {filteredLectures.map((lec) => (
+              <article key={lec.id} className="card card-theory">
+                <div>
+                  <div className="flagship-top" style={{ marginBottom: 10 }}>
+                    <span className="code-chip">{lec.badge}</span>
+                    <span className="badge badge-indigo">{lec.category}</span>
+                  </div>
+                  <h3 className="card-title">{lec.title}</h3>
+                  <p className="card-desc">{lec.shortExplain}</p>
+                  {lec.cardBullets && (
+                    <ul style={{ margin: '10px 0 0', paddingInlineStart: 18, fontSize: 12.5, color: 'var(--ink-secondary)', display: 'flex', flexDirection: 'column', gap: 4 }}>
+                      {lec.cardBullets.map((b, i) => (
+                        <li key={i}>{b}</li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+                <div className="card-actions">
+                  <button
+                    type="button"
+                    className="btn btn-soft btn-sm"
+                    onClick={() => setSubView({ type: 'takeaways', id: lec.id })}
+                  >
+                    <Lightbulb size={13} />
+                    <span>{t('notes')}</span>
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-secondary btn-sm"
+                    onClick={() => setSubView({ type: 'answers', kind: 'lecture', id: lec.id })}
+                  >
+                    <ListChecks size={13} />
+                    <span>{t('mcqs')}</span>
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-primary btn-sm"
+                    onClick={() => setSubView({ type: 'quiz', kind: 'lecture', id: lec.id })}
+                  >
+                    <Play size={13} />
+                    <span>{t('btnQuiz')}</span>
+                  </button>
+                </div>
+              </article>
+            ))}
+          </div>
+        ) : (
+          <VideosHub subjectName={subject.name} videoData={videoData} />
+        )}
+      </div>
     </div>
   );
 }

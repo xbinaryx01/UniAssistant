@@ -12,11 +12,13 @@ import {
   BookOpen,
   Lightbulb,
   Play,
-  FileText
+  FileText,
+  Calendar
 } from 'lucide-react';
 import CodeBlock from './CodeBlock';
+import ExamImagePreview from './ExamImagePreview';
 
-export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper, onViewAnswers }) {
+export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper, onViewAnswers, t }) {
   const [qIndex, setQIndex] = useState(0);
   const [points, setPoints] = useState(0);
   const [streak, setStreak] = useState(0);
@@ -30,7 +32,7 @@ export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper,
 
   const questions = item.questions || [];
   const q = questions[qIndex];
-  const lang = subjectCode === 'IOP302' ? 'Java' : 'HTML / JS';
+  const lang = q?.lang || (subjectCode === 'IOP302' ? 'Java' : 'Code');
 
   const handleSelectMcq = (idx) => {
     if (answered) return;
@@ -96,22 +98,22 @@ export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper,
             <div style={{ display: 'inline-flex', padding: 14, borderRadius: 16, background: 'var(--accent-soft)', color: 'var(--accent)', marginBottom: 14 }}>
               <Trophy size={28} />
             </div>
-            <h1 style={{ fontFamily: 'var(--font-serif)', fontSize: 30, margin: '0 0 6px' }}>
-              Quiz Complete &mdash; {pct}%
+            <h1 style={{ fontSize: 28, fontWeight: 800, margin: '0 0 6px' }}>
+              {t('quizComplete')} &mdash; {pct}%
             </h1>
             <p className="card-desc" style={{ marginBottom: 22 }}>{item.title}</p>
 
-            <div className="cards-grid-3" style={{ marginBottom: 24, textAlign: 'left' }}>
+            <div className="cards-grid-3" style={{ marginBottom: 24, textAlign: 'start' }}>
               <div className="metric-tile">
-                <div className="metric-label">Score</div>
+                <div className="metric-label">{t('score')}</div>
                 <div className="metric-value">{points} / {maxPts}</div>
               </div>
               <div className="metric-tile">
-                <div className="metric-label">Correct</div>
+                <div className="metric-label">{t('correct')}</div>
                 <div className="metric-value">{correctCount} / {questions.length}</div>
               </div>
               <div className="metric-tile">
-                <div className="metric-label">Best Streak</div>
+                <div className="metric-label">{t('bestStreak')}</div>
                 <div className="metric-value">{bestStreak}</div>
               </div>
             </div>
@@ -119,23 +121,23 @@ export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper,
             <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 10 }}>
               <button type="button" className="btn btn-primary" onClick={handleRetry}>
                 <RotateCcw size={14} />
-                <span>Retry Quiz</span>
+                <span>{t('btnRetryQuiz')}</span>
               </button>
-              {onOpenPaper && (
-                <button type="button" className="btn btn-soft" onClick={onOpenPaper}>
-                  <FileText size={14} />
-                  <span>View Exam Paper</span>
+              {onViewAnswers && (
+                <button type="button" className="btn btn-soft" onClick={onViewAnswers}>
+                  <BookOpen size={14} />
+                  <span>{t('btnFullKey')}</span>
                 </button>
               )}
-              {onViewAnswers && (
-                <button type="button" className="btn btn-secondary" onClick={onViewAnswers}>
-                  <BookOpen size={14} />
-                  <span>Full Answer Key</span>
+              {onOpenPaper && (
+                <button type="button" className="btn btn-secondary" onClick={onOpenPaper}>
+                  <FileText size={14} />
+                  <span>{t('btnViewPaper')}</span>
                 </button>
               )}
               <button type="button" className="btn btn-secondary" onClick={onBack}>
                 <ArrowLeft size={14} />
-                <span>Back to Portal</span>
+                <span>{t('btnBack')}</span>
               </button>
             </div>
           </div>
@@ -150,24 +152,24 @@ export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper,
     <div>
       <div className="paper-topbar">
         <div className="container paper-topbar-inner">
-          <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-            <button type="button" className="btn btn-secondary btn-sm" onClick={onBack}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+            <button type="button" className="btn btn-hero-ghost btn-sm" onClick={onBack}>
               <ArrowLeft size={14} />
-              <span>Exit</span>
+              <span>{t('btnExit')}</span>
             </button>
             <div>
-              <div style={{ fontSize: 11.5, color: 'var(--ink-muted)' }}>{q.section}</div>
-              <div style={{ fontSize: 14, fontWeight: 700 }}>{item.title}</div>
+              <div style={{ fontSize: 11, color: '#94a3b8' }}>{q.section}</div>
+              <div style={{ fontSize: 13.5, fontWeight: 700 }}>{item.title}</div>
             </div>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 14, fontSize: 13, fontWeight: 700 }}>
-            <span className="card-meta-item" style={{ color: 'var(--accent)' }}>
-              <Trophy size={14} /> {points} pts
+            <span className="card-meta-item" style={{ color: '#34d399' }}>
+              <Trophy size={14} /> {points}
             </span>
-            <span className="card-meta-item" style={{ color: 'var(--amber)' }}>
+            <span className="card-meta-item" style={{ color: '#fbbf24' }}>
               <Flame size={14} /> {streak}
             </span>
-            <span style={{ color: 'var(--ink-muted)', fontFamily: 'var(--font-mono)', fontSize: 12 }}>
+            <span style={{ color: '#cbd5e1', fontFamily: 'var(--font-mono)', fontSize: 12 }}>
               {qIndex + 1} / {questions.length}
             </span>
           </div>
@@ -181,12 +183,22 @@ export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper,
               <div className="quiz-progress-fill" style={{ width: `${((qIndex + (answered ? 1 : 0)) / questions.length) * 100}%` }} />
             </div>
 
-            <div style={{ fontSize: 12, fontWeight: 700, color: 'var(--accent)', textTransform: 'uppercase', letterSpacing: '0.06em', marginBottom: 8 }}>
-              Question {qIndex + 1} of {questions.length}
+            <div style={{ fontSize: 11.5, fontWeight: 800, color: 'var(--indigo)', textTransform: 'uppercase', letterSpacing: '0.06em', marginBottom: 8 }}>
+              {t('questionOf')} {qIndex + 1} {t('of')} {questions.length}
             </div>
-            <h2 style={{ margin: '0 0 14px', fontSize: 18, lineHeight: 1.5, whiteSpace: 'pre-line' }}>
+            <h2 style={{ margin: '0 0 12px', fontSize: 17.5, lineHeight: 1.55, whiteSpace: 'pre-line', fontWeight: 700 }}>
               {q.q}
             </h2>
+
+            {/* Show embedded exam image/diagram inside Quiz question */}
+            {(q.imageUrl || (item.isVisual && item.imageUrl)) && (
+              <ExamImagePreview
+                imageUrl={q.imageUrl || item.imageUrl}
+                previewUrl={q.previewUrl || item.previewUrl}
+                driveId={item.driveId}
+                title={`${t('diagramNotice')} — ${item.title}`}
+              />
+            )}
 
             {q.code && <CodeBlock code={q.code} filename={q.filename || 'ExamSnippet'} lang={lang} />}
 
@@ -219,13 +231,13 @@ export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper,
                   rows={3}
                   value={guess}
                   onChange={(e) => setGuess(e.target.value)}
-                  placeholder={q.code ? 'Type your predicted console output here before revealing...' : 'Jot down your answer before revealing...'}
+                  placeholder={t('placeholderQuizGuess')}
                   style={{
                     width: '100%',
                     padding: '12px 14px',
                     borderRadius: 12,
                     border: '1px solid var(--border-medium)',
-                    background: 'var(--bg-canvas)',
+                    background: 'var(--bg-elevated)',
                     color: 'var(--ink-primary)',
                     fontFamily: q.code ? 'var(--font-mono)' : 'inherit',
                     fontSize: 13.5,
@@ -235,7 +247,7 @@ export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper,
                 {!revealedOpen ? (
                   <button type="button" className="btn btn-primary" onClick={() => setRevealedOpen(true)}>
                     <Eye size={15} />
-                    <span>Reveal Verified Answer</span>
+                    <span>{t('btnRevealAnswer')}</span>
                   </button>
                 ) : (
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
@@ -248,7 +260,7 @@ export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper,
                       }}
                     >
                       <div style={{ fontSize: 11, fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--accent)', marginBottom: 6 }}>
-                        Verified Answer
+                        {t('modelAnswer')}
                       </div>
                       {q.codeAnswer ? (
                         <CodeBlock code={q.answer} filename={q.filename || 'Solution.java'} lang={lang} />
@@ -263,11 +275,11 @@ export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper,
                       <div style={{ display: 'flex', gap: 10 }}>
                         <button type="button" className="btn btn-emerald" style={{ flex: 1 }} onClick={() => handleGradeOpen(true)}>
                           <CheckCircle2 size={15} />
-                          <span>I Got It Right (+10)</span>
+                          <span>{t('btnGotIt')}</span>
                         </button>
                         <button type="button" className="btn btn-secondary" style={{ flex: 1 }} onClick={() => handleGradeOpen(false)}>
                           <XCircle size={15} />
-                          <span>Need Review</span>
+                          <span>{t('btnNeedReview')}</span>
                         </button>
                       </div>
                     )}
@@ -280,11 +292,11 @@ export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper,
               <div style={{ marginTop: 18, paddingTop: 16, borderTop: '1px solid var(--border-hairline)', display: 'flex', flexDirection: 'column', gap: 12 }}>
                 {q.exp && (
                   <div style={{ padding: '12px 14px', borderRadius: 10, background: 'var(--bg-subtle)', fontSize: 13, color: 'var(--ink-secondary)' }}>
-                    <strong style={{ color: 'var(--ink-primary)' }}>Explanation:</strong> {q.exp}
+                    <strong style={{ color: 'var(--ink-primary)' }}>{t('explanation')}</strong> {q.exp}
                   </div>
                 )}
-                <button type="button" className="btn btn-primary" onClick={handleNext}>
-                  <span>{qIndex + 1 < questions.length ? 'Next Question' : 'Finish & View Score'}</span>
+                <button type="button" className="btn btn-indigo" onClick={handleNext}>
+                  <span>{qIndex + 1 < questions.length ? t('btnNextQ') : t('btnFinishQuiz')}</span>
                   <ArrowRight size={15} />
                 </button>
               </div>
@@ -296,9 +308,9 @@ export function QuizEngine({ item, subjectCode, onComplete, onBack, onOpenPaper,
   );
 }
 
-export function AnswerSheetView({ item, subjectCode, onBack, onStartQuiz, onOpenPaper }) {
+export function AnswerSheetView({ item, subjectCode, onBack, onStartQuiz, onOpenPaper, t }) {
   const [hideAnswers, setHideAnswers] = useState(false);
-  const lang = subjectCode === 'IOP302' ? 'Java' : 'HTML / JS';
+  const dateText = item.date || item.year || '';
 
   const sections = [];
   const map = new Map();
@@ -315,90 +327,120 @@ export function AnswerSheetView({ item, subjectCode, onBack, onStartQuiz, onOpen
     <div>
       <div className="paper-topbar">
         <div className="container paper-topbar-inner">
-          <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-            <button type="button" className="btn btn-secondary btn-sm" onClick={onBack}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+            <button type="button" className="btn btn-hero-ghost btn-sm" onClick={onBack}>
               <ArrowLeft size={14} />
-              <span>Back</span>
+              <span>{t('btnBack')}</span>
             </button>
             <div>
-              <div style={{ fontSize: 11.5, color: 'var(--ink-muted)' }}>Complete Answer Key</div>
-              <div style={{ fontSize: 14, fontWeight: 700 }}>{item.title}</div>
+              <div style={{ fontSize: 11, color: '#94a3b8' }}>
+                {t('answerKeyTitle')} {dateText ? `· ${dateText}` : ''}
+              </div>
+              <div style={{ fontSize: 13.5, fontWeight: 700 }}>{item.title}</div>
             </div>
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-            <button type="button" className="btn btn-secondary btn-sm" onClick={() => setHideAnswers((h) => !h)}>
+            <button type="button" className="btn btn-hero-ghost btn-sm" onClick={() => setHideAnswers((h) => !h)}>
               {hideAnswers ? <Eye size={14} /> : <EyeOff size={14} />}
-              <span>{hideAnswers ? 'Show Answers' : 'Hide Answers'}</span>
+              <span>{hideAnswers ? t('btnShowAnswers') : t('btnHideAnswers')}</span>
             </button>
             {onOpenPaper && (
-              <button type="button" className="btn btn-soft btn-sm" onClick={onOpenPaper}>
+              <button type="button" className="btn btn-indigo btn-sm" onClick={onOpenPaper}>
                 <FileText size={14} />
-                <span>Exam Paper</span>
+                <span>{t('btnPaper')}</span>
               </button>
             )}
-            <button type="button" className="btn btn-primary btn-sm" onClick={onStartQuiz}>
+            <button type="button" className="btn btn-emerald btn-sm" onClick={onStartQuiz}>
               <Play size={14} />
-              <span>Play Quiz</span>
+              <span>{t('btnQuiz')}</span>
             </button>
           </div>
         </div>
       </div>
 
       <div className="container" style={{ maxWidth: 880 }}>
+        {/* Show exam diagram once at top for visual exams */}
+        {item.isVisual && (item.imageUrl || item.previewUrl) && (
+          <div style={{ marginBottom: 22 }}>
+            <ExamImagePreview
+              imageUrl={item.imageUrl}
+              previewUrl={item.previewUrl}
+              driveId={item.driveId}
+              title={`${t('diagramNotice')} — ${item.title}`}
+            />
+          </div>
+        )}
+
         {sections.map((sec) => (
-          <section key={sec} style={{ marginBottom: 32 }}>
-            <h2 className="section-title" style={{ marginBottom: 14, paddingBottom: 8, borderBottom: '1px solid var(--border-medium)' }}>
-              {sec}
+          <section key={sec} style={{ marginBottom: 28 }}>
+            <h2 className="section-title" style={{ marginBottom: 14, paddingBottom: 8, borderBottom: '2px solid var(--border-hairline)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+              <span>{sec}</span>
+              {dateText && (
+                <span className="card-meta-item" style={{ fontSize: 12, color: 'var(--ink-muted)', fontWeight: 600 }}>
+                  <Calendar size={12} /> {dateText}
+                </span>
+              )}
             </h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-              {map.get(sec).map((it) => (
-                <div key={it.num} className="card">
-                  <div style={{ fontSize: 15, fontWeight: 700, whiteSpace: 'pre-line' }}>
-                    {it.num}. {it.q}
-                  </div>
-                  {it.code && <CodeBlock code={it.code} filename={it.filename || 'Snippet'} lang={lang} />}
-                  {it.type === 'mcq' ? (
-                    <>
-                      <div className="cards-grid-2" style={{ gap: 8 }}>
-                        {(it.options || []).map((o, i) => (
-                          <div
-                            key={i}
-                            style={{
-                              padding: '8px 12px',
-                              borderRadius: 9,
-                              fontSize: 13,
-                              border: `1px solid ${!hideAnswers && i === it.ansIdx ? 'var(--accent)' : 'var(--border-hairline)'}`,
-                              background: !hideAnswers && i === it.ansIdx ? 'var(--accent-soft)' : 'var(--bg-subtle)',
-                              color: !hideAnswers && i === it.ansIdx ? 'var(--accent)' : 'var(--ink-secondary)',
-                              fontWeight: !hideAnswers && i === it.ansIdx ? 700 : 500
-                            }}
-                          >
-                            {o}
-                          </div>
-                        ))}
-                      </div>
-                      {!hideAnswers && it.exp && (
-                        <div style={{ fontSize: 12.5, color: 'var(--ink-muted)' }}>
-                          <strong style={{ color: 'var(--accent)' }}>Note:</strong> {it.exp}
+              {map.get(sec).map((it) => {
+                const lang = it.lang || (subjectCode === 'IOP302' ? 'Java' : 'Code');
+                return (
+                  <div key={it.num} className="card">
+                    <div style={{ fontSize: 15, fontWeight: 700, whiteSpace: 'pre-line', lineHeight: 1.55 }}>
+                      {it.num}. {it.q}
+                    </div>
+                    {!item.isVisual && it.imageUrl && (
+                      <ExamImagePreview
+                        imageUrl={it.imageUrl}
+                        previewUrl={it.previewUrl}
+                        driveId={item.driveId}
+                        title={`${t('diagramNotice')} — Q${it.num}`}
+                      />
+                    )}
+                    {it.code && <CodeBlock code={it.code} filename={it.filename || 'Snippet'} lang={lang} />}
+                    {it.type === 'mcq' ? (
+                      <>
+                        <div className="cards-grid-2" style={{ gap: 8 }}>
+                          {(it.options || []).map((o, i) => (
+                            <div
+                              key={i}
+                              style={{
+                                padding: '9px 12px',
+                                borderRadius: 10,
+                                fontSize: 13,
+                                border: `1px solid ${!hideAnswers && i === it.ansIdx ? 'var(--accent-bright)' : 'var(--border-hairline)'}`,
+                                background: !hideAnswers && i === it.ansIdx ? 'var(--accent-soft)' : 'var(--bg-subtle)',
+                                color: !hideAnswers && i === it.ansIdx ? 'var(--accent)' : 'var(--ink-secondary)',
+                                fontWeight: !hideAnswers && i === it.ansIdx ? 700 : 500
+                              }}
+                            >
+                              {o}
+                            </div>
+                          ))}
                         </div>
-                      )}
-                    </>
-                  ) : (
-                    !hideAnswers && (
-                      <div style={{ padding: '12px 14px', borderRadius: 10, background: 'var(--accent-soft)', border: '1px solid var(--accent-border)' }}>
-                        {it.codeAnswer ? (
-                          <CodeBlock code={it.answer} filename={it.filename || 'Solution.java'} lang={lang} />
-                        ) : (
-                          <pre style={{ margin: 0, fontFamily: 'var(--font-mono)', fontSize: 12.5, whiteSpace: 'pre-wrap' }}>
-                            {it.answer}
-                          </pre>
+                        {!hideAnswers && it.exp && (
+                          <div style={{ fontSize: 12.5, color: 'var(--ink-muted)' }}>
+                            <strong style={{ color: 'var(--accent)' }}>{t('explanation')}</strong> {it.exp}
+                          </div>
                         )}
-                        {it.exp && <div style={{ marginTop: 8, fontSize: 12.5, color: 'var(--ink-secondary)' }}>{it.exp}</div>}
-                      </div>
-                    )
-                  )}
-                </div>
-              ))}
+                      </>
+                    ) : (
+                      !hideAnswers && (
+                        <div style={{ padding: '12px 14px', borderRadius: 10, background: 'var(--accent-soft)', border: '1px solid var(--accent-border)' }}>
+                          {it.codeAnswer ? (
+                            <CodeBlock code={it.answer} filename={it.filename || 'Solution.java'} lang={lang} />
+                          ) : (
+                            <pre style={{ margin: 0, fontFamily: 'var(--font-mono)', fontSize: 12.5, whiteSpace: 'pre-wrap' }}>
+                              {it.answer}
+                            </pre>
+                          )}
+                          {it.exp && <div style={{ marginTop: 8, fontSize: 12.5, color: 'var(--ink-secondary)' }}>{it.exp}</div>}
+                        </div>
+                      )
+                    )}
+                  </div>
+                );
+              })}
             </div>
           </section>
         ))}
@@ -407,42 +449,42 @@ export function AnswerSheetView({ item, subjectCode, onBack, onStartQuiz, onOpen
   );
 }
 
-export function TakeawaysView({ lecture, subjectCode, onBack, onStartQuiz }) {
+export function TakeawaysView({ lecture, subjectCode, onBack, onStartQuiz, t }) {
   const lang = subjectCode === 'IOP302' ? 'Java' : 'HTML / CSS / JS';
   return (
     <div>
       <div className="paper-topbar">
         <div className="container paper-topbar-inner">
-          <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-            <button type="button" className="btn btn-secondary btn-sm" onClick={onBack}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+            <button type="button" className="btn btn-hero-ghost btn-sm" onClick={onBack}>
               <ArrowLeft size={14} />
-              <span>Back</span>
+              <span>{t('btnBack')}</span>
             </button>
             <div>
-              <div style={{ fontSize: 11.5, color: 'var(--ink-muted)' }}>{lecture.badge} &middot; {lecture.category}</div>
-              <div style={{ fontSize: 14, fontWeight: 700 }}>{lecture.title}</div>
+              <div style={{ fontSize: 11, color: '#94a3b8' }}>{lecture.badge} &middot; {lecture.category}</div>
+              <div style={{ fontSize: 13.5, fontWeight: 700 }}>{lecture.title}</div>
             </div>
           </div>
-          <button type="button" className="btn btn-primary btn-sm" onClick={onStartQuiz}>
+          <button type="button" className="btn btn-emerald btn-sm" onClick={onStartQuiz}>
             <Play size={14} />
-            <span>Practice MCQs</span>
+            <span>{t('practiceMcqs')}</span>
           </button>
         </div>
       </div>
 
       <div className="container" style={{ maxWidth: 880, display: 'flex', flexDirection: 'column', gap: 16 }}>
-        {(lecture.takeaways || []).map((t, idx) => (
+        {(lecture.takeaways || []).map((tk, idx) => (
           <article key={idx} className="card">
-            <div style={{ display: 'flex', alignItems: 'center', gap: 8, color: 'var(--accent)', fontWeight: 700, fontSize: 12 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 7, color: 'var(--indigo)', fontWeight: 700, fontSize: 12 }}>
               <Lightbulb size={15} />
-              <span>Concept {idx + 1}</span>
+              <span>{t('concept')} {idx + 1}</span>
             </div>
-            <h3 className="card-title" style={{ fontSize: 18, fontFamily: 'var(--font-serif)' }}>{t.title}</h3>
-            <p className="card-desc" style={{ fontSize: 14 }}>{t.desc}</p>
-            {t.code && <CodeBlock code={t.code} filename={`Concept_${idx + 1}`} lang={lang} />}
-            {t.tip && (
-              <div style={{ padding: '10px 14px', borderRadius: 10, background: 'var(--amber-soft)', border: '1px solid var(--amber-border)', color: 'var(--amber)', fontSize: 12.5, fontWeight: 600 }}>
-                Exam Tip: {t.tip}
+            <h3 className="card-title" style={{ fontSize: 17 }}>{tk.title}</h3>
+            <p className="card-desc" style={{ fontSize: 14 }}>{tk.desc}</p>
+            {tk.code && <CodeBlock code={tk.code} filename={`Concept_${idx + 1}`} lang={lang} />}
+            {tk.tip && (
+              <div style={{ padding: '10px 14px', borderRadius: 10, background: 'var(--amber-soft)', border: '1px solid var(--amber-border)', color: 'var(--amber)', fontSize: 12.5, fontWeight: 700 }}>
+                {t('examTip')}: {tk.tip}
               </div>
             )}
           </article>

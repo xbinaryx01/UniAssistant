@@ -1,7 +1,16 @@
 import React from 'react';
-import { Search, Sun, Moon } from 'lucide-react';
+import { Search, Sun, Moon, Languages } from 'lucide-react';
 
-export default function Navbar({ activeSemNum, onNavigate, onOpenSearch, theme, onToggleTheme }) {
+export default function Navbar({
+  activeSemNum,
+  onNavigate,
+  onOpenSearch,
+  theme,
+  onToggleTheme,
+  lang,
+  onToggleLang,
+  t
+}) {
   return (
     <header className="navbar no-print">
       <div className="container navbar-inner">
@@ -13,10 +22,10 @@ export default function Navbar({ activeSemNum, onNavigate, onOpenSearch, theme, 
             onNavigate('/');
           }}
         >
-          <span className="brand-crest" aria-hidden="true">U</span>
+          <img src="./epu-logo.png" alt="EPU Logo" className="epu-logo-img" />
           <span className="brand-text">
             <span className="brand-name">UniAssistant</span>
-            <span className="brand-sub">EPU &middot; ISE Dept.</span>
+            <span className="brand-sub">{t('brandSub')}</span>
           </span>
         </a>
 
@@ -28,7 +37,7 @@ export default function Navbar({ activeSemNum, onNavigate, onOpenSearch, theme, 
               className={`nav-sem-btn ${activeSemNum === num ? 'active' : ''}`}
               onClick={() => onNavigate(`/semester/${num}`)}
             >
-              Sem {num}
+              {t('semShort')} {num}
             </button>
           ))}
         </nav>
@@ -36,13 +45,24 @@ export default function Navbar({ activeSemNum, onNavigate, onOpenSearch, theme, 
         <div className="nav-actions">
           <button
             type="button"
+            id="lang-toggle-btn"
+            className="lang-btn"
+            onClick={onToggleLang}
+            title={t('langTitle')}
+            aria-label={t('langTitle')}
+          >
+            <Languages size={14} />
+            <span>{t('langSwitch')}</span>
+          </button>
+          <button
+            type="button"
             id="global-search-trigger"
             className="cmd-trigger"
             onClick={onOpenSearch}
-            aria-label="Search semesters, subjects, and exams"
+            aria-label={t('search')}
           >
             <Search size={14} />
-            <span>Search</span>
+            <span>{t('search')}</span>
             <span className="kbd-hint">&#8984;K</span>
           </button>
           <button
@@ -50,7 +70,7 @@ export default function Navbar({ activeSemNum, onNavigate, onOpenSearch, theme, 
             id="theme-toggle-btn"
             className="icon-btn"
             onClick={onToggleTheme}
-            title={theme === 'dark' ? 'Switch to Paper Light Mode' : 'Switch to Obsidian Dark Mode'}
+            title={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
             aria-label="Toggle color theme"
           >
             {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}

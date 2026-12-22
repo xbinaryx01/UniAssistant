@@ -3,40 +3,34 @@ import { ArrowRight, Clock, Award, FileText, Trophy, Code2 } from 'lucide-react'
 import YouTubeIcon from './YouTubeIcon';
 import { summarizeProgress } from '../utils/highlight';
 
-export default function SubjectCard({ subject, stats = {}, onNavigate }) {
+export default function SubjectCard({ subject, stats = {}, onNavigate, t }) {
   const prog = summarizeProgress(subject);
   const examCount = stats.exams || 0;
   const theoCount = stats.theo || 0;
   const pracCount = stats.prac || 0;
   const codeCount = stats.code || 0;
   const videoCount = stats.videos || 0;
-  const isFlagship = subject.code === 'IOP302' || subject.code === 'WED304';
 
   return (
-    <article className="card">
+    <article className="card card-theory">
       <div>
         <div className="flagship-top" style={{ marginBottom: 12 }}>
           <span className="code-chip">{subject.code}</span>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-            {isFlagship && <span className="badge badge-emerald">Interactive Quiz + Key</span>}
-            {!isFlagship && examCount > 0 && (
-              <span className="badge badge-neutral">{examCount} Papers</span>
-            )}
-          </div>
+          <span className="badge badge-emerald">{t('interactiveBadge')}</span>
         </div>
 
         <h3 className="card-title">{subject.name}</h3>
         {subject.lecturer && (
-          <div style={{ fontSize: 12, fontWeight: 600, color: 'var(--accent)', marginTop: 4 }}>
+          <div style={{ fontSize: 12, fontWeight: 600, color: 'var(--indigo)', marginTop: 4 }}>
             {subject.lecturer}
           </div>
         )}
         <p className="card-desc">{subject.desc}</p>
 
-        <div className="card-meta-row" style={{ marginTop: 14 }}>
+        <div className="card-meta-row" style={{ marginTop: 12 }}>
           <span className="card-meta-item">
             <Clock size={13} />
-            {subject.theory}h Theory &middot; {subject.practical}h Lab
+            {subject.theory}h / {subject.practical}h
           </span>
           <span className="card-meta-item">
             <Award size={13} />
@@ -48,19 +42,19 @@ export default function SubjectCard({ subject, stats = {}, onNavigate }) {
           {examCount > 0 && (
             <span className="card-meta-item" style={{ color: 'var(--ink-secondary)', fontWeight: 600 }}>
               <FileText size={13} />
-              {theoCount} Theo{pracCount > 0 ? ` · ${pracCount} Prac` : ''}
+              {theoCount} {t('theoretical')}{pracCount > 0 ? ` · ${pracCount} ${t('practicalLabs')}` : ''}
             </span>
           )}
           {codeCount > 0 && (
             <span className="card-meta-item" style={{ color: 'var(--amber)', fontWeight: 600 }}>
               <Code2 size={13} />
-              {codeCount} Code Qs
+              {codeCount} {t('codeQs')}
             </span>
           )}
           {videoCount > 0 && (
             <span className="card-meta-item" style={{ color: 'var(--crimson)', fontWeight: 600 }}>
               <YouTubeIcon size={13} />
-              {videoCount} Videos
+              {videoCount} {t('videos')}
             </span>
           )}
         </div>
@@ -77,13 +71,13 @@ export default function SubjectCard({ subject, stats = {}, onNavigate }) {
               alignItems: 'center',
               justifyContent: 'space-between',
               fontSize: 12,
-              fontWeight: 600,
+              fontWeight: 700,
               color: 'var(--accent)'
             }}
           >
             <span className="card-meta-item">
               <Trophy size={13} />
-              {prog.completed} Studied
+              {prog.completed} {t('studied')}
             </span>
             <span>{prog.points} pts ({prog.avgPct}%)</span>
           </div>
@@ -96,7 +90,7 @@ export default function SubjectCard({ subject, stats = {}, onNavigate }) {
           className="btn btn-primary"
           onClick={() => onNavigate(`/subject/${subject.code}`)}
         >
-          <span>Open Portal</span>
+          <span>{t('openPortal')}</span>
           <ArrowRight size={14} />
         </button>
       </div>

@@ -2,7 +2,7 @@ import React from 'react';
 import { ArrowRight, FileText } from 'lucide-react';
 import YouTubeIcon from './YouTubeIcon';
 
-export default function SemesterCard({ semester, subjectStats, onNavigate }) {
+export default function SemesterCard({ semester, subjectStats, onNavigate, t }) {
   const totalExams = semester.subjects.reduce((sum, s) => sum + ((subjectStats[s.code]?.exams) || 0), 0);
   const totalVideos = semester.subjects.reduce((sum, s) => sum + ((subjectStats[s.code]?.videos) || 0), 0);
 
@@ -10,16 +10,16 @@ export default function SemesterCard({ semester, subjectStats, onNavigate }) {
     <article className="semester-card">
       <div>
         <div className="sem-head">
-          <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 13 }}>
             <div className="sem-num">0{semester.num}</div>
             <div className="sem-title-block">
               <h3>{semester.title}</h3>
               <div className="sem-meta">
-                {semester.stage} &middot; {semester.term} &middot; {semester.subjects.length} Subjects
+                {semester.stage} &middot; {semester.term} &middot; {semester.subjects.length} {t('subjects')}
               </div>
             </div>
           </div>
-          <span className="badge badge-emerald">Active</span>
+          <span className="badge badge-emerald">{t('active')}</span>
         </div>
 
         <p className="sem-summary">{semester.summary}</p>
@@ -49,12 +49,12 @@ export default function SemesterCard({ semester, subjectStats, onNavigate }) {
         <div className="sem-counts">
           <span className="card-meta-item">
             <FileText size={13} />
-            {totalExams} Exam Papers
+            {totalExams} {t('examPapers')}
           </span>
           {totalVideos > 0 && (
             <span className="card-meta-item">
               <YouTubeIcon size={13} color="var(--crimson)" />
-              {totalVideos} Video Links
+              {totalVideos} {t('videoLinks')}
             </span>
           )}
         </div>
@@ -63,7 +63,7 @@ export default function SemesterCard({ semester, subjectStats, onNavigate }) {
           className="btn btn-primary btn-sm"
           onClick={() => onNavigate(`/semester/${semester.num}`)}
         >
-          <span>Open Semester</span>
+          <span>{t('openSemester')}</span>
           <ArrowRight size={14} />
         </button>
       </div>

@@ -1,7 +1,8 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import { CURRICULUM, findSubjectByCode } from './data/curriculum';
 import videosByCode from './data/videos.json';
 import subjectStats from './data/stats.json';
+import { createTranslator } from './utils/i18n';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import CommandSearch from './components/CommandSearch';
@@ -31,6 +32,15 @@ export default function App() {
       return 'light';
     }
   });
+  const [lang, setLang] = useState(() => {
+    try {
+      return localStorage.getItem('epu_uniassistant_lang') || 'en';
+    } catch (e) {
+      return 'en';
+    }
+  });
+
+  const t = useMemo(() => createTranslator(lang), [lang]);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -38,6 +48,14 @@ export default function App() {
       localStorage.setItem('epu_uniassistant_theme', theme);
     } catch (e) {}
   }, [theme]);
+
+  useEffect(() => {
+    document.documentElement.setAttribute('lang', lang === 'ckb' ? 'ckb' : 'en');
+    document.documentElement.setAttribute('dir', lang === 'ckb' ? 'rtl' : 'ltr');
+    try {
+      localStorage.setItem('epu_uniassistant_lang', lang);
+    } catch (e) {}
+  }, [lang]);
 
   useEffect(() => {
     const onHash = () => {
@@ -94,7 +112,10 @@ export default function App() {
         onNavigate={navigate}
         onOpenSearch={() => setSearchOpen(true)}
         theme={theme}
-        onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
+        onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
+        lang={lang}
+        onToggleLang={() => setLang((prev) => (prev === 'en' ? 'ckb' : 'en'))}
+        t={t}
       />
 
       <main className="main-content">
@@ -104,6 +125,7 @@ export default function App() {
             semNum={route.semNum}
             subjectStats={subjectStats}
             onNavigate={navigate}
+            t={t}
           />
         ) : route.page === 'subject' && subjectLookup ? (
           <SubjectPage
@@ -111,17 +133,19 @@ export default function App() {
             subject={subjectLookup.subject}
             videoData={videosByCode[subjectLookup.subject.code] || null}
             onNavigate={navigate}
+            t={t}
           />
         ) : (
           <HomePage
             curriculum={CURRICULUM}
             subjectStats={subjectStats}
             onNavigate={navigate}
+            t={t}
           />
         )}
       </main>
 
-      <Footer />
+      <Footer t={t} />
 
       <CommandSearch
         isOpen={searchOpen}

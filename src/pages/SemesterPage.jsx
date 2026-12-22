@@ -1,10 +1,11 @@
 import React, { useState, useMemo } from 'react';
+import { GraduationCap } from 'lucide-react';
 import Breadcrumb from '../components/Breadcrumb';
 import MetricTile from '../components/MetricTile';
 import SearchInput from '../components/SearchInput';
 import SubjectCard from '../components/SubjectCard';
 
-export default function SemesterPage({ curriculum, semNum, subjectStats, onNavigate }) {
+export default function SemesterPage({ curriculum, semNum, subjectStats, onNavigate, t }) {
   const [search, setSearch] = useState('');
 
   const semester =
@@ -36,74 +37,87 @@ export default function SemesterPage({ curriculum, semNum, subjectStats, onNavig
   }, [semester, search]);
 
   return (
-    <div className="container">
-      <section className="hero-section" style={{ paddingTop: 28 }}>
-        <Breadcrumb
-          items={[{ label: 'All Semesters', to: '/' }, { label: semester.title }]}
-          onNavigate={onNavigate}
-        />
-
-        <div className="hero-layout">
-          <div>
-            <div className="hero-eyebrow">
-              {semester.stage} &middot; {semester.term}
+    <div>
+      <section className="hero-band">
+        <div className="hero-glow-left" />
+        <div className="hero-glow-right" />
+        <div className="container hero-inner">
+          <Breadcrumb
+            items={[{ label: t('allSemesters'), to: '/' }, { label: semester.title }]}
+            onNavigate={onNavigate}
+          />
+          <div className="hero-layout">
+            <div>
+              <div className="hero-brand-row">
+                <div className="hero-logo-box">
+                  <img src="./epu-logo.png" alt="EPU Logo" />
+                </div>
+                <div>
+                  <div className="hero-eyebrow">
+                    <GraduationCap size={14} />
+                    <span>{semester.stage} &middot; {semester.term}</span>
+                  </div>
+                  <h1 className="hero-title">{semester.title}</h1>
+                </div>
+              </div>
+              <p className="hero-lead">{semester.summary}</p>
             </div>
-            <h1 className="hero-title">{semester.title} Subjects</h1>
-            <p className="hero-lead">{semester.summary}</p>
-          </div>
 
-          <div className="hero-metrics">
-            <MetricTile label="Subjects" value={semester.subjects.length} sub={`${semTotals.ects} Total ECTS`} />
-            <MetricTile label="Exam Archive" value={semTotals.exams} sub={`${semTotals.videos} video links`} />
+            <div className="hero-metrics">
+              <MetricTile label={t('subjects')} value={semester.subjects.length} sub={`${semTotals.ects} ECTS`} />
+              <MetricTile label={t('examArchive')} value={semTotals.exams} sub={`${semTotals.videos} ${t('videoLinks')}`} />
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Semester Quick Switcher + Subject Search */}
-      <div className="toolbar">
-        <div className="pill-group" role="tablist" aria-label="Switch semester">
-          {curriculum.semesters.map((s) => (
-            <button
-              key={s.num}
-              type="button"
-              className={`pill ${s.num === semester.num ? 'active-emerald' : ''}`}
-              onClick={() => {
-                setSearch('');
-                onNavigate(`/semester/${s.num}`);
-              }}
-            >
-              Sem {s.num}
+      <div className="container page-body-overlap">
+        <div className="toolbar">
+          <div className="pill-group" role="tablist" aria-label="Switch semester">
+            {curriculum.semesters.map((s) => (
+              <button
+                key={s.num}
+                type="button"
+                className={`pill ${s.num === semester.num ? 'active-emerald' : ''}`}
+                onClick={() => {
+                  setSearch('');
+                  onNavigate(`/semester/${s.num}`);
+                }}
+              >
+                {t('semShort')} {s.num}
+              </button>
+            ))}
+          </div>
+
+          <SearchInput
+            id="semester-search-input"
+            value={search}
+            onChange={setSearch}
+            placeholder={`${t('search')} ${semester.title}...`}
+          />
+        </div>
+
+        {filteredSubjects.length === 0 ? (
+          <div className="card" style={{ textAlign: 'center', padding: '44px 24px', alignItems: 'center' }}>
+            <p className="card-desc">{t('noResults')}</p>
+            <button type="button" className="btn btn-soft btn-sm" onClick={() => setSearch('')}>
+              {t('btnResetFilters')}
             </button>
-          ))}
-        </div>
-
-        <SearchInput
-          id="semester-search-input"
-          value={search}
-          onChange={setSearch}
-          placeholder={`Search ${semester.title} subjects...`}
-        />
+          </div>
+        ) : (
+          <div className="cards-grid-3">
+            {filteredSubjects.map((sub) => (
+              <SubjectCard
+                key={sub.code}
+                subject={sub}
+                stats={subjectStats[sub.code] || {}}
+                onNavigate={onNavigate}
+                t={t}
+              />
+            ))}
+          </div>
+        )}
       </div>
-
-      {filteredSubjects.length === 0 ? (
-        <div className="card" style={{ textAlign: 'center', padding: '44px 24px', alignItems: 'center' }}>
-          <p className="card-desc">No subjects match &ldquo;{search}&rdquo; in {semester.title}.</p>
-          <button type="button" className="btn btn-soft btn-sm" onClick={() => setSearch('')}>
-            Clear Search
-          </button>
-        </div>
-      ) : (
-        <div className="cards-grid-3">
-          {filteredSubjects.map((sub) => (
-            <SubjectCard
-              key={sub.code}
-              subject={sub}
-              stats={subjectStats[sub.code] || {}}
-              onNavigate={onNavigate}
-            />
-          ))}
-        </div>
-      )}
     </div>
   );
 }
