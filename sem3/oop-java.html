@@ -75,7 +75,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
       <div class="text-center sm:text-left">
         <p class="text-slate-300 font-semibold">Erbil Polytechnic University — Information Systems Engineering Dept. (IOP302 / IOP301)</p>
-        <p class="mt-0.5 text-slate-500">Lecturers: Dr. Dana Farhad Doghramachi, Glena Azeez &amp; Hezha Ahmad &bull; Theoretical Exams, Practical Labs &amp; 11 Code-Output Programs</p>
+        <p class="mt-0.5 text-slate-500">Lecturers: Dr. Dana Farhad Doghramachi, Mr. Kosrat Dilshad, Mr. Ibrahim Abdulkhaleq, Glena Azeez &amp; Hezha Ahmad &bull; 2016&ndash;2027 Archive: 15 Theoretical Papers, 8 Practical Labs &amp; 44 Code-Output Programs</p>
       </div>
       <a
         href="https://vers.bio/ahmedalipalany"
@@ -93,6 +93,7 @@
     </div>
   </footer>
 
+  <script src="../data/oop-exams-extra.js"></script>
   <script>
     // =========================================================================
     // 1. INLINE LUCIDE-STYLE SVG ICONS (ZERO EMOJIS)
@@ -158,9 +159,14 @@
     ]);
     const JAVA_TYPES = new Set([
       'int', 'double', 'float', 'boolean', 'char', 'byte', 'short', 'long',
-      'String', 'System', 'Scanner', 'ArrayList', 'Student', 'Course', 'Main',
-      'Person', 'Book', 'Employee', 'MatrixQuiz', 'Message', 'MidTerm',
-      'ClassA', 'ClassB', 'ArrayNum', 'InputOutput'
+      'String', 'System', 'Scanner', 'ArrayList', 'Integer', 'Double', 'Math',
+      'Object', 'Arrays', 'Student', 'Course', 'Main', 'Person', 'Book',
+      'Employee', 'MatrixQuiz', 'Message', 'MidTerm', 'ClassA', 'ClassB',
+      'ArrayNum', 'InputOutput', 'Product', 'Movie', 'MathTools', 'FinalExam',
+      'ArrayPass', 'Elipses', 'Adder', 'TestOver', 'TwoDimensional',
+      'MethodArray', 'Number', 'Exam', 'Addition', 'EvenOdd', 'ArrayExam',
+      'ArrayListExam', 'Animal', 'Lion', 'Monkey', 'DisMessage', 'worker',
+      'valArray', 'postpone', 'MainExam', 'arrayquiz'
     ]);
 
     function highlightJava(code) {
@@ -1057,8 +1063,36 @@ public class Main {
       }
     ];
 
+    if (typeof window.buildExtraOopExams === 'function') {
+      EXAMS.push(...window.buildExtraOopExams(mcq, openQ));
+    }
+
+    // Sort papers chronologically (newest academic years first, Quizzes & Classic Archive neatly grouped)
+    const YEAR_ORDER = {
+      '2026–2027': 1,
+      '2025–2026': 2,
+      '2024–2025': 3,
+      '2023–2024': 4,
+      '2022–2023': 5,
+      '3rd Semester': 6,
+      '2016–2019': 7
+    };
+    const TRACK_ORDER = { Theoretical: 1, Practical: 2 };
+    const CAT_ORDER = { Final: 1, Midterm: 2, Quiz: 3 };
+    EXAMS.sort((a, b) => {
+      const ya = YEAR_ORDER[a.year] || 99;
+      const yb = YEAR_ORDER[b.year] || 99;
+      if (ya !== yb) return ya - yb;
+      const ta = TRACK_ORDER[a.track] || 9;
+      const tb = TRACK_ORDER[b.track] || 9;
+      if (ta !== tb) return ta - tb;
+      const ca = CAT_ORDER[a.category] || 9;
+      const cb = CAT_ORDER[b.category] || 9;
+      return ca - cb;
+    });
+
     // =========================================================================
-    // 4. CORE CONCEPTS HUB (6 FOCUSED IOOP STUDY MODULES — READY FOR MORE PDFs)
+    // 4. CORE CONCEPTS HUB (6 FOCUSED IOOP STUDY MODULES)
     // =========================================================================
     const LECTURES = [
       {
@@ -1956,7 +1990,7 @@ public class Main {
                     EPU OOP Java (IOOP) Exam &amp; Lab Portal
                   </h1>
                   <p class="mt-2 text-slate-300 text-sm sm:text-base max-w-2xl leading-relaxed">
-                    Information Systems Engineering Dept. &mdash; Lecturers: <span class="text-amber-300 font-semibold">Dr. Dana Farhad Doghramachi</span>, <span class="text-slate-200 font-medium">Glena Azeez</span> &amp; <span class="text-slate-200 font-medium">Hezha Ahmad</span>. Separated into <span class="text-indigo-300 font-semibold">${theoCount} Theoretical</span> papers &amp; <span class="text-teal-300 font-semibold">${pracCount} Practical Lab</span> finals with ${CODE_QUESTIONS.length} verified code-output traces.
+                    Information Systems Engineering Dept. (2016&ndash;2027 Archive) &mdash; Lecturers: <span class="text-amber-300 font-semibold">Dr. Dana Farhad Doghramachi</span>, <span class="text-slate-200 font-medium">Mr. Kosrat Dilshad</span>, <span class="text-slate-200 font-medium">Mr. Ibrahim Abdulkhaleq</span>, <span class="text-slate-200 font-medium">Glena Azeez</span> &amp; <span class="text-slate-200 font-medium">Hezha Ahmad</span>. Separated into <span class="text-indigo-300 font-semibold">${theoCount} Theoretical</span> papers &amp; <span class="text-teal-300 font-semibold">${pracCount} Practical Lab</span> finals with ${CODE_QUESTIONS.length} verified code-output traces.
                   </p>
                 </div>
               </div>
