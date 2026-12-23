@@ -3,7 +3,7 @@
     "exams": 3,
     "theo": 3,
     "prac": 0,
-    "finals": 3,
+    "finals": 0,
     "midterms": 0,
     "quizzes": 0,
     "code": 0,
@@ -14,9 +14,9 @@
     "exams": 6,
     "theo": 6,
     "prac": 0,
-    "finals": 3,
-    "midterms": 2,
-    "quizzes": 1,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 0,
     "videos": 3,
     "youtube": 1
@@ -25,8 +25,8 @@
     "exams": 4,
     "theo": 4,
     "prac": 0,
-    "finals": 3,
-    "midterms": 1,
+    "finals": 0,
+    "midterms": 0,
     "quizzes": 0,
     "code": 0,
     "videos": 0,
@@ -36,8 +36,8 @@
     "exams": 6,
     "theo": 6,
     "prac": 0,
-    "finals": 4,
-    "midterms": 2,
+    "finals": 0,
+    "midterms": 0,
     "quizzes": 0,
     "code": 0,
     "videos": 0,
@@ -47,8 +47,8 @@
     "exams": 4,
     "theo": 4,
     "prac": 0,
-    "finals": 3,
-    "midterms": 1,
+    "finals": 0,
+    "midterms": 0,
     "quizzes": 0,
     "code": 0,
     "videos": 0,
@@ -58,8 +58,8 @@
     "exams": 5,
     "theo": 5,
     "prac": 0,
-    "finals": 3,
-    "midterms": 2,
+    "finals": 0,
+    "midterms": 0,
     "quizzes": 0,
     "code": 0,
     "videos": 3,
@@ -69,8 +69,8 @@
     "exams": 4,
     "theo": 4,
     "prac": 0,
-    "finals": 2,
-    "midterms": 2,
+    "finals": 0,
+    "midterms": 0,
     "quizzes": 0,
     "code": 0,
     "videos": 1,
@@ -80,8 +80,8 @@
     "exams": 4,
     "theo": 3,
     "prac": 1,
-    "finals": 1,
-    "midterms": 3,
+    "finals": 0,
+    "midterms": 0,
     "quizzes": 0,
     "code": 0,
     "videos": 4,
@@ -91,8 +91,8 @@
     "exams": 4,
     "theo": 4,
     "prac": 0,
-    "finals": 3,
-    "midterms": 1,
+    "finals": 0,
+    "midterms": 0,
     "quizzes": 0,
     "code": 0,
     "videos": 0,
@@ -102,9 +102,9 @@
     "exams": 28,
     "theo": 21,
     "prac": 7,
-    "finals": 13,
-    "midterms": 8,
-    "quizzes": 7,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 23,
     "videos": 2,
     "youtube": 1
@@ -113,8 +113,8 @@
     "exams": 8,
     "theo": 8,
     "prac": 0,
-    "finals": 6,
-    "midterms": 2,
+    "finals": 0,
+    "midterms": 0,
     "quizzes": 0,
     "code": 0,
     "videos": 5,
@@ -124,9 +124,9 @@
     "exams": 13,
     "theo": 11,
     "prac": 2,
-    "finals": 8,
-    "midterms": 3,
-    "quizzes": 2,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 0,
     "videos": 6,
     "youtube": 0
@@ -135,9 +135,9 @@
     "exams": 26,
     "theo": 16,
     "prac": 10,
-    "finals": 19,
-    "midterms": 3,
-    "quizzes": 4,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 47,
     "videos": 7,
     "youtube": 1
@@ -146,9 +146,9 @@
     "exams": 15,
     "theo": 10,
     "prac": 5,
-    "finals": 6,
-    "midterms": 7,
-    "quizzes": 2,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 0,
     "videos": 8,
     "youtube": 1
@@ -157,9 +157,9 @@
     "exams": 16,
     "theo": 16,
     "prac": 0,
-    "finals": 11,
-    "midterms": 4,
-    "quizzes": 1,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 4,
     "videos": 4,
     "youtube": 1
@@ -168,31 +168,31 @@
     "exams": 16,
     "theo": 10,
     "prac": 6,
-    "finals": 8,
-    "midterms": 4,
-    "quizzes": 4,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 5,
     "videos": 4,
     "youtube": 0
   },
   "COA405": {
-    "exams": 24,
-    "theo": 11,
-    "prac": 13,
-    "finals": 15,
-    "midterms": 3,
-    "quizzes": 6,
-    "code": 5,
+    "exams": 23,
+    "theo": 9,
+    "prac": 14,
+    "finals": 7,
+    "midterms": 6,
+    "quizzes": 5,
+    "code": 10,
     "videos": 1,
     "youtube": 0
   },
   "ENS402": {
-    "exams": 19,
-    "theo": 14,
-    "prac": 5,
-    "finals": 6,
+    "exams": 17,
+    "theo": 11,
+    "prac": 6,
+    "finals": 5,
     "midterms": 4,
-    "quizzes": 9,
+    "quizzes": 7,
     "code": 0,
     "videos": 3,
     "youtube": 0
@@ -201,9 +201,9 @@
     "exams": 10,
     "theo": 8,
     "prac": 2,
-    "finals": 3,
-    "midterms": 3,
-    "quizzes": 4,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 0,
     "videos": 1,
     "youtube": 0
@@ -212,9 +212,9 @@
     "exams": 30,
     "theo": 8,
     "prac": 22,
-    "finals": 24,
-    "midterms": 2,
-    "quizzes": 4,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 26,
     "videos": 0,
     "youtube": 0
@@ -223,52 +223,52 @@
     "exams": 16,
     "theo": 10,
     "prac": 6,
-    "finals": 10,
-    "midterms": 4,
-    "quizzes": 2,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 4,
     "videos": 6,
     "youtube": 0
   },
   "DAC504": {
-    "exams": 22,
-    "theo": 11,
-    "prac": 11,
-    "finals": 13,
-    "midterms": 9,
-    "quizzes": 0,
-    "code": 6,
+    "exams": 21,
+    "theo": 8,
+    "prac": 13,
+    "finals": 8,
+    "midterms": 6,
+    "quizzes": 1,
+    "code": 15,
     "videos": 5,
     "youtube": 1
   },
   "DAS505": {
-    "exams": 14,
-    "theo": 9,
+    "exams": 13,
+    "theo": 8,
     "prac": 5,
-    "finals": 8,
-    "midterms": 1,
-    "quizzes": 5,
-    "code": 4,
+    "finals": 6,
+    "midterms": 0,
+    "quizzes": 3,
+    "code": 9,
     "videos": 3,
     "youtube": 1
   },
   "DIP503": {
-    "exams": 61,
-    "theo": 14,
-    "prac": 47,
-    "finals": 49,
-    "midterms": 7,
-    "quizzes": 5,
-    "code": 16,
+    "exams": 36,
+    "theo": 12,
+    "prac": 24,
+    "finals": 13,
+    "midterms": 4,
+    "quizzes": 6,
+    "code": 18,
     "videos": 10,
     "youtube": 0
   },
   "INT501": {
-    "exams": 19,
-    "theo": 16,
+    "exams": 15,
+    "theo": 12,
     "prac": 3,
-    "finals": 13,
-    "midterms": 4,
+    "finals": 8,
+    "midterms": 3,
     "quizzes": 2,
     "code": 2,
     "videos": 22,
@@ -278,32 +278,32 @@
     "exams": 7,
     "theo": 4,
     "prac": 3,
-    "finals": 4,
-    "midterms": 3,
+    "finals": 0,
+    "midterms": 0,
     "quizzes": 0,
     "code": 3,
     "videos": 4,
     "youtube": 0
   },
   "ENA604": {
-    "exams": 17,
-    "theo": 15,
-    "prac": 2,
-    "finals": 14,
-    "midterms": 3,
-    "quizzes": 0,
+    "exams": 15,
+    "theo": 14,
+    "prac": 1,
+    "finals": 7,
+    "midterms": 5,
+    "quizzes": 2,
     "code": 1,
     "videos": 1,
     "youtube": 0
   },
   "ISD602": {
-    "exams": 30,
-    "theo": 17,
-    "prac": 13,
-    "finals": 20,
+    "exams": 20,
+    "theo": 8,
+    "prac": 12,
+    "finals": 10,
     "midterms": 9,
     "quizzes": 1,
-    "code": 2,
+    "code": 6,
     "videos": 7,
     "youtube": 0
   },
@@ -314,50 +314,50 @@
     "finals": 4,
     "midterms": 4,
     "quizzes": 4,
-    "code": 3,
+    "code": 1,
     "videos": 2,
     "youtube": 0
   },
   "PMO601": {
-    "exams": 13,
-    "theo": 13,
+    "exams": 10,
+    "theo": 10,
     "prac": 0,
-    "finals": 6,
-    "midterms": 6,
+    "finals": 5,
+    "midterms": 4,
     "quizzes": 1,
     "code": 0,
     "videos": 0,
     "youtube": 0
   },
   "ARI702": {
-    "exams": 23,
-    "theo": 13,
-    "prac": 10,
-    "finals": 13,
-    "midterms": 5,
-    "quizzes": 5,
-    "code": 6,
+    "exams": 18,
+    "theo": 9,
+    "prac": 9,
+    "finals": 6,
+    "midterms": 4,
+    "quizzes": 2,
+    "code": 9,
     "videos": 14,
     "youtube": 11
   },
   "DMS701": {
-    "exams": 30,
-    "theo": 22,
-    "prac": 8,
-    "finals": 22,
-    "midterms": 6,
+    "exams": 15,
+    "theo": 10,
+    "prac": 5,
+    "finals": 6,
+    "midterms": 5,
     "quizzes": 2,
-    "code": 3,
+    "code": 5,
     "videos": 5,
     "youtube": 0
   },
   "GIS703": {
-    "exams": 8,
-    "theo": 8,
-    "prac": 0,
+    "exams": 7,
+    "theo": 6,
+    "prac": 1,
     "finals": 1,
-    "midterms": 0,
-    "quizzes": 7,
+    "midterms": 1,
+    "quizzes": 5,
     "code": 0,
     "videos": 5,
     "youtube": 1
@@ -369,16 +369,16 @@
     "finals": 2,
     "midterms": 1,
     "quizzes": 1,
-    "code": 0,
+    "code": 1,
     "videos": 4,
     "youtube": 0
   },
   "NDI704": {
-    "exams": 15,
+    "exams": 12,
     "theo": 6,
-    "prac": 9,
-    "finals": 10,
-    "midterms": 2,
+    "prac": 6,
+    "finals": 8,
+    "midterms": 1,
     "quizzes": 3,
     "code": 0,
     "videos": 8,
@@ -388,9 +388,9 @@
     "exams": 14,
     "theo": 5,
     "prac": 9,
-    "finals": 7,
-    "midterms": 3,
-    "quizzes": 4,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 5,
     "videos": 4,
     "youtube": 0
@@ -399,9 +399,9 @@
     "exams": 7,
     "theo": 5,
     "prac": 2,
-    "finals": 4,
-    "midterms": 2,
-    "quizzes": 1,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 1,
     "videos": 6,
     "youtube": 0
@@ -410,9 +410,9 @@
     "exams": 4,
     "theo": 4,
     "prac": 0,
-    "finals": 2,
-    "midterms": 1,
-    "quizzes": 1,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 0,
     "videos": 4,
     "youtube": 0
@@ -421,9 +421,9 @@
     "exams": 5,
     "theo": 0,
     "prac": 5,
-    "finals": 1,
-    "midterms": 3,
-    "quizzes": 1,
+    "finals": 0,
+    "midterms": 0,
+    "quizzes": 0,
     "code": 0,
     "videos": 7,
     "youtube": 0
@@ -438,165 +438,5 @@
     "code": 0,
     "videos": 1,
     "youtube": 0
-  },
-  "bySubject": {
-    "COE103": {
-      "exams": 3,
-      "questions": 17
-    },
-    "END105": {
-      "exams": 6,
-      "questions": 10
-    },
-    "ENS102": {
-      "exams": 4,
-      "questions": 32
-    },
-    "FIS104": {
-      "exams": 6,
-      "questions": 81
-    },
-    "KUR101": {
-      "exams": 4,
-      "questions": 21
-    },
-    "CAL202": {
-      "exams": 5,
-      "questions": 27
-    },
-    "COR204": {
-      "exams": 4,
-      "questions": 15
-    },
-    "AUT205": {
-      "exams": 4,
-      "questions": 5
-    },
-    "ENS201": {
-      "exams": 4,
-      "questions": 38
-    },
-    "CPP203": {
-      "exams": 28,
-      "questions": 108
-    },
-    "CAL301": {
-      "exams": 8,
-      "questions": 53
-    },
-    "DNM303": {
-      "exams": 13,
-      "questions": 131
-    },
-    "PEC305": {
-      "exams": 15,
-      "questions": 36
-    },
-    "AOP401": {
-      "exams": 16,
-      "questions": 167
-    },
-    "COA405": {
-      "exams": 23,
-      "questions": 165
-    },
-    "ENS402": {
-      "exams": 17,
-      "questions": 87
-    },
-    "MUS404": {
-      "exams": 10,
-      "questions": 123
-    },
-    "WED403": {
-      "exams": 30,
-      "questions": 174
-    },
-    "COT502": {
-      "exams": 16,
-      "questions": 131
-    },
-    "DAC504": {
-      "exams": 21,
-      "questions": 80
-    },
-    "DAS505": {
-      "exams": 13,
-      "questions": 89
-    },
-    "DIP503": {
-      "exams": 36,
-      "questions": 96
-    },
-    "INT501": {
-      "exams": 15,
-      "questions": 92
-    },
-    "ADC605": {
-      "exams": 7,
-      "questions": 92
-    },
-    "ENA604": {
-      "exams": 15,
-      "questions": 31
-    },
-    "ISD602": {
-      "exams": 20,
-      "questions": 52
-    },
-    "MOA603": {
-      "exams": 12,
-      "questions": 45
-    },
-    "PMO601": {
-      "exams": 10,
-      "questions": 63
-    },
-    "ARI702": {
-      "exams": 18,
-      "questions": 30
-    },
-    "DMS701": {
-      "exams": 15,
-      "questions": 29
-    },
-    "GIS703": {
-      "exams": 7,
-      "questions": 25
-    },
-    "ISA705": {
-      "exams": 4,
-      "questions": 15
-    },
-    "NDI704": {
-      "exams": 12,
-      "questions": 25
-    },
-    "INR801": {
-      "exams": 14,
-      "questions": 36
-    },
-    "INS803": {
-      "exams": 7,
-      "questions": 41
-    },
-    "IOT802": {
-      "exams": 4,
-      "questions": 44
-    },
-    "NEM804": {
-      "exams": 5,
-      "questions": 10
-    },
-    "IOP302": {
-      "exams": 26,
-      "questions": 287
-    },
-    "WED304": {
-      "exams": 16,
-      "questions": 261
-    }
-  },
-  "totalExams": 493,
-  "totalQuestions": 2864
+  }
 }
