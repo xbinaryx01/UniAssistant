@@ -553,24 +553,24 @@
       "questions": 63
     },
     "ARI702": {
-      "exams": 23,
-      "questions": 6
+      "exams": 18,
+      "questions": 30
     },
     "DMS701": {
-      "exams": 30,
-      "questions": 2
+      "exams": 15,
+      "questions": 29
     },
     "GIS703": {
-      "exams": 8,
-      "questions": 0
+      "exams": 7,
+      "questions": 25
     },
     "ISA705": {
       "exams": 4,
-      "questions": 0
+      "questions": 15
     },
     "NDI704": {
-      "exams": 15,
-      "questions": 0
+      "exams": 12,
+      "questions": 25
     },
     "INR801": {
       "exams": 14,
@@ -597,6 +597,6 @@
       "questions": 261
     }
   },
-  "totalExams": 517,
-  "totalQuestions": 2748
+  "totalExams": 493,
+  "totalQuestions": 2864
 }
