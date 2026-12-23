@@ -1,6 +1,437 @@
 {
   "exams": [
     {
+      "id": "2026-2027-final-1st",
+      "year": "2026–2027",
+      "title": "2026–2027 Final Theoretical (1st Attempt)",
+      "track": "Theoretical",
+      "category": "Final",
+      "badge": "Final",
+      "date": "16/12/2026",
+      "code": "WED304",
+      "lecturer": "Miss. Dina Yousif",
+      "imageUrl": "./exams/wed304-final-2026-1st-p1.jpg",
+      "images": [
+        "./exams/wed304-final-2026-1st-p1.jpg",
+        "./exams/wed304-final-2026-1st-p2.jpg"
+      ],
+      "questions": [
+        {
+          "type": "open",
+          "section": "Q1: Find and Correct the Errors (24 Marks)",
+          "q": "1) Find and correct the error in the following JavaScript code:",
+          "code": "<script>\nconst numbers = [1, 2, 3];\nnumbers = [4, 5, 6];\n</script>",
+          "filename": "q1-1.html",
+          "lang": "HTML / JS",
+          "answer": "Error: Reassigning a `const` variable (`numbers = [4, 5, 6]`) throws a TypeError (`Assignment to constant variable`).\n\nCorrection (use `let` if reassignment is needed):\n<script>\nlet numbers = [1, 2, 3];\nnumbers = [4, 5, 6];\n</script>",
+          "exp": "`const` prevents reassigning the variable binding to a new array reference. Use `let` if you need to reassign `numbers`, or mutate the array in-place (e.g., `numbers.push(...)`)."
+        },
+        {
+          "type": "open",
+          "section": "Q1: Find and Correct the Errors (24 Marks)",
+          "q": "2) Find and correct the error in the following JavaScript code:",
+          "code": "<script>\nfunction add(a, b) {\n  a + b;\n}\nlet result = add(5, 3);\nalert(result);\n</script>",
+          "filename": "q1-2.html",
+          "lang": "HTML / JS",
+          "answer": "Error: Missing `return` statement inside `add(a, b)`. Without `return`, `add(5, 3)` returns `undefined` instead of `8`.\n\nCorrection:\n<script>\nfunction add(a, b) {\n  return a + b;\n}\nlet result = add(5, 3);\nalert(result); // 8\n</script>",
+          "exp": "A JavaScript function returns `undefined` by default unless an explicit `return` statement sends back the computed value."
+        },
+        {
+          "type": "open",
+          "section": "Q1: Find and Correct the Errors (24 Marks)",
+          "q": "3) Find and correct the error in the following JavaScript code:",
+          "code": "<script>\nconst person = {\n  name: \"Ali\",\n  age: 25\n};\nalert(person.Name);\n</script>",
+          "filename": "q1-3.html",
+          "lang": "HTML / JS",
+          "answer": "Error: Case-sensitivity mismatch — the property is defined as `name` (lowercase `n`), so `person.Name` evaluates to `undefined`.\n\nCorrection:\n<script>\nconst person = {\n  name: \"Ali\",\n  age: 25\n};\nalert(person.name); // Ali\n</script>",
+          "exp": "JavaScript identifiers and object property names are strictly case-sensitive (`name` !== `Name`)."
+        },
+        {
+          "type": "open",
+          "section": "Q1: Find and Correct the Errors (24 Marks)",
+          "q": "4) Find and correct the error in the following JavaScript code:",
+          "code": "<script>\nconst user = {\n  name: \"Sara\",\n  address: {\n    city: \"Erbil\"\n  }\n};\nalert(user.address.country.city);\n</script>",
+          "filename": "q1-4.html",
+          "lang": "HTML / JS",
+          "answer": "Error: `user.address` does not have a `country` property, so `user.address.country` is `undefined` and accessing `.city` throws a TypeError (`Cannot read properties of undefined`).\n\nCorrection:\n<script>\nconst user = {\n  name: \"Sara\",\n  address: {\n    city: \"Erbil\"\n  }\n};\nalert(user.address.city); // Erbil\n</script>",
+          "exp": "Access `user.address.city` directly (or define a nested `country` object inside `address` if a country level is required)."
+        },
+        {
+          "type": "open",
+          "section": "Q1: Find and Correct the Errors (24 Marks)",
+          "q": "5) Find and correct the error in the following JavaScript code:",
+          "code": "<script>\nconst fruits = [\"Apple\", \"Banana\"];\nfruits.pop(\"Apple\");\n</script>",
+          "filename": "q1-5.html",
+          "lang": "HTML / JS",
+          "answer": "Error: `pop()` takes NO arguments and always removes the LAST element (`\"Banana\"`), not `\"Apple\"`.\n\nCorrection:\n• To remove the first element (`\"Apple\"`), use `fruits.shift();` (or `fruits.splice(0, 1);`).\n• To remove the last element (`\"Banana\"`), call `fruits.pop();` with no arguments.\n\n<script>\nconst fruits = [\"Apple\", \"Banana\"];\nfruits.shift(); // removes \"Apple\"\n</script>",
+          "exp": "`pop()` removes the last element and ignores any argument passed to it; `shift()` removes the first element."
+        },
+        {
+          "type": "open",
+          "section": "Q1: Find and Correct the Errors (24 Marks)",
+          "q": "6) Find and correct the error in the following JavaScript code:",
+          "code": "<script>\ndocument.getElementById(\"btn\").onclick = function {\n  alert(\"Hello\");\n};\n</script>",
+          "filename": "q1-6.html",
+          "lang": "HTML / JS",
+          "answer": "Error: Missing parameter parentheses `()` after the `function` keyword (`SyntaxError`).\n\nCorrection:\n<script>\ndocument.getElementById(\"btn\").onclick = function() {\n  alert(\"Hello\");\n};\n</script>",
+          "exp": "Every JavaScript function expression requires parentheses `()` after `function`, even when it accepts zero parameters."
+        },
+        {
+          "type": "open",
+          "section": "Q2: <div> vs <span> Tags (16 Marks)",
+          "q": "What are the differences between <div> and <span> tags?",
+          "answer": "1. Display Type:\n   • <div> is a BLOCK-level element — it starts on a new line and stretches across the full available width.\n   • <span> is an INLINE element — it stays on the same line and takes only the width of its content.\n\n2. Main Purpose / Scope:\n   • <div> is used as a container to group larger page sections and layout blocks (headings, paragraphs, forms, tables).\n   • <span> is used to wrap and style small inline portions of text inside another element (e.g., highlighting a word inside a <p>).\n\n3. CSS Box Model (Width, Height, Margins):\n   • <div> accepts explicit width, height, and top/bottom margin and padding.\n   • <span> ignores width, height, and top/bottom margin unless its display is changed (e.g., to inline-block or block).\n\n4. Nesting Rules:\n   • <div> can contain both block-level and inline elements.\n   • <span> should only contain text or other inline elements (not block-level elements).",
+          "exp": "Remember the core distinction: <div> = block container for layout sections; <span> = inline container for styling part of a line of text."
+        },
+        {
+          "type": "open",
+          "section": "Q3: Main Purpose of HTML Tags (20 Marks)",
+          "q": "1) What is the main purpose of the <nav> tag?",
+          "answer": "Defines a section containing major navigation links (such as main menus, sidebars, breadcrumbs, or table of contents) to help users and screen readers navigate the website.",
+          "exp": "<nav> is an HTML5 semantic container intended for major blocks of navigation links."
+        },
+        {
+          "type": "open",
+          "section": "Q3: Main Purpose of HTML Tags (20 Marks)",
+          "q": "2) What is the main purpose of the <label> tag?",
+          "answer": "Defines a descriptive caption/label for an HTML form control (such as <input>, <select>, or <textarea>). Linking it via the `for` attribute (matching the input's `id`) improves accessibility and lets users click the label to focus or toggle the input.",
+          "exp": "<label for=\"email\">University Email:</label> binds directly to <input id=\"email\">."
+        },
+        {
+          "type": "open",
+          "section": "Q3: Main Purpose of HTML Tags (20 Marks)",
+          "q": "3) What is the main purpose of the <caption> tag?",
+          "answer": "Defines a visible title or heading for an HTML <table>. It must be placed immediately after the opening <table> tag and describes the table's contents.",
+          "exp": "Each <table> can have one <caption> tag (centered above the table by default)."
+        },
+        {
+          "type": "open",
+          "section": "Q3: Main Purpose of HTML Tags (20 Marks)",
+          "q": "4) What is the main purpose of the <colgroup> tag?",
+          "answer": "Specifies a group of one or more columns in an HTML <table> so you can apply CSS styles (such as background color, width, or border) to entire columns at once using child <col> elements, instead of styling every cell individually.",
+          "exp": "<colgroup> is placed inside <table> right after <caption> and before <thead>/<tbody>."
+        },
+        {
+          "type": "open",
+          "section": "Q3: Main Purpose of HTML Tags (20 Marks)",
+          "q": "5) What is the main purpose of the <track> tag?",
+          "answer": "Specifies timed text tracks — such as subtitles, closed captions, descriptions, chapters, or metadata (typically in WebVTT `.vtt` format) — for HTML5 <video> and <audio> media elements.",
+          "exp": "Example: <track src=\"subtitles_en.vtt\" kind=\"subtitles\" srclang=\"en\" label=\"English\">."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "1) What happens when you declare the same let variable twice in the same scope?",
+          "options": [
+            "a) It works normally",
+            "b) Syntax error",
+            "c) The second value replaces the first"
+          ],
+          "ansIdx": 1,
+          "exp": "Redeclaring a `let` variable in the same scope throws a `SyntaxError: Identifier has already been declared`."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "2) Can you modify an object declared with const?",
+          "options": [
+            "a) No, never",
+            "b) Yes, its properties can be modified",
+            "c) Only strings"
+          ],
+          "ansIdx": 1,
+          "exp": "`const` locks the variable binding (preventing reassignment), but properties inside the object can still be updated or added."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "3) Which declaration is block-scoped?",
+          "options": [
+            "a) var",
+            "b) let",
+            "c) Both",
+            "d) Neither"
+          ],
+          "ansIdx": 1,
+          "exp": "`let` (and `const`) are block-scoped (`{ ... }`), whereas `var` is function-scoped (or global-scoped), NOT block-scoped."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "4) Which method removes the first element?",
+          "options": [
+            "a) pop()",
+            "b) shift()",
+            "c) push()",
+            "d) unshift()"
+          ],
+          "ansIdx": 1,
+          "exp": "`shift()` removes the first element; `pop()` removes the last; `push()` adds to the end; `unshift()` adds to the start."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "5) Why should you add alternative text to your images?",
+          "options": [
+            "a) In case the user wishes to load a different picture",
+            "b) So the user can save the image using the text as a name",
+            "c) So the users can get an idea of what the image is before it loads"
+          ],
+          "ansIdx": 2,
+          "exp": "The `alt` attribute displays descriptive fallback text before the image loads, if it fails to load, and for screen readers."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "6) Which property will open a page in a new window?",
+          "options": [
+            "a) target=\"_self\"",
+            "b) target=\"_blank\"",
+            "c) target=\"_top\""
+          ],
+          "ansIdx": 1,
+          "exp": "`target=\"_blank\"` opens the linked document in a new browser tab or window."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "7) What is CSS?",
+          "options": [
+            "a) CSS is a style sheet language",
+            "b) CSS is designed to separate the presentation and content, including layout, colors, and fonts",
+            "c) CSS is the language used to style the HTML documents",
+            "d) All of the mentioned"
+          ],
+          "ansIdx": 3,
+          "exp": "All three statements accurately define Cascading Style Sheets (CSS)."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "8) Which event is triggered when the user clicks on an HTML element?",
+          "options": [
+            "a) onload",
+            "b) onclick",
+            "c) onchange",
+            "d) onmouseover"
+          ],
+          "ansIdx": 1,
+          "exp": "`onclick` fires when the user clicks an element."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "9) Which of the following CSS property is used to make the text bold?",
+          "options": [
+            "a) text-decoration: bold",
+            "b) font-weight: bold",
+            "c) font-style: bold",
+            "d) text-align: bold"
+          ],
+          "ansIdx": 1,
+          "exp": "`font-weight: bold;` (or `700`) makes text bold in CSS."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "10) Which of the following is the correct syntax to link an external style sheet in the HTML file?",
+          "options": [
+            "a) <link rel=\"stylesheet\" href=\"style.css\"/>",
+            "b) <link rel=\"stylesheet\" src=\"style.css\"/>",
+            "c) <style rel=\"stylesheet\" src=\"style.css\"/>",
+            "d) <style rel=\"stylesheet\" link=\"style.css\" />"
+          ],
+          "ansIdx": 0,
+          "exp": "External CSS files are linked inside `<head>` with `<link rel=\"stylesheet\" href=\"style.css\"/>`."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "11) Which value can the CSS clear property NOT take?",
+          "options": [
+            "a) center",
+            "b) right",
+            "c) none",
+            "d) left"
+          ],
+          "ansIdx": 0,
+          "exp": "Valid CSS `clear` values are `none`, `left`, `right`, and `both` (plus logical `inline-start`/`inline-end`). `center` is invalid."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "12) What is JavaScript?",
+          "options": [
+            "a) JavaScript is a scripting language used to make the website interactive",
+            "b) JavaScript is an assembly language used to make the website interactive",
+            "c) JavaScript is a compiled language used to make the website interactive",
+            "d) None of the mentioned"
+          ],
+          "ansIdx": 0,
+          "exp": "JavaScript is an interpreted/JIT scripting language used to add dynamic interactivity to web pages."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "13) Which of the following can be used to call a JavaScript Code Snippet?",
+          "options": [
+            "a) Function/Method",
+            "b) Preprocessor",
+            "c) Triggering Event",
+            "d) RMI"
+          ],
+          "ansIdx": 0,
+          "exp": "A JavaScript code snippet is invoked by calling a Function/Method (and event handlers themselves invoke functions when triggered)."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "14) Which symbol is used to separate JavaScript statements?",
+          "options": [
+            "a) Comma (,)",
+            "b) Colon (:)",
+            "c) Hyphen (_)",
+            "d) Semicolon (;)"
+          ],
+          "ansIdx": 3,
+          "exp": "Semicolons (`;`) terminate and separate JavaScript statements."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "15) Which JavaScript method is used to access an HTML element by id?",
+          "options": [
+            "a) getElementById()",
+            "b) getElement(id)",
+            "c) getElementById(id)",
+            "d) elementById(id)"
+          ],
+          "ansIdx": 2,
+          "exp": "`document.getElementById(id)` accepts the element's `id` string and returns the matching DOM element."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "16) Which tag is used to define a heading in HTML?",
+          "options": [
+            "a) <header>",
+            "b) <head>",
+            "c) <h1> to <h6>",
+            "d) <title>"
+          ],
+          "ansIdx": 2,
+          "exp": "`<h1>` (largest/highest rank) through `<h6>` (smallest) define HTML headings."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "17) Which of the following is NOT a valid variable declaration in JavaScript?",
+          "options": [
+            "a) var x = 10;",
+            "b) let x = 10;",
+            "c) const x = 10;",
+            "d) int x = 10;"
+          ],
+          "ansIdx": 3,
+          "exp": "JavaScript uses `var`, `let`, or `const` — it does not have an `int` declaration keyword like C/Java."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "18) HTML tags with no content are called _______.",
+          "options": [
+            "a) Special tags",
+            "b) Advanced tags",
+            "c) Empty tags",
+            "d) Other tags"
+          ],
+          "ansIdx": 2,
+          "exp": "Elements with no content or closing tag (such as `<br>`, `<hr>`, `<img>`, `<input>`) are called empty (void) tags."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "19) The ___________ property in JavaScript sets or returns the value of an element.",
+          "options": [
+            "a) value",
+            "b) number",
+            "c) innerHTML",
+            "d) none"
+          ],
+          "ansIdx": 0,
+          "exp": "The `.value` property gets or sets the current value of form elements like `<input>`, `<select>`, and `<textarea>`."
+        },
+        {
+          "type": "mcq",
+          "section": "Q4: Choose the Correct Answer (40 Marks)",
+          "q": "20) If margin-top is 30px and margin-bottom is 20px, what is the vertical space between two stacked elements?",
+          "options": [
+            "A) 50px",
+            "B) 30px",
+            "C) 20px",
+            "D) Depends on collapsing margins"
+          ],
+          "ansIdx": 1,
+          "exp": "In normal CSS block flow, adjacent vertical margins collapse to the larger of the two: max(30px, 20px) = 30px (not 50px). Note: inside Flex/Grid containers where margin collapsing does not occur, the space would be 50px (which is why option D notes collapsing margins)."
+        }
+      ]
+    },
+    {
+      "id": "2026-2027-final-practical-1st",
+      "year": "2026–2027",
+      "title": "2026–2027 Final Practical Exam — Student Portal Web Page (1st Attempt)",
+      "track": "Practical",
+      "category": "Final",
+      "badge": "Final",
+      "date": "09/12/2026",
+      "code": "WED304",
+      "lecturer": "Miss. Dina Yousif & Iman Samir",
+      "imageUrl": "./exams/wed304-final-practical-2026-1st.jpg",
+      "images": [
+        "./exams/wed304-final-practical-2026-1st.jpg"
+      ],
+      "isVisual": true,
+      "questions": [
+        {
+          "type": "open",
+          "section": "Step 1: Practical Exam Advice & File Setup (120 min)",
+          "q": "Q/Create a Student Portal Web Page using HTML, CSS, and external JavaScript similar to the exam screenshot for Erbil Polytechnic University – Information Systems Engineering Department.\n\nWhat is the recommended practical workflow and checklist to earn full marks?",
+          "answer": "Practical Exam Advice (Step-by-Step Checklist):\n1. Create ONE project folder containing three linked files:\n   • index.html  (semantic structure: <header>, <nav>, 3 <section> cards, <footer>)\n   • style.css   (linked inside <head> via <link rel=\"stylesheet\" href=\"style.css\">)\n   • script.js   (linked before </body> via <script src=\"script.js\"></script>)\n\n2. Section 1 — Students Marks Sheet (Table):\n   • Include <caption>Semester 1 Evaluation</caption>.\n   • Use rowspan=\"2\" on the Department cell (\"ISE\") across Sara Azad (92) and Rami Kamal (88).\n   • Use colspan=\"4\" in <tfoot> for \"Average Score\" -> 90.0.\n   • Add CSS rule `tbody tr:hover { background-color: #dbeafe; }` for the mouse-over requirement.\n\n3. Section 2 — Course Registration Form:\n   • Group inputs into two <fieldset> blocks with <legend>: \"Personal Details\" and \"Academic Choices\".\n   • Include text + email inputs with placeholders, Stage 1/2 radio buttons (Stage 2 checked), a <select size=\"4\"> with <optgroup> (Web Development & Data Science), HTML5/CSS3 checkboxes, and Submit + Clear (reset) buttons.\n\n4. Section 3 — Student Information (External JavaScript):\n   • Keep two empty containers (`id=\"student-details\"` and `id=\"student-profile\"`) in HTML.\n   • In `script.js`, compute the average of `[80, 92, 88]` -> `(80 + 92 + 88) / 3 = 86.7` (`.toFixed(1)`), check `average >= 50 ? \"Passed\" : \"Failed\"`, and render the details.\n   • Define a JavaScript object (`studentProfile`) with `name`, `department`, and `stage` to display: `Active student: Ahmed Mahmood (Information Systems Engineering - Stage 2)`.\n\n5. Open `index.html` in the browser and verify hover color, form reset, and JS console (0 errors) before submitting.",
+          "exp": "Separating HTML, CSS, and external JS cleanly satisfies the explicit exam requirement ('Using HTML, CSS, and external JavaScript') and makes debugging fast."
+        },
+        {
+          "type": "open",
+          "section": "Step 2: Complete HTML Structure (index.html)",
+          "q": "Write the complete `index.html` file containing the EPU Header & Navigation, Section 1 (Students Marks Sheet with rowspan/colspan), Section 2 (Course Registration Form with fieldsets, radio, optgroup select, checkboxes, and buttons), Section 3 (Student Information & Student Profile containers), Footer, and external CSS/JS links.",
+          "answer": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Erbil Polytechnic University - Student Portal</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <header>\n    <h1>Erbil Polytechnic University</h1>\n    <p>Information Systems Engineering Dept. — Stage 2</p>\n    <nav>\n      <a href=\"#grades\">Grades Table</a>\n      <a href=\"#registration\">Registration Form</a>\n      <a href=\"#student-info\">Student Information</a>\n    </nav>\n  </header>\n\n  <main>\n    <!-- Section 1: Students Marks Sheet -->\n    <section id=\"grades\" class=\"card\">\n      <h2>1. Students Marks Sheet</h2>\n      <table>\n        <caption>Semester 1 Evaluation</caption>\n        <thead>\n          <tr>\n            <th>ID</th>\n            <th>Student Name</th>\n            <th>Department</th>\n            <th>Subject</th>\n            <th>Mark</th>\n          </tr>\n        </thead>\n        <tbody>\n          <tr>\n            <td>101</td>\n            <td>Sara Azad</td>\n            <td rowspan=\"2\">ISE</td>\n            <td>Web Design</td>\n            <td>92</td>\n          </tr>\n          <tr>\n            <td>102</td>\n            <td>Rami Kamal</td>\n            <td>Database</td>\n            <td>88</td>\n          </tr>\n        </tbody>\n        <tfoot>\n          <tr>\n            <td colspan=\"4\"><strong>Average Score</strong></td>\n            <td><strong>90.0</strong></td>\n          </tr>\n        </tfoot>\n      </table>\n    </section>\n\n    <!-- Section 2: Course Registration Form -->\n    <section id=\"registration\" class=\"card\">\n      <h2>2. Course Registration Form</h2>\n      <form>\n        <fieldset>\n          <legend>Personal Details</legend>\n          <label for=\"fullname\">Full Name:</label>\n          <input type=\"text\" id=\"fullname\" name=\"fullname\" placeholder=\"Enter your name\" required>\n\n          <label for=\"email\">University Email:</label>\n          <input type=\"email\" id=\"email\" name=\"email\" placeholder=\"name@epu.edu.iq\" required>\n        </fieldset>\n\n        <fieldset>\n          <legend>Academic Choices</legend>\n          <p class=\"field-label\">Select Stage:</p>\n          <label class=\"inline-opt\">\n            <input type=\"radio\" name=\"stage\" value=\"Stage 1\"> Stage 1\n          </label>\n          <label class=\"inline-opt\">\n            <input type=\"radio\" name=\"stage\" value=\"Stage 2\" checked> Stage 2\n          </label>\n\n          <label for=\"track\" class=\"field-label\">Preferred Track:</label>\n          <select id=\"track\" name=\"track\" size=\"4\">\n            <optgroup label=\"Web Development\">\n              <option value=\"html-css-js\">HTML, CSS &amp; JS</option>\n              <option value=\"php-mysql\">PHP &amp; MySQL</option>\n            </optgroup>\n            <optgroup label=\"Data Science\">\n              <option value=\"python-ml\">Python &amp; Machine Learning</option>\n            </optgroup>\n          </select>\n\n          <p class=\"field-label\">Skills:</p>\n          <label class=\"inline-opt\">\n            <input type=\"checkbox\" name=\"skills\" value=\"HTML5\"> HTML5\n          </label>\n          <label class=\"inline-opt\">\n            <input type=\"checkbox\" name=\"skills\" value=\"CSS3\"> CSS3\n          </label>\n        </fieldset>\n\n        <div class=\"form-actions\">\n          <button type=\"submit\">Submit Registration</button>\n          <button type=\"reset\">Clear Form</button>\n        </div>\n        <p class=\"form-note\">This form is an HTML practice example.</p>\n      </form>\n    </section>\n\n    <!-- Section 3: Student Information (Filled by External JavaScript) -->\n    <section id=\"student-info\" class=\"card\">\n      <h2>3. Student Information</h2>\n      <div id=\"student-details\" class=\"info-box\"></div>\n\n      <h3>Student Profile</h3>\n      <div id=\"student-profile\" class=\"info-box\"></div>\n    </section>\n  </main>\n\n  <footer>\n    <p>&copy; 2026-2027 Information Systems Engineering Dept. &copy; All Rights Reserved.</p>\n  </footer>\n\n  <!-- External JavaScript -->\n  <script src=\"script.js\"></script>\n</body>\n</html>",
+          "filename": "index.html",
+          "lang": "HTML",
+          "codeAnswer": true,
+          "exp": "Notice `rowspan=\"2\"` merges the ISE department cell across both rows, `colspan=\"4\"` aligns Average Score with 90.0, and `<script src=\"script.js\"></script>` at the bottom ensures DOM IDs exist before JS runs."
+        },
+        {
+          "type": "open",
+          "section": "Step 3: External CSS Styling & Table Row Hover (style.css)",
+          "q": "Write the complete external `style.css` file to match the Student Portal layout, including the requirement: 'Change the background color of each table row when the mouse pointer is placed on it.'",
+          "answer": "* {\n  box-sizing: border-box;\n  font-family: Arial, Helvetica, sans-serif;\n}\n\nbody {\n  margin: 0;\n  background-color: #f4f6f9;\n  color: #222;\n}\n\nheader {\n  background-color: #1e293b;\n  color: #ffffff;\n  text-align: center;\n  padding: 20px 15px 0;\n}\n\nheader h1 {\n  margin: 0 0 6px;\n  font-size: 26px;\n}\n\nheader p {\n  margin: 0 0 14px;\n  font-size: 13px;\n  color: #cbd5e1;\n}\n\nnav {\n  background-color: #334155;\n  padding: 10px;\n}\n\nnav a {\n  color: #ffffff;\n  text-decoration: none;\n  margin: 0 14px;\n  font-size: 13px;\n  font-weight: bold;\n}\n\nnav a:hover {\n  text-decoration: underline;\n}\n\nmain {\n  max-width: 850px;\n  margin: 22px auto;\n  padding: 0 15px;\n}\n\n.card {\n  background-color: #ffffff;\n  border: 1px solid #d1d5db;\n  border-radius: 6px;\n  padding: 18px 20px;\n  margin-bottom: 20px;\n}\n\n.card h2 {\n  margin-top: 0;\n  font-size: 18px;\n  color: #1e293b;\n}\n\n/* Section 1: Marks Table + Row Hover Requirement */\ntable {\n  width: 100%;\n  border-collapse: collapse;\n  margin-top: 8px;\n}\n\ncaption {\n  font-weight: bold;\n  margin-bottom: 8px;\n  color: #334155;\n}\n\nth, td {\n  border: 1px solid #94a3b8;\n  padding: 8px 10px;\n  text-align: center;\n}\n\nthead th {\n  background-color: #1e293b;\n  color: #ffffff;\n}\n\ntfoot td {\n  background-color: #e2e8f0;\n}\n\n/* Required: Change background color of each table row on mouse hover */\ntbody tr:hover {\n  background-color: #dbeafe;\n  cursor: pointer;\n}\n\n/* Section 2: Registration Form */\nfieldset {\n  border: 1px solid #94a3b8;\n  border-radius: 4px;\n  padding: 12px 16px;\n  margin-bottom: 14px;\n}\n\nlegend {\n  font-weight: bold;\n  padding: 0 6px;\n}\n\nlabel, .field-label {\n  display: block;\n  margin: 10px 0 4px;\n  font-weight: bold;\n  font-size: 13px;\n}\n\n.inline-opt {\n  display: inline-block;\n  font-weight: normal;\n  margin-right: 16px;\n}\n\ninput[type=\"text\"],\ninput[type=\"email\"],\nselect {\n  width: 100%;\n  padding: 7px 10px;\n  border: 1px solid #94a3b8;\n  border-radius: 4px;\n}\n\n.form-actions {\n  margin-top: 10px;\n}\n\nbutton {\n  background-color: #1e293b;\n  color: #ffffff;\n  border: none;\n  padding: 8px 16px;\n  border-radius: 4px;\n  cursor: pointer;\n  margin-right: 8px;\n  font-weight: bold;\n}\n\nbutton:hover {\n  background-color: #334155;\n}\n\n.form-note {\n  font-size: 12px;\n  color: #64748b;\n  margin-top: 8px;\n}\n\n/* Section 3: Student Info Boxes */\n.info-box {\n  border: 1px solid #cbd5e1;\n  background-color: #f8fafc;\n  padding: 12px 14px;\n  border-radius: 4px;\n  line-height: 1.7;\n  font-size: 14px;\n}\n\nfooter {\n  background-color: #1e293b;\n  color: #e2e8f0;\n  text-align: center;\n  padding: 12px;\n  font-size: 12px;\n  margin-top: 24px;\n}",
+          "filename": "style.css",
+          "lang": "CSS",
+          "codeAnswer": true,
+          "exp": "The `tbody tr:hover` selector fulfills the mouse-hover background color callout on the Marks Sheet table without changing the table header row."
+        },
+        {
+          "type": "open",
+          "section": "Step 4: External JavaScript Logic & Student Profile Object (script.js)",
+          "q": "Write the complete external `script.js` file that:\n1) Displays Ahmed Mahmood's Stage (2), Marks (80, 92, 88), calculates the Average (86.7), and predicts the Result (Passed).\n2) Uses a JavaScript object to display the Student Profile line: `Active student: Ahmed Mahmood (Information Systems Engineering - Stage 2)`.",
+          "answer": "// Part A: Display student info, calculate average mark, and predict result\nconst studentName = \"Ahmed Mahmood\";\nconst stage = 2;\nconst marks = [80, 92, 88];\n\nlet sum = 0;\nfor (let i = 0; i < marks.length; i++) {\n  sum += marks[i];\n}\n\nconst average = (sum / marks.length).toFixed(1); // (80 + 92 + 88) / 3 = 86.7\nconst result = average >= 50 ? \"Passed\" : \"Failed\";\n\ndocument.getElementById(\"student-details\").innerHTML =\n  \"<strong>Student name:</strong> \" + studentName + \"<br>\" +\n  \"<strong>Stage:</strong> \" + stage + \"<br>\" +\n  \"<strong>Marks:</strong> \" + marks.join(\", \") + \"<br>\" +\n  \"<strong>Average:</strong> \" + average + \"<br>\" +\n  \"<strong>Result:</strong> \" + result;\n\n// Part B: Use a JavaScript object to display the student profile information\nconst studentProfile = {\n  name: \"Ahmed Mahmood\",\n  department: \"Information Systems Engineering\",\n  stage: 2,\n  getSummary: function () {\n    return \"Active student: \" + this.name + \" (\" + this.department + \" - Stage \" + this.stage + \")\";\n  }\n};\n\ndocument.getElementById(\"student-profile\").textContent = studentProfile.getSummary();",
+          "filename": "script.js",
+          "lang": "JavaScript",
+          "codeAnswer": true,
+          "exp": "Verified in Node.js: `(80 + 92 + 88) / 3 = 86.666...` -> `.toFixed(1)` yields `86.7`, `86.7 >= 50` evaluates to `Passed`, and `studentProfile.getSummary()` outputs `Active student: Ahmed Mahmood (Information Systems Engineering - Stage 2)`."
+        }
+      ]
+    },
+    {
       "id": "2026-2027-midterm",
       "year": "2026–2027",
       "title": "2026–2027 Midterm Theoretical",
