@@ -537,20 +537,20 @@
       "questions": 92
     },
     "ENA604": {
-      "exams": 17,
-      "questions": 1
+      "exams": 15,
+      "questions": 31
     },
     "ISD602": {
-      "exams": 30,
-      "questions": 0
+      "exams": 20,
+      "questions": 52
     },
     "MOA603": {
       "exams": 12,
-      "questions": 0
+      "questions": 45
     },
     "PMO601": {
-      "exams": 13,
-      "questions": 0
+      "exams": 10,
+      "questions": 63
     },
     "ARI702": {
       "exams": 23,
@@ -597,6 +597,6 @@
       "questions": 261
     }
   },
-  "totalExams": 532,
-  "totalQuestions": 2558
+  "totalExams": 517,
+  "totalQuestions": 2748
 }
