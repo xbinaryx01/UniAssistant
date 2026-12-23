@@ -438,5 +438,165 @@
     "code": 0,
     "videos": 1,
     "youtube": 0
-  }
+  },
+  "bySubject": {
+    "COE103": {
+      "exams": 3,
+      "questions": 17
+    },
+    "END105": {
+      "exams": 6,
+      "questions": 10
+    },
+    "ENS102": {
+      "exams": 4,
+      "questions": 32
+    },
+    "FIS104": {
+      "exams": 6,
+      "questions": 81
+    },
+    "KUR101": {
+      "exams": 4,
+      "questions": 21
+    },
+    "CAL202": {
+      "exams": 5,
+      "questions": 27
+    },
+    "COR204": {
+      "exams": 4,
+      "questions": 15
+    },
+    "AUT205": {
+      "exams": 4,
+      "questions": 5
+    },
+    "ENS201": {
+      "exams": 4,
+      "questions": 38
+    },
+    "CPP203": {
+      "exams": 28,
+      "questions": 108
+    },
+    "CAL301": {
+      "exams": 8,
+      "questions": 53
+    },
+    "DNM303": {
+      "exams": 13,
+      "questions": 131
+    },
+    "PEC305": {
+      "exams": 15,
+      "questions": 36
+    },
+    "AOP401": {
+      "exams": 16,
+      "questions": 167
+    },
+    "COA405": {
+      "exams": 23,
+      "questions": 165
+    },
+    "ENS402": {
+      "exams": 17,
+      "questions": 87
+    },
+    "MUS404": {
+      "exams": 10,
+      "questions": 123
+    },
+    "WED403": {
+      "exams": 30,
+      "questions": 174
+    },
+    "COT502": {
+      "exams": 16,
+      "questions": 131
+    },
+    "DAC504": {
+      "exams": 21,
+      "questions": 80
+    },
+    "DAS505": {
+      "exams": 13,
+      "questions": 89
+    },
+    "DIP503": {
+      "exams": 36,
+      "questions": 96
+    },
+    "INT501": {
+      "exams": 15,
+      "questions": 92
+    },
+    "ADC605": {
+      "exams": 7,
+      "questions": 92
+    },
+    "ENA604": {
+      "exams": 17,
+      "questions": 1
+    },
+    "ISD602": {
+      "exams": 30,
+      "questions": 0
+    },
+    "MOA603": {
+      "exams": 12,
+      "questions": 0
+    },
+    "PMO601": {
+      "exams": 13,
+      "questions": 0
+    },
+    "ARI702": {
+      "exams": 23,
+      "questions": 6
+    },
+    "DMS701": {
+      "exams": 30,
+      "questions": 2
+    },
+    "GIS703": {
+      "exams": 8,
+      "questions": 0
+    },
+    "ISA705": {
+      "exams": 4,
+      "questions": 0
+    },
+    "NDI704": {
+      "exams": 15,
+      "questions": 0
+    },
+    "INR801": {
+      "exams": 14,
+      "questions": 36
+    },
+    "INS803": {
+      "exams": 7,
+      "questions": 41
+    },
+    "IOT802": {
+      "exams": 4,
+      "questions": 44
+    },
+    "NEM804": {
+      "exams": 5,
+      "questions": 10
+    },
+    "IOP302": {
+      "exams": 26,
+      "questions": 287
+    },
+    "WED304": {
+      "exams": 16,
+      "questions": 261
+    }
+  },
+  "totalExams": 532,
+  "totalQuestions": 2558
 }
